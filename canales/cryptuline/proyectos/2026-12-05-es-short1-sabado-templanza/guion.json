@@ -36,7 +36,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-05T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Moderation at the table: What spirulina reminded us of this week #shorts",
+        "description": "Self-control at the table: a fruit of the Spirit. Galatians 5:22–23 (paraphrase). 📚 Sources (PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. Antioxidant, immunomodulatory, and anti-inflammatory effects of Spirulina in disease conditions: a systematic review. Int J Food Sci Nutr. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 Educational content for people over 18 years of age. This is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthesized voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Temperança à mesa: o que a espirulina nos lembrou esta semana #shorts",
+        "description": "Temperança à mesa: um fruto do Espírito. Gálatas 5:22-23 (paráfrase). 📚 Fontes (PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. Antioxidant, immunomodulatory, and anti-inflammatory effects of Spirulina in disease conditions: a systematic review. Int J Food Sci Nutr. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "الاعتدال على المائدة: ما ذكّرتنا به السبيرولينا هذا الأسبوع #shorts",
+        "description": "الاعتدال على المائدة: ثمرة من ثمار الروح. رسالة بولس الرسول إلى أهل غلاطية 5: 22-23 (إعادة صياغة). 📚 المصادر (PubMed):\n• كاليلا ب، دي ديو م، سيرولو ج، دي أونوفريو ف، غالي ف، ليغوري ج. الآثار المضادة للأكسدة والمناعية والمضادة للالتهابات للسبيرولينا في حالات المرض: مراجعة منهجية. المجلة الدولية لعلوم وتغذية الأغذية. 2022؛73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشيري طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "餐桌上的节制：本周螺旋藻带给我们的启示 #shorts",
+        "description": "餐桌上的节制：圣灵的果子。《加拉太书》5:22-23（意译）。📚 参考资料（PubMed）：\n• Calella P、Di Dio M、Cerullo G、Di Onofrio V、Gallé F、Liguori G。《螺旋藻在疾病状态下的抗氧化、免疫调节和抗炎作用：系统综述》。《国际食品科学与营养学杂志》。2022 年；73(8)：1047-1056。https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 面向 18 岁以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "식탁에서의 절제: 이번 주에 스피룰리나가 우리에게 상기시킨 것 #shorts",
+        "description": "식탁에서의 절제: 성령의 열매. 갈라디아서 5:22-23(의역). 📚 출처(PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. 질병 상태에서 스피룰리나의 항산화, 면역 조절 및 항염증 효과: 체계적 검토. Int J Food Sci Nutr. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식단, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -47,7 +69,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "peaceful morning table bread fruit sunlight"
-      }
+      },
+      "texto_en": "Moderation is not a diet. It is a fruit.",
+      "texto_pt": "A temperança não é uma dieta. É um fruto.",
+      "texto_ar": "الاعتدال ليس نظامًا غذائيًا. إنه ثمرة.",
+      "texto_zh": "节制不是一种饮食方式，而是一种美德。",
+      "texto_ko": "절제는 다이어트가 아닙니다. 그것은 열매입니다."
     },
     {
       "id": "mensaje",
@@ -56,7 +83,19 @@
       "emocion": "agil",
       "visual": {
         "query": "family sharing simple meal table"
-      }
+      },
+      "texto_en": "In Galatians 5, verses 22 and 23, temperance, or self-control, appears among the fruits of the Spirit, along with love and peace. This week, we saw that there are interesting studies on spirulina, but that the 2022 Calella review could only include eighteen studies and calls for more trials. The good stuff, in moderation and with evidence. Today, Saturday, enjoy a simple meal with your family, without rushing and with gratitude. Save this video and share it with someone who might find it useful. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Em Gálatas 5, versículos 22 e 23, a temperança, ou o autocontrole, aparece entre os frutos do Espírito, junto com o amor e a paz. Esta semana, vimos que a espirulina tem estudos interessantes, mas que a revisão de Calella, de 2022, só pôde incluir dezoito estudos e pede mais ensaios. O que é bom, com moderação e com evidências. Hoje, sábado, desfrute de uma refeição simples com sua família, sem pressa e com gratidão. Salve este vídeo e compartilhe com alguém que possa se beneficiar dele. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "في رسالة بولس الرسول إلى أهل غلاطية الإصحاح الخامس، الآيتان الثانية والعشرون والثالثة والعشرون، تظهر الاعتدال، أو ضبط النفس، من بين ثمار الروح، جنبًا إلى جنب مع المحبة والسلام. رأينا هذا الأسبوع أن هناك دراسات مثيرة للاهتمام حول سبيرولينا، ولكن مراجعة كاليلا لعام ألفين واثنين وعشرين لم تتمكن من تضمين سوى ثمانية عشرة دراسة وتدعو إلى إجراء المزيد من التجارب. الشيء الجيد، باعتدال وبدليل. اليوم، السبت، استمتع بوجبة بسيطة مع عائلتك، دون عجلة وبامتنان. احفظ هذا الفيديو وشاركه مع شخص قد يفيده. استشيري طبيبك قبل إجراء أي تغييرات. تابعنا على Cryptuline للحصول على المزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "在《加拉太书》第五章第二十二节和第二十三节中，节制，或称自制，与爱和和平一起被列为圣灵的果子。本周，我们看到有关螺旋藻的一些有趣研究，但2022年的卡莱利亚综述仅纳入了18项研究，并呼吁开展更多试验。好的东西，要有节制，要有证据。今天是星期六，不妨与家人一起享用一顿简单的餐食，不匆忙，心怀感恩。 请保存此视频，并与可能需要的人分享。在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "갈라디아서 5장 22절과 23절에서 절제, 즉 자기 통제는 사랑과 평화와 함께 성령의 열매 중 하나로 언급됩니다. 이번 주에 우리는 스피룰리나에 대한 흥미로운 연구가 있지만, 2022년 칼레야의 검토에는 18건의 연구만 포함될 수 있었고 더 많은 시험이 필요하다는 것을 알게 되었습니다. 좋은 것은 적당히, 그리고 근거를 가지고. 오늘 토요일에는 서두르지 말고 감사한 마음으로 가족과 함께 소박한 식사를 즐기세요. 이 동영상을 저장하고 도움이 될 수 있는 사람과 공유하세요. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
