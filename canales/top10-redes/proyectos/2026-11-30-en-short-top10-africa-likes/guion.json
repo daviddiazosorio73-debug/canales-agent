@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-11-30T05:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "O vídeo mais curtido na África esta semana 🏆 #shorts",
+        "description": "O pódio dos vídeos mais curtidos na África esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/k2vwIulWZ5A Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "الفيديو الأكثر إعجابًا في أفريقيا هذا الأسبوع 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر إعجابًا في أفريقيا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/k2vwIulWZ5A البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "本周非洲最受欢迎的视频🏆 #shorts",
+        "description": "本周非洲点赞数最多的视频榜单。完整倒数，从第 10 名到第 1 名：https://youtu.be/k2vwIulWZ5A 数据来自 YouTube 官方 API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "이번 주 아프리카에서 가장 많은 '좋아요'를 받은 동영상 🏆 #shorts",
+        "description": "이번 주 아프리카에서 가장 많은 '좋아요'를 받은 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/k2vwIulWZ5A 공식 YouTube API에서 제공된 데이터입니다. 인공 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -44,7 +62,11 @@
       "texto": "Which was the most liked video in Africa this week? Here is the podium. Watch until the end.",
       "emocion": "gancho",
       "video_id": "fRw5yyFMnXg",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Qual foi o vídeo mais curtido na África esta semana? Aqui está o pódio. Assista até o final.",
+      "texto_ar": "ما هو الفيديو الأكثر إعجابًا في أفريقيا هذا الأسبوع؟ إليكم منصة التتويج. شاهد حتى النهاية.",
+      "texto_zh": "本周非洲最受欢迎的视频是哪一个？这是前三名。请看到最后。",
+      "texto_ko": "이번 주 아프리카에서 가장 많은 '좋아요'를 받은 동영상은 무엇이었을까요? 순위는 다음과 같습니다. 끝까지 시청하세요."
     },
     {
       "id": "p3",
@@ -54,7 +76,11 @@
       "puesto": 3,
       "creador": "Itelediconstudio",
       "cifra": 93030,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "Em terceiro lugar, Koleoso parte 15 - Filme iorubá mais recente de 2026 |…, do Itelediconstudio, com mais de 93 mil curtidas.",
+      "texto_ar": "في المرتبة الثالثة، كوليوو بارت 15 - أحدث فيلم يوروبا 2026 |…، من إيتيليديكونستوديو، مع أكثر من 93 ألف إعجاب.",
+      "texto_zh": "排名第三的是 Itelediconstudio 的《Koleoso 第 15 集 - 2026 年最新约鲁巴语电影 |…》，获得了超过 9.3 万个赞。",
+      "texto_ko": "3위는 Itelediconstudio의 'Koleoso 파트 15 - 최신 요루바 영화 2026 |…'로, '좋아요'가 9만 3천 개 이상입니다."
     },
     {
       "id": "p2",
@@ -64,7 +90,11 @@
       "puesto": 2,
       "creador": "Goodluck Amarachi Yusuf",
       "cifra": 104940,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "Em segundo lugar, \"O que nossa nova pediatra me ensinou\", de Goodluck Amarachi Yusuf, com mais de 104 mil curtidas.",
+      "texto_ar": "في المركز الثاني، \"علمني طبيب الأطفال الجديد هذا\"، بقلم جودلاك أماراتشي يوسف، مع أكثر من 104 آلاف إعجاب.",
+      "texto_zh": "第二名是《我们的新儿科医生教了我这一点》，作者是Goodluck Amarachi Yusuf，获得了超过10.4万个赞。",
+      "texto_ko": "2위는 10만 4천 개 이상의 '좋아요'를 받은 Goodluck Amarachi Yusuf 님의 '새로운 소아과 의사가 저에게 가르쳐 준 것'입니다."
     },
     {
       "id": "p1",
@@ -74,14 +104,28 @@
       "puesto": 1,
       "creador": "Bahati Kenya",
       "cifra": 120657,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "E em primeiro lugar: MORGAN BAHATI - ZOZA (NIKIFIKA 18), de Bahati Kenya, com mais de 120 mil curtidas.",
+      "texto_ar": "والأغنية الأولى: مورغان باهاتي - زوزا (نيكيفيكا 18)، من أداء باهاتي كينيا، مع أكثر من 120 ألف إعجاب.",
+      "texto_zh": "第一名：MORGAN BAHATI - ZOZA（NIKIFIKA 18），由Bahati Kenya演唱，获得超过12万个赞。",
+      "texto_ko": "1위는 바하티 케냐(Bahati Kenya)의 'MORGAN BAHATI - ZOZA (NIKIFIKA 18)'로, 12만 개 이상의 '좋아요'를 받았습니다."
     },
     {
       "id": "cierre",
       "texto": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "fRw5yyFMnXg",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "A contagem regressiva completa, de dez a um, já está no canal. Você encontra na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "العد التنازلي الكامل، من عشرة إلى واحد، موجود بالفعل على القناة. ستجدونه في الوصف. هاشتاغ Top 10 RS.",
+      "texto_zh": "从十到一的完整倒计时已经发布到频道上了。在描述中可以找到。话题标签：Top 10 RS。",
+      "texto_ko": "10부터 1까지의 전체 카운트다운은 이미 채널에 올라와 있습니다. 설명에서 찾아보세요. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
