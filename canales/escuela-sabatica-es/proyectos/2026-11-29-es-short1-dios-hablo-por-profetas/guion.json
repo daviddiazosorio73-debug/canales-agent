@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-11-29T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "How does God speak with authority? 📜 #shorts",
+        "description": "God is invisible. So, how do you know when it is He who is speaking to you? Hebrews 1:1–2 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Como Deus fala com autoridade? 📜 #shorts",
+        "description": "Deus é invisível. Então, como você sabe quando é Ele quem está falando com você? Hebreus 1:1-2 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "كيف يتكلم الله بسلطان؟ 📜 #shorts",
+        "description": "الله غير مرئي. إذن، كيف تعرف متى يكون هو من يتحدث إليك؟ عبرانيين 1: 1-2 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "上帝如何以权威说话？📜 #shorts",
+        "description": "神是无形的。那么，你怎么知道什么时候是他正在对你说话呢？希伯来书 1:1-2 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께서는 어떻게 권위를 가지고 말씀하시나요? 📜 #shorts",
+        "description": "하나님은 보이지 않으십니다. 그렇다면 하나님께서 여러분에게 말씀하고 계신지 어떻게 알 수 있을까요? 히브리서 1:1-2 1분 안식교 학교 콘텐츠를 더 보려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "old scroll and candle light on wooden table"
-      }
+      },
+      "texto_en": "God is invisible. So how do you know when it is He who is speaking to you?",
+      "texto_pt": "Deus é invisível. Então, como você sabe quando é Ele quem está falando com você?",
+      "texto_ar": "الله غير مرئي. إذن، كيف تعرف متى يكون هو من يتحدث إليك؟",
+      "texto_zh": "上帝是看不见的。那么，您怎么知道是祂在跟您说话呢？",
+      "texto_ko": "하나님은 보이지 않으십니다. 그렇다면 하나님께서 여러분에게 말씀하고 계신다는 것을 어떻게 알 수 있을까요?"
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "sunbeams breaking through clouds over mountains"
-      }
+      },
+      "texto_en": "Today's topic for lesson ten is the mediation of God's authority. Hebrews 1, verses 1 and 2, teaches that God spoke many times and in many ways through the prophets, and that in these last days he has spoken to us through his Son. God does not shout from heaven every morning: He chooses messengers. But the authority does not lie with the messenger, but with the one who sends him. That is why a faithful messenger never puts himself at the center; he always points to God. Ask yourself today: Who do I listen to as if it were the voice of God? If you want to hear Him, say, “Speak, Lord.”",
+      "texto_pt": "O tema de hoje da lição dez é a mediação da autoridade de Deus. Hebreus 1, versículos 1 e 2, ensina que Deus falou muitas vezes e de muitas maneiras por meio dos profetas, e que nestes últimos dias Ele nos falou por meio de Seu Filho. Deus não grita do céu todas as manhãs: Ele escolhe mensageiros. Mas a autoridade não está no mensageiro, e sim naquele que o envia. É por isso que um mensageiro fiel nunca se coloca no centro; ele sempre aponta para Deus. Pergunte-se hoje: a quem eu escuto como se fosse a voz de Deus? Se você quiser ouvi-Lo, diga: \"Fala, Senhor\".",
+      "texto_ar": "موضوع الدرس العاشر اليوم هو الوساطة في سلطة الله. يعلمنا سفر العبرانيين الأصحاح الأول، الآيتان الأولى والثانية، أن الله تكلم مرارًا وتكرارًا وبطرق عديدة بواسطة الأنبياء، وأنه في هذه الأيام الأخيرة تكلم إلينا بواسطة ابنه. لا يصرخ الله من السماء كل صباح: بل يختار الرسل. لكن السلطة ليست في الرسول، بل في الذي يرسله. لهذا السبب لا يضع الرسول الأمين نفسه أبدًا في المركز؛ بل يشير دائمًا إلى الله. اسأل نفسك اليوم: من أستمع إليه كما لو كان صوت الله؟ إذا كنت تريد أن تسمعه، فقل \"تكلم يا رب\".",
+      "texto_zh": "第十课的今天主题是神权柄的中保。希伯来书第一章第一节和第二节教导我们，神在古时曾多次用多样的方式，藉着众先知对我们的祖宗说话，并且在这末世，祂藉着祂的儿子对我们说话。神不会每天早晨从天上大声呼喊：祂会选择使者。但权威不在于使者，而在于差遣使者的人。 因此，忠实的使者绝不会将自己置于中心；他始终指向神。今天问问自己：我听谁的话就像听神的声音一样？如果你想聆听祂的声音，请说：“主啊，请您说话。”",
+      "texto_ko": "오늘 10과에서 다룰 주제는 하나님의 권위를 중재하는 것입니다. 히브리서 1장 1절과 2절은 하나님께서 선지자들을 통해 여러 번 여러 가지 방법으로 말씀하셨고, 이 마지막 때에는 아들을 통해 우리에게 말씀하셨다고 가르칩니다. 하나님께서는 매일 아침 하늘에서 외치지 않으시고 사자들을 택하십니다. 그러나 권위는 사자에게 있는 것이 아니라 사자를 보내는 자에게 있습니다. 그러므로 충실한 사자는 결코 자신을 중심에 두지 않고 항상 하나님을 가리킵니다. 오늘 자신에게 물어보십시오. 나는 누구의 말을 하나님의 음성처럼 듣는가? 하나님의 말씀을 듣고 싶으시다면 \"주님, 말씀하십시오\"라고 말씀하십시오."
     }
   ],
   "audios_extra": {
