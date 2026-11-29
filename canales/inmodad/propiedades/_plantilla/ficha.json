@@ -1,0 +1,30 @@
+{
+  "codigo": "INM-0001",
+  "estado": "borrador",
+  "operacion": "venta",
+  "tipo": "departamento",
+  "distrito": "",
+  "provincia": "",
+  "departamento": "",
+  "area_terreno_m2": null,
+  "area_construida_m2": null,
+  "dormitorios": null,
+  "banos": null,
+  "precio": null,
+  "moneda": "USD",
+  "mostrar_precio": false,
+  "descripcion": "",
+  "fotos": [],
+  "videos": [],
+  "documentos": {
+    "contrato_intermediacion_escrito": false,
+    "partida_sunarp_vigente": false,
+    "identidad_propietario_verificada": false,
+    "autoavaluo_hr_pu": false,
+    "sin_cargas_o_informadas": false
+  },
+  "documentos_ok": false,
+  "aceptada_por_fundador": false,
+  "videos_proyectos": {"largo": "", "shorts": []},
+  "_nota": "Plantilla. Solo con documentos_ok y aceptada_por_fundador en true se escriben videos. Lista de documentos: propuesta, a confirmar por el Fundador (el contrato escrito lo exige el art. 21.b del DS 010-2016-VIVIENDA)."
+}

@@ -590,5 +590,25 @@
     "prioridad": 12,
     "calendario": "Contenido propio, no espejo (orden del Fundador, 25-nov-2026). Tema y calendario por confirmar con el Fundador.",
     "listas": {}
+  },
+  "inmodad": {
+    "nombre": "INMODAD · Inmuebles",
+    "handle": "@INMODAD",
+    "cuenta": "",
+    "youtube_id": "",
+    "secreto": "REFRESH_TOKEN_INMODAD",
+    "cliente": "B",
+    "activo": false,
+    "idioma": "es",
+    "tts": "edge",
+    "voz": "es-PE-AlexNeural",
+    "res_4k": true,
+    "registro_mvcs": "07174-PN-MVCS",
+    "calendario": "Orden del Fundador, 29-nov-2026: videos SOLO de propiedades aceptadas en intermediación con documentación completa (canales/inmodad/propiedades/<codigo>/ficha.json, documentos_ok: true). Por propiedad: 1 largo (recorrido) + 3 Shorts con enlace al largo. Material: fotos y videos de la propiedad. Se envían a los clientes cuyo requerimiento coincide (con consentimiento, Ley 29733). Todo lleva Reg. MVCS 07174-PN-MVCS.",
+    "prioridad": 10,
+    "listas": {
+      "divulgacion": "INMODAD · Propiedades en recorrido",
+      "short": "INMODAD · Shorts de propiedades"
+    }
   }
 }

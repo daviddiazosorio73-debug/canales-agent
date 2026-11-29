@@ -75,3 +75,10 @@
 - **D. E. Pentágono S. A. · minería y seguridad vial** (@d.e.pentagonos.a.3902): 1 largo semanal (jueves 19:00 Lima) + 3 Shorts por semana (lun/mié/vie 07:30). Fuentes oficiales: MINEM, OSINERGMIN, SUNAFIL, MTC, OIT, MSHA.
 - **INICMES Instituto** (@inicmesinstituto6860): contenido propio (no espejo); tema por confirmar con el Fundador.
 - Fuera del motor por ahora (sin tema aprobado): MetaVirtualizer, LL GO ++, BlueOceanNFT, VIRTUAL BUSINESS.
+
+## INMODAD · Inmuebles (@INMODAD) · en preparación (orden del Fundador, 29-nov-2026)
+- Agente: David Díaz Osorio, Reg. MVCS 07174-PN-MVCS; el número va en todo el material (art. 21.g DS 010-2016-VIVIENDA).
+- Videos SOLO de propiedades aceptadas en intermediación con documentación en orden: `canales/inmodad/propiedades/<codigo>/ficha.json` con `documentos_ok` y `aceptada_por_fundador` en true (plantilla en `_plantilla/`). Sin eso no se escribe nada.
+- Por propiedad: 1 largo (recorrido con sus fotos y videos) + 3 Shorts, cada Short con enlace al largo. Reels en FB/IG; TikTok a mano.
+- Envío: largo + 3 Shorts a cada cliente cuyo requerimiento coincida, solo con su consentimiento (Ley 29733). Datos de clientes fuera del repo (CRM/hoja privada).
+- Naves/barcos: no ofrecer hasta confirmar con el MVCS que el registro cubre su corretaje. Plan: Proyecto `claude/plan-inmodad*.md`.
