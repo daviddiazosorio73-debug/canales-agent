@@ -1,4 +1,4 @@
-# Inventario de canales del Fundador · 25-nov-2026
+# Inventario de canales del Fundador · actualizado 29-nov-2026
 
 Fuentes: capturas de YouTube del Fundador (25-nov-2026), `canales.json`, `reporte.md` y los `publicado.json` del repo. La cantidad de suscriptores viene de las capturas. «Publicados» cuenta los videos subidos por el motor.
 
@@ -8,8 +8,9 @@ Fuentes: capturas de YouTube del Fundador (25-nov-2026), `canales.json`, `report
 |---|---|---|
 | Activos (suben solos) | MayorDom, Maestro DD Escuela Sabática, A Escola Sabatina, Top 10 Redes Sociales, Cryptuline, Tecno Log IA | 6 |
 | Preparados (falta la llave de YouTube) | Nutrición de Andreia, SPRI, DaDios7, IASD Parachique, IMEX, BRYCTO, D. E. Pentágono, INICMES | 8 |
+| Preparado aparte (inmuebles, 29-nov) | INMODAD | 1 |
 | Sin tema aprobado | MetaVirtualizer, LL GO ++, BlueOceanNFT, VIRTUAL BUSINESS | 4 |
-| **Total** | | **18** |
+| **Total** | | **19** |
 
 Videos por semana: **~158 hoy** (proyecto Google Cloud A, al límite de la cuota) y **~60 más** cuando se activen los preparados (proyecto B, cuota aparte).
 
@@ -84,16 +85,62 @@ Videos por semana: **~158 hoy** (proyecto Google Cloud A, al límite de la cuota
 - **Proyecto A** (cliente MayorDom-uploader): ~158 videos por semana (~22 al día). Está en el límite; si se agota, el motor se pausa solo hasta el reinicio.
 - **Proyecto B** (nuevo, gratis, por crear): ~56 videos por semana (~8 al día) con los preparados activos, sin contar INICMES.
 
-## 7. Instagram y Facebook
-- Bloqueados desde el 18-nov para MayorDom, ES, PT, Top 10 y Cryptuline (Meta: «API access blocked»). Hay que revisar la app «Canales Fundador» en developers.facebook.com.
-- Andreia, SPRI y los canales nuevos: sin página conectada todavía.
+## 7. Instagram y Facebook (verificado 29-nov-2026 en `meta_cola.json` y `reporte.md`)
 
-## 8. Pendientes del Fundador (en orden)
-1. Meta: mandar una captura de la app «Canales Fundador» y de «Calidad de la cuenta» del portafolio.
-2. Crear el proyecto B de Google Cloud, ponerlo «En producción» y guardar en GitHub los secretos `GOOGLE_CLIENT_ID_B` y `GOOGLE_CLIENT_SECRET_B`.
-3. Sacar una llave por canal con el cliente B (8 canales de la sección 4).
+| Canal YouTube | Página FB / IG | Llave Meta | Estado |
+|---|---|---|---|
+| MayorDom | página 1330374070168916 + Iglesia Adventista San Luis (solo FB) | META_PAGE_TOKEN_MAYORDOM · _IASD_SANLUIS | Bloqueado («API access blocked»); último Reel 4-nov |
+| Escuela Sabática ES | «Maestro DD Escuela Sab» + San Luis (FB) | META_PAGE_TOKEN_ES_SABATICA | Bloqueado; último 3-nov |
+| Escola Sabatina PT | «A Escola Sabatina» | META_PAGE_TOKEN_PT_SABATINA | Bloqueado; último 4-nov |
+| Top 10 Redes Sociales | «Top 10 Redes Sociales» | META_PAGE_TOKEN_TOP10 | Bloqueado; último 8-nov |
+| Cryptuline | «Cryptuline» | META_PAGE_TOKEN_CRYPTULINE | Bloqueado; último 10-nov |
+| Tecno Log IA | portafolio «TecnoLogIA para Perú» | META_PAGE_TOKEN_TECNOLOGIA | Va por su propio portafolio (no verificado hoy) |
+| Nutrición de Andreia · SPRI | sin página conectada | _NUTRICION · _SPRI (definidas) | Falta página + llave |
+| DaDios7 · Parachique · IMEX · BRYCTO · Pentágono · INICMES · INMODAD | sin página conectada | sin definir | Falta página + llave |
+
+Cuentas de Instagram: ninguna confirmada por usuario en el repo; por confirmar con el Fundador.
+
+## 8. Flujo de videos
+
+```mermaid
+flowchart LR
+  subgraph Escritura
+    T[Tareas programadas de Claude<br/>dom SPRI · lun Andreia · mié Cryptuline<br/>jue MayorDom · vie IMEX/BRYCTO/Pentágono/INICMES<br/>sáb ES/PT + respaldo]
+    W[Workflows de datos<br/>lección semanal · PubMed · Top 10 API]
+    C[API del catálogo<br/>Tecno Log IA]
+    F[Ficha de propiedad aprobada<br/>INMODAD]
+  end
+  T --> G[guion.json en el repo]
+  W --> G
+  F --> G
+  G --> V[validar.yml]
+  V --> M[Motor: voz · visuales 4K · render · miniatura · SEO/GEO]
+  M --> YA[YouTube · cuota A<br/>MayorDom · ES · PT · Top 10 · Cryptuline]
+  M --> YB[YouTube · cuota B<br/>Andreia · SPRI · IMEX · BRYCTO · Pentágono · INICMES · INMODAD]
+  C --> TL[tecnologia.yml] --> YT[YouTube Tecno Log IA]
+  YA --> E[Espejos: Parachique ← Short 1 de ES/MayorDom/Cryptuline]
+  YB --> E2[Espejo: DaDios7 ← SPRI]
+  YA --> R[Reels FB/IG · meta.py]
+  YB --> R
+  TL --> R
+  M --> AU[Pistas EN/PT/AR/ZH/KO · release audios-extra]
+  YB --> CL[INMODAD: largo + 3 Shorts a clientes que coinciden]
+```
+
+## 9. Acciones por realizar (en orden)
+
+**Fundador**
+1. Meta: desbloquear la app «Canales Fundador» (bloqueada desde el 18-nov; frena los Reels de 5 canales). Mandar captura de la app y de «Calidad de la cuenta».
+2. Google Cloud B: crear, poner «En producción» y guardar `GOOGLE_CLIENT_ID_B` / `GOOGLE_CLIENT_SECRET_B`.
+3. Una llave por canal con el cliente B (9): NUTRICION, SPRI, DADIOS7, PARACHIQUE, IMEX, BRYCTO, PENTAGONO, INICMES, INMODAD.
 4. Crear el canal SPRI.
-5. Confirmar el tema de INICMES y en qué cuenta están Pentágono, INICMES y Top 10.
-6. Autorizar el cambio en la tarea del sábado para que escriba SPRI, IMEX, BRYCTO, Pentágono e INICMES cuando se activen.
-7. Elegir un tema para los 4 canales de la sección 5, o dejarlos en pausa.
-8. Agregar la clave gratuita de Pexels (`PEXELS_API_KEY`) si todavía no está, para los videos 4K.
+5. Confirmar en qué cuenta están Top 10, Pentágono, INICMES e INMODAD; tema de INICMES.
+6. Crear o confirmar páginas de Facebook e Instagram de los canales nuevos y sacar su `META_PAGE_TOKEN_<CANAL>`.
+7. INMODAD: primera propiedad (datos, fotos/videos, documentos) y aprobar la lista de documentos.
+8. Elegir tema o pausa para MetaVirtualizer, LL GO ++, BlueOceanNFT y VIRTUAL BUSINESS.
+9. `PEXELS_API_KEY` si aún no está.
+
+**Claude (al recibir cada paso)**
+- Activar cada canal (`activo: true`) al confirmar su llave y sumarlo a su tarea programada.
+- Agregar `meta` en canales.json para cada página nueva.
+- INMODAD: ficha → largo + 3 Shorts → envío a clientes que coinciden.
