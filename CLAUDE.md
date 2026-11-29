@@ -81,4 +81,5 @@
 - Videos SOLO de propiedades aceptadas en intermediación con documentación en orden: `canales/inmodad/propiedades/<codigo>/ficha.json` con `documentos_ok` y `aceptada_por_fundador` en true (plantilla en `_plantilla/`). Sin eso no se escribe nada.
 - Por propiedad: 1 largo (recorrido con sus fotos y videos) + 3 Shorts, cada Short con enlace al largo. Reels en FB/IG; TikTok a mano.
 - Envío: largo + 3 Shorts a cada cliente cuyo requerimiento coincida, solo con su consentimiento (Ley 29733). Datos de clientes fuera del repo (CRM/hoja privada).
+- Meta (29-nov-2026): el portafolio viejo «Inmodad» (2093667336884862) está restringido desde jun-2022 sin revisión posible y no deja sacar la página vieja. Se usa el portafolio limpio «INMODAD INMOBILIARIA» (antes Orión, 281499287904906) con la página nueva «Inmodad Inmobiliaria»; la llave futura es `META_PAGE_TOKEN_INMODAD`.
 - Naves/barcos: no ofrecer hasta confirmar con el MVCS que el registro cubre su corretaje. Plan: Proyecto `claude/plan-inmodad*.md`.
