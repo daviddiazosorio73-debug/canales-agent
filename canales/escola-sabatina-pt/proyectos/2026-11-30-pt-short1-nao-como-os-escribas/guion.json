@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-11-30T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "He finished preaching, and everyone was amazed. 😮 #shorts",
+        "description": "He finished preaching, and the crowd was amazed. Not because of his voice, but because of something else. Matthew 7:28-29; Matthew 5:21-22 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "أنهى الوعظ وكان الجميع مندهشين 😮 #shorts",
+        "description": "أنهى عظته ودهشت الجموع. ليس بسبب صوته، بل بسبب شيء آخر. متى 7: 28-29؛ متى 5: 21-22 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "他讲完道后，所有人都惊叹不已😮 #shorts",
+        "description": "祂讲完道，众人都惊叹不已。不是因为祂的声音，而是因为别的原因。马太福音 7:28-29；马太福音 5:21-22 订阅，以获取更多“1 分钟安息日学堂”内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "그분께서 설교를 마치시자 모두가 놀라워했습니다. 😮 #shorts",
+        "description": "그분께서 설교를 마치셨을 때, 무리는 경탄했습니다. 목소리 때문이 아니라 다른 이유 때문이었습니다. 마태복음 7:28-29; 마태복음 5:21-22 1분 안식일학교 더 보기를 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "crowd sitting on green hillside at sunset"
-      }
+      },
+      "texto_en": "He finished preaching, and the crowd was amazed. Not because of his voice, but because of something else.",
+      "texto_ar": "أنهى خطبته وكانت الحشود مندهشة. ليس بسبب صوته، بل بسبب شيء آخر.",
+      "texto_zh": "他讲完道，众人大为惊叹。不是因为他的声音，而是因为其他原因。",
+      "texto_ko": "그분께서 설교를 마치셨고 군중은 경탄했습니다. 목소리 때문이 아니라 다른 것 때문이었습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,11 @@
       "emocion": "agil",
       "visual": {
         "query": "sunlight over calm galilee lake"
-      }
+      },
+      "texto_en": "Today's topic is the authority of Jesus. Matthew 7:28–29 tells us that, at the end of the Sermon on the Mount, the crowds were amazed because Jesus taught as one who had authority, and not like the scribes. The scribes cited other teachers to support themselves. Jesus, however, said, \"You have heard that it was said… But I say to you.\" He didn't need anyone's endorsement, because He is the Word. And that same authority continues to speak today in the Gospel. When Jesus says something, it is no longer an opinion up for debate: it is the final word. Do you give Him that place? Comment on \"But I say to you.\"",
+      "texto_ar": "موضوع اليوم هو سلطة يسوع. يروي إنجيل متى الإصحاح السابع، الآيتان الثامنة والعشرون والتاسعة والعشرون، أنه في نهاية الموعظة على الجبل، اندهشت الجموع، لأن يسوع كان يعلّم كسلطان، وليس مثل الكتبة. كان الكتبة يستشهدون بمعلمين آخرين لدعم آرائهم. لكن يسوع كان يقول: \"لقد سمعتم أنه قيل... وأما أنا فأقول لكم\". لم يكن بحاجة إلى موافقة أحد، لأنه هو الكلمة. وهذه السلطة نفسها لا تزال تتحدث اليوم في الإنجيل. عندما يقول يسوع شيئًا ما، فإنه لم يعد مجرد رأي للنقاش: بل هو الكلمة الفصل. هل تمنحينه هذا المكان؟ علّق على عبارة \"وأما أنا فأقول لكم\".",
+      "texto_zh": "今天的主题是耶稣的权柄。马太福音第七章第二十八节和第二十九节记载，在登山宝训结束时，众人听了都惊叹不已，因为耶稣教训他们，不像他们的文士，而是有权威的样子。文士们引用其他导师的话来支持自己的观点。然而，耶稣说：“你们听见有这等话说……但我对你们说。” 祂不需要任何人的认可，因为祂就是道。 而同样的权威今天仍在福音书中说话。当耶稣说出某件事时，它就不再是供人争论的观点，而是最终的定论。您会赋予祂这样的地位吗？请评论“但我告诉你们”。",
+      "texto_ko": "오늘의 주제는 예수님의 권위입니다. 마태복음 7장 28절과 29절은 산상수훈이 끝날 무렵, 예수님께서 서기관들처럼이 아니라 권위를 가지신 분처럼 가르치셨기 때문에 무리들이 놀랐다고 전합니다. 서기관들은 자신을 뒷받침하기 위해 다른 스승들을 인용했습니다. 그러나 예수님께서는 “너희는 … 그런 말을 들었지만 나는 너희에게 이렇게 말한다”라고 말씀하셨습니다. 그분은 말씀이시기 때문에 누구의 승인도 필요하지 않으셨습니다. 그리고 바로 그 권위가 오늘날에도 복음 안에서 계속 말씀하고 계십니다. 예수님께서 무언가를 말씀하시면 그것은 더 이상 논의할 의견이 아니라 최종적인 말씀입니다. 당신은 그분께 그 자리를 드립니까? \"그러나 나는 너희에게 말한다\"에 대해 의견을 남겨 주세요."
     }
   ],
   "audios_extra": {
