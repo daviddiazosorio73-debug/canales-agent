@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-11-28 14:47 (Lima)
+# Rutina semanal en YouTube Studio — 2026-11-28 19:52 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -34,8 +34,10 @@ Sin videos largos publicados esta semana.
 | sáb 21 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/slmk1GoIIPg) | [fijar](https://studio.youtube.com/video/slmk1GoIIPg/comments) | [editar](https://studio.youtube.com/video/slmk1GoIIPg/edit) | [revisar](https://studio.youtube.com/video/slmk1GoIIPg/translations) | sí |
 | sáb 28 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/kWYbk4JRIEU) | [fijar](https://studio.youtube.com/video/kWYbk4JRIEU/comments) | [editar](https://studio.youtube.com/video/kWYbk4JRIEU/edit) | — | sí |
 | sáb 28 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/y6aWGV7sXsU) | [fijar](https://studio.youtube.com/video/y6aWGV7sXsU/comments) | [editar](https://studio.youtube.com/video/y6aWGV7sXsU/edit) | — | sí |
+| sáb 28 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/T4rHSe5LGzA) | [fijar](https://studio.youtube.com/video/T4rHSe5LGzA/comments) | [editar](https://studio.youtube.com/video/T4rHSe5LGzA/edit) | — | sí |
+| sáb 28 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/tkRJuIF77_I) | [fijar](https://studio.youtube.com/video/tkRJuIF77_I/comments) | [editar](https://studio.youtube.com/video/tkRJuIF77_I/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/y6aWGV7sXsU) · [Short: The most commented video in Oceania this week 🏆 #shorts](https://youtube.com/shorts/7_wRSx0BwEc)
+**Escuchar:** [largo: Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/tkRJuIF77_I) · [Short: The most commented video in Oceania this week 🏆 #shorts](https://youtube.com/shorts/7_wRSx0BwEc)
 
 ## Cryptuline · Salud con ciencia
 
