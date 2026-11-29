@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-11-29",
+  "tema": "Ningún profeta verdadero inventó su mensaje 🔥",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La mediación de la autoridad de Dios"
+  },
+  "miniatura": {
+    "linea1": "¿Quién lo inventó?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Ningún profeta verdadero inventó su mensaje 🔥 #shorts",
+    "descripcion": "Ningún profeta verdadero se inventó su mensaje. La Biblia lo dice sin rodeos.\n\n2 Pedro 1:21\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "2 Pedro 1:21 enseña que la profecía no vino por voluntad humana: los mensajeros de Dios hablaron inspirados por el Espíritu Santo.",
+    "preguntas": [
+      "¿Qué dice 2 Pedro 1:21 sobre la profecía?",
+      "¿Cómo inspira Dios a los profetas?",
+      "¿Cómo saber si un mensaje viene de Dios?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "2 pedro 1 21",
+      "inspiración",
+      "espíritu santo"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-11-30T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Ningún profeta verdadero se inventó su mensaje. La Biblia lo dice sin rodeos.",
+      "texto_pantalla": "¿Quién lo inventó?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "gentle wind moving through wheat field"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Segunda de Pedro uno, veintiuno, explica que la profecía nunca vino por voluntad humana, sino que hombres santos de Dios hablaron siendo inspirados por el Espíritu Santo. Esa es la mediación de la autoridad de Dios: Él usa personas reales, con su idioma, su cultura y su carácter, pero el origen del mensaje es divino. Por eso no se juzga a un profeta por lo simpático que sea, sino por si su mensaje viene de Dios y concuerda con lo que Dios ya dijo. Hoy, antes de creer cualquier voz que dice hablar de parte de Dios, pregunta: ¿esto viene del Espíritu o de una opinión humana? Comenta «Inspirado».",
+      "texto_pantalla": "¿Quién lo inventó?",
+      "referencia": "2 Pedro 1:21",
+      "emocion": "agil",
+      "visual": {
+        "query": "glowing candle flame in darkness"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

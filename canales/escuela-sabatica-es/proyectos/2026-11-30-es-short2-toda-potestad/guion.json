@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-11-30",
+  "tema": "La frase de Jesús antes de enviar a sus discípulos 🌍",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad de Jesús"
+  },
+  "miniatura": {
+    "linea1": "¿Toda autoridad?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La frase de Jesús antes de enviar a sus discípulos 🌍 #shorts",
+    "descripcion": "Antes de enviar a sus discípulos al mundo, Jesús dijo una frase que lo cambia todo.\n\nMateo 28:18-20\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En Mateo 28:18-20 Jesús afirma tener toda autoridad en el cielo y en la tierra, y sobre esa autoridad envía a sus discípulos y promete acompañarlos.",
+    "preguntas": [
+      "¿Qué significa Mateo 28:18?",
+      "¿Por qué la Gran Comisión empieza con la autoridad de Jesús?",
+      "¿Jesús está con nosotros todos los días?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "mateo 28 18",
+      "gran comisión",
+      "toda potestad"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-11-30T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Antes de enviar a sus discípulos al mundo, Jesús dijo una frase que lo cambia todo.",
+      "texto_pantalla": "¿Toda autoridad?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "road stretching toward horizon at dawn"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Mateo veintiocho, dieciocho, Jesús resucitado declara que toda autoridad le ha sido dada en el cielo y en la tierra. Y justo después dice: por tanto, vayan y hagan discípulos. El orden importa. Primero su autoridad, después nuestra misión. No salimos a hablar de Dios por nuestra fuerza ni por nuestro permiso, sino porque el que tiene toda autoridad nos envía. Y no termina ahí: en el versículo veinte promete estar con nosotros todos los días, hasta el fin del mundo. Si Él tiene toda autoridad, ningún miedo tiene la última palabra sobre ti. Comenta «Todos los días» si lo crees.",
+      "texto_pantalla": "¿Toda autoridad?",
+      "referencia": "Mateo 28:18-20",
+      "emocion": "agil",
+      "visual": {
+        "query": "globe on desk with warm morning light"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

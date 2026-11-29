@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-01",
+  "tema": "La prueba de 2.500 años para saber si un mensaje es de Dios ⚖️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad bíblica"
+  },
+  "miniatura": {
+    "linea1": "¿Es de Dios?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La prueba de 2.500 años para saber si un mensaje es de Dios ⚖️ #shorts",
+    "descripcion": "Hay una prueba sencilla para saber si un mensaje viene de Dios. Tiene más de dos mil quinientos años.\n\nIsaías 8:20; Hechos 17:11\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Isaías 8:20 y Hechos 17:11 enseñan que todo mensaje que dice venir de Dios se prueba con la Escritura, como hacían los de Berea.",
+    "preguntas": [
+      "¿Qué significa «a la ley y al testimonio»?",
+      "¿Qué hacían los de Berea en Hechos 17:11?",
+      "¿Cómo probar si un profeta es verdadero?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "isaías 8 20",
+      "bereanos",
+      "hechos 17 11"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-01T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Hay una prueba sencilla para saber si un mensaje viene de Dios. Tiene más de dos mil quinientos años.",
+      "texto_pantalla": "¿Es de Dios?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "old balance scale on wooden desk"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Isaías ocho, veinte, manda acudir a la ley y al testimonio, y advierte que quien no habla conforme a esa palabra no tiene luz. En otras palabras, todo mensaje que dice venir de Dios se mide con lo que Dios ya reveló. En Hechos diecisiete, once, los de Berea hicieron exactamente eso: recibieron a Pablo con gusto, pero examinaban cada día las Escrituras para ver si lo que oían era así. Los adventistas creemos lo mismo de todo don profético, incluido el de Elena G. de White: se prueba con la Biblia y nunca la reemplaza. Sé un bereano hoy. Comenta «Berea».",
+      "texto_pantalla": "¿Es de Dios?",
+      "referencia": "Isaías 8:20; Hechos 17:11",
+      "emocion": "agil",
+      "visual": {
+        "query": "person reading book by window at dawn"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-11-29",
+  "tema": "¿Cómo habla Dios con autoridad? 📜",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La mediación de la autoridad de Dios"
+  },
+  "miniatura": {
+    "linea1": "¿Cómo habla Dios?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Cómo habla Dios con autoridad? 📜 #shorts",
+    "descripcion": "Dios es invisible. Entonces, ¿cómo sabes cuándo es Él quien te está hablando?\n\nHebreos 1:1-2\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Según Hebreos 1:1-2, Dios habló por medio de los profetas y, al final, por medio de su Hijo: la autoridad está en Dios, no en el mensajero.",
+    "preguntas": [
+      "¿Cómo habla Dios a las personas según la Biblia?",
+      "¿Qué dice Hebreos 1:1-2?",
+      "¿De dónde viene la autoridad de un profeta?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "hebreos 1 1",
+      "autoridad de dios",
+      "profetas"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-11-29T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Dios es invisible. Entonces, ¿cómo sabes cuándo es Él quien te está hablando?",
+      "texto_pantalla": "¿Cómo habla Dios?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "old scroll and candle light on wooden table"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El tema de hoy de la lección diez es la mediación de la autoridad de Dios. Hebreos uno, versículos uno y dos, enseña que Dios habló muchas veces y de muchas maneras por medio de los profetas, y que en estos últimos días nos habló por medio de su Hijo. Dios no grita desde el cielo cada mañana: elige mensajeros. Pero la autoridad no está en el mensajero, sino en quien lo envía. Por eso un mensajero fiel nunca se pone en el centro; siempre señala a Dios. Pregúntate hoy: ¿a quién escucho como si fuera la voz de Dios? Si quieres escucharlo a Él, comenta «Habla, Señor».",
+      "texto_pantalla": "¿Cómo habla Dios?",
+      "referencia": "Hebreos 1:1-2",
+      "emocion": "agil",
+      "visual": {
+        "query": "sunbeams breaking through clouds over mountains"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

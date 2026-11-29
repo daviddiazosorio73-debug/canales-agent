@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-02",
+  "tema": "La iglesia casi se divide. Así lo resolvieron 🤝",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad organizacional"
+  },
+  "miniatura": {
+    "linea1": "¿Cómo se resolvió?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La iglesia casi se divide. Así lo resolvieron 🤝 #shorts",
+    "descripcion": "La iglesia primitiva estuvo a punto de dividirse por un solo tema. ¿Cómo lo resolvieron?\n\nHechos 15:1-29\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En Hechos 15 la iglesia resolvió su mayor conflicto reuniéndose, escuchando, consultando las Escrituras y decidiendo bajo la guía del Espíritu Santo.",
+    "preguntas": [
+      "¿Qué fue el concilio de Jerusalén?",
+      "¿Cómo resolvió la iglesia primitiva sus conflictos?",
+      "¿Qué autoridad tiene la iglesia según la Biblia?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "hechos 15",
+      "concilio de jerusalén",
+      "unidad de la iglesia"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-02T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "La iglesia primitiva estuvo a punto de dividirse por un solo tema. ¿Cómo lo resolvieron?",
+      "texto_pantalla": "¿Cómo se resolvió?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "people sitting around long wooden table in discussion"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El tema de hoy es la autoridad organizacional. En Hechos quince surgió una gran discusión: ¿debían los creyentes no judíos circuncidarse para ser salvos? No lo resolvió un líder solo ni una votación en la calle. Los apóstoles y los ancianos se reunieron en Jerusalén, escucharon a Pedro, a Bernabé y a Pablo, y Santiago mostró lo que decían las Escrituras. Luego enviaron una carta que decía que había parecido bien al Espíritu Santo y a ellos. Esa es la autoridad de la iglesia: no por encima de Dios, sino buscándolo juntos y bajo su Palabra. Comenta «Juntos» si oras por la unidad de tu iglesia.",
+      "texto_pantalla": "¿Cómo se resolvió?",
+      "referencia": "Hechos 15:1-29",
+      "emocion": "agil",
+      "visual": {
+        "query": "sealed letter with wax stamp"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

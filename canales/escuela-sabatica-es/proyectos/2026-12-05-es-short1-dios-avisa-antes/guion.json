@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-05",
+  "tema": "Según la Biblia, Dios no actúa por sorpresa 🔔",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 11,
+    "dia": "Manifestación profética en momentos cruciales (versículo para memorizar)"
+  },
+  "miniatura": {
+    "linea1": "¿Dios avisa?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Según la Biblia, Dios no actúa por sorpresa 🔔 #shorts",
+    "descripcion": "Según la Biblia, Dios no actúa por sorpresa. Avisa antes.\n\nAmós 3:7\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Amós 3:7, versículo para memorizar de la lección 11, enseña que Dios no actúa sin revelar antes su plan a sus siervos los profetas.",
+    "preguntas": [
+      "¿Qué dice Amós 3:7?",
+      "¿De qué trata la lección 11 de Escuela Sabática del cuarto trimestre de 2026?",
+      "¿Dios avisa antes de actuar?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "amós 3 7",
+      "lección 11",
+      "manifestación profética"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-05T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Según la Biblia, Dios no actúa por sorpresa. Avisa antes.",
+      "texto_pantalla": "¿Dios avisa?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "lighthouse beam over dark sea"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Hoy empieza la lección once, Manifestación profética en momentos cruciales. Su versículo para memorizar es Amós tres, siete, que enseña que el Señor no hará nada sin antes revelar su secreto a sus siervos los profetas. Piensa en lo que eso dice de Dios. No es un Dios que se esconde para tomarnos desprevenidos. Es un Dios que advierte, explica y prepara, porque quiere que estemos listos. En cada momento decisivo de la historia, Dios envió un mensaje antes. Y si avisó entonces, también nos habla hoy por su Palabra. Memoriza Amós tres, siete, y comenta «Dios avisa».",
+      "texto_pantalla": "¿Dios avisa?",
+      "referencia": "Amós 3:7",
+      "emocion": "agil",
+      "visual": {
+        "query": "sunrise over quiet village rooftops"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

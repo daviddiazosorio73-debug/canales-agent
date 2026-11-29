@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-02",
+  "tema": "Una queja en la iglesia que terminó en crecimiento 📈",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad organizacional"
+  },
+  "miniatura": {
+    "linea1": "¿Queja o bendición?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Una queja en la iglesia que terminó en crecimiento 📈 #shorts",
+    "descripcion": "Una queja en la iglesia terminó haciéndola crecer. Así se organizaron.\n\nHechos 6:1-7\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En Hechos 6:1-7 la iglesia atendió una queja nombrando siete servidores llenos del Espíritu, y como resultado la Palabra creció.",
+    "preguntas": [
+      "¿Por qué se eligieron siete servidores en Hechos 6?",
+      "¿Para qué sirve la organización en la iglesia?",
+      "¿Qué requisitos tenían los elegidos en Hechos 6?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "hechos 6",
+      "diáconos",
+      "organización de la iglesia"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-02T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Una queja en la iglesia terminó haciéndola crecer. Así se organizaron.",
+      "texto_pantalla": "¿Queja o bendición?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hands sharing bread at community table"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Hechos seis cuenta que las viudas de los creyentes de habla griega estaban siendo desatendidas en la distribución diaria. Los apóstoles no lo ignoraron ni lo hicieron todo solos. Reunieron a la multitud y pidieron escoger siete hombres de buena reputación, llenos del Espíritu Santo y de sabiduría, para atender esa necesidad. ¿El resultado? El versículo siete dice que la palabra de Dios crecía y el número de los discípulos se multiplicaba. La organización en la iglesia no es burocracia: es amor ordenado para que nadie quede atrás y la misión avance. ¿Qué necesidad en tu iglesia podrías atender tú? Comenta «Aquí estoy».",
+      "texto_pantalla": "¿Queja o bendición?",
+      "referencia": "Hechos 6:1-7",
+      "emocion": "agil",
+      "visual": {
+        "query": "volunteers packing food boxes warm light"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

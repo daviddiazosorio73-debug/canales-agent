@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-01",
+  "tema": "Jesús definió la verdad en 4 palabras ✨",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad bíblica"
+  },
+  "miniatura": {
+    "linea1": "¿Qué es verdad?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Jesús definió la verdad en 4 palabras ✨ #shorts",
+    "descripcion": "En su última gran oración antes de la cruz, Jesús definió qué es la verdad en cuatro palabras.\n\nJuan 17:17; Salmo 119:105\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En Juan 17:17 Jesús ora «tu palabra es verdad»: la palabra de Dios es el punto fijo de la verdad y la luz para cada paso (Salmo 119:105).",
+    "preguntas": [
+      "¿Qué dice Juan 17:17?",
+      "¿Qué es la verdad según Jesús?",
+      "¿Qué significa que la Palabra es lámpara a mis pies?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "juan 17 17",
+      "tu palabra es verdad",
+      "salmo 119 105"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-02T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "En su última gran oración antes de la cruz, Jesús definió qué es la verdad en cuatro palabras.",
+      "texto_pantalla": "¿Qué es verdad?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "oil lamp lighting a dark path"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Juan diecisiete, diecisiete, Jesús ora al Padre por sus discípulos y le pide que los santifique en la verdad. Y entonces dice: tu palabra es verdad. No dice que contiene algo de verdad, ni que es una verdad entre muchas. Dice que es la verdad. En un mundo donde cada uno tiene su propia versión, Jesús nos da un punto fijo. Por eso el salmista la llama lámpara para sus pies y luz en su camino, en el Salmo ciento diecinueve, ciento cinco. Una lámpara no te muestra todo el camino, pero sí el siguiente paso. ¿Qué paso te muestra hoy? Comenta «Tu palabra es verdad».",
+      "texto_pantalla": "¿Qué es verdad?",
+      "referencia": "Juan 17:17; Salmo 119:105",
+      "emocion": "agil",
+      "visual": {
+        "query": "footsteps on path lit by lantern at night"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

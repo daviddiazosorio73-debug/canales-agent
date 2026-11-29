@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-03",
+  "tema": "Profetas verdaderos que nunca escribieron un libro de la Biblia 📚",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "Profetas canónicos y no canónicos"
+  },
+  "miniatura": {
+    "linea1": "¿Sin libro?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Profetas verdaderos que nunca escribieron un libro de la Biblia 📚 #shorts",
+    "descripcion": "Hubo profetas verdaderos que nunca escribieron un libro de la Biblia. ¿Sabías sus nombres?\n\n1 Crónicas 29:29; 2 Crónicas 9:29\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "La Biblia menciona profetas verdaderos sin libro en el canon, como Natán, Gad, Ahías e Iddo (1 Crónicas 29:29; 2 Crónicas 9:29).",
+    "preguntas": [
+      "¿Qué es un profeta no canónico?",
+      "¿Qué profetas de la Biblia no escribieron libros?",
+      "¿Quiénes fueron Natán y Gad?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "profetas no canónicos",
+      "natán",
+      "1 crónicas 29 29"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-03T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Hubo profetas verdaderos que nunca escribieron un libro de la Biblia. ¿Sabías sus nombres?",
+      "texto_pantalla": "¿Sin libro?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ancient scrolls stacked in old library"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El tema de hoy es profetas canónicos y no canónicos. Canónicos son los que tienen escritos dentro de la Biblia, como Isaías o Jeremías. Pero Primera de Crónicas veintinueve, veintinueve, menciona los registros del profeta Natán y del vidente Gad, y Segunda de Crónicas nueve, veintinueve, nombra también a Ahías y al vidente Iddo. Fueron profetas de Dios con autoridad real, aunque sus escritos no forman parte de la Biblia. La lección es clara: el don profético es más amplio que el canon, pero el canon es la medida con la que todo se prueba. Comenta el nombre del profeta que no conocías.",
+      "texto_pantalla": "¿Sin libro?",
+      "referencia": "1 Crónicas 29:29; 2 Crónicas 9:29",
+      "emocion": "agil",
+      "visual": {
+        "query": "dusty clay jars in stone room"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

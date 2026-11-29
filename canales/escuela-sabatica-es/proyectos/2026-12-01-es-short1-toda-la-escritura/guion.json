@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-01",
+  "tema": "¿La Biblia da consejos o tiene la última palabra? 📖",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad bíblica"
+  },
+  "miniatura": {
+    "linea1": "¿Consejo o verdad?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿La Biblia da consejos o tiene la última palabra? 📖 #shorts",
+    "descripcion": "¿La Biblia es un libro de buenos consejos o la palabra final? Tu respuesta cambia cómo vives.\n\n2 Timoteo 3:16-17\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "2 Timoteo 3:16-17 enseña que toda la Escritura es inspirada por Dios y útil para enseñar, corregir e instruir: por eso tiene autoridad final.",
+    "preguntas": [
+      "¿Qué dice 2 Timoteo 3:16?",
+      "¿Por qué la Biblia tiene autoridad?",
+      "¿Toda la Biblia es inspirada por Dios?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "2 timoteo 3 16",
+      "autoridad bíblica",
+      "inspiración de la biblia"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-01T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿La Biblia es un libro de buenos consejos o la palabra final? Tu respuesta cambia cómo vives.",
+      "texto_pantalla": "¿Consejo o verdad?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "open bible on table with morning light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El tema de hoy es la autoridad bíblica. Segunda de Timoteo tres, dieciséis y diecisiete, enseña que toda la Escritura es inspirada por Dios y útil para enseñar, para corregir, para redargüir y para instruir en justicia, a fin de que el creyente esté preparado para toda buena obra. Fíjate: toda, no solo las partes que nos gustan. Un consejo se puede tomar o dejar. La palabra de Dios, en cambio, no se acomoda a nosotros; somos nosotros los que nos acomodamos a ella. Y lo hace por amor, para prepararnos. Hoy abre la Biblia no para que te dé la razón, sino para que te forme. Comenta «Toda la Escritura».",
+      "texto_pantalla": "¿Consejo o verdad?",
+      "referencia": "2 Timoteo 3:16-17",
+      "emocion": "agil",
+      "visual": {
+        "query": "hands holding open book outdoors"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

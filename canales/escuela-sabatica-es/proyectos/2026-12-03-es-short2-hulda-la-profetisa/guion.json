@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-03",
+  "tema": "El rey halló un libro perdido y mandó a consultar a una mujer 📜",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "Profetas canónicos y no canónicos"
+  },
+  "miniatura": {
+    "linea1": "¿A quién consultó?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "El rey halló un libro perdido y mandó a consultar a una mujer 📜 #shorts",
+    "descripcion": "El rey encontró un libro perdido en el templo y no supo qué hacer. Mandó a consultar a una mujer.\n\n2 Reyes 22:8-20\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En 2 Reyes 22 el rey Josías consulta a la profetisa Hulda tras hallarse el libro de la ley: una profetisa sin libro en el canon que habló con autoridad de Dios.",
+    "preguntas": [
+      "¿Quién fue la profetisa Hulda?",
+      "¿Qué pasó cuando se halló el libro de la ley?",
+      "¿Hubo mujeres profetas en la Biblia?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "hulda",
+      "josías",
+      "2 reyes 22"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-03T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "El rey encontró un libro perdido en el templo y no supo qué hacer. Mandó a consultar a una mujer.",
+      "texto_pantalla": "¿A quién consultó?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ancient scroll found in stone temple dust"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Segunda de Reyes veintidós cuenta que, durante el reinado de Josías, se halló el libro de la ley en el templo. Al oírlo, el rey rasgó sus vestidos y envió a sus hombres a consultar a Dios. ¿A quién fueron? A Hulda, la profetisa. Ella les dio el mensaje del Señor, y ese mensaje impulsó una de las reformas más grandes de Judá, como sigue contando el capítulo veintitrés. Hulda no escribió ningún libro de la Biblia, pero habló con la autoridad de Dios y señaló a la Palabra ya escrita. Así funciona un don profético verdadero. Comenta «Hulda» si no conocías su historia.",
+      "texto_pantalla": "¿A quién consultó?",
+      "referencia": "2 Reyes 22:8-20",
+      "emocion": "agil",
+      "visual": {
+        "query": "oil lamp in old stone hall"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

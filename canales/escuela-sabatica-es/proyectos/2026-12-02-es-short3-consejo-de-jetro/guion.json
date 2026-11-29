@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-02",
+  "tema": "El líder que se estaba agotando y el consejo que lo salvó 💡",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad organizacional"
+  },
+  "miniatura": {
+    "linea1": "¿Agotado?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "El líder que se estaba agotando y el consejo que lo salvó 💡 #shorts",
+    "descripcion": "Moisés atendía al pueblo de la mañana a la noche. Se estaba agotando. El consejo vino de su suegro.\n\nÉxodo 18:13-26\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En Éxodo 18 Jetro aconseja a Moisés delegar en hombres capaces y temerosos de Dios: la autoridad dada por Dios se comparte y se organiza.",
+    "preguntas": [
+      "¿Qué consejo le dio Jetro a Moisés?",
+      "¿Qué dice la Biblia sobre delegar?",
+      "¿Cómo se organizó el pueblo de Israel en el desierto?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "éxodo 18",
+      "consejo de jetro",
+      "liderazgo cristiano"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-03T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Moisés atendía al pueblo de la mañana a la noche. Se estaba agotando. El consejo vino de su suegro.",
+      "texto_pantalla": "¿Agotado?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "tired man sitting alone in desert tent"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Éxodo dieciocho, Jetro ve a Moisés juzgando él solo cada caso del pueblo, todo el día. Y le dice: no está bien lo que haces; te vas a desgastar tú y también el pueblo. Le aconseja enseñar a todos la ley de Dios y escoger hombres capaces, temerosos de Dios y honestos, como jefes de mil, de cien, de cincuenta y de diez. Moisés escuchó y lo hizo. La autoridad que viene de Dios se comparte, se delega y se ordena. Nadie fue llamado a cargarlo todo solo. ¿Estás intentando hacerlo todo tú? Hoy pide ayuda o ayuda a alguien. Comenta «Delegar».",
+      "texto_pantalla": "¿Agotado?",
+      "referencia": "Éxodo 18:13-26",
+      "emocion": "agil",
+      "visual": {
+        "query": "group of people walking together on desert road"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

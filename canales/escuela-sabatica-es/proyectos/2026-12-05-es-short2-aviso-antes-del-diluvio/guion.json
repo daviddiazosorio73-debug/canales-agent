@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-05",
+  "tema": "Antes del diluvio, Dios dio un aviso 🌧️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 11,
+    "dia": "Manifestación profética en momentos cruciales (versículo para memorizar)"
+  },
+  "miniatura": {
+    "linea1": "¿Hubo aviso?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Antes del diluvio, Dios dio un aviso 🌧️ #shorts",
+    "descripcion": "Antes del diluvio no cayó una sola gota sin que Dios lo anunciara.\n\nGénesis 6:13-14; 2 Pedro 2:5; Amós 3:7\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Génesis 6 y 2 Pedro 2:5 muestran que Dios advirtió antes del diluvio por medio de Noé, ejemplo del principio de Amós 3:7.",
+    "preguntas": [
+      "¿Dios avisó antes del diluvio?",
+      "¿Por qué Noé es llamado pregonero de justicia?",
+      "¿Qué relación hay entre Noé y Amós 3:7?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "noé",
+      "diluvio",
+      "2 pedro 2 5"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-05T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Antes del diluvio no cayó una sola gota sin que Dios lo anunciara.",
+      "texto_pantalla": "¿Hubo aviso?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "large wooden ark under dark storm clouds"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La lección once habla de la manifestación profética en momentos cruciales, y Amós tres, siete, dice que Dios revela sus planes a sus siervos los profetas. Uno de los primeros ejemplos es Noé. En Génesis seis, Dios le revela lo que va a suceder y le manda construir el arca. Y Segunda de Pedro dos, cinco, llama a Noé pregonero de justicia: no solo construía, también advertía. Durante años, la gente vio el arca y oyó el mensaje. El problema nunca fue la falta de aviso, sino no hacerle caso. Hoy Dios también habla. ¿Estás escuchando? Comenta «Escucho».",
+      "texto_pantalla": "¿Hubo aviso?",
+      "referencia": "Génesis 6:13-14; 2 Pedro 2:5; Amós 3:7",
+      "emocion": "agil",
+      "visual": {
+        "query": "rain drops falling on wooden planks"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

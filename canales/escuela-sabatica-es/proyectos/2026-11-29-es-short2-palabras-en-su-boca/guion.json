@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-11-29",
+  "tema": "La promesa de poner sus palabras en una boca humana 🗣️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La mediación de la autoridad de Dios"
+  },
+  "miniatura": {
+    "linea1": "¿Palabras de Dios?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La promesa de poner sus palabras en una boca humana 🗣️ #shorts",
+    "descripcion": "¿Y si Dios pusiera sus propias palabras en la boca de alguien? Ya lo prometió.\n\nDeuteronomio 18:18; Hechos 3:22\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Deuteronomio 18:18 promete un profeta con las palabras de Dios en su boca, y Hechos 3:22 lo aplica a Jesús: el profeta transmite, no inventa.",
+    "preguntas": [
+      "¿Qué promete Deuteronomio 18:18?",
+      "¿A quién se refiere el profeta como Moisés?",
+      "¿Un profeta inventa su mensaje?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "deuteronomio 18 18",
+      "profeta como moises",
+      "hechos 3 22"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-11-29T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Y si Dios pusiera sus propias palabras en la boca de alguien? Ya lo prometió.",
+      "texto_pantalla": "¿Palabras de Dios?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "person speaking into wind on desert hill"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Deuteronomio dieciocho, dieciocho, Dios le dice a Moisés que levantará un profeta como él, de en medio del pueblo, que pondrá sus palabras en su boca y que ese profeta dirá todo lo que Él le mande. Siglos después, en Hechos tres, veintidós, Pedro aplica esa promesa a Jesús. Aquí está la clave de la lección de hoy: el profeta no inventa el mensaje, lo recibe. Su autoridad es prestada. Cuando habla, no se sostiene en su fama ni en su elocuencia, sino en Aquel que lo envió. Y eso vale también para ti cuando compartes la Palabra. Comenta «Prestada» si lo entendiste.",
+      "texto_pantalla": "¿Palabras de Dios?",
+      "referencia": "Deuteronomio 18:18; Hechos 3:22",
+      "emocion": "agil",
+      "visual": {
+        "query": "ancient stone path leading to sunrise"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

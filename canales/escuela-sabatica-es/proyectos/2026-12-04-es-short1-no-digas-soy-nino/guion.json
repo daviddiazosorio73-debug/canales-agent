@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-04",
+  "tema": "¿Sientes que no sabes hablar de Dios? Lee esto 🙊",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "Hablar con autoridad"
+  },
+  "miniatura": {
+    "linea1": "¿No sabes hablar?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Sientes que no sabes hablar de Dios? Lee esto 🙊 #shorts",
+    "descripcion": "¿Sientes que no sabes hablar de Dios? Jeremías sintió exactamente lo mismo.\n\nJeremías 1:6-9\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En Jeremías 1:6-9 Dios responde al miedo de Jeremías prometiendo su presencia y sus palabras: la autoridad para hablar viene de Dios, no del talento.",
+    "preguntas": [
+      "¿Qué le respondió Dios a Jeremías cuando dijo que era un niño?",
+      "¿Cómo hablar de Dios si me da miedo?",
+      "¿Qué dice Jeremías 1:9?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "autoridad profética",
+      "jeremías 1",
+      "hablar con autoridad",
+      "llamado de dios"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-04T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Sientes que no sabes hablar de Dios? Jeremías sintió exactamente lo mismo.",
+      "texto_pantalla": "¿No sabes hablar?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "young person standing nervously before large crowd"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El tema de hoy es hablar con autoridad. En Jeremías uno, Dios lo llama a ser profeta, y Jeremías responde: no sé hablar, soy un niño. Dios no le dice que en realidad es muy elocuente. Le dice: no digas que eres un niño; irás a donde te envíe y dirás lo que te mande; no temas, porque yo estoy contigo. Luego tocó su boca y le dijo que ponía sus palabras en ella. La autoridad para hablar no nace de tu talento, sino de Su llamado y Su presencia. Hoy habla de Dios a una persona, con tus palabras sencillas. Comenta «Envíame».",
+      "texto_pantalla": "¿No sabes hablar?",
+      "referencia": "Jeremías 1:6-9",
+      "emocion": "agil",
+      "visual": {
+        "query": "hand reaching toward light rays"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}
