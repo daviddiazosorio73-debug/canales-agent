@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-12-04",
+  "tema": "Sente que não sabe falar de Deus? Veja isto 🙊",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "Hablar con autoridad"
+  },
+  "miniatura": {
+    "linea1": "Não sabe falar?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Sente que não sabe falar de Deus? Veja isto 🙊 #shorts",
+    "descripcion": "Você sente que não sabe falar de Deus? Jeremias sentiu exatamente a mesma coisa.\n\nJeremias 1:6-9\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Em Jeremias 1:6-9 Deus responde ao medo de Jeremias prometendo sua presença e suas palavras: a autoridade para falar vem de Deus, não do talento.",
+    "preguntas": [
+      "O que Deus respondeu a Jeremias quando ele disse que era criança?",
+      "Como falar de Deus se tenho medo?",
+      "O que diz Jeremias 1:9?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "jeremias 1",
+      "falar com autoridade",
+      "chamado de deus"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-04T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Você sente que não sabe falar de Deus? Jeremias sentiu exatamente a mesma coisa.",
+      "texto_pantalla": "Não sabe falar?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "young person standing nervously before large crowd"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "O tema de hoje é falar com autoridade. Em Jeremias um, Deus o chama para ser profeta, e Jeremias responde: não sei falar, sou apenas uma criança. Deus não diz que, na verdade, ele é muito eloquente. Diz: não diga que é criança; você irá aonde eu o enviar e dirá o que eu ordenar; não tenha medo, porque eu estou com você. Depois tocou a sua boca e disse que colocava ali as suas palavras. A autoridade para falar não nasce do seu talento, mas do chamado e da presença de Deus. Hoje fale de Deus a uma pessoa, com as suas palavras simples. Comente «Envia-me».",
+      "texto_pantalla": "Não sabe falar?",
+      "referencia": "Jeremias 1:6-9",
+      "emocion": "agil",
+      "visual": {
+        "query": "hand reaching toward light rays"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

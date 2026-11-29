@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-12-02",
+  "tema": "Uma reclamação na igreja que terminou em crescimento 📈",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad organizacional"
+  },
+  "miniatura": {
+    "linea1": "Queixa ou bênção?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Uma reclamação na igreja que terminou em crescimento 📈 #shorts",
+    "descripcion": "Uma reclamação na igreja acabou fazendo a igreja crescer. Foi assim que se organizaram.\n\nAtos 6:1-7\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Em Atos 6:1-7 a igreja atendeu uma reclamação escolhendo sete servidores cheios do Espírito, e o resultado foi o crescimento da Palavra.",
+    "preguntas": [
+      "Por que foram escolhidos sete servidores em Atos 6?",
+      "Para que serve a organização na igreja?",
+      "Que requisitos tinham os escolhidos em Atos 6?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "atos 6",
+      "diáconos",
+      "organização da igreja"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-02T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Uma reclamação na igreja acabou fazendo a igreja crescer. Foi assim que se organizaram.",
+      "texto_pantalla": "Queixa ou bênção?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hands sharing bread at community table"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Atos seis conta que as viúvas dos cristãos de fala grega estavam sendo esquecidas na distribuição diária. Os apóstolos não ignoraram o problema nem tentaram fazer tudo sozinhos. Reuniram a comunidade e pediram que escolhessem sete homens de boa reputação, cheios do Espírito Santo e de sabedoria, para cuidar dessa necessidade. O resultado? O verso sete diz que a palavra de Deus crescia e o número de discípulos se multiplicava. Organização na igreja não é burocracia: é amor em ordem, para que ninguém fique para trás e a missão avance. Que necessidade da sua igreja você poderia assumir? Comente «Eis-me aqui».",
+      "texto_pantalla": "Queixa ou bênção?",
+      "referencia": "Atos 6:1-7",
+      "emocion": "agil",
+      "visual": {
+        "query": "volunteers packing food boxes warm light"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

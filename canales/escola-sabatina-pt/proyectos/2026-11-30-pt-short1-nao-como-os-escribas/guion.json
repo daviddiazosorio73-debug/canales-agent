@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-11-30",
+  "tema": "Ele terminou de pregar e todos ficaram maravilhados 😮",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad de Jesús"
+  },
+  "miniatura": {
+    "linea1": "Por que se admiraram?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Ele terminou de pregar e todos ficaram maravilhados 😮 #shorts",
+    "descripcion": "Ele terminou de pregar e a multidão ficou maravilhada. Não pela voz, mas por outra coisa.\n\nMateus 7:28-29; Mateus 5:21-22\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Mateus 7:28-29 diz que Jesus ensinava com autoridade própria, não como os escribas que citavam outros mestres: a palavra dele é a palavra final.",
+    "preguntas": [
+      "Por que as pessoas se maravilhavam com Jesus?",
+      "O que significa que Jesus ensinava com autoridade?",
+      "O que diz Mateus 7:29?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "mateus 7 29",
+      "autoridade de jesus",
+      "sermão do monte"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-11-30T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Ele terminou de pregar e a multidão ficou maravilhada. Não pela voz, mas por outra coisa.",
+      "texto_pantalla": "Por que se admiraram?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "crowd sitting on green hillside at sunset"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "O tema de hoje é a autoridade de Jesus. Mateus sete, vinte e oito e vinte e nove, conta que, ao final do Sermão do Monte, as multidões estavam maravilhadas, porque Jesus ensinava como quem tem autoridade, e não como os escribas. Os escribas citavam outros mestres para se apoiar. Jesus, porém, dizia: «Ouvistes que foi dito… Eu, porém, vos digo». Ele não precisava do aval de ninguém, porque Ele é a Palavra. E essa mesma autoridade continua falando hoje no Evangelho. Quando Jesus diz algo, não é mais uma opinião para debate: é a palavra final. Você dá a Ele esse lugar? Comente «Eu, porém, vos digo».",
+      "texto_pantalla": "Por que se admiraram?",
+      "referencia": "Mateus 7:28-29; Mateus 5:21-22",
+      "emocion": "agil",
+      "visual": {
+        "query": "sunlight over calm galilee lake"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

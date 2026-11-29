@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-11-29",
+  "tema": "Como Deus fala com autoridade? 📜",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La mediación de la autoridad de Dios"
+  },
+  "miniatura": {
+    "linea1": "Como Deus fala?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Como Deus fala com autoridade? 📜 #shorts",
+    "descripcion": "Deus é invisível. Então, como você sabe quando é Ele quem está falando com você?\n\nHebreus 1:1-2\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Segundo Hebreus 1:1-2, Deus falou pelos profetas e, por fim, pelo seu Filho: a autoridade está em Deus, não no mensageiro.",
+    "preguntas": [
+      "Como Deus fala com as pessoas segundo a Bíblia?",
+      "O que diz Hebreus 1:1-2?",
+      "De onde vem a autoridade de um profeta?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "hebreus 1 1",
+      "autoridade de deus",
+      "profetas"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-11-29T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Deus é invisível. Então, como você sabe quando é Ele quem está falando com você?",
+      "texto_pantalla": "Como Deus fala?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "old scroll and candle light on wooden table"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "O tema de hoje da lição dez é a mediação da autoridade de Deus. Hebreus um, versos um e dois, ensina que Deus falou muitas vezes e de muitas maneiras por meio dos profetas, e que nestes últimos dias nos falou pelo Filho. Deus não grita do céu toda manhã: Ele escolhe mensageiros. Mas a autoridade não está no mensageiro, e sim em quem o envia. Por isso um mensageiro fiel nunca se coloca no centro; ele sempre aponta para Deus. Pergunte a si mesmo hoje: quem eu escuto como se fosse a voz de Deus? Se você quer ouvir a Ele, comente «Fala, Senhor».",
+      "texto_pantalla": "Como Deus fala?",
+      "referencia": "Hebreus 1:1-2",
+      "emocion": "agil",
+      "visual": {
+        "query": "sunbeams breaking through clouds over mountains"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

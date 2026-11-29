@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-12-01",
+  "tema": "A Bíblia dá conselhos ou tem a palavra final? 📖",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad bíblica"
+  },
+  "miniatura": {
+    "linea1": "Conselho ou verdade?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "A Bíblia dá conselhos ou tem a palavra final? 📖 #shorts",
+    "descripcion": "A Bíblia é um livro de bons conselhos ou a palavra final? A sua resposta muda como você vive.\n\n2 Timóteo 3:16-17\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "2 Timóteo 3:16-17 ensina que toda a Escritura é inspirada por Deus e útil para ensinar, corrigir e educar: por isso tem autoridade final.",
+    "preguntas": [
+      "O que diz 2 Timóteo 3:16?",
+      "Por que a Bíblia tem autoridade?",
+      "Toda a Bíblia é inspirada por Deus?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "2 timóteo 3 16",
+      "autoridade bíblica",
+      "inspiração da bíblia"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-01T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "A Bíblia é um livro de bons conselhos ou a palavra final? A sua resposta muda como você vive.",
+      "texto_pantalla": "Conselho ou verdade?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "open bible on table with morning light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "O tema de hoje é a autoridade bíblica. Segunda Timóteo três, dezesseis e dezessete, ensina que toda a Escritura é inspirada por Deus e útil para ensinar, repreender, corrigir e educar na justiça, para que o servo de Deus esteja preparado para toda boa obra. Repare: toda, não só as partes de que gostamos. Um conselho a gente aceita ou deixa. A palavra de Deus, porém, não se ajusta a nós; somos nós que nos ajustamos a ela. E ela faz isso por amor, para nos preparar. Hoje abra a Bíblia não para que ela concorde com você, mas para que ela forme você. Comente «Toda a Escritura».",
+      "texto_pantalla": "Conselho ou verdade?",
+      "referencia": "2 Timóteo 3:16-17",
+      "emocion": "agil",
+      "visual": {
+        "query": "hands holding open book outdoors"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-12-01",
+  "tema": "Jesus definiu a verdade numa frase curta ✨",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad bíblica"
+  },
+  "miniatura": {
+    "linea1": "O que é verdade?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Jesus definiu a verdade numa frase curta ✨ #shorts",
+    "descripcion": "Na sua última grande oração antes da cruz, Jesus definiu o que é a verdade numa frase curta.\n\nJoão 17:17; Salmo 119:105\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Em João 17:17 Jesus ora «a tua palavra é a verdade»: a palavra de Deus é o ponto fixo da verdade e a luz para cada passo (Salmo 119:105).",
+    "preguntas": [
+      "O que diz João 17:17?",
+      "O que é a verdade segundo Jesus?",
+      "O que significa que a Palavra é lâmpada para os pés?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "joão 17 17",
+      "a tua palavra é a verdade",
+      "salmo 119 105"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-02T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Na sua última grande oração antes da cruz, Jesus definiu o que é a verdade numa frase curta.",
+      "texto_pantalla": "O que é verdade?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "oil lamp lighting a dark path"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Em João dezessete, dezessete, Jesus ora ao Pai pelos discípulos e pede que sejam santificados na verdade. E então diz: a tua palavra é a verdade. Ele não diz que ela contém um pouco de verdade, nem que é uma verdade entre muitas. Diz que é a verdade. Num mundo em que cada um tem a sua versão, Jesus nos dá um ponto fixo. Por isso o salmista a chama de lâmpada para os pés e luz para o caminho, no Salmo cento e dezenove, cento e cinco. Uma lâmpada não mostra o caminho todo, mas mostra o próximo passo. Que passo ela mostra a você hoje? Comente «A tua palavra é a verdade».",
+      "texto_pantalla": "O que é verdade?",
+      "referencia": "João 17:17; Salmo 119:105",
+      "emocion": "agil",
+      "visual": {
+        "query": "footsteps on path lit by lantern at night"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

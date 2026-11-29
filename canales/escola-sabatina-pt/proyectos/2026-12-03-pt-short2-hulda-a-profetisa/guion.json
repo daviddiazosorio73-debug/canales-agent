@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-12-03",
+  "tema": "O rei achou um livro perdido e mandou consultar uma mulher 📜",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "Profetas canónicos y no canónicos"
+  },
+  "miniatura": {
+    "linea1": "Quem ele consultou?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "O rei achou um livro perdido e mandou consultar uma mulher 📜 #shorts",
+    "descripcion": "O rei encontrou um livro perdido no templo e não sabia o que fazer. Mandou consultar uma mulher.\n\n2 Reis 22:8-20\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Em 2 Reis 22 o rei Josias consulta a profetisa Hulda depois que o livro da lei é encontrado: uma profetisa sem livro no cânon que falou com autoridade de Deus.",
+    "preguntas": [
+      "Quem foi a profetisa Hulda?",
+      "O que aconteceu quando o livro da lei foi encontrado?",
+      "Houve mulheres profetas na Bíblia?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "hulda",
+      "josias",
+      "2 reis 22"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-03T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "O rei encontrou um livro perdido no templo e não sabia o que fazer. Mandou consultar uma mulher.",
+      "texto_pantalla": "Quem ele consultou?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ancient scroll found in stone temple dust"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Segundo Reis vinte e dois conta que, no reinado de Josias, o livro da lei foi encontrado no templo. Ao ouvi-lo, o rei rasgou as vestes e mandou seus homens consultarem o Senhor. A quem eles foram? À profetisa Hulda. Ela lhes deu a mensagem de Deus, e essa mensagem impulsionou uma das maiores reformas de Judá, como continua contando o capítulo vinte e três. Hulda não escreveu nenhum livro da Bíblia, mas falou com a autoridade de Deus e apontou para a Palavra já escrita. É assim que funciona um dom profético verdadeiro. Comente «Hulda» se você não conhecia essa história.",
+      "texto_pantalla": "Quem ele consultou?",
+      "referencia": "2 Reis 22:8-20",
+      "emocion": "agil",
+      "visual": {
+        "query": "oil lamp in old stone hall"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

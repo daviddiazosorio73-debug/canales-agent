@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-12-02",
+  "tema": "A igreja quase se dividiu. Veja como resolveram 🤝",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad organizacional"
+  },
+  "miniatura": {
+    "linea1": "Como resolveram?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "A igreja quase se dividiu. Veja como resolveram 🤝 #shorts",
+    "descripcion": "A igreja primitiva esteve a ponto de se dividir por um único assunto. Como resolveram?\n\nAtos 15:1-29\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Em Atos 15 a igreja resolveu seu maior conflito reunindo-se, ouvindo, consultando as Escrituras e decidindo sob a direção do Espírito Santo.",
+    "preguntas": [
+      "O que foi o concílio de Jerusalém?",
+      "Como a igreja primitiva resolvia seus conflitos?",
+      "Que autoridade a igreja tem segundo a Bíblia?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "atos 15",
+      "concílio de jerusalém",
+      "unidade da igreja"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-02T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "A igreja primitiva esteve a ponto de se dividir por um único assunto. Como resolveram?",
+      "texto_pantalla": "Como resolveram?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "people sitting around long wooden table in discussion"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "O tema de hoje é a autoridade organizacional. Em Atos quinze surgiu uma grande discussão: os cristãos não judeus precisavam ser circuncidados para serem salvos? Não foi resolvido por um líder sozinho nem por uma votação na rua. Os apóstolos e os presbíteros se reuniram em Jerusalém, ouviram Pedro, Barnabé e Paulo, e Tiago mostrou o que diziam as Escrituras. Depois enviaram uma carta dizendo que pareceu bem ao Espírito Santo e a eles. Essa é a autoridade da igreja: não acima de Deus, mas buscando-o juntos e debaixo da Palavra. Comente «Juntos» se você ora pela unidade da sua igreja.",
+      "texto_pantalla": "Como resolveram?",
+      "referencia": "Atos 15:1-29",
+      "emocion": "agil",
+      "visual": {
+        "query": "sealed letter with wax stamp"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

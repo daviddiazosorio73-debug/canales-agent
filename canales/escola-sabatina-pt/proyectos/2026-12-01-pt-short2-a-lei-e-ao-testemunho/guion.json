@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-12-01",
+  "tema": "O teste de 2.500 anos para saber se uma mensagem é de Deus ⚖️",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La autoridad bíblica"
+  },
+  "miniatura": {
+    "linea1": "É de Deus?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "O teste de 2.500 anos para saber se uma mensagem é de Deus ⚖️ #shorts",
+    "descripcion": "Existe um teste simples para saber se uma mensagem vem de Deus. Ele tem mais de dois mil e quinhentos anos.\n\nIsaías 8:20; Atos 17:11\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Isaías 8:20 e Atos 17:11 ensinam que toda mensagem que diz vir de Deus deve ser provada pelas Escrituras, como faziam os bereanos.",
+    "preguntas": [
+      "O que significa «à lei e ao testemunho»?",
+      "O que faziam os bereanos em Atos 17:11?",
+      "Como provar se um profeta é verdadeiro?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "isaías 8 20",
+      "bereanos",
+      "atos 17 11"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-01T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Existe um teste simples para saber se uma mensagem vem de Deus. Ele tem mais de dois mil e quinhentos anos.",
+      "texto_pantalla": "É de Deus?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "old balance scale on wooden desk"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Isaías oito, vinte, manda recorrer à lei e ao testemunho, e avisa que quem não fala de acordo com essa palavra não tem luz. Em outras palavras, toda mensagem que diz vir de Deus é medida pelo que Deus já revelou. Em Atos dezessete, onze, os de Bereia fizeram exatamente isso: receberam Paulo com boa vontade, mas examinavam as Escrituras todos os dias para ver se o que ouviam era verdade. Nós, adventistas, cremos o mesmo sobre todo dom profético, inclusive o de Ellen G. White: ele é provado pela Bíblia e nunca a substitui. Seja um bereano hoje. Comente «Bereia».",
+      "texto_pantalla": "É de Deus?",
+      "referencia": "Isaías 8:20; Atos 17:11",
+      "emocion": "agil",
+      "visual": {
+        "query": "person reading book by window at dawn"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

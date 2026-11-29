@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-12-04",
+  "tema": "Sem estudo, mas deixaram os sábios sem palavras 🎓",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "Hablar con autoridad"
+  },
+  "miniatura": {
+    "linea1": "Sem estudo?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Sem estudo, mas deixaram os sábios sem palavras 🎓 #shorts",
+    "descripcion": "Eles não tinham diploma nem estudo formal. Mesmo assim, os sábios da época ficaram sem palavras.\n\nAtos 4:13, 20\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Atos 4:13 diz que Pedro e João, sem estudo formal, falavam com coragem porque tinham estado com Jesus: essa é a fonte da autoridade da testemunha.",
+    "preguntas": [
+      "O que diz Atos 4:13?",
+      "Por que Pedro e João falavam com coragem?",
+      "É preciso estudar teologia para falar de Jesus?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "atos 4 13",
+      "testemunho cristão",
+      "coragem"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-04T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Eles não tinham diploma nem estudo formal. Mesmo assim, os sábios da época ficaram sem palavras.",
+      "texto_pantalla": "Sem estudo?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "fishermen nets on boat at dawn"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Atos quatro, treze, conta que o conselho viu a coragem de Pedro e João e, sabendo que eram homens iletrados e do povo, ficou admirado. E então reconheceram que eles tinham estado com Jesus. Esse era o segredo. Quando mandaram que se calassem, responderam, no verso vinte, que não podiam deixar de falar do que tinham visto e ouvido. Falar com autoridade não é levantar a voz nem usar palavras difíceis: é contar o que você viveu com Jesus. Ninguém pode discutir a sua experiência com Ele. O que você já viu e ouviu? Escreva numa frase nos comentários.",
+      "texto_pantalla": "Sem estudo?",
+      "referencia": "Atos 4:13, 20",
+      "emocion": "agil",
+      "visual": {
+        "query": "two friends walking on stone road at sunrise"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2026-11-29",
+  "tema": "A promessa de colocar suas palavras numa boca humana 🗣️",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 10,
+    "dia": "La mediación de la autoridad de Dios"
+  },
+  "miniatura": {
+    "linea1": "Palavras de Deus?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "A promessa de colocar suas palavras numa boca humana 🗣️ #shorts",
+    "descripcion": "E se Deus colocasse as próprias palavras na boca de alguém? Ele já prometeu isso.\n\nDeuteronômio 18:18; Atos 3:22\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Deuteronômio 18:18 promete um profeta com as palavras de Deus na boca, e Atos 3:22 aplica isso a Jesus: o profeta transmite, não inventa.",
+    "preguntas": [
+      "O que promete Deuteronômio 18:18?",
+      "Quem é o profeta semelhante a Moisés?",
+      "Um profeta inventa a sua mensagem?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "reflexão cristã",
+      "shorts",
+      "autoridade profética",
+      "deuteronômio 18 18",
+      "profeta como moisés",
+      "atos 3 22"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-11-29T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "E se Deus colocasse as próprias palavras na boca de alguém? Ele já prometeu isso.",
+      "texto_pantalla": "Palavras de Deus?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "person speaking into wind on desert hill"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Em Deuteronômio dezoito, dezoito, Deus diz a Moisés que levantaria um profeta como ele, do meio do povo, colocaria as suas palavras na boca dele, e esse profeta falaria tudo o que Ele ordenasse. Séculos depois, em Atos três, vinte e dois, Pedro aplica essa promessa a Jesus. Aqui está a chave da lição de hoje: o profeta não inventa a mensagem, ele a recebe. A autoridade dele é emprestada. Quando fala, não se apoia na fama nem na eloquência, mas naquele que o enviou. E isso vale para você também quando compartilha a Palavra. Comente «Emprestada» se entendeu.",
+      "texto_pantalla": "Palavras de Deus?",
+      "referencia": "Deuteronômio 18:18; Atos 3:22",
+      "emocion": "agil",
+      "visual": {
+        "query": "ancient stone path leading to sunrise"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}
