@@ -1,4 +1,5 @@
 # Instrucciones para Claude en este repositorio
+- Ahorro de tokens (orden del Fundador, 29-nov-2026): usa siempre la skill ahorro-contexto (respaldo en `skills/ahorro-contexto/`): al llegar a unos 100k tokens guarda un punto de control en el Proyecto (`claude/checkpoint-<tema>.md`) y compacta; lee solo lo necesario.
 - Este repo es el motor de los canales del Fundador: MayorDom, Escuela Sabática ES, Escola Sabatina PT, Top 10 Redes Sociales, Cryptuline y, en preparación (`activo: false` hasta tener su llave de YouTube), Nutrición de Andreia y SPRI · Radiología Intervencionista. Respuestas cortas, verificables, sin inventar citas.
 - Guiones: `canales/<canal>/proyectos/<AAAA-MM-DD>-<lang>-<tipo>-<slug>/guion.json` (esquema de youtube-agent-skill; tipos: sermon, analisis, short, divulgacion, top10, intro, diario, resumen_viernes, repaso_sabado).
 - `seo.publicar_en` en UTC (Lima = UTC−5). Nunca borres un `publicado.json`.
