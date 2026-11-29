@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-01T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "One command and the storm subsided 🌊 #shorts",
+        "description": "A storm, a sinking boat, and twelve terrified men. One command was all it took. Mark 4:37-41; Mark 1:27 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "أمر واحد فقط، فهدأت العاصفة 🌊 #shorts",
+        "description": "عاصفة، وقارب يغرق، واثنا عشر رجلًا مذعورين. كان أمر واحد كافيًا. مرقس 4: 37-41؛ مرقس 1: 27 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一声令下，风平浪静 🌊 #shorts",
+        "description": "一场风暴，一艘正在沉没的船，以及十二个惊恐万分的男人。只需一声令下。马可福音 4:37-41；马可福音 1:27 订阅，即可在 1 分钟内获得更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "한 번의 명령으로 폭풍이 잠잠해졌습니다 🌊 #shorts",
+        "description": "폭풍우, 가라앉는 배, 그리고 겁에 질린 열두 명의 남자. 한 번의 명령이면 충분했습니다. 마가복음 4:37-41; 마가복음 1:27 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성으로 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "small wooden boat in stormy sea waves"
-      }
+      },
+      "texto_en": "A storm, a sinking ship, and twelve terrified men. All it took was one order.",
+      "texto_ar": "عاصفة، وقارب يغرق، واثنا عشر رجلًا مذعورين. كل ما كان مطلوبًا هو أمر واحد.",
+      "texto_zh": "一场风暴、一艘正在下沉的船和十二个惊恐万分的人。只需一声令下。",
+      "texto_ko": "폭풍우, 침몰하는 배, 공포에 질린 열두 명의 남자. 한 번의 명령이면 충분했습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,11 @@
       "emocion": "agil",
       "visual": {
         "query": "calm sea at sunrise after storm"
-      }
+      },
+      "texto_en": "Mark 4 tells us that Jesus was asleep in the boat while the waves were filling it with water. The disciples woke him up, shouting. He got up, rebuked the wind, commanded the sea to be calm, and a great calm came. They, more afraid than before, asked: Who is this, that even the wind and the sea obey him? Today's lesson answers: He is the One who has authority. Authority over nature, over unclean spirits, as Mark 1 says, and over sin and death. If the wind obeys Him, its storm is also under His command. Comment \"Calm\" and send it to someone in the midst of a storm.",
+      "texto_ar": "يروي إنجيل مرقس الأصحاح الرابع أن يسوع كان نائمًا في القارب بينما كانت الأمواج تملأه بالماء. أيقظه التلاميذ وهم يصرخون. فنهض ووبخ الريح وأمر البحر أن يهدأ، فحل هدوء عظيم. وسألوا، وهم أكثر خوفًا من ذي قبل: من هذا الذي حتى الريح والبحر يطيعانه؟ يجيب درس اليوم: إنه ذاك الذي يتمتع بالسلطة. السلطة على الطبيعة، وعلى الأرواح النجسة، كما يقول إنجيل مرقس الإصحاح الأول، وعلى الخطيئة والموت. إذا كانت الرياح تطيع أمره، فإن عاصفتها أيضًا تحت سيطرته. علّق بكلمة \"هدوء\" وأرسلها إلى شخص ما في خضم عاصفة.",
+      "texto_zh": "马可福音第四章记载，耶稣在船上睡着了，而海浪将船灌满了水。门徒们大声呼喊，将祂唤醒。祂起来，斥责风，吩咐海平静，风就停了，大大的平静了。他们比以前更加害怕，问道：这个人是谁，连风和海都听从祂的吩咐？今天的课程给出了答案：祂是有权柄的那一位。 正如《马可福音》第一章所说，祂有权柄管辖自然、污灵，以及罪与死亡。如果风都听从祂的吩咐，那么风暴也同样在祂的掌控之下。评论“风平浪静”，并将其发送给正处于暴风雨中的人。",
+      "texto_ko": "마가복음 4장은 파도가 배에 물을 가득 채우는 동안 예수님께서 배에서 주무시고 계셨다고 전합니다. 제자들이 소리를 지르며 그분을 깨웠습니다. 그분께서 일어나시어 바람을 꾸짖으시고 바다를 잠잠히 하라 하시니 큰 고요가 찾아왔습니다. 그들은 전보다 더 두려워하며 물었습니다. \"이분은 누구시기에 바람과 바다까지도 순종하는가?\" 오늘의 말씀은 이렇게 답합니다. 권위를 가지신 분이십니다. 마가복음 1장 말씀처럼 자연, 더러운 영, 그리고 죄와 죽음에 대한 권세. 바람이 그분을 따른다면, 폭풍우도 그분의 통제하에 있습니다. '평온'이라고 댓글을 달고 폭풍 한가운데 있는 사람에게 보내세요."
     }
   ],
   "audios_extra": {
