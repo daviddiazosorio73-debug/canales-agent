@@ -1,33 +1,34 @@
-# Investigación Maestro DD Escuela Sabática (ES) — 2026-11-22
+# Investigación Maestro DD Escuela Sabática (ES) — 2026-11-29
 
 ## Tus 10 mejores videos (28 días)
 | Video | Vistas | Dur. media (s) | % visto | Subs |
 |---|---|---|---|---|
-| El mensaje que pasó por 5 manos hasta llegar a ti ✉️ #shorts | 308 | 27 | 65% | 0 |
-| La MISMA semilla, cuatro resultados distintos 🌱 #shorts | 221 | 25 | 55% | 0 |
-| Revelación e inspiración en 60 segundos ⏱️ #shorts | 212 | 29 | 68% | 1 |
-| Revelación e inspiración en 60 segundos ⏱️ #shorts | 142 | 35 | 80% | 1 |
-| El profeta que se acostó 390 días 😮 #shorts | 139 | 49 | 117% | 0 |
-| Revelación e inspiración en 60 segundos ⏱️ #shorts | 124 | 36 | 83% | 2 |
-| Revelación e inspiración en 60 segundos ⏱️ #shorts | 113 | 26 | 60% | 0 |
-| Revelación e inspiración en 60 segundos ⏱️ #shorts | 106 | 35 | 82% | 0 |
-| ¿Por qué Dios le mostró una ESTATUA a un rey? 👑 #shorts | 101 | 40 | 89% | 0 |
-| Un tesoro guardado en vasijas de BARRO 🏺 #shorts | 66 | 24 | 59% | 1 |
+| Dios se mudó a tu barrio 🏠 #shorts | 588 | 40 | 84% | 1 |
+| ¿Para qué te dio Dios la Biblia? 🧰 #shorts | 474 | 71 | 132% | 0 |
+| La pregunta sobre Jesús que desenmascara a un falso profeta ❓ #shorts | 86 | 54 | 111% | 0 |
+| ¿Un milagro prueba que alguien viene de Dios? 🤔 #shorts | 84 | 38 | 70% | 1 |
+| ¿Por qué la Biblia dice que no creas a todo espíritu? 🔍 #shorts | 40 | 22 | 42% | 0 |
+| Nueve señales de que Dios está obrando 🍇 #shorts | 37 | 39 | 84% | 0 |
+| El espíritu de la profecía, según Apocalipsis 🔥 #shorts | 30 | 27 | 66% | 0 |
+| Dios no se contradice. Y eso lo cambia todo ✋ #shorts | 28 | 45 | 101% | 0 |
+| ¿Y si la señal se cumple… pero el mensaje no? ⚠️ #shorts | 28 | 26 | 54% | 0 |
+| La prueba del tiempo que Dios dio a su pueblo ⏱️ #shorts | 25 | 67 | 130% | 0 |
 
 ## Lo más visto del nicho (7 días)
 | Video | Canal | Vistas | Vistas/hora |
 |---|---|---|---|
-| Escuela Sabática LIKE | Lección 8 | Interpretación de los Escritos Pro | Crecer Más | 87455 | 2823 |
-| Alejandro Bullón - Lección 8 - La Biblia Como Su Propio Intérprete | Alejandro Bullon | 370889 | 2307 |
-| Lição da Escola Sabatina Pr Dudu Batista | Pr Dudu Batista | 52991 | 788 |
-| DANIEL HERRERA I LECCIÓN ESCUELA SABÁTICA I NOVIEMBRE 19 2026 | Daniel Herrera Jerez | 39143 | 504 |
-| Lição da Escola Sabatina dos ADULTOS, Segunda 16/11/2026 "Contexto His | Pr Dudu Batista | 63539 | 456 |
-| Lição da Escola Sabatina dos ADULTOS, Terça 17/11/2026 "Contexto liter | Pr Dudu Batista | 51731 | 449 |
-| Lesson 8 - Interpreting Prophetic Writings | Hope Sabbath School - Official | 73926 | 441 |
-| DANIEL HERRERA I LECCIÓN ESCUELA SABÁTICA I NOVIEMBRE 18 2026 | Daniel Herrera Jerez | 39410 | 387 |
-| Lição da Escola Sabatina dos ADULTOS, Domingo 15/11/26 "A Bíblia inter | Pr Dudu Batista | 54874 | 336 |
-| DANIEL HERRERA I LECCIÓN ESCUELA SABÁTICA I NOVIEMBRE 17 2026 | Daniel Herrera Jerez | 42258 | 336 |
-| Interpretación de los escritos proféticos: | LES 8 | 4.º trimestre 202 | Ruben Bullon | 44344 | 279 |
-| DANIEL HERRERA I LECCIÓN ESCUELA SABÁTICA I NOVIEMBRE 16 2026 | Daniel Herrera Jerez | 41247 | 275 |
-| Escuela Sabática | Lección 8 | Interpretación de los escritos profétic | Lecciones Escuela Sabática | 3638 | 144 |
-| ¿Cómo Prepararse para Enseñar Eficazmente? | Consejos para Maestros de | Inter-American Division | 444 | 9 |
+| Escuela Sabática LIKE | Lección 9 | Poniendo a Prueba a los Profetas | Crecer Más | 96435 | 2519 |
+| Alejandro Bullón - Lección 9 - Poniendo A Prueba A Los Profetas | Alejandro Bullon | 317674 | 1980 |
+| Lição da Escola Sabatina dos ADULTOS, Quinta 26/11/2026 "Profecias Cum | Pr Dudu Batista | 50425 | 743 |
+| Lección 9: Poniendo a prueba a los profetas | Pastor Joel Flores | Esc | Joel Flores | 81733 | 646 |
+| DANIEL HERRERA I LECCIÓN ESCUELA SABÁTICA I NOVIEMBRE 27 2026 | Daniel Herrera Jerez | 32215 | 592 |
+| Lição da Escola Sabatina dos ADULTOS, Terça 24/11/2026 "A encarnação d | Pr Dudu Batista | 54636 | 471 |
+| Lição 9 da Escola Sabatina | Testando os Profetas | Leandro Quadros | Leandro Quadros | 43349 | 438 |
+| DANIEL HERRERA I LECCIÓN ESCUELA SABÁTICA I NOVIEMBRE 26 2026 | Daniel Herrera Jerez | 34261 | 437 |
+| 📘 Sabbath School Lesson 9 SUMMARY | Testing the Prophets | November 21 | Sabbath School SUMMARY | 34074 | 388 |
+| DANIEL HERRERA I LECCIÓN ESCUELA SABÁTICA I NOVIEMBRE 25 2026 | Daniel Herrera Jerez | 33772 | 330 |
+| DANIEL HERRERA I LECCIÓN ESCUELA SABÁTICA I NOVIEMBRE 24 2026 | Daniel Herrera Jerez | 37393 | 296 |
+| DANIEL HERRERA I LECCIÓN ESCUELA SABÁTICA I NOVIEMBRE 23 2026 | Daniel Herrera Jerez | 36530 | 243 |
+| Sabbath School Lesson 9 Teacher's Prep   How To Teach Testing the Prop | simplyReal. | 7321 | 59 |
+| 👼 El ángel brillante | Lección 9 (4to Trimestre) | Escuela Sabática Pr | Chiquis Fe  | 1060 | 19 |
+| The master psychologist | Truth Triumphant Ministries | 177 | 1 |
