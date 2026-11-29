@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-11-29T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The promise of putting your words into a human mouth 🗣️ #shorts",
+        "description": "What if God put His own words in someone's mouth? He already promised it. Deuteronomy 18:18; Acts 3:22 Subscribe for more 1-Minute Sabbath School. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "A promessa de colocar suas palavras em uma boca humana 🗣️ #shorts",
+        "description": "E se Deus colocasse Suas próprias palavras na boca de alguém? Ele já prometeu. Deuteronômio 18:18; Atos 3:22 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الوعد بوضع كلماته في فم إنسان 🗣️ #shorts",
+        "description": "ماذا لو وضع الله كلماته في فم شخص ما؟ لقد وعد بذلك بالفعل. سفر التثنية 18: 18؛ أعمال الرسل 3: 22 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "将您的文字转化为人类语言的承诺 🗣️ #shorts",
+        "description": "如果上帝把祂自己的话语放在某人的口中呢？他已经应许了。申命记 18:18；使徒行传 3:22 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "여러분의 말을 사람의 입에 담아드리겠다는 약속 🗣️ #shorts",
+        "description": "만약 하나님께서 당신의 말씀을 어떤 사람의 입에 담으신다면 어떨까요? 하나님께서는 이미 약속하셨습니다. 신명기 18:18; 사도행전 3:22 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성으로 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "person speaking into wind on desert hill"
-      }
+      },
+      "texto_en": "What if God put His own words in someone's mouth? He already promised to do so.",
+      "texto_pt": "E se Deus colocasse Suas próprias palavras na boca de alguém? Ele já prometeu isso.",
+      "texto_ar": "وماذا لو وضع الله كلماته في فم شخص ما؟ لقد وعد بذلك بالفعل.",
+      "texto_zh": "如果上帝将自己的话语放在某人的口中呢？他已经承诺过。",
+      "texto_ko": "하나님께서 어떤 사람의 입에 당신의 말씀을 직접 넣어 주신다면 어떨까요? 하나님께서는 이미 그렇게 하시겠다고 약속하셨습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "ancient stone path leading to sunrise"
-      }
+      },
+      "texto_en": "In Deuteronomy 18:18, God tells Moses that He will raise up a prophet like him from among the people, that He will put His words in his mouth, and that this prophet will say everything that He commands him. Centuries later, in Acts 3:22, Peter applies that promise to Jesus. Here is the key to today's lesson: The prophet does not invent the message; he receives it. His authority is borrowed. When he speaks, he does not rely on his fame or his eloquence, but on the One who sent him. And that also applies to you when you share the Word. Comment \"Borrowed\" if you understood.",
+      "texto_pt": "Em Deuteronômio 18:18, Deus diz a Moisés que levantará um profeta como ele, do meio do povo, que colocará Suas palavras na sua boca e que esse profeta dirá tudo o que Ele lhe mandar. Séculos depois, em Atos 3:22, Pedro aplica essa promessa a Jesus. Aqui está a chave da lição de hoje: o profeta não inventa a mensagem, ele a recebe. Sua autoridade é emprestada. Quando fala, ele não se apoia em sua fama nem em sua eloquência, mas Naquele que o enviou. E isso também vale para você quando compartilha a Palavra. Comente \"Emprestada\" se você entendeu.",
+      "texto_ar": "في سفر التثنية ثمانية عشر، ثمانية عشر، يقول الله لموسى إنه سيقيم نبيًا مثله، من بين الشعب، وسيضع كلماته في فمه، وسيقول ذلك النبي كل ما يأمره به. بعد قرون، في سفر أعمال الرسل الإصحاح الثالث، الآية الثانية والعشرين، يطبق بطرس هذا الوعد على يسوع. إليكم المفتاح الأساسي لدرس اليوم: النبي لا يختلق الرسالة، بل يتلقاها. سلطته مستعارة. عندما يتكلم، لا يعتمد على شهرته أو بلاغته، بل على الذي أرسله. وينطبق ذلك عليك أيضًا عندما تشارك الكلمة. اكتب في التعليقات \"معار\" إذا فهمت ذلك.",
+      "texto_zh": "在《申命记》第十八章第十八节中，上帝告诉摩西，祂将从百姓中兴起一位像他一样的先知，祂要把祂的话语放在他的口中，而这位先知将说出祂吩咐他的一切。几个世纪后，在《使徒行传》第三章第二十二节中，彼得将这一应许适用于耶稣。这就是今天课程的关键所在：先知不是杜撰信息，而是领受信息。他的权威是借来的。 当他说话时，他不是依靠自己的名声或口才，而是依靠差遣他来的人。当你分享圣言时，这一点对你同样适用。如果您理解了，请评论“借用”。",
+      "texto_ko": "신명기 18장 18절에서 하나님께서는 모세에게 그와 같은 선지자를 백성 가운데서 세우시고 그 입에 말씀을 두시며 그 선지자가 하나님께서 명령하시는 모든 것을 말할 것이라고 말씀하십니다. 수 세기 후, 사도행전 3장 22절에서 베드로는 이 약속을 예수님께 적용합니다. 오늘 수업의 핵심은 다음과 같습니다. 선지자는 메시지를 만들어 내는 것이 아니라 받습니다. 그의 권위는 빌려온 것입니다. 그분께서 말씀하실 때, 그분은 자신의 명성이나 웅변에 의지하지 않고 그분을 보내신 분께 의지하십니다. 그리고 이것은 당신이 말씀을 나눌 때에도 마찬가지입니다. 이해하셨다면 \"빌려온 것\"이라고 댓글을 달아 주세요."
     }
   ],
   "audios_extra": {
