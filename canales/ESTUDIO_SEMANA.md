@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-11-28 19:52 (Lima)
+# Rutina semanal en YouTube Studio — 2026-11-29 04:12 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,31 +13,34 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | jue 26 | [Siembra de fe: ¿das para recibir multiplicado? Lo que dice l](https://youtu.be/5tjoPx-OzrE) | [fijar](https://studio.youtube.com/video/5tjoPx-OzrE/comments) | [editar](https://studio.youtube.com/video/5tjoPx-OzrE/edit) | — | — |
 | vie 27 | [Elige hoy a quién servirás: cómo vencer al egoísmo | Mayordo](https://youtu.be/g_Xd9S0V9ZA) | [fijar](https://studio.youtube.com/video/g_Xd9S0V9ZA/comments) | [editar](https://studio.youtube.com/video/g_Xd9S0V9ZA/edit) | — | — |
 
-**Escuchar:** [largo: Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) · [Short: Dos principios en 60 segundos ⏱️ #shorts](https://youtube.com/shorts/VZ0EA-g5MUE)
+**Escuchar:** [largo: Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) · [Short: ¿Cómo se nota que Cristo vive en una casa? 🏡 #shorts](https://youtube.com/shorts/ovzuYtr_3hI)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: ¿Por qué la Biblia corta como una espada? ⚔️ #shorts](https://youtube.com/shorts/AhHG6nGt4eU)
+**Escuchar:** [Short: Nada queda escondido… y eso es buena noticia 👁️ #shorts](https://youtube.com/shorts/4ViA6y144Qc)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Por que a Bíblia se compara a uma espada? ⚔️ #shorts](https://youtube.com/shorts/L5XRGT5suIE)
+**Escuchar:** [Short: A luz que Pedro mandou não perder de vista 🕯️ #shorts](https://youtube.com/shorts/pJpgq1iA4UQ)
 
 ## Top 10 Redes Sociales
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| sáb 21 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/slmk1GoIIPg) | [fijar](https://studio.youtube.com/video/slmk1GoIIPg/comments) | [editar](https://studio.youtube.com/video/slmk1GoIIPg/edit) | [revisar](https://studio.youtube.com/video/slmk1GoIIPg/translations) | sí |
-| sáb 28 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/kWYbk4JRIEU) | [fijar](https://studio.youtube.com/video/kWYbk4JRIEU/comments) | [editar](https://studio.youtube.com/video/kWYbk4JRIEU/edit) | — | sí |
+| sáb 28 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/kWYbk4JRIEU) | [fijar](https://studio.youtube.com/video/kWYbk4JRIEU/comments) | [editar](https://studio.youtube.com/video/kWYbk4JRIEU/edit) | [revisar](https://studio.youtube.com/video/kWYbk4JRIEU/translations) | sí |
 | sáb 28 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/y6aWGV7sXsU) | [fijar](https://studio.youtube.com/video/y6aWGV7sXsU/comments) | [editar](https://studio.youtube.com/video/y6aWGV7sXsU/edit) | — | sí |
 | sáb 28 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/T4rHSe5LGzA) | [fijar](https://studio.youtube.com/video/T4rHSe5LGzA/comments) | [editar](https://studio.youtube.com/video/T4rHSe5LGzA/edit) | — | sí |
 | sáb 28 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/tkRJuIF77_I) | [fijar](https://studio.youtube.com/video/tkRJuIF77_I/comments) | [editar](https://studio.youtube.com/video/tkRJuIF77_I/edit) | — | sí |
+| sáb 28 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/B3ui9gQ2qZ8) | [fijar](https://studio.youtube.com/video/B3ui9gQ2qZ8/comments) | [editar](https://studio.youtube.com/video/B3ui9gQ2qZ8/edit) | — | sí |
+| sáb 28 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/k2vwIulWZ5A) | [fijar](https://studio.youtube.com/video/k2vwIulWZ5A/comments) | [editar](https://studio.youtube.com/video/k2vwIulWZ5A/edit) | — | sí |
+| dom 29 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/2UBofLbfpcw) | [fijar](https://studio.youtube.com/video/2UBofLbfpcw/comments) | [editar](https://studio.youtube.com/video/2UBofLbfpcw/edit) | — | sí |
+| dom 29 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/UqZtqtfYqEY) | [fijar](https://studio.youtube.com/video/UqZtqtfYqEY/comments) | [editar](https://studio.youtube.com/video/UqZtqtfYqEY/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/tkRJuIF77_I) · [Short: The most commented video in Oceania this week 🏆 #shorts](https://youtube.com/shorts/7_wRSx0BwEc)
+**Escuchar:** [largo: Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/UqZtqtfYqEY) · [Short: The most viewed video in Asia this week 🏆 #shorts](https://youtube.com/shorts/XaUCZ_TmGqc)
 
 ## Cryptuline · Salud con ciencia
 
@@ -47,5 +50,5 @@ Sin videos largos publicados esta semana.
 | mar 24 | [Estar sentado 8 horas al día: ¿cuánto movimiento compensa el](https://youtu.be/R7AwvjAMLSA) | [fijar](https://studio.youtube.com/video/R7AwvjAMLSA/comments) | [editar](https://studio.youtube.com/video/R7AwvjAMLSA/edit) | — | sí |
 | vie 27 | [Frutas y verduras: ¿5 al día es un mito? Lo que dice la cien](https://youtu.be/qJGVwwkoZek) | [fijar](https://studio.youtube.com/video/qJGVwwkoZek/comments) | [editar](https://studio.youtube.com/video/qJGVwwkoZek/edit) | — | sí |
 
-**Escuchar:** [largo: Frutas y verduras: ¿5 al día es un mito? Lo que dice la cien](https://youtu.be/qJGVwwkoZek) · [Short: Una caminata de sábado y lo que dice la ciencia del movimien](https://youtube.com/shorts/nFYHMpDbOV4)
+**Escuchar:** [largo: Frutas y verduras: ¿5 al día es un mito? Lo que dice la cien](https://youtu.be/qJGVwwkoZek) · [Short: La mesa del sábado con dos frutas y tres verduras #shorts](https://youtube.com/shorts/OgjUTWaSCrU)
 
