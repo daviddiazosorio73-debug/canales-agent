@@ -36,7 +36,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-07T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The two numbers of your pressure, explained in 1 minute #shorts",
+        "description": "The two numbers from your pressure, explained in 1 minute.\n\npubMed:\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Edible Algae Reduce Blood Pressure in Humans: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Hum Nutr Diet. 2025, 38 (4): e70095. https: / / pubmed.ncbi.nlm.nih.gov / 40726022 / · https: / / doi.org / 10.1111 / jhn.70095\n\nEducational content for more than 18 years old. Do not substitute for medical care: check with your doctor before changing your food, physical activity or treatment. Narration with synthetic voice. Cryptline."
+      },
+      "pt": {
+        "title": "Os dois números da sua pressão, explicados em 1 minuto #shorts",
+        "description": "Os dois números da sua pressão, explicados em 1 minuto.\n\nPubMed:\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Algae Edible Reduzir a Pressão Arterial em Humanos: Uma Revisão Sistemática e Meta- Análise de Ensaios Randomizados Controlados. J Hum Nutrir Diet. 2025, 38 (4): e70095. https: // pubmed.ncbi.nlm.nih.gov / 40726022 / · https: // doi.org / 10.1111 / jhn.70095\n\nConteúdo educacional para mais de 18 anos. Não substitua os cuidados médicos: consulte o seu médico antes de alterar a sua alimentação, actividade física ou tratamento. Narração com voz sintética. Criptalina."
+      },
+      "ar": {
+        "title": "رقمي الضغط الخاص بك، شرح في دقيقة واحدة #shorts",
+        "description": "الرقمان من ضغطك، شرح في دقيقة واحدة.\n\n-\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Edible Algae Reduce blood Pressure in Humans: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Hum Nutr Diet. 2025, 38 (4): e70095. https: /ni/ pubmedi72h.\n\nالمحتوى التعليمي لأكثر من 18 سنة. لا تستبدلي الرعاية الطبية: تفقدي مع طبيبك قبل تغيير طعامك أو نشاطك الجسدي أو العلاج الغضب مع الصوت الاصطناعي مشفرة"
+      },
+      "zh-Hans": {
+        "title": "你两码的压力,1分钟后解释 #shorts",
+        "description": "你压力下的两个数字 一分钟后解释\n\n阴茎 :\n• Casas-Agustench P、Mínguez S、Brookes Z、Bescos R. Edible Algae 减少人类的血压:对随机控制的试验的系统审查和Meta分析。\n\n18岁以上教育内容. 不得替代医疗:在改变食物、身体活动或治疗之前与医生联系。 以合成声闻. 密码"
+      },
+      "ko": {
+        "title": "압력의 두 숫자는 1 분에서 설명 #shorts",
+        "description": "압력의 두 숫자는 1 분에서 설명.\n\npubMed:\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. 식용 조류는 인간에 있는 혈압을 감소시킵니다: 무작위 통제되는 예심의 체계적인 검토 그리고 메타 분석. J Hum Nutr Diet. 2025, 38 (4): e70095. https: / pubmed.ncbi.nlm.nih.gov/40726022/ · https: //doi.org/10.195/jhn.\n\n18 세 이상 교육 내용. 치료에 대 한 대체 하지 마십시오: 당신의 의사와 함께 당신의 음식, 신체 활동 또는 치료를 변경 하기 전에. 합성 목소리와 비교. 암호화."
+      }
+    }
   },
   "escenas": [
     {
@@ -47,7 +69,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "blood pressure monitor display numbers"
-      }
+      },
+      "texto_en": "They get your pressure and they say two numbers. Do you know what every man means?",
+      "texto_pt": "Eles recebem a tua pressão e dizem dois números. Sabes o que todos os homens querem dizer?",
+      "texto_ar": "يحصلون على ضغطك و يقولون رقمين هل تعرف ماذا يعني كل رجل؟",
+      "texto_zh": "他们得到你的压力 他们说两个数字。 你知道每个人是什么意思吗?",
+      "texto_ko": "그들은 당신의 압력을 얻고 그들은 두 개의 숫자를 말한다. 모든 사람이 무엇을 의미합니까?"
     },
     {
       "id": "mensaje",
@@ -56,7 +83,19 @@
       "emocion": "agil",
       "visual": {
         "query": "heart anatomy illustration pulse"
-      }
+      },
+      "texto_en": "The first, the highest, is systolic pressure: blood force as the heart pits. The second is diastolic: the pressure when the heart leapes between heartbeat. They are measured as millimeters of mercury. When a study says that spirulin reduced pressure about five millimetres, as with the Casas-Agutench review of two thousand and twenty-five, it's about an average versus a comparison group, and that someone's been passing from high to normal. Keep this video and share with someone I can serve. Check with your doctor before making changes. Follow us at Cryptline for more health science.",
+      "texto_pt": "A primeira, a mais alta, é a pressão sistólica: a força sanguínea como o coração bate. A segunda é diastólica: a pressão quando o coração salta entre o batimento cardíaco. São medidos em milímetros de mercúrio. Quando um estudo diz que a espirulina reduziu a pressão cerca de cinco milímetros, como acontece com a revisão Casas-Agutench de dois mil e vinte e cinco, é sobre uma média versus um grupo de comparação, e que alguém tem passado de alto para normal. Mantenha este vídeo e compartilhe com alguém que eu possa servir. Consulte o seu médico antes de fazer alterações. Siga-nos na Criptline para mais ciências da saúde.",
+      "texto_ar": "أولاً، أعلى، هو الضغط العصبي: قوة الدم كدمات القلب. الثانية مسببة للقلق: الضغط عندما يقفز القلب بين نبضات القلب. ويتم قياسها على أنها مليمترات من الزئبق. عندما تقول الدراسة أن (الروبيلين) قلل من الضغط حوالي خمسة ملليمترات، كما هو الحال مع استعراض (كاساس - أغوتنش) لألفي وخمسة وعشرون، احتفظي بهذا الفيديو واشاركي شخص يمكنني خدمته تحقق مع طبيبك قبل إجراء التغييرات إتبعنا في (كريبتلين) لمزيد من العلوم الصحية",
+      "texto_zh": "第一种,最高的为节律压:血力作为心坑. 第二是心跳:心跳在心跳之间跳动时的压力. 它们被测量为毫米汞。 当一项研究说螺旋素减轻了约5毫米的压力时,如Casas-Agutench评论的2千2千2千5,大约是平均相对于比较组,有人从高位传到正常位. 留着这段视频 和我能服务的人分享 在修改前先去找医生 跟随我们在密码线 更多的健康科学。",
+      "texto_ko": "첫번째, 가장 높은, systolic 압력: 심장 피트로 혈액 힘. 두 번째는 diastolic입니다 : 심장이 심박수 사이에 도약 할 때 압력. 그들은 수은의 밀리미터로 측정됩니다. 연구가 spirulin이 약 5 밀리미터의 압력을 감소한다고 말하면 Casas-Agutench 리뷰는 2 천과 20 피트, 비교 그룹을 평균 versus에 대해 설명하고, 누군가가 정상으로 전달되었습니다. 이 비디오를 유지하고 누군가와 공유 할 수 있습니다. 변경하기 전에 의사와 확인. 더 많은 건강 과학을위한 Cryptline에서 우리를 따르라."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
