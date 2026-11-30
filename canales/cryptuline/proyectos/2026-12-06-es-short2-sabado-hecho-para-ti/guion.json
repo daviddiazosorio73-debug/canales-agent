@@ -37,7 +37,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-06T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The rest that no spirulina can give you #shorts",
+        "description": "The rest that no spirulina can give you. Mark 2:27 (paraphrase). 📚 Sources (PubMed):\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Edible Algae Reduce Blood Pressure in Humans: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Hum Nutr Diet. 2025;38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 Educational content for adults over 18. This is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthesized voice. Cryptuline."
+      },
+      "pt": {
+        "title": "O descanso que nenhuma espirulina pode te dar #shorts",
+        "description": "O descanso que nenhuma espirulina pode te dar. Marcos 2:27 (paráfrase). 📚 Fontes (PubMed):\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Edible Algae Reduce Blood Pressure in Humans: A Systematic Review and Meta-Analysis of Randomised Controlled Trials. J Hum Nutr Diet. 2025;38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 Conteúdo educativo para maiores de 18 anos. Isso não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "الراحة التي لا يمكن لأي نوع من أنواع سبيرولينا أن يوفرها لك #shorts",
+        "description": "الراحة التي لا يمكن لأي نوع من أنواع سبيرولينا أن يمنحك إياها. مرقس 2: 27 (إعادة صياغة). 📚 المصادر (PubMed):\n• كاساس-أغوستينتش ب، مينغيز س، بروكس ز، بيسكوس ر. الطحالب الصالحة للأكل تخفض ضغط الدم لدى البشر: مراجعة منهجية وتحليل تلوي للتجارب العشوائية المضبوطة. مجلة التغذية البشرية والنظام الغذائي. 2025؛38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشيري طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "任何螺旋藻都无法带给您的放松 #shorts",
+        "description": "这种放松是任何螺旋藻都无法带给您的。《马可福音》2:27（意译）。📚 参考资料（PubMed）：\n• Casas-Agustench P、Mínguez S、Brookes Z、Bescos R。《食用藻类可降低人体血压：随机对照试验的系统综述和荟萃分析》。《人类营养与饮食学杂志》。2025 年；38(4)：e70095。https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 适合 18 岁及以上人士的教育内容。 本产品不能替代医疗咨询：在改变饮食、体育锻炼或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "어떤 스피룰리나도 줄 수 없는 휴식 #shorts",
+        "description": "어떤 스피룰리나도 줄 수 없는 휴식. 마가복음 2:27(의미 전달). 📚 출처(PubMed):\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. 식용 해조류가 인간의 혈압을 낮춥니다: 무작위배정 대조시험에 대한 체계적 문헌고찰 및 메타분석. J Hum Nutr Diet. 2025;38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식단, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성으로 된 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -48,7 +70,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "calm sunrise over hills"
-      }
+      },
+      "texto_en": "There is a kind of rest that is not sold in powder or capsules.",
+      "texto_pt": "Há um descanso que não é vendido em pó nem em cápsulas.",
+      "texto_ar": "هناك نوع من الراحة لا يباع على شكل مسحوق أو كبسولات.",
+      "texto_zh": "有一种休息既不以粉末形式也不以胶囊形式出售。",
+      "texto_ko": "가루나 캡슐로 판매되지 않는 휴식이 있습니다."
     },
     {
       "id": "mensaje",
@@ -57,7 +84,19 @@
       "emocion": "agil",
       "visual": {
         "query": "family resting together park"
-      }
+      },
+      "texto_en": "Jesus said, in Mark 2:27, that the Sabbath was made for man, not man for the Sabbath. A gift, not a burden. This week we talked about spirulina and blood pressure, and science shows small effects, of just a few millimeters. No food can replace the rhythm of rest that God designed. I don't have a study that measures the blood pressure of those who observe the Sabbath, and I'm not going to make one up; but I do know that a weekly break with God and family is priceless. Save this video and share it with someone who might find it useful. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Jesus disse, em Marcos 2, versículo 27, que o sábado foi feito por causa do ser humano, e não o ser humano por causa do sábado. Um presente, não um fardo. Esta semana falamos sobre espirulina e pressão arterial, e a ciência mostra efeitos pequenos, de poucos milímetros. Nenhum alimento substitui o ritmo de descanso que Deus planejou. Não tenho um estudo que meça a pressão de quem guarda o sábado e não vou inventar um; mas sei que uma pausa semanal com Deus e a família não tem preço. Salve este vídeo e compartilhe com alguém que possa se beneficiar dele. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "قال يسوع، في إنجيل مرقس الإصحاح الثاني، الآية السابعة والعشرين، إن السبت خُلق من أجل الإنسان، وليس الإنسان من أجل السبت. إنها نعمة، وليست عبئًا. تحدثنا هذا الأسبوع عن سبيرولينا وضغط الدم، وأظهر العلم تأثيرات طفيفة، تبلغ بضعة ملليمترات. لا يوجد طعام يحل محل إيقاع الراحة الذي صممه الله. ليس لدي دراسة تقيس ضغط أولئك الذين يقدسون يوم السبت ولن أختلقها؛ لكنني أعرف أن الاستراحة الأسبوعية مع الله والأسرة لا تُشترى. احفظ هذا الفيديو وشاركه مع شخص قد يفيده. استشيري طبيبك قبل إجراء أي تغييرات. تابعنا على كريبتولين للحصول على المزيد من العلوم الصحية.",
+      "texto_zh": "耶稣在《马可福音》第二章第二十七节中说，安息日是为人设立的，人不是为安息日设立的。这是一份礼物，而不是一种负担。本周我们谈论了螺旋藻和血压，科学研究表明其效果很小，只有几毫米。任何食物都无法替代上帝设计的休息节奏。 我没有一项研究来衡量那些守安息日的人所承受的压力，我也不会凭空捏造；但我确实知道，每周与上帝和家人共度的美好时光是无价之宝。请保存此视频，并与可能从中受益的人分享。在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "예수님께서는 마가복음 2장 27절에서 안식일이 사람을 위하여 있는 것이지, 사람이 안식일을 위하여 있는 것이 아니라고 말씀하셨습니다. 짐이 아니라 선물입니다. 이번 주에는 스피룰리나와 혈압에 대해 이야기했는데, 과학적으로는 몇 밀리미터 정도의 작은 효과가 있는 것으로 나타났습니다. 어떤 음식도 하나님께서 계획하신 휴식의 리듬을 대체할 수 없습니다. 저는 안식일을 지키는 사람들의 스트레스를 측정하는 연구를 갖고 있지 않으며, 그런 연구를 만들어내지도 않을 것입니다. 하지만 저는 하나님과 가족과 함께하는 주간 휴식이 돈으로 살 수 있는 것이 아니라는 것을 알고 있습니다. 이 동영상을 저장하고 도움이 될 수 있는 사람과 공유하세요. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
