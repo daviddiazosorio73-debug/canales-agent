@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-01T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The 2,500-year test to determine whether a message is from God ⚖️ #shorts",
+        "description": "There is a simple test to determine whether a message comes from God. It is over two thousand five hundred years old. Isaiah 8:20; Acts 17:11 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "O teste de 2.500 anos para saber se uma mensagem é de Deus ⚖️ #shorts",
+        "description": "Há um teste simples para saber se uma mensagem vem de Deus. Ele tem mais de dois mil e quinhentos anos. Isaías 8:20; Atos 17:11 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "اختبار عمره 2500 عام لمعرفة ما إذا كانت الرسالة من الله ⚖️ #shorts",
+        "description": "هناك اختبار بسيط لمعرفة ما إذا كانت الرسالة من الله. يبلغ عمره أكثر من ألفين وخمسمائة عام. إشعياء 8: 20؛ أعمال الرسل 17: 11 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一项历经 2500 年的检验，旨在辨别信息是否来自上帝 ⚖️ #shorts",
+        "description": "有一个简单的检验方法，可以判断某条信息是否来自上帝。它已有两千五百多年的历史。以赛亚书 8:20；使徒行传 17:11 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "어떤 메시지가 하나님으로부터 온 것인지 알 수 있는 2,500년 된 시험 ⚖️ #shorts",
+        "description": "어떤 메시지가 하나님으로부터 온 것인지 아닌지 알아보는 간단한 방법이 있습니다. 이 시험은 2,500년이 넘었습니다. 이사야 8:20; 사도행전 17:11 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "old balance scale on wooden desk"
-      }
+      },
+      "texto_en": "There is a simple test to determine whether a message comes from God. It is over two thousand five hundred years old.",
+      "texto_pt": "Existe um teste simples para saber se uma mensagem vem de Deus. Tem mais de dois mil e quinhentos anos.",
+      "texto_ar": "هناك اختبار بسيط لمعرفة ما إذا كانت الرسالة من الله. يبلغ عمره أكثر من ألفين وخمسمائة عام.",
+      "texto_zh": "有一个简单的测试方法可以判断一条信息是否来自上帝。它已有两千五百多年的历史。",
+      "texto_ko": "어떤 메시지가 하나님으로부터 온 것인지 아닌지를 알 수 있는 간단한 방법이 있습니다. 2,500년이 넘은 방법입니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "person reading book by window at dawn"
-      }
+      },
+      "texto_en": "Isaiah 8:20 commands us to turn to the law and to the testimony, and warns that whoever does not speak according to that word has no light. In other words, every message that claims to come from God is measured against what God has already revealed. In Acts 17:11, the Bereans did exactly that: they welcomed Paul gladly, but they examined the Scriptures every day to see if what they heard was true. Adventists believe the same about every prophetic gift, including that of Ellen G. White: it is tested by the Bible and never replaces it. Be a Berean today. Comment \"Berea.\"",
+      "texto_pt": "Isaías 8:20 ordena que se recorra à lei e ao testemunho, e adverte que aquele que não fala de acordo com essa palavra não tem luz. Em outras palavras, toda mensagem que diz vir de Deus é avaliada com base no que Deus já revelou. Em Atos 17:11, os bereanos fizeram exatamente isso: receberam Paulo com alegria, mas examinavam as Escrituras todos os dias para ver se o que ouviam era assim. Nós, adventistas, acreditamos o mesmo sobre todos os dons proféticos, incluindo o de Ellen G. White: eles são comprovados pela Bíblia e nunca a substituem. Seja um bereano hoje. Comente \"Bereia\".",
+      "texto_ar": "في إشعياء الإصحاح الثامن، الآية العشرون، يأمر بالرجوع إلى الناموس والشهادة، ويحذر من أن من لا يتكلم وفقًا لهذه الكلمة فليس لديه نور. وبعبارة أخرى، تُقاس كل رسالة تدعي أنها من الله بما كشفه الله بالفعل. في سفر أعمال الرسل الإصحاح السابع عشر، الآية الحادية عشرة، فعل أهل بيرية ذلك بالضبط: استقبلوا بولس بكل سرور، لكنهم كانوا يدرسون الكتب المقدسة كل يوم ليروا ما إذا كان ما كانوا يسمعونه صحيحًا. نحن الأدفنتست نؤمن بنفس الشيء عن كل موهبة نبوية، بما في ذلك موهبة إيلين جي. وايت: يتم اختبارها بالكتاب المقدس ولا تحل محله أبدًا. كن بيرويًا اليوم. علّق بكلمة \"بيرية\".",
+      "texto_zh": "以赛亚书第八章第二十节吩咐我们要遵行律法和见证，并警告说，凡不照着这 lời说话的，就必没有光。换句话说，所有声称来自上帝的信息都要对照上帝已经启示的内容来衡量。在《使徒行传》第十七章第十一节中，庇哩亚人正是这样做的：他们欢喜地接待了保罗，但每天都查考圣经，看所听到的事情是否属实。 对于所有先知恩赐，包括怀爱伦的恩赐，基督复临安息日会信徒都持同样的看法：先知恩赐要以圣经为检验标准，绝不能取代圣经。今天就成为一名庇哩亚人。请评论“庇哩亚”。",
+      "texto_ko": "이사야 8장 20절은 율법과 증거에 의지하라고 명하고, 그 말씀대로 말하지 않는 사람은 빛이 없다고 경고합니다. 다시 말해, 하나님으로부터 온다고 하는 모든 메시지는 하나님께서 이미 계시하신 것과 비교하여 평가됩니다. 사도행전 17장 11절에서 베뢰아 사람들은 바로 그렇게 했습니다. 그들은 기꺼이 바울을 받아들였지만, 그들이 들은 것이 그런지 매일 성경을 살펴보았습니다. 재림교도들은 엘렌 G. 화이트의 예언적 은사를 포함한 모든 예언적 은사에 대해 동일하게 믿습니다. 즉, 성경으로 검증되며 결코 성경을 대체하지 않는다는 것입니다. 오늘 베뢰아 사람이 되어 보세요. '베뢰아'에 대해 댓글을 달아주세요."
     }
   ],
   "audios_extra": {
