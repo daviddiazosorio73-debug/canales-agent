@@ -483,7 +483,7 @@
     "espejo_de": [
       "spri"
     ],
-    "calendario": "Espejo de SPRI (orden del Fundador, 25-nov-2026): publica los mismos largos y Shorts de radiología intervencionista, a la misma hora. Público: médicos.",
+    "calendario": "Espejo de SPRI (orden del Fundador, 25-nov-2026): publica los mismos largos y Shorts de radiología intervencionista, a la misma hora. Público: médicos. · Orden del Fundador 30-nov-2026: DaDios7 es el canal de los temas de intervencionismo (radiología intervencionista) mientras no se recupere la cuenta SPRI; recibe todos los guiones de canales/spri.",
     "prioridad": 7,
     "listas": {
       "divulgacion": "Radiología intervencionista con evidencia",
@@ -643,5 +643,25 @@
     "prioridad": 13,
     "calendario": "Tema por asignar (orden del Fundador, 30-nov-2026). No se escriben guiones hasta que el Fundador apruebe tema y calendario.",
     "listas": {}
+  },
+  "metavirtualizer": {
+    "youtube_id": "",
+    "cliente": "B",
+    "activo": false,
+    "idioma": "es",
+    "tts": "edge",
+    "voz": "es-PE-AlexNeural",
+    "res_4k": true,
+    "clips_largos": true,
+    "nombre": "MetaVirtualizer · Activos virtuales y fiscalidad",
+    "handle": "@MetaVirtualizer",
+    "cuenta": "daviddiazosorio73 (canal principal)",
+    "secreto": "REFRESH_TOKEN_METAVIRTUALIZER",
+    "prioridad": 12,
+    "calendario": "Orden del Fundador, 30-nov-2026: actualidad sobre virtualización/tokenización de criptoactivos y su fiscalización (tributación, control y supervisión). Diferencia con BRYCTO: MetaVirtualizer = noticias y cambios normativos/fiscales recientes; BRYCTO = educación permanente. Fuentes oficiales (SUNAT, SBS, SMV, UIF, MEF; OCDE CARF, GAFI, FMI, BIS, MiCA, IRS/SEC) con número, fecha y enlace. Prohibido recomendar comprar/vender, predecir precios o promocionar tokens/exchanges. Aviso: «Contenido informativo; no es asesoría financiera, tributaria ni legal». Calendario propuesto (pendiente de aprobación): 1 largo semanal miércoles 20:00 Lima + Shorts lun/mié/vie 12:30.",
+    "listas": {
+      "divulgacion": "Activos virtuales y fiscalidad · Actualidad",
+      "short": "Shorts · Activos virtuales y fiscalidad"
+    }
   }
 }
