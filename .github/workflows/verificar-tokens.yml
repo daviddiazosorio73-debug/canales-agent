@@ -24,4 +24,13 @@ jobs:
           REFRESH_TOKEN_CRYPTULINE: ${{ secrets.REFRESH_TOKEN_CRYPTULINE }}
           REFRESH_TOKEN_NUTRICION: ${{ secrets.REFRESH_TOKEN_NUTRICION }}
           REFRESH_TOKEN_SPRI: ${{ secrets.REFRESH_TOKEN_SPRI }}
+          GOOGLE_CLIENT_ID_B: ${{ secrets.GOOGLE_CLIENT_ID_B }}
+          GOOGLE_CLIENT_SECRET_B: ${{ secrets.GOOGLE_CLIENT_SECRET_B }}
+          REFRESH_TOKEN_DADIOS7: ${{ secrets.REFRESH_TOKEN_DADIOS7 }}
+          REFRESH_TOKEN_PARACHIQUE: ${{ secrets.REFRESH_TOKEN_PARACHIQUE }}
+          REFRESH_TOKEN_IMEX: ${{ secrets.REFRESH_TOKEN_IMEX }}
+          REFRESH_TOKEN_BRYCTO: ${{ secrets.REFRESH_TOKEN_BRYCTO }}
+          REFRESH_TOKEN_PENTAGONO: ${{ secrets.REFRESH_TOKEN_PENTAGONO }}
+          REFRESH_TOKEN_INICMES: ${{ secrets.REFRESH_TOKEN_INICMES }}
+          REFRESH_TOKEN_INMODAD: ${{ secrets.REFRESH_TOKEN_INMODAD }}
         run: python scripts/verificar_tokens.py

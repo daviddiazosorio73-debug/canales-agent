@@ -19,23 +19,32 @@ def main():
     hoy = datetime.now(timezone.utc)
     malos = []
     for canal, cfg in canales.items():
-        if canal.startswith("_") or not cfg.get("activo"):
+        if canal.startswith("_") or not isinstance(cfg, dict) or not cfg.get("secreto"):
             continue
         if not token_file(canal, cfg):
-            malos.append(f"{canal}: falta el secreto {cfg['secreto']}")
+            if cfg.get("activo"):
+                malos.append(f"{canal}: falta el secreto {cfg['secreto']}")
+            else:
+                print(f"-- {canal}: sin llave todavía (en preparación)")
             continue
         try:
             c = creds(canal)
             yt = build("youtube", "v3", credentials=c, client_options={"api_endpoint": "https://www.googleapis.com/"})
             ch = yt.channels().list(part="snippet", mine=True).execute()["items"][0]
+            if not cfg.get("youtube_id"):
+                print(f"NUEVO {canal}: la llave abre «{ch['snippet']['title']}» · youtube_id={ch['id']} (anótalo en canales.json)")
+                continue
             if ch["id"] != cfg.get("youtube_id"):
                 malos.append(f"{canal}: el token abre «{ch['snippet']['title']}» ({ch['id']}), no {cfg.get('youtube_id')}")
                 continue
-            ya = build("youtubeAnalytics", "v2", credentials=c, client_options={"api_endpoint": "https://youtubeanalytics.googleapis.com/"})
-            r = ya.reports().query(ids="channel==MINE", startDate=(hoy - timedelta(days=28)).strftime("%Y-%m-%d"),
-                                   endDate=hoy.strftime("%Y-%m-%d"), metrics="views,estimatedMinutesWatched").execute()
-            fila = (r.get("rows") or [[0, 0]])[0]
-            print(f"OK {canal}: {ch['snippet']['title']} · 28 días: {fila[0]} vistas, {fila[1]} minutos vistos")
+            try:
+                ya = build("youtubeAnalytics", "v2", credentials=c, client_options={"api_endpoint": "https://youtubeanalytics.googleapis.com/"})
+                r = ya.reports().query(ids="channel==MINE", startDate=(hoy - timedelta(days=28)).strftime("%Y-%m-%d"),
+                                       endDate=hoy.strftime("%Y-%m-%d"), metrics="views,estimatedMinutesWatched").execute()
+                fila = (r.get("rows") or [[0, 0]])[0]
+                print(f"OK {canal}: {ch['snippet']['title']} · 28 días: {fila[0]} vistas, {fila[1]} minutos vistos")
+            except Exception as e:  # sin permiso de Analytics: sube igual; solo falta la estadística propia
+                print(f"OK {canal}: {ch['snippet']['title']} (sin permiso de Analytics: {str(e)[:80]})")
         except Exception as e:
             malos.append(f"{canal}: {str(e)[:200]}")
     if malos:
