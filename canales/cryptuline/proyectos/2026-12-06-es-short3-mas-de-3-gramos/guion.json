@@ -35,7 +35,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-07T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulin and pressure: does dose and shape matter? #shorts",
+        "description": "Spirulin and pressure: does dose and shape matter?\n\npubMed:\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Edible Algae Reduce Blood Pressure in Humans: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Hum Nutr Diet. 2025, 38 (4): e70095. https: / / pubmed.ncbi.nlm.nih.gov / 40726022 / · https: / / doi.org / 10.1111 / jhn.70095\n\nEducational content for more than 18 years old. Do not substitute for medical care: check with your doctor before changing your food, physical activity or treatment. Narration with a synthetic voice. Cryptline."
+      },
+      "pt": {
+        "title": "Espirulina e pressão: a dose e a forma importam? #shorts",
+        "description": "Espirulina e pressão: a dose e a forma importam?\n\nPubMed:\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Algae Edible Reduza a Pressão Arterial em Humanos: Revisão Sistemática e Meta- Análise de Ensaios Randomizados Controlados. J Hum Nutr Diet. 2025, 38 (4): e70095. https: // pubmed.ncbi.nlm.nih.gov / 40726022 / · https: // doi.org / 10.1111 / jhn.70095\n\nConteúdo educacional para mais de 18 anos. Não substitua os cuidados médicos: consulte o seu médico antes de alterar a sua alimentação, actividade física ou tratamento. Narração com uma voz sintética. Criptalina."
+      },
+      "ar": {
+        "title": "البولين والضغط: هل الجرعة والشكل مسألة؟ #shorts",
+        "description": "البولين والضغط: هل الجرعة والشكل مسألة؟\n\n!\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Edible Algae Reduce blood Pressure in Humans: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Hum Nutr Diet. 2025, 38 (4): e70095. https: /ni/ pubmedi72h.\n\nالمحتوى التعليمي لأكثر من 18 سنة. لا تستبدلي الرعاية الطبية: تفقدي مع طبيبك قبل تغيير طعامك أو نشاطك الجسدي أو العلاج الغضب مع صوت اصطناعي مشفرة"
+      },
+      "zh-Hans": {
+        "title": "螺旋素和压力:剂量和形状是否重要? #shorts",
+        "description": "螺旋素和压力:剂量和形状是否重要?\n\n阴茎 :\n• Casas-Agustench P、Mínguez S、Brookes Z、Bescos R. Edible Algae 减少人类的血压:对随机控制的试验的系统审查和Meta分析,J Hum Nutr Diect. 2025, 38(4):e70095. https: // pubmed.ncbi.nlm.nih.gov / 40726022 / / https: // doi.org/10.1111/jhn.70095\n\n18岁以上教育内容. 不得替代医疗:在改变食物、身体活动或治疗之前与医生联系。 以合成声闻. 密码"
+      },
+      "ko": {
+        "title": "Spirulin와 압력: 복용량과 모양 사정은 합니까? #shorts",
+        "description": "Spirulin와 압력: 복용량과 모양 사정은 합니까?\n\npubMed:\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. 식용 조류는 인간에 있는 혈압을 감소시킵니다: 무작위 통제되는 예심의 체계적인 검토 그리고 메타 분석. J Hum Nutr Diet. 2025, 38 (4): e70095. https: / pubmed.ncbi.nlm.nih.gov/40726022/ · https: //doi.org/10.195/jhn.\n\n18 세 이상의 교육 내용. 치료에 대 한 대체 하지 마십시오: 당신의 의사와 함께 당신의 음식, 신체 활동 또는 치료를 변경 하기 전에. 합성 음성과 비교. 암호화."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "spirulina tablets and powder comparison"
-      }
+      },
+      "texto_en": "Do how much and how much spirulin matter? A meta-analysis analysed it.",
+      "texto_pt": "Fazer quanto e quanta espirulina importa? Uma meta-análise analisou-o.",
+      "texto_ar": "أفعل كم وكم من الأمور السائلة؟ حلّله تحليلي",
+      "texto_zh": "做多少和多少螺旋素重要吗? 元分析分析出来。",
+      "texto_ko": "얼마나 많은 spirulin 사정? 메타 분석."
     },
     {
       "id": "mensaje",
@@ -55,7 +82,19 @@
       "emocion": "agil",
       "visual": {
         "query": "measuring spoon green powder"
-      }
+      },
+      "texto_en": "At the review of Casas-Agutsch, of two thousand and twenty-five, doses of more than three grams a day of algae were associated with higher depression and the whole algae had more effect than the extracts. The benefit was more clear for people with cardiomyetabolic risks and those with high pressure. But an eye: by analyzing it with other factors, the dose itself did not explain the change of the systolic. No magic quantity. Keep this video and share with someone I can serve. Check with your doctor before making changes. Follow us at Cryptline for more health science.",
+      "texto_pt": "Na revisão de Casas-Agutsch, de dois mil e vinte e cinco, doses de mais de três gramas por dia de algas foram associadas com maior depressão e as algas inteiras tiveram mais efeito do que os extratos. O benefício foi mais claro para pessoas com risco cardiomietabólico e com alta pressão. Mas um olho: ao analisá-lo com outros fatores, a dose em si não explicou a mudança da sistólica. Nenhuma quantidade mágica. Mantenha este vídeo e compartilhe com alguém que eu possa servir. Consulte o seu médico antes de fazer alterações. Siga-nos na Criptline para mais ciências da saúde.",
+      "texto_ar": "At the review of Casas-Agutsch, of two thousand and twenty-five, doses of more than three grams a day of algae were associated with higher depression and the whole algae had more effect than the extracts. وكان الاستحقاق أكثر وضوحاً بالنسبة للأشخاص الذين يعانون من مخاطر قلبية ومن يعانون من ضغط شديد. ولكن العين: عن طريق تحليلها بعوامل أخرى، لم تفسر الجرعة نفسها تغيير المنهج. لا كمية سحرية احتفظي بهذا الفيديو واشاركي شخص يمكنني خدمته تحقق مع طبيبك قبل إجراء التغييرات إتبعنا في (كريبتلين) لمزيد من العلوم الصحية",
+      "texto_zh": "在对卡萨斯-阿古特施(Casas-Agutsch)的检阅中,每天2千2百25只,剂量超过3克的藻类与更高的抑郁症有关,整个藻类的效果比提取物还要大. 对有心肌障碍的人和有高压力的人来说,好处是更加明显的。 但一只眼睛:通过用其他因素分析,剂量本身并没有解释节节的变化. 无魔量. 留着这段视频 和我能服务的人分享 在修改前先去找医生 跟随我们在密码线 更多的健康科学。",
+      "texto_ko": "Casas-Agutsch의 리뷰에서, 2 천과 20 피트의, 조류의 하루에 세 개 이상의 그램의 복용량은 높은 우울증과 관련이 있었고 전체 조류는 추출물보다 더 많은 효과가 있었다. 이 혜택은 cardiomyetabolic 위험과 고압을 가진 사람들을 위해 더 명확했습니다. 그러나 눈: 다른 요인으로 그것을 분석해서, 복용량 자체는 systolic의 변화를 설명하지 않았습니다. 마술 양 없음. 이 비디오를 유지하고 누군가와 공유 할 수 있습니다. 변경하기 전에 의사와 확인. 더 많은 건강 과학을위한 Cryptline에서 우리를 따르라."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
