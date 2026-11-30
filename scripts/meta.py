@@ -238,8 +238,29 @@ def publicar():
         print("\n".join(fallos))
 
 
+def verificar():
+    """Comprueba (sin publicar) que cada llave de Meta abra su Página y su Instagram. No imprime tokens."""
+    canales = json.loads((ROOT / "canales.json").read_text())
+    malos = 0
+    for canal, cfg in canales.items():
+        m = (cfg.get("meta") or {}) if isinstance(cfg, dict) else {}
+        tok = os.environ.get(m.get("secreto", "") or "_")
+        if not tok:
+            continue
+        try:
+            pid, ig, _ = ids(tok, m.get("pagina"))
+            nombre = chk(requests.get(f"{G}/{pid}", params={"fields": "name", "access_token": _}, timeout=60)).get("name")
+            print(f"OK {canal}: Página «{nombre}» ({pid}) · Instagram {'conectado' if ig else 'NO vinculado'}")
+        except Exception as e:
+            malos += 1
+            print(limpio(f"MAL {canal}: {str(e)[:200]}"))
+    sys.exit(1 if malos else 0)
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "encolar":
+    if sys.argv[1] == "verificar":
+        verificar()
+    elif sys.argv[1] == "encolar":
         encolar(Path(sys.argv[2]), sys.argv[sys.argv.index("--canal") + 1])
     else:
         publicar()
