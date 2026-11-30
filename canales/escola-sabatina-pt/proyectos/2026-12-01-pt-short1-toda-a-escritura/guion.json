@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-01T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Does the Bible give advice or does it have the final say? 📖 #shorts",
+        "description": "Is the Bible a book of good advice or the final word? Your answer changes how you live. 2 Timothy 3:16-17 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "هل يقدم الكتاب المقدس النصائح أم أن له الكلمة الأخيرة؟ 📖 #shorts",
+        "description": "هل الكتاب المقدس كتاب يحتوي على نصائح جيدة أم أنه الكلمة الفصل؟ إجابتك تغير طريقة حياتك. 2 تيموثاوس 3: 16-17 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "圣经是提供建议，还是具有最终决定权？📖 #shorts",
+        "description": "圣经是一本提供良好建议的书，还是具有最终权威的话语？您的回答会改变您的生活方式。提摩太后书 3:16-17 订阅，即可在 1 分钟内了解更多安息日学的内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "성경은 조언을 주나요, 아니면 최종 결정권을 가지나요? 📖 #shorts",
+        "description": "성경은 좋은 조언이 담긴 책인가요, 아니면 최종적인 말씀인가요? 여러분의 답변은 여러분의 삶의 방식을 바꿉니다. 디모데후서 3:16-17 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "open bible on table with morning light"
-      }
+      },
+      "texto_en": "Is the Bible a book of good advice or the final word? Your answer changes how you live.",
+      "texto_ar": "هل الكتاب المقدس كتاب يحتوي على نصائح جيدة أم أنه الكلمة الفصل؟ إجابتك تغير طريقة حياتك.",
+      "texto_zh": "圣经是一本提供良好建议的书，还是具有最终权威的话语？您的回答会改变您的生活方式。",
+      "texto_ko": "성경은 좋은 조언이 담긴 책인가요, 아니면 최종적인 말씀인가요? 여러분의 답변은 여러분의 삶의 방식을 바꿉니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,11 @@
       "emocion": "agil",
       "visual": {
         "query": "hands holding open book outdoors"
-      }
+      },
+      "texto_en": "Today's topic is biblical authority. Second Timothy 3:16–17 teaches that all Scripture is inspired by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work. Notice: all of it, not just the parts we like. We can take or leave advice. The word of God, however, does not conform to us; it is we who conform to it. And she does this out of love, to prepare us. Today, open the Bible not so that it agrees with you, but so that it shapes you. Comment on “All Scripture.”",
+      "texto_ar": "موضوع اليوم هو سلطة الكتاب المقدس. يعلمنا سفر تيموثاوس الثاني الإصحاح الثالث، الآيتان السادسة عشرة والسابعة عشرة، أن كل الكتاب المقدس موحى به من الله وهو نافع للتعليم والتوبيخ والتصحيح والتربية على البر، لكي يكون عبد الله مستعدًا لكل عمل صالح. لاحظ: كلها، وليس فقط الأجزاء التي نحبها. النصيحة إما نقبلها أو نرفضها. لكن كلمة الله لا تتوافق معنا؛ بل نحن من نتوافق معها. وهي تفعل ذلك بدافع الحب، لتهيئنا. افتح الكتاب المقدس اليوم ليس ليتفق معك، بل لكي يشكلك. علق على \"الكتاب المقدس كله\".",
+      "texto_zh": "今天的主题是圣经的权威。提摩太后书第三章第十六节和第十七节教导我们，圣经都是神所默示的，于教训、督责、使人归正、教导人学义都是有益的，叫属神的人得以完全，预备行各样的善事。请注意：是全部，而不仅仅是我们喜欢的部分。我们可以选择接受或不接受某条建议。然而，上帝的话语不会迎合我们；而是我们去迎合它。 她出于爱这样做，是为了让我们做好准备。今天，翻开圣经，不是为了让它与您达成一致，而是为了让它塑造您。请评论“整本圣经”。",
+      "texto_ko": "오늘의 주제는 성경의 권위입니다. 디모데후서 3장 16절과 17절은 모든 성경이 하나님의 영감으로 된 것으로, 가르치고 책망하고 바르게 하고 의로 훈련하기에 유익하여 하나님의 사람이 온갖 선한 일을 행할 준비를 갖추게 한다고 가르칩니다. 주의하십시오: 전부입니다. 우리가 좋아하는 부분만은 아닙니다. 조언은 받아들이거나 무시할 수 있습니다. 그러나 하나님의 말씀은 우리에게 맞추어지는 것이 아니라 우리가 말씀에 맞추어지는 것입니다. 그리고 성경은 우리를 준비시키기 위해 사랑으로 그렇게 합니다. 오늘 성경을 여는 것은 성경이 여러분의 의견에 동의하도록 하기 위해서가 아니라 성경이 여러분을 형성하도록 하기 위해서입니다. \"모든 성경\"에 대해 의견을 남겨 주세요."
     }
   ],
   "audios_extra": {
