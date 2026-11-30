@@ -628,22 +628,6 @@
     "calendario": "Tema por asignar (orden del Fundador, 30-nov-2026). No se escriben guiones hasta que el Fundador apruebe tema y calendario.",
     "listas": {}
   },
-  "turkrypt": {
-    "youtube_id": "",
-    "cliente": "B",
-    "activo": false,
-    "idioma": "es",
-    "tts": "edge",
-    "voz": "es-PE-AlexNeural",
-    "res_4k": true,
-    "nombre": "Turkrypt",
-    "handle": "",
-    "cuenta": "daviddiazosorio73",
-    "secreto": "REFRESH_TOKEN_TURKRYPT",
-    "prioridad": 13,
-    "calendario": "Tema por asignar (orden del Fundador, 30-nov-2026). No se escriben guiones hasta que el Fundador apruebe tema y calendario.",
-    "listas": {}
-  },
   "llgo": {
     "youtube_id": "UCFpu0eJpkirj1pOZvwOcV9A",
     "cliente": "B",
@@ -654,8 +638,8 @@
     "res_4k": true,
     "nombre": "LL GO ++",
     "handle": "@LLGOMASS",
-    "cuenta": "daviddiazosorio73",
-    "secreto": "REFRESH_TOKEN_LLGO",
+    "cuenta": "daviddiazosorio73 (cuenta de marca «Turkrypt»)",
+    "secreto": "REFRESH_TOKEN_TURKRYPT",
     "prioridad": 13,
     "calendario": "Tema por asignar (orden del Fundador, 30-nov-2026). No se escriben guiones hasta que el Fundador apruebe tema y calendario.",
     "listas": {}
