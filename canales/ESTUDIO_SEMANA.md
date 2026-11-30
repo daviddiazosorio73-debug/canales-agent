@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-11-30 05:37 (Lima)
+# Rutina semanal en YouTube Studio — 2026-11-30 18:09 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,25 +7,25 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| lun 23 | [Dos principios en guerra: dónde nació el egoísmo | Mayordomí](https://youtu.be/ELfJtU5uM6Q) | [fijar](https://studio.youtube.com/video/ELfJtU5uM6Q/comments) | [editar](https://studio.youtube.com/video/ELfJtU5uM6Q/edit) | [revisar](https://studio.youtube.com/video/ELfJtU5uM6Q/translations) | — |
-| mar 24 | [Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) | [fijar](https://studio.youtube.com/video/_-cCZx0ORcw/comments) | [editar](https://studio.youtube.com/video/_-cCZx0ORcw/edit) | — | sí |
+| mar 24 | [Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) | [fijar](https://studio.youtube.com/video/_-cCZx0ORcw/comments) | [editar](https://studio.youtube.com/video/_-cCZx0ORcw/edit) | [revisar](https://studio.youtube.com/video/_-cCZx0ORcw/translations) | sí |
 | mié 25 | [María y Judas: dos principios en la misma cena | Mayordomía ](https://youtu.be/Bjm4UTfAb8M) | [fijar](https://studio.youtube.com/video/Bjm4UTfAb8M/comments) | [editar](https://studio.youtube.com/video/Bjm4UTfAb8M/edit) | — | — |
 | jue 26 | [Siembra de fe: ¿das para recibir multiplicado? Lo que dice l](https://youtu.be/5tjoPx-OzrE) | [fijar](https://studio.youtube.com/video/5tjoPx-OzrE/comments) | [editar](https://studio.youtube.com/video/5tjoPx-OzrE/edit) | — | — |
 | vie 27 | [Elige hoy a quién servirás: cómo vencer al egoísmo | Mayordo](https://youtu.be/g_Xd9S0V9ZA) | [fijar](https://studio.youtube.com/video/g_Xd9S0V9ZA/comments) | [editar](https://studio.youtube.com/video/g_Xd9S0V9ZA/edit) | — | — |
+| lun 30 | [¿Cristo vive en ti? La señal que no miente | Mayordomía cris](https://youtu.be/71_hsBLmDzU) | [fijar](https://studio.youtube.com/video/71_hsBLmDzU/comments) | [editar](https://studio.youtube.com/video/71_hsBLmDzU/edit) | — | — |
 
-**Escuchar:** [largo: Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) · [Short: Si ves a tu hermano en necesidad y cierras el corazón… 💔 #sh](https://youtube.com/shorts/IpLcYRjKgXU)
+**Escuchar:** [largo: Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) · [Short: El samaritano pagó dos denarios… y prometió más 🩹 #shorts](https://youtube.com/shorts/N8Pfczn3gZQ)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Ningún profeta verdadero inventó su mensaje 🔥 #shorts](https://youtube.com/shorts/G3xD8Kx8KIU)
+**Escuchar:** [Short: La frase de Jesús antes de enviar a sus discípulos 🌍 #shorts](https://youtube.com/shorts/iNTsOJZiZW8)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Nenhum profeta verdadeiro inventou sua mensagem 🔥 #shorts](https://youtube.com/shorts/BcJVT0hBlW0)
+**Escuchar:** [Short: A frase de Jesus antes de enviar seus discípulos 🌍 #shorts](https://youtube.com/shorts/bGAJocCGo8w)
 
 ## Top 10 Redes Sociales
 
@@ -44,7 +44,7 @@ Sin videos largos publicados esta semana.
 | dom 29 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/xqf3EHl4eUk) | [fijar](https://studio.youtube.com/video/xqf3EHl4eUk/comments) | [editar](https://studio.youtube.com/video/xqf3EHl4eUk/edit) | — | sí |
 | dom 29 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/TfNplg01aXg) | [fijar](https://studio.youtube.com/video/TfNplg01aXg/comments) | [editar](https://studio.youtube.com/video/TfNplg01aXg/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/TfNplg01aXg) · [Short: The most liked video in Europe this week 🏆 #shorts](https://youtube.com/shorts/guWxRfN799k)
+**Escuchar:** [largo: Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/TfNplg01aXg) · [Short: The most liked video in the world this week 🏆 #shorts](https://youtube.com/shorts/wy5G0N4gfQg)
 
 ## Cryptuline · Salud con ciencia
 
@@ -54,5 +54,41 @@ Sin videos largos publicados esta semana.
 | vie 27 | [Frutas y verduras: ¿5 al día es un mito? Lo que dice la cien](https://youtu.be/qJGVwwkoZek) | [fijar](https://studio.youtube.com/video/qJGVwwkoZek/comments) | [editar](https://studio.youtube.com/video/qJGVwwkoZek/edit) | — | sí |
 | dom 29 | [Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) | [fijar](https://studio.youtube.com/video/sNvZJREBPbY/comments) | [editar](https://studio.youtube.com/video/sNvZJREBPbY/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) · [Short: Espirulina: revisaron 1 621 registros y solo quedaron 18 est](https://youtube.com/shorts/HkD2t29kWqI)
+**Escuchar:** [largo: Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) · [Short: Espirulina, Arthrospira o Limnospira: ¿por qué tres nombres?](https://youtube.com/shorts/PiZ3EMEEKn4)
+
+## Salud por el buen comer
+
+Sin videos largos publicados esta semana.
+
+**Escuchar:** —
+
+## DaDios7 · Radiología e Intervencionismo
+
+Sin videos largos publicados esta semana.
+
+**Escuchar:** —
+
+## IASD Parachique Central
+
+Sin videos largos publicados esta semana.
+
+**Escuchar:** —
+
+## David "IMEX" Diaz Osorio · Comercio exterior
+
+Sin videos largos publicados esta semana.
+
+**Escuchar:** —
+
+## BRYCTO · Cripto con ley y sin humo
+
+Sin videos largos publicados esta semana.
+
+**Escuchar:** —
+
+## D. E. Pentágono S. A. · Minería y seguridad vial
+
+Sin videos largos publicados esta semana.
+
+**Escuchar:** —
 
