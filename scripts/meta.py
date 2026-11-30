@@ -244,7 +244,7 @@ def verificar():
     malos = 0
     for canal, cfg in canales.items():
         m = (cfg.get("meta") or {}) if isinstance(cfg, dict) else {}
-        tok = os.environ.get(m.get("secreto", "") or "_")
+        tok = os.environ.get(m["secreto"]) if m.get("secreto") else None
         if not tok:
             continue
         try:
