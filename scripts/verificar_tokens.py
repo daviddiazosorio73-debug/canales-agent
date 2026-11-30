@@ -44,7 +44,7 @@ def main():
                 fila = (r.get("rows") or [[0, 0]])[0]
                 print(f"OK {canal}: {ch['snippet']['title']} · 28 días: {fila[0]} vistas, {fila[1]} minutos vistos")
             except Exception as e:  # sin permiso de Analytics: sube igual; solo falta la estadística propia
-                print(f"OK {canal}: {ch['snippet']['title']} (sin permiso de Analytics: {str(e)[:80]})")
+                print(f"OK {canal}: {ch['snippet']['title']} (sin permiso de Analytics: {str(e)[-220:]})")
         except Exception as e:
             malos.append(f"{canal}: {str(e)[:200]}")
     if malos:
