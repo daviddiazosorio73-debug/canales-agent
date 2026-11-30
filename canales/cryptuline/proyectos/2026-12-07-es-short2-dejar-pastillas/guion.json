@@ -36,7 +36,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-07T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Can I leave my espirulin pressure pills? #shorts",
+        "description": "Can I leave my espirulin pressure pills?\n\npubMed:\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina Supplementation on Blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Clinical Trials. Phytoher Res. 2025, 39 (1): 397-412 (online: nov-2024). https: / / pubmed.ncbi.nlm.nih.gov / 39529406 / · https: / / doi.org / 10.1002 / ptr.8377\n\nEducational content for more than 18 years old. Do not substitute for medical care: check with your doctor before changing your food, physical activity or treatment. Narration with synthetic voice. Cryptline."
+      },
+      "pt": {
+        "title": "Posso deixar os meus comprimidos de pressão espirulina? #shorts",
+        "description": "Posso deixar os meus comprimidos de pressão espirulina?\n\nPubMed:\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina Suplementation on Blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Clinical Trials. Phytoher Res. 2025, 39 (1): 397-412 (online: nov-2024). https: // pubmed. ncbi. nlm. nih. gov / 39529406 / · https: // doi.org / 10. 1002 / ptr. 8377\n\nConteúdo educacional para mais de 18 anos. Não substitua os cuidados médicos: consulte o seu médico antes de alterar a sua alimentação, actividade física ou tratamento. Narração com voz sintética. Criptalina."
+      },
+      "ar": {
+        "title": "هل يمكنني أن أترك حبوب الضغط الخاصة بي؟ #shorts",
+        "description": "هل يمكنني أن أترك حبوب الضغط الخاصة بي؟\n\n-\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina supplementation on blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analyv of Randomized Clinical Trial24. https: / pubmed.ncbi.nlm.nih.gov / 39529406 / · https: / / doi.org / 10.1002 / ptr.8377\n\nالمحتوى التعليمي لأكثر من 18 سنة. لا تستبدلي الرعاية الطبية: تفقدي مع طبيبك قبل تغيير طعامك أو نشاطك الجسدي أو العلاج الغضب مع الصوت الاصطناعي مشفرة"
+      },
+      "zh-Hans": {
+        "title": "我可以离开我的兴奋剂压力药? #shorts",
+        "description": "我可以离开我的兴奋剂压力药?\n\n阴茎 :\n• Shiri H、Yasbolagi Sharahi J、Alizadeh Sani M、Mousavi SMJ、Nematollahi MH、Soleimani AA等,《螺旋藻对成年人血压的补充:随机临床试验的GRADE评估系统审查和元分析》,Phytoher Res. 2025, 39(1): 397-412(在线:nov-2024)。 https: // pubmed.ncbi.nlm.nih.gov / 39529406 / / https: // doi.org / 10.1002 / ptr.8377 互联网档案馆的存檔,存档日期2013-07-02.\n\n18岁以上教育内容. 不得替代医疗:在改变食物、身体活动或治疗之前与医生联系。 以合成声闻. 密码"
+      },
+      "ko": {
+        "title": "내 espirulin 압력 약을 떠날 수 있습니까? #shorts",
+        "description": "내 espirulin 압력 약을 떠날 수 있습니까?\n\npubMed:\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA 등. 성인의 혈압에 Spirulina 보충의 효과 : 무작위 임상 시험의 GRADE-Assessed Systematic 검토 및 Meta-Analysis. Phytoher Res. 2025, 39 (1) : 397-412 (온라인 : nov-2024). https : / / pubmed.ncbi.nlm.nih.gov / 39529406 / · https : / / doi.org / 10.1002 / ptr.8377\n\n18 세 이상 교육 내용. 치료에 대 한 대체 하지 마십시오: 당신의 의사와 함께 당신의 음식, 신체 활동 또는 치료를 변경 하기 전에. 합성 목소리와 비교. 암호화."
+      }
+    }
   },
   "escenas": [
     {
@@ -47,7 +69,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "pill organizer kitchen table"
-      }
+      },
+      "texto_en": "Can I leave my pressure pills if I take spirulin? A short answer: No.",
+      "texto_pt": "Posso deixar os comprimidos de pressão se tomar espirulina? Uma resposta curta: Não.",
+      "texto_ar": "هل يمكنني ترك حبوب الضغط إذا أخذت سبيرولين؟ جواب قصير:",
+      "texto_zh": "如果我服用螺旋素,我能留下压力药吗? 一个简短的回答:没有。",
+      "texto_ko": "나는 spirulin을 복용하면 내 압력 약을 남길 수 있습니까? 짧은 대답: 아니."
     },
     {
       "id": "mensaje",
@@ -56,7 +83,19 @@
       "emocion": "agil",
       "visual": {
         "query": "doctor talking with patient consultation"
-      }
+      },
+      "texto_en": "The meta-analysis of spirulin and blood pressure found an average of a few millimeters and with a great deal of variation between studies. Shiri and his team, in two thousand and twenty-four, described this evidence as moderate certainty. None of these studies show that spirulin replaces a treatment. Suspend a medicine on your own can be dangerous. If you want to try it, talk to your doctor first. Tomorrow at 6 p.m., Lima time, I explain full numbers. Keep this video and share with someone I can serve. Check with your doctor before making changes. Follow us at Cryptline for more health science.",
+      "texto_pt": "A meta-análise da espirulina e pressão arterial encontrou uma média de poucos milímetros e com grande variação entre os estudos. Shiri e sua equipe, em dois mil e vinte e quatro, descreveram essa evidência como uma certeza moderada. Nenhum destes estudos mostra que a espirulina substitui um tratamento. Suspender um medicamento sozinho pode ser perigoso. Se quiser experimentar, fale primeiro com o seu médico. Amanhã às 18h, horário de Lima, explico os números completos. Mantenha este vídeo e compartilhe com alguém que eu possa servir. Consulte o seu médico antes de fazer alterações. Siga-nos na Criptline para mais ciências da saúde.",
+      "texto_ar": "The meta-analysis of spirulin and blood pressure found an average of a few millimeters and with a great deal of variation between studies. ووصف شيري وفريقه، في ألفين وأربعة وعشرين، هذه الأدلة بأنها ذات يقين معتدل. لا أحد من هذه الدراسات يُظهر أن (السولين) يحل محل العلاج أن نقضي على الدواء وحدك قد يكون خطيراً إذا كنت تريد تجربة ذلك، التحدث مع طبيبك أولا. غداً في السادسة مساءً، وقت ليما، أشرح الأرقام الكاملة. احتفظي بهذا الفيديو واشاركي شخص يمكنني خدمته تحقق مع طبيبك قبل إجراء التغييرات إتبعنا في (كريبتلين) لمزيد من العلوم الصحية",
+      "texto_zh": "对螺旋素和血压的元分析发现平均只有几毫米,研究间差异很大. 希里和他的团队在两千零二十四分中称这一证据是温和的确定性. 这些研究均未显示螺旋素取代治疗. 自己吊着药会很危险的 如果你想试试,先跟你的医生谈谈 明天下午6点,利马时间,我解释全部数字。 留着这段视频 和我能服务的人分享 在修改前先去找医生 跟随我们在密码线 更多的健康科学。",
+      "texto_ko": "spirulin과 혈압의 메타 분석은 약간 밀리미터의 평균을 발견하고 연구 간의 큰 변화와 함께. Shiri와 그의 팀, 2 천과 20 4에서, 이 증거를 온건한 확실성으로 설명. 이 연구의 아무도 spirulin이 치료를 대체한다는 것을 보여줍니다. 자신의 약을 위험 할 수 있습니다. 그것을 시도하고 싶다면 의사에게 먼저 이야기하십시오. 내일 6시, Lima 시간, 나는 전체 번호를 설명합니다. 이 비디오를 유지하고 누군가와 공유 할 수 있습니다. 변경하기 전에 의사와 확인. 더 많은 건강 과학을위한 Cryptline에서 우리를 따르라."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
