@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-02T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Jesus defined the truth in 4 words #shorts",
+        "description": "In his last great prayer before the cross, Jesus defined what truth is in four words.\n\nJohn 17: 17 and Psalm 119: 105\n\nSubscribe for more Sabbatical School in 1 minute. Narration with synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "Jesus definiu a verdade em 4 palavras #shorts",
+        "description": "Na sua última grande oração diante da cruz, Jesus definiu a verdade em quatro palavras.\n\nJoão 17: 17 e Salmo 119: 105\n\nInscreva-se para mais Escola Sabática em 1 minuto. Narração com voz sintética. Calções"
+      },
+      "ar": {
+        "title": "عرف المسيح الحقيقة بأربعة كلمات #shorts",
+        "description": "في صلواته العظيمة الأخيرة قبل الصليب عرف المسيح الحقيقة بأربع كلمات\n\nJohn 17: 17 and Psalm 119: 105\n\nSubscribe for more Sabbatical School in 1 minute. الغضب مع الصوت الاصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "耶稣用四个字定义真理 #shorts",
+        "description": "耶稣在十字架之前的最后一次伟大祈祷中,用四个字定义了真理是什么.\n\n约翰17:17和诗篇119:105\n\n在1分钟内订阅更多萨巴蒂克学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "예수는 4 단어의 진실을 정의 #shorts",
+        "description": "십자가 전에 그의 마지막 위대한기도에서, 예수는 진실이 네 단어에 정의.\n\n존 17 : 17과 시편 119 : 105\n\n1 분에 더 Sabbatical 학교에 가입하십시오. 합성 목소리와 비교. 이름 *"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "oil lamp lighting a dark path"
-      }
+      },
+      "texto_en": "In his last great prayer before the cross, Jesus defined what truth is in four words.",
+      "texto_pt": "Na sua última grande oração diante da cruz, Jesus definiu a verdade em quatro palavras.",
+      "texto_ar": "في صلواته العظيمة الأخيرة قبل الصليب عرف المسيح الحقيقة بأربع كلمات",
+      "texto_zh": "耶稣在十字架之前的最后一次伟大祈祷中,用四个字定义了真理是什么.",
+      "texto_ko": "십자가 전에 그의 마지막 위대한기도에서, 예수는 진실이 네 단어에 정의."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "footsteps on path lit by lantern at night"
-      }
+      },
+      "texto_en": "In John seventeen, seventeen, Jesus prays to the Father for his disciples and asks him to sanctify them in the truth. And then she says, your word's true. It doesn't say that it contains something true, or that it's a truth among many. He says that's true. In a world where each has its own version, Jesus gives us a fixed point. That's why the psalmist calls her a lamp for his feet and light in his way, at psalm an hundred and nineteen, an hundred and five. A lamp doesn't show you all the way but the next step. What happened today? He says, \"Your word's true.\"",
+      "texto_pt": "Em João dezessete, dezessete, Jesus ora ao Pai pelos seus discípulos e pede-lhe para os santificar na verdade. E depois diz que a tua palavra é verdadeira. Não diz que contém algo verdadeiro, ou que é uma verdade entre muitos. Ele diz que é verdade. Num mundo onde cada um tem sua própria versão, Jesus nos dá um ponto fixo. É por isso que o salmista a chama de lâmpada para seus pés e luz em seu caminho, no salmo cento e dezenove, cento e cinco. Um candeeiro só te mostra o próximo passo. O que aconteceu hoje? Ele diz: \"A tua palavra é verdadeira.\"",
+      "texto_ar": "في جون سبعة عشر، سبعة عشر، يسوع يصلي إلى الأب من أجل تلاميذه ويطلب منه أن يقدسهم في الحقيقة. ثم تقول أن كلمتك صحيحة إنه لا يقول أنه يحتوي على شيء حقيقي أو أنه حقيقة بين العديد يقول أن هذا صحيح في عالم حيث كل واحد لديه نسخته الخاصة يسوع يعطينا نقطة ثابتة لهذا يدعوها المُسجّل بمصباح على قدميه وضوء في طريقه، على بعد مئة و تسعة عشر، مئة وخمسة. المصباح لا يظهر لك كل الطريق لكن الخطوة التالية ماذا حدث اليوم؟ يقول \"كلمتك صحيحة\"",
+      "texto_zh": "在约翰十七世,十七世,耶稣为他的门徒向父亲祈祷,要求他以真理来圣化他们. 然后她说 你的话是真的 它没有说它包含着一些真实的东西,或者说它是在许多人中间的真理. 他说这是真的。 在这个每个人都有自己的版本的世界里,耶稣给了我们一个固定的点. 故\"诗经\"称其为灯,其脚轻其道,在\"诗经\"一百一十九卷,一百五卷. 灯不会告诉你所有的方式,但下一步。 今天发生了什么事? 他说\"你的话是真的\"",
+      "texto_ko": "요한에서 17, 칠teen, 예수는 그의 제자들을 위해 아버지에기도하고 진리에서 그들을 정복하도록 요청. 그리고 그녀는 말한다, 당신의 단어의 진실. 그것은 뭔가 사실이 포함되지 않습니다, 또는 그것은 많은 중 진실이다. 그는 사실이다. 각각의 버전이 있는 세상에서, 예수님은 우리에게 고정점을 제공합니다. 그 이유는 psalmist가 그의 발과 빛에 대한 램프를 호출하는 이유입니다, 백과 9, 백과 5. 램프는 모든 방법을 표시하지 않지만 다음 단계. 오늘 무슨 일이 있었습니까? 그는 말한다, \"당신의 단어의 진실.\""
     }
   ],
   "audios_extra": {
