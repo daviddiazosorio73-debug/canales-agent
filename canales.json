@@ -182,14 +182,14 @@
     "clips_largos": true
   },
   "nutricion-andreia": {
-    "nombre": "Andreia Luiza Fabres · Nutrición",
-    "youtube_id": "",
+    "nombre": "Salud por el buen comer",
+    "youtube_id": "UCAZa4Uou2r1VQlI9ZKPn_Jg",
     "handle": "@Saludporelbuencomer-hc2bm",
     "secreto": "REFRESH_TOKEN_NUTRICION",
     "tts": "edge",
     "voz": "it-IT-ElsaNeural",
     "skill": "cryptuline-ciencia (reglas de salud) + CLAUDE.md (sección Nutrición Andreia)",
-    "activo": false,
+    "activo": true,
     "idioma": "it",
     "audios_extra": {
       "es": "es-MX-DaliaNeural",
