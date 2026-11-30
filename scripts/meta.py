@@ -173,7 +173,7 @@ def publicar():
         if canal.startswith("_") or not isinstance(cfg, dict):
             continue
         m = cfg.get("meta") or {}
-        token = os.environ.get(m.get("secreto", "") or "_")
+        token = os.environ.get(m["secreto"]) if m.get("secreto") else None
         cola_p = ROOT / "canales" / canal / "meta_cola.json"
         if not token or not cola_p.exists():
             continue
