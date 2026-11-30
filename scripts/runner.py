@@ -11,6 +11,7 @@ import os
 import shutil
 import subprocess
 import sys
+import zipfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -277,19 +278,23 @@ def main():
             run("upload.py", proj, env, "--canal", canal)
             shutil.copy(proj / "salida" / "publicado.json", proj / "publicado.json")
             guardar_ya(proj)  # se sube a git al instante: si la corrida se corta, no se vuelve a subir (sin duplicados)
-            if multi:  # pistas ES/PT/…: se dejan en la release «audios-extra» para subirlas en YouTube Studio
+            if multi:  # pistas ES/PT/…: se dejan en la release semanal «audios-extra-AAAA-Snn» (1 .zip por video) para subirlas en YouTube Studio
                 try:
                     run("audios_extra.py", proj, env)
-                    arch = []
-                    for f in sorted((proj / "salida").glob("audio_*.m4a")) + sorted((proj / "salida").glob("subtitulos_*.srt")):
-                        dst = proj / "salida" / f"{proj.name}__{f.name}"
-                        f.rename(dst)
-                        arch.append(str(dst))
-                    if subprocess.run(["gh", "release", "view", "audios-extra"], env=env, capture_output=True).returncode:
-                        subprocess.run(["gh", "release", "create", "audios-extra", "--title", "Pistas de audio extra",
-                                        "--notes", "Audios y subtítulos en otros idiomas para YouTube Studio → Idiomas."], env=env)
-                    subprocess.run(["gh", "release", "upload", "audios-extra", *arch, "--clobber"], env=env, check=True)
-                    hechos.append(f"{canal}: {proj.name}: pistas de idioma listas para Studio → release «audios-extra»")
+                    arch = sorted((proj / "salida").glob("audio_*.m4a")) + sorted((proj / "salida").glob("subtitulos_*.srt"))
+                    # Un solo .zip por video y una release por semana: GitHub admite máx. 1000 archivos por release
+                    # (la release única «audios-extra» se llenó el 30-nov-2026).
+                    zp = proj / "salida" / f"{proj.name}__pistas.zip"
+                    with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
+                        for f in arch:
+                            z.write(f, f.name)
+                    iso = datetime.now(timezone.utc).isocalendar()
+                    rel = f"audios-extra-{iso[0]}-S{iso[1]:02d}"
+                    if subprocess.run(["gh", "release", "view", rel], env=env, capture_output=True).returncode:
+                        subprocess.run(["gh", "release", "create", rel, "--title", f"Pistas de audio extra · {iso[0]} semana {iso[1]}",
+                                        "--notes", "Un .zip por video con audios y subtítulos en otros idiomas para YouTube Studio → Idiomas."], env=env)
+                    subprocess.run(["gh", "release", "upload", rel, str(zp), "--clobber"], env=env, check=True)
+                    hechos.append(f"{canal}: {proj.name}: pistas de idioma listas para Studio → release «{rel}»")
                 except Exception as ex:
                     fallos.append(f"{canal}: {proj.name}: pistas de idioma: {ex}")
             if (cfg.get("meta") or {}).get("secreto") and env.get(cfg["meta"]["secreto"]):
