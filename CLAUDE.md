@@ -42,7 +42,7 @@
 - Viralidad científica: gancho con dato sorprendente verificado, pregunta que se responde al final, mitos vs evidencia.
 - Instagram y Facebook: los Shorts de todos los canales se publican también como Reels (scripts/meta.py) si existe el secreto `META_PAGE_TOKEN_<CANAL>`.
 
-## Nutrición de Andreia (@andreialuizafabres5041) · en preparación
+## Nutrición de Andreia · en preparación · canal cambiado a @Saludporelbuencomer-hc2bm (orden del Fundador, 30-nov-2026; el Fundador le cambiará el nombre; antes @andreialuizafabres5041)
 - Canal de Andreia Luiza Fabres; el Fundador lo administra. Nombre del canal: se mantiene (decisión del Fundador).
 - 2 largos por semana (`tipo: "divulgacion"`): **martes y viernes 12:00 Lima (17:00Z)** = 18:00 Italia, 14:00 Brasil. Shorts: aún no.
 - **Un solo video, 3 idiomas:** narración principal en italiano (`lang: "it"`, voz edge it-IT-ElsaNeural) y cada escena con `texto_es` y `texto_pt` (misma idea, largo parecido). El motor sube el video sin subtítulos quemados y deja las pistas `audio_es.m4a` / `audio_pt.m4a` y sus subtítulos en la release «audios-extra»; se agregan en YouTube Studio → Idiomas (la API no permite subirlas). Título y descripción con traducciones (`seo.localizaciones`: {"es": {"title", "description"}, "pt": {…}}).
