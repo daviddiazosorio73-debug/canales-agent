@@ -74,7 +74,8 @@
 - **BRYCTO · cripto neutro y legal** (cuenta brycto.atomikchain): 1 largo semanal (lunes 19:00 Lima) + 1 Short diario lun-vie 12:00. Cómo funciona, regulación real (SBS, SMV, SUNAT, UIF; GAFI, BIS, FMI, MiCA, SEC/CFTC), impuestos, seguridad y fraudes. Prohibido recomendar comprar o vender, predecir precios, promocionar tokens, exchanges o NFT, o prometer ganancias. Normas con número, fecha y enlace oficial verificado. Aviso: «Contenido educativo; no es asesoría financiera ni legal».
 - **D. E. Pentágono S. A. · minería y seguridad vial** (@d.e.pentagonos.a.3902): 1 largo semanal (jueves 19:00 Lima) + 3 Shorts por semana (lun/mié/vie 07:30). Fuentes oficiales: MINEM, OSINERGMIN, SUNAFIL, MTC, OIT, MSHA.
 - **INICMES Instituto** (@inicmesinstituto6860): contenido propio (no espejo); tema por confirmar con el Fundador.
-- Fuera del motor por ahora (sin tema aprobado): MetaVirtualizer, LL GO ++, BlueOceanNFT, VIRTUAL BUSINESS.
+- Fuera del motor por ahora (sin tema aprobado): MetaVirtualizer, LL GO ++, VIRTUAL BUSINESS.
+- **BlueOceanNFT** (cuenta ddiaz.zonaoriente.alfano, `REFRESH_TOKEN_BLUEOCEAN`) y **Turkrypt** (cuenta daviddiazosorio73, `REFRESH_TOKEN_TURKRYPT`): en canales.json, cliente B, `activo: false`, tema por asignar (orden del Fundador, 30-nov-2026).
 
 ## INMODAD · Inmuebles (@INMODAD) · en preparación (orden del Fundador, 29-nov-2026)
 - Agente: David Díaz Osorio, Reg. MVCS 07174-PN-MVCS; el número va en todo el material (art. 21.g DS 010-2016-VIVIENDA).

@@ -610,5 +610,37 @@
       "divulgacion": "INMODAD · Propiedades en recorrido",
       "short": "INMODAD · Shorts de propiedades"
     }
+  },
+  "blueocean": {
+    "youtube_id": "UCKVYld_-qT_5ay8LKL3d2yg",
+    "cliente": "B",
+    "activo": false,
+    "idioma": "es",
+    "tts": "edge",
+    "voz": "es-PE-AlexNeural",
+    "res_4k": true,
+    "nombre": "BlueOceanNFT",
+    "handle": "@BlueOceanNFT",
+    "cuenta": "ddiaz.zonaoriente.alfano",
+    "secreto": "REFRESH_TOKEN_BLUEOCEAN",
+    "prioridad": 13,
+    "calendario": "Tema por asignar (orden del Fundador, 30-nov-2026). No se escriben guiones hasta que el Fundador apruebe tema y calendario.",
+    "listas": {}
+  },
+  "turkrypt": {
+    "youtube_id": "",
+    "cliente": "B",
+    "activo": false,
+    "idioma": "es",
+    "tts": "edge",
+    "voz": "es-PE-AlexNeural",
+    "res_4k": true,
+    "nombre": "Turkrypt",
+    "handle": "",
+    "cuenta": "daviddiazosorio73",
+    "secreto": "REFRESH_TOKEN_TURKRYPT",
+    "prioridad": 13,
+    "calendario": "Tema por asignar (orden del Fundador, 30-nov-2026). No se escriben guiones hasta que el Fundador apruebe tema y calendario.",
+    "listas": {}
   }
 }
