@@ -109,7 +109,7 @@ def ids(token, pagina=None):
         if pagina:  # varias Páginas en un mismo negocio: la del canal (id o parte del nombre en canales.json → meta.pagina)
             elegidas = [c for c in cuentas if pagina == c["id"] or pagina.lower() in c.get("name", "").lower()]
             if not elegidas:
-                raise RuntimeError(f"la Página «{pagina}» no está asignada a este token")
+                raise RuntimeError(f"la Página «{pagina}» no está asignada a este token (ve: {', '.join(c.get('name', '?') for c in cuentas)})")
             pg = elegidas[0]
         return pg["id"], (pg.get("instagram_business_account") or {}).get("id"), pg["access_token"]
     pg = chk(requests.get(f"{G}/me", params={"fields": "id,name,instagram_business_account", "access_token": token}, timeout=60))
