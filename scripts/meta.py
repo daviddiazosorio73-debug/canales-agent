@@ -254,6 +254,15 @@ def verificar():
         except Exception as e:
             malos += 1
             print(limpio(f"MAL {canal}: {str(e)[:200]}"))
+    tok = os.environ.get("META_PAGE_TOKEN_TECNOLOGIA")  # Tecno Log IA no está en canales.json (motor propio)
+    if tok:
+        try:
+            pid, ig, pt = ids(tok, os.environ.get("META_PAGINA_TECNOLOGIA") or None)
+            nombre = chk(requests.get(f"{G}/{pid}", params={"fields": "name", "access_token": pt}, timeout=60)).get("name")
+            print(f"OK tecnologia: Página «{nombre}» ({pid}) · Instagram {'conectado' if ig else 'NO vinculado'}")
+        except Exception as e:
+            malos += 1
+            print(limpio(f"MAL tecnologia: {str(e)[:200]}"))
     sys.exit(1 if malos else 0)
 
 

@@ -19,4 +19,6 @@ jobs:
           META_PAGE_TOKEN_CRYPTULINE: ${{ secrets.META_PAGE_TOKEN_CRYPTULINE }}
           META_PAGE_TOKEN_NUTRICION: ${{ secrets.META_PAGE_TOKEN_NUTRICION }}
           META_PAGE_TOKEN_SPRI: ${{ secrets.META_PAGE_TOKEN_SPRI }}
+          META_PAGE_TOKEN_TECNOLOGIA: ${{ secrets.META_PAGE_TOKEN_TECNOLOGIA }}
+          META_PAGINA_TECNOLOGIA: "Tecno Log"
         run: python scripts/meta.py verificar
