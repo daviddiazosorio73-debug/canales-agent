@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-11-30 18:09 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-01 06:29 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,19 +13,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 27 | [Elige hoy a quién servirás: cómo vencer al egoísmo | Mayordo](https://youtu.be/g_Xd9S0V9ZA) | [fijar](https://studio.youtube.com/video/g_Xd9S0V9ZA/comments) | [editar](https://studio.youtube.com/video/g_Xd9S0V9ZA/edit) | — | — |
 | lun 30 | [¿Cristo vive en ti? La señal que no miente | Mayordomía cris](https://youtu.be/71_hsBLmDzU) | [fijar](https://studio.youtube.com/video/71_hsBLmDzU/comments) | [editar](https://studio.youtube.com/video/71_hsBLmDzU/edit) | — | — |
 
-**Escuchar:** [largo: Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) · [Short: El samaritano pagó dos denarios… y prometió más 🩹 #shorts](https://youtube.com/shorts/N8Pfczn3gZQ)
+**Escuchar:** [largo: Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) · [Short: Si Cristo entrara hoy a tu casa, ¿qué cambiaría primero? 🚪 #](https://youtube.com/shorts/KiBN4eCUWC8)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: La frase de Jesús antes de enviar a sus discípulos 🌍 #shorts](https://youtube.com/shorts/iNTsOJZiZW8)
+**Escuchar:** [Short: Una sola orden y la tormenta se calló 🌊 #shorts](https://youtube.com/shorts/Wn938zcZAjY)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: A frase de Jesus antes de enviar seus discípulos 🌍 #shorts](https://youtube.com/shorts/bGAJocCGo8w)
+**Escuchar:** [Short: Uma ordem só e a tempestade se calou 🌊 #shorts](https://youtube.com/shorts/MRrzlVKkPbU)
 
 ## Top 10 Redes Sociales
 
@@ -54,7 +54,7 @@ Sin videos largos publicados esta semana.
 | vie 27 | [Frutas y verduras: ¿5 al día es un mito? Lo que dice la cien](https://youtu.be/qJGVwwkoZek) | [fijar](https://studio.youtube.com/video/qJGVwwkoZek/comments) | [editar](https://studio.youtube.com/video/qJGVwwkoZek/edit) | — | sí |
 | dom 29 | [Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) | [fijar](https://studio.youtube.com/video/sNvZJREBPbY/comments) | [editar](https://studio.youtube.com/video/sNvZJREBPbY/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) · [Short: Espirulina, Arthrospira o Limnospira: ¿por qué tres nombres?](https://youtube.com/shorts/PiZ3EMEEKn4)
+**Escuchar:** [largo: Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) · [Short: Espirulina: ¿natural significa seguro? Lo que pide una revis](https://youtube.com/shorts/4v6ePFnk3Mw)
 
 ## Salud por el buen comer
 
