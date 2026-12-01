@@ -269,7 +269,7 @@ def verificar():
                 pid, _, _ = ids(t, x.get("pagina"))
                 print(f"OK {canal} → extra «{x.get('nombre', x.get('pagina'))}» ({pid})")
             except Exception as e:
-                print(limpio(f"PENDIENTE {canal} → extra «{x.get('nombre', x.get('pagina'))}»: {str(e)[:150]}"))
+                print(limpio(f"PENDIENTE {canal} → extra «{x.get('nombre', x.get('pagina'))}»: {str(e)[:600]}"))
     tok = os.environ.get("META_PAGE_TOKEN_TECNOLOGIA")  # Tecno Log IA no está en canales.json (motor propio)
     if tok:
         try:
