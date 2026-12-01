@@ -107,7 +107,8 @@ def ids(token, pagina=None):
     if cuentas:
         pg = cuentas[0]
         if pagina:  # varias Páginas en un mismo negocio: la del canal (id o parte del nombre en canales.json → meta.pagina)
-            elegidas = [c for c in cuentas if pagina == c["id"] or pagina.lower() in c.get("name", "").lower()]
+            norm = lambda t: " ".join(t.lower().split())  # noqa: E731  (dobles espacios en el nombre, p. ej. «Iglesia Adventista  San Luis»)
+            elegidas = [c for c in cuentas if pagina == c["id"] or norm(pagina) in norm(c.get("name", ""))]
             if not elegidas:
                 raise RuntimeError(f"la Página «{pagina}» no está asignada a este token (ve: {', '.join(c.get('name', '?') for c in cuentas)})")
             pg = elegidas[0]
