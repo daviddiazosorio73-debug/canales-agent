@@ -17,6 +17,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+CID = []  # id del canal (enlace de suscripción)
+
 sys.path.insert(0, str(Path(__file__).parent))
 ROOT = Path(__file__).resolve().parent.parent
 DIR = ROOT / "canales" / "tecnologia"
@@ -80,7 +82,15 @@ def youtube(cola):
                 continue
             atrasados += 1
             status["privacyStatus"] = "public"
-        body = {"snippet": {"title": it["titulo"][:100], "description": it["descripcion"][:4900],
+        if not CID:  # enlace de suscripción (orden del Fundador, 1-dic-2026); 1 unidad, una vez por corrida
+            try:
+                CID.append(yt.channels().list(part="id", mine=True).execute()["items"][0]["id"])
+            except Exception:
+                CID.append("")
+        desc = it["descripcion"]
+        if CID[0] and "sub_confirmation" not in desc:
+            desc = f"🔔 Suscríbete: https://www.youtube.com/channel/{CID[0]}?sub_confirmation=1\n\n" + desc
+        body = {"snippet": {"title": it["titulo"][:100], "description": desc[:4900],
                             "tags": it.get("tags", []), "categoryId": "26",
                             "defaultLanguage": "es", "defaultAudioLanguage": "es"}, "status": status}
         try:

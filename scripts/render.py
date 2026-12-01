@@ -319,7 +319,6 @@ def main():
     # dibujan después del escalado, nítidos a 4K. Shorts: siempre 1080x1920.
     es4k = bool(os.environ.get("RES_4K")) and not VERTICAL
     esc = "scale=3840:2160:flags=lanczos,unsharp=5:5:0.5," if es4k else ""
-    vf = f"[0:v]{esc}ass={ass}:fontsdir={fdir}[v]" if burn else f"[0:v]{esc or 'null,'}null[v]"
     if es4k and preset == "medium":
         preset = "fast"
     if musica:
@@ -329,6 +328,15 @@ def main():
               "[n][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     else:
         af = "[0:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+    # Botón de suscripción en todos los videos y Shorts (orden del Fundador, 1-dic-2026); el Top 10 ya lo pide en su pantalla final
+    FW, FH = (3840, 2160) if es4k else (W, H)
+    from boton_suscribir import filtro, pngs
+    b_rojo, b_gris = pngs(FW, FH, g.get("lang", "es"), tmp)
+    ib = inputs.count("-i")
+    inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(b_rojo), "-loop", "1", "-framerate", str(FPS), "-i", str(b_gris)]
+    fin_btn = t - seg_final  # el botón no va sobre la pantalla final del Top 10
+    vf = (f"[0:v]{esc}null[pre];" + filtro("pre", ib, ib + 1, fin_btn, VERTICAL, "btn") + ";"
+          + (f"[btn]ass={ass}:fontsdir={fdir}[v]" if burn else "[btn]null[v]"))
     run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", f"{vf};{af}",
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", preset, "-crf", "19",
          "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",

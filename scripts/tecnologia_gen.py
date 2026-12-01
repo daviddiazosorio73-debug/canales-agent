@@ -486,7 +486,14 @@ def asegurar_video(it):
     total = sum(d for _, d in clips) - X * (len(clips) - 1)
     wav = tmp / "m.wav"; musica(wav, total, it["clave"])
     tmpout = tmp / "out.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *entradas, "-i", str(wav), "-filter_complex", ";".join(filtros),
+    # Botón de suscripción (orden del Fundador, 1-dic-2026)
+    from boton_suscribir import filtro, pngs
+    b_rojo, b_gris = pngs(W, H, "es", tmp)
+    ib = len(clips) + 1
+    entradas_b = ["-loop", "1", "-framerate", str(FPS), "-i", str(b_rojo), "-loop", "1", "-framerate", str(FPS), "-i", str(b_gris)]
+    filtros.append(filtro(prev if filtros else "0:v", ib, ib + 1, total, True, "vb"))
+    prev = "vb"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *entradas, "-i", str(wav), *entradas_b, "-filter_complex", ";".join(filtros),
                     "-map", f"[{prev}]", "-map", f"{len(clips)}:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(tmpout)], check=True)
     tmpout.rename(ruta)

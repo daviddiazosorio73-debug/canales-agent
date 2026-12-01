@@ -77,7 +77,17 @@ def main():
         g.setdefault("seo", {})["publicar_en"] = m["publicar_en"]
         save_json(g, proj / "guion.json")
 
-    status = {"privacyStatus": "private" if m.get("publicar_en") else m["privacidad"],
+    # Enlace de suscripción en la descripción (orden del Fundador, 1-dic-2026); 1 unidad de cuota
+    try:
+        cid = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+        sub = {"pt": "🔔 Inscreva-se", "it": "🔔 Iscriviti", "en": "🔔 Subscribe"}.get(m["idioma"], "🔔 Suscríbete")
+        linea = f"{sub}: https://www.youtube.com/channel/{cid}?sub_confirmation=1"
+        if "sub_confirmation" not in m["descripcion"]:
+            resto = m["descripcion"].encode()[:4950 - len(linea.encode()) - 2].decode(errors="ignore")
+            m["descripcion"] = linea + "\n\n" + resto
+    except Exception as ex:
+        print("AVISO enlace de suscripción:", str(ex)[:120])
+    status = {"privacyStatus":"private" if m.get("publicar_en") else m["privacidad"],
               "selfDeclaredMadeForKids": False,
               "containsSyntheticMedia": bool(g.get("contenido_sintetico", True))}
     if m.get("publicar_en"):
