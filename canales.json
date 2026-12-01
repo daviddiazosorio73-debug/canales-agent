@@ -32,8 +32,16 @@
       ],
       "extra": [
         {
-          "secreto": "META_PAGE_TOKEN_IASD_SANLUIS",
+          "clave": "META_PAGE_TOKEN_IASD_SANLUIS",
+          "secreto": "META_PAGE_TOKEN_MAYORDOM",
+          "pagina": "Iglesia Adventista San Luis",
           "nombre": "Iglesia Adventista San Luis (solo Facebook)"
+        },
+        {
+          "clave": "CLUB_JOSUE",
+          "secreto": "META_PAGE_TOKEN_MAYORDOM",
+          "pagina": "Club de Aventureros",
+          "nombre": "Club de Aventureros y Conquistadores Josué (solo Facebook)"
         }
       ],
       "pagina": "1330374070168916"
@@ -67,8 +75,16 @@
       ],
       "extra": [
         {
-          "secreto": "META_PAGE_TOKEN_IASD_SANLUIS",
+          "clave": "META_PAGE_TOKEN_IASD_SANLUIS",
+          "secreto": "META_PAGE_TOKEN_ES_SABATICA",
+          "pagina": "Iglesia Adventista San Luis",
           "nombre": "Iglesia Adventista San Luis (solo Facebook)"
+        },
+        {
+          "clave": "CLUB_JOSUE",
+          "secreto": "META_PAGE_TOKEN_ES_SABATICA",
+          "pagina": "Club de Aventureros",
+          "nombre": "Club de Aventureros y Conquistadores Josué (solo Facebook)"
         }
       ],
       "pagina": "Maestro DD Escuela Sab"
@@ -171,7 +187,21 @@
       "tipos": [
         "short"
       ],
-      "pagina": "Cryptuline"
+      "pagina": "Cryptuline",
+      "extra": [
+        {
+          "clave": "META_PAGE_TOKEN_IASD_SANLUIS",
+          "secreto": "META_PAGE_TOKEN_CRYPTULINE",
+          "pagina": "Iglesia Adventista San Luis",
+          "nombre": "Iglesia Adventista San Luis (solo Facebook)"
+        },
+        {
+          "clave": "CLUB_JOSUE",
+          "secreto": "META_PAGE_TOKEN_CRYPTULINE",
+          "pagina": "Club de Aventureros",
+          "nombre": "Club de Aventureros y Conquistadores Josué (solo Facebook)"
+        }
+      ]
     },
     "ventana_horas": 168,
     "listas_desc": {

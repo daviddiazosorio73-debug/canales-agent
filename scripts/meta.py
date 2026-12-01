@@ -75,7 +75,7 @@ def encolar(proj, canal):
                  # Reels de Facebook por API: de 3 a 90 s
                  "facebook": None if seg <= 90 else "no aplica: dura más de 90 s",
                  # Páginas adicionales (solo Facebook), p. ej. la de la iglesia: {"SECRETO": null | enlace}
-                 "extra": {x["secreto"]: (None if seg <= 90 else "no aplica: dura más de 90 s")
+                 "extra": {(x.get("clave") or x["secreto"]): (None if seg <= 90 else "no aplica: dura más de 90 s")
                            for x in m.get("extra", [])}})
     cola_p.write_text(json.dumps(cola, ensure_ascii=False, indent=2))
     print(f"meta: en cola {asset} para {cuando}")
@@ -178,8 +178,11 @@ def publicar():
         if not token or not cola_p.exists():
             continue
         cola = json.loads(cola_p.read_text())
+        # Páginas extra (solo Facebook): clave → {secreto, pagina}. La clave antigua era el nombre del secreto.
+        ext = {(x.get("clave") or x["secreto"]): x for x in m.get("extra", [])}
+        sec_extra = lambda k: os.environ.get((ext.get(k) or {"secreto": k})["secreto"])  # noqa: E731
         pendiente = lambda c: (not c["instagram"] or not c["facebook"]  # noqa: E731
-                               or any(v is None and os.environ.get(k) for k, v in (c.get("extra") or {}).items()))
+                               or any(v is None and sec_extra(k) for k, v in (c.get("extra") or {}).items()))
         hora = lambda c: datetime.fromisoformat(c["publicar_en"].replace("Z", "+00:00"))  # noqa: E731
         listos = [c for c in cola if pendiente(c) and c["intentos"] < MAX_INTENTOS and hora(c) <= ahora]
         # Atrasados (más de ATRASO_H horas tarde, p. ej. tras un token vencido): 1 cada ATRASO_CADA_H horas por canal,
@@ -218,13 +221,17 @@ def publicar():
                 if not c["facebook"]:
                     c["facebook"] = reel_facebook(page_id, token, archivo, c["caption"])
                 print(f"meta: {canal} {c['proyecto']} → IG {c['instagram']} · FB {c['facebook']}")
-                for sec, hecho in (c.get("extra") or {}).items():
-                    tok = os.environ.get(sec)
+                for clave, hecho in (c.get("extra") or {}).items():
+                    tok = sec_extra(clave)
                     if hecho or not tok:
                         continue
-                    pid, _, tok = ids(tok)
-                    c["extra"][sec] = reel_facebook(pid, tok, archivo, c["caption"])
-                    print(f"meta: {canal} {c['proyecto']} → también en {sec}: {c['extra'][sec]}")
+                    try:
+                        pid, _, tok = ids(tok, (ext.get(clave) or {}).get("pagina"))
+                    except RuntimeError as e:  # la Página aún no está asignada a la llave: se omite sin bloquear
+                        c["extra"][clave] = limpio(f"omitida: {str(e)[:120]}")
+                        continue
+                    c["extra"][clave] = reel_facebook(pid, tok, archivo, c["caption"])
+                    print(f"meta: {canal} {c['proyecto']} → también en {clave}: {c['extra'][clave]}")
             except Exception as e:
                 fallos.append(limpio(f"{canal}: {c['proyecto']}: {str(e)[:300]}"))
             finally:
@@ -254,6 +261,15 @@ def verificar():
         except Exception as e:
             malos += 1
             print(limpio(f"MAL {canal}: {str(e)[:200]}"))
+        for x in m.get("extra", []):
+            t = os.environ.get(x["secreto"])
+            if not t:
+                continue
+            try:
+                pid, _, _ = ids(t, x.get("pagina"))
+                print(f"OK {canal} → extra «{x.get('nombre', x.get('pagina'))}» ({pid})")
+            except Exception as e:
+                print(limpio(f"PENDIENTE {canal} → extra «{x.get('nombre', x.get('pagina'))}»: {str(e)[:150]}"))
     tok = os.environ.get("META_PAGE_TOKEN_TECNOLOGIA")  # Tecno Log IA no está en canales.json (motor propio)
     if tok:
         try:
