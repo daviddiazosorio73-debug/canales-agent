@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-02T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A complaint in the church that ended in growth 📈 #shorts",
+        "description": "A complaint in the church ended up making it grow. This is how they organized themselves. Acts 6:1–7 Subscribe for more 1-Minute Sabbath School. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Uma reclamação na igreja que terminou em crescimento 📈 #shorts",
+        "description": "Uma reclamação na igreja acabou fazendo com que ela crescesse. Foi assim que se organizaram. Atos 6:1-7 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "شكوى في الكنيسة انتهت بالنمو 📈 #shorts",
+        "description": "أدت شكوى في الكنيسة في النهاية إلى نموها. هكذا تم تنظيمهم. أعمال الرسل 6: 1-7 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一次在教会提出的抱怨最终促成了成长 📈 #shorts",
+        "description": "教会里的一桩抱怨最终促使教会发展壮大。他们就是这样组织的。使徒行传 6:1-7 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "성장으로 이어진 교회 내 불만 📈 #shorts",
+        "description": "교회 내 불만이 결국 교회를 성장시켰습니다. 그들은 이렇게 조직되었습니다. 사도행전 6:1-7 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성으로 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "hands sharing bread at community table"
-      }
+      },
+      "texto_en": "A complaint in the church ended up making it grow. That's how they organized themselves.",
+      "texto_pt": "Uma reclamação na igreja acabou fazendo com que ela crescesse. Foi assim que se organizaram.",
+      "texto_ar": "انتهى الأمر بشكوى في الكنيسة إلى نموها. هكذا تم تنظيمها.",
+      "texto_zh": "一次对教会的不满最终促使教会发展壮大。他们就是这样组织起来的。",
+      "texto_ko": "교회 내 불만이 결국 교회를 성장시켰습니다. 이렇게 그들이 조직되었습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "volunteers packing food boxes warm light"
-      }
+      },
+      "texto_en": "Acts 6 tells us that the widows of the Greek-speaking believers were being neglected in the daily distribution. The apostles did not ignore it, nor did they do everything on their own. They gathered the crowd and asked them to choose seven men of good repute, full of the Holy Spirit and wisdom, to address this need. The result? Verse seven says that the word of God increased, and the number of the disciples multiplied. Organization in the church is not bureaucracy: it is love put into order so that no one is left behind and the mission moves forward. What need in your church could you address? Comment \"Here I am.\"",
+      "texto_pt": "Atos 6 relata que as viúvas dos crentes de língua grega estavam sendo negligenciadas na distribuição diária. Os apóstolos não ignoraram isso nem fizeram tudo sozinhos. Eles reuniram a multidão e pediram que escolhessem sete homens de boa reputação, cheios do Espírito Santo e de sabedoria, para atender a essa necessidade. O resultado? O versículo sete diz que a palavra de Deus crescia e o número de discípulos se multiplicava. A organização na igreja não é burocracia: é amor ordenado para que ninguém fique para trás e a missão avance. Qual necessidade na sua igreja você poderia atender? Comente \"Aqui estou\".",
+      "texto_ar": "يذكر سفر أعمال الرسل الإصحاح السادس أن أرامل المؤمنين الناطقين باليونانية كن مهملات في التوزيع اليومي. لم يتجاهل الرسل ذلك ولم يفعلوا كل شيء بمفردهم. جمعوا الحشد وطلبوا اختيار سبعة رجال ذوي سمعة طيبة، ممتلئين بالروح القدس والحكمة، لتلبية هذه الحاجة. ما هي النتيجة؟ تقول الآية السابعة إن كلمة الله كانت تنمو وكان عدد التلاميذ يتضاعف. التنظيم في الكنيسة ليس بيروقراطية: إنه حب منظم حتى لا يتخلف أحد عن الركب وتتقدم الرسالة. ما هي الحاجة في كنيستك التي يمكنك تلبيتها؟ علّق بكلمة \"ها أنا ذا\".",
+      "texto_zh": "《使徒行传》第六章记载，说希腊话的信徒中的寡妇在每日的食物分发中被忽视。使徒们既没有忽视这一点，也没有独自处理所有事务。他们召集众人，要求选出七名品行端正、充满圣灵和智慧的人来满足这一需求。结果如何？第7节说，神的话语越发兴旺，门徒的数目也大大增加。 教会的组织不是官僚主义：它是井然有序的爱，确保没有人被落下，使使命得以推进。你能够满足教会的哪项需求？请留言“我愿意”。",
+      "texto_ko": "사도행전 6장은 그리스어를 사용하는 신자들의 과부들이 매일의 분배에서 소홀히 대우받고 있었다고 전합니다. 사도들은 이를 무시하지도 않았고, 모든 일을 혼자서 하지도 않았습니다. 그들은 무리를 모아 성령과 지혜가 충만한 평판 좋은 사람 일곱 명을 뽑아 이 문제를 해결하도록 요청했습니다. 그 결과는 어땠을까요? 7절은 하나님의 말씀이 흥왕하고 제자들의 수가 크게 늘어났다고 말합니다. 교회의 조직은 관료제가 아닙니다. 그것은 아무도 뒤처지지 않고 선교가 전진할 수 있도록 질서 있게 행해지는 사랑입니다. 교회에서 어떤 필요를 채울 수 있을까요? \"제가 있겠습니다\"라고 댓글을 달아주세요."
     }
   ],
   "audios_extra": {
