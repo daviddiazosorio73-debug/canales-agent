@@ -127,7 +127,9 @@ def main():
     extra("miniatura", lambda: yt.thumbnails().set(
         videoId=vid, media_body=MediaFileUpload(str(proj / "salida" / "miniatura.jpg"))).execute())
     srt = proj / "salida" / "subtitulos.srt"
-    if srt.exists():
+    # Shorts: YouTube genera los subtítulos solo; no se suben para ahorrar 400 unidades de cuota por video
+    # (orden del Fundador, 1-dic-2026). Los largos sí llevan su .srt.
+    if srt.exists() and g.get("tipo") != "short":
         extra("subtítulos", lambda: yt.captions().insert(
             part="snippet", body={"snippet": {"videoId": vid, "language": m["idioma"],
                                               "name": m["idioma"].upper(), "isDraft": False}},
