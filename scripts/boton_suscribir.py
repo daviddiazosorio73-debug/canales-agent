@@ -29,12 +29,12 @@ def _campana(d, cx, cy, r, col):
     d.ellipse([cx - b * 0.28, cy + b * 0.66, cx + b * 0.28, cy + b * 1.12], fill=col)
 
 
-def pngs(W, H, lang, carpeta):
+def pngs(W, H, lang, carpeta, y_rel=None, escala=1.0):
     """Crea boton_rojo.png y boton_gris.png del tamaño del cuadro (transparentes). Devuelve (rojo, gris)."""
     t1, t2 = TXT.get((lang or "es")[:2], TXT["es"])
     vertical = H > W
     esc = (W if vertical else H) / 1080
-    bh = int((118 if vertical else 96) * esc)
+    bh = int((118 if vertical else 96) * esc * escala)
     f = _fuente(int(bh * 0.46))
     salida = []
     for txt, col in ((t1, ROJO), (t2, GRIS)):
@@ -45,7 +45,7 @@ def pngs(W, H, lang, carpeta):
         gap, r = int(bh * 0.25), bh // 2
         total = bw + gap + 2 * r
         if vertical:  # Shorts: centrado, bajo los subtítulos y lejos de los botones de YouTube (derecha y abajo)
-            x0, y0 = (W - total) // 2 - int(40 * esc), int(H * 0.69)
+            x0, y0 = (W - total) // 2 - int(40 * esc), int(H * (y_rel if y_rel is not None else 0.69))
         else:  # largos: abajo a la derecha, sobre la franja de subtítulos
             x0, y0 = W - total - int(60 * esc), H - bh - int(250 * esc)
         d.rounded_rectangle([x0 + 6, y0 + 8, x0 + bw + 6, y0 + bh + 8], r, fill=(0, 0, 0, 110))  # sombra

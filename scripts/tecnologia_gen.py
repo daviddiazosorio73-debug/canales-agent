@@ -432,9 +432,38 @@ def musica(ruta, dur, semilla):
         w.writeframes(b"".join(struct.pack("<h", int(v * 32767)) for v in y))
 
 
+TECNO_BTN = {"y_rel": 0.876, "escala": 0.7}  # entre las marcas y el botón de WhatsApp: no tapa el QR ni los productos
+
+
+def con_boton(ruta):
+    """Packs Oster ya hechos: copia con el botón de suscripción (orden del Fundador, 1-dic-2026). Si falla, va el original."""
+    out = GEN / ("btn_" + ruta.name)
+    if out.exists():
+        return out
+    try:
+        from boton_suscribir import filtro, pngs
+        GEN.mkdir(parents=True, exist_ok=True)
+        pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:format=duration",
+                             "-of", "json", str(ruta)], capture_output=True, text=True, check=True)
+        info = json.loads(pr.stdout)
+        w, h = info["streams"][0]["width"], info["streams"][0]["height"]
+        dur = float(info["format"]["duration"])
+        r, g = pngs(w, h, "es", GEN, **TECNO_BTN)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ruta), "-loop", "1", "-framerate", str(FPS), "-i", str(r),
+                        "-loop", "1", "-framerate", str(FPS), "-i", str(g), "-filter_complex", filtro("0:v", 1, 2, dur, h > w, "v"),
+                        "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-c:a", "copy", "-t", f"{dur:.3f}", "-movflags", "+faststart", str(out)], check=True)
+        return out
+    except Exception as e:
+        print("Botón de suscripción: no se pudo en", ruta.name, str(e)[:150])
+        return ruta
+
+
 def asegurar_video(it):
     """Devuelve la ruta del MP4; lo renderiza si es un Short generado y aún no existe."""
     ruta = DIR / "videos" / it["archivo"]
+    if ruta.exists() and not it.get("gen"):
+        return con_boton(ruta)
     if ruta.exists() or not it.get("gen"):
         return ruta
     GEN.mkdir(parents=True, exist_ok=True)
@@ -488,7 +517,7 @@ def asegurar_video(it):
     tmpout = tmp / "out.mp4"
     # Botón de suscripción (orden del Fundador, 1-dic-2026)
     from boton_suscribir import filtro, pngs
-    b_rojo, b_gris = pngs(W, H, "es", tmp)
+    b_rojo, b_gris = pngs(W, H, "es", tmp, **TECNO_BTN)
     ib = len(clips) + 1
     entradas_b = ["-loop", "1", "-framerate", str(FPS), "-i", str(b_rojo), "-loop", "1", "-framerate", str(FPS), "-i", str(b_gris)]
     filtros.append(filtro(prev if filtros else "0:v", ib, ib + 1, total, True, "vb"))
