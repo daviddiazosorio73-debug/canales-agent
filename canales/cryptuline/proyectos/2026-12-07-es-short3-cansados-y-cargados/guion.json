@@ -36,7 +36,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-08T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Weary and burdened: The invitation that no supplement can replace #shorts",
+        "description": "Weary and burdened: The invitation that no supplement can replace. Matthew 11:28 (paraphrase). 📚 Sources (PubMed):\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Edible Algae Reduce Blood Pressure in Humans: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Hum Nutr Diet. 2025;38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 Educational content for ages 18 and up. This is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthesized voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Cansados e sobrecarregados: o convite que nenhum suplemento substitui #shorts",
+        "description": "Cansados e sobrecarregados: o convite que nenhum suplemento substitui. Mateus 11:28 (paráfrase). 📚 Fontes (PubMed):\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Algas comestíveis reduzem a pressão arterial em humanos: uma revisão sistemática e metanálise de ensaios clínicos randomizados. J Hum Nutr Diet. 2025;38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 Conteúdo educativo para maiores de 18 anos. Isso não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintetizada. Cryptuline."
+      },
+      "ar": {
+        "title": "متعبون ومثقلون: الدعوة التي لا يمكن لأي مكمل غذائي أن يحل محلها #shorts",
+        "description": "متعبون ومثقلون: الدعوة التي لا يمكن لأي مكمل غذائي أن يحل محلها. متى 11:28 (إعادة صياغة). 📚 المصادر (PubMed):\n• كاساس-أغوستنتش ب، مينغيز س، بروكس ز، بيسكوس ر. الطحالب الصالحة للأكل تخفض ضغط الدم لدى البشر: مراجعة منهجية وتحليل تلوي للتجارب العشوائية المضبوطة. مجلة التغذية البشرية والنظام الغذائي. 2025؛38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشيري طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "疲惫不堪：任何保健品都无法替代的邀请 #shorts",
+        "description": "疲惫不堪、不堪重负：这是任何保健品都无法替代的邀请。马太福音 11:28（意译）。📚 资料来源（PubMed）：\n• Casas-Agustench P、Mínguez S、Brookes Z、Bescos R。《食用藻类可降低人体血压：随机对照试验的系统综述和荟萃分析》。《人类营养与饮食学杂志》。2025 年；38(4)：e70095。https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 适合 18 岁及以上人士的教育内容。 本产品不能替代就医：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音朗读。Cryptuline。"
+      },
+      "ko": {
+        "title": "지치고 짐이 무거운 자: 어떤 보충제도 대신할 수 없는 초대 #shorts",
+        "description": "지치고 짐진 자들이여: 어떤 보충제도 대신할 수 없는 초대. 마태복음 11:28(의역). 📚 출처(PubMed):\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. 식용 해조류가 인간의 혈압을 낮춥니다: 무작위배정 대조군 임상시험에 대한 체계적 문헌고찰 및 메타분석. J Hum Nutr Diet. 2025;38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식단, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성으로 된 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -47,7 +69,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "tired person evening window city"
-      }
+      },
+      "texto_en": "If you're ending the day feeling exhausted, this is for you.",
+      "texto_pt": "Se você terminar o dia de hoje exausto, isso é para você.",
+      "texto_ar": "إذا انتهى يومك اليوم وأنت مرهق، فهذا لأجلك.",
+      "texto_zh": "如果您今天感到筋疲力尽，那么这份礼物是给您的。",
+      "texto_ko": "오늘 하루를 지치게 마무리하신다면, 이것은 여러분을 위한 것입니다."
     },
     {
       "id": "mensaje",
@@ -56,7 +83,19 @@
       "emocion": "agil",
       "visual": {
         "query": "candle light quiet evening rest"
-      }
+      },
+      "texto_en": "In Matthew 11:28, Jesus invites those who are weary and burdened to come to him, and he promises to give them rest. This week, we reviewed the science of spirulina and blood pressure, and studies show small effects, as in the 2025 Casas-Agustench review. Being mindful of what you eat matters. But your tiredness also needs rest, sleep, and someone you can trust. Tonight, turn off your screen a little earlier and get some rest. Save this video and share it with someone who might find it useful. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Em Mateus 11, versículo 28, Jesus convida os cansados e sobrecarregados a irem até Ele e promete dar-lhes descanso. Esta semana, analisamos a ciência da espirulina e da pressão arterial, e os estudos mostram efeitos pequenos, como na revisão de Casas-Agustench, de 2025. Cuidar do que você come é importante. Mas o seu cansaço também precisa de pausa, sono e de alguém em quem confiar. Esta noite, desligue a tela um pouco mais cedo e descanse. Salve este vídeo e compartilhe-o com alguém que possa se beneficiar dele. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "في إنجيل متى الإصحاح الحادي عشر، الآية الثامنة والعشرون، يدعو يسوع المتعبين والمثقلين بالهموم للذهاب إليه، ويعدهم بمنحهم الراحة. هذا الأسبوع، راجعنا الدراسات العلمية حول سبيرولينا وضغط الدم، وتُظهر الدراسات تأثيرات طفيفة، كما هو الحال في مراجعة كاساس-أغوستينتش، لعام ألفين وخمسة وعشرين. الاهتمام بما تأكله أمر مهم. لكن تعبك يحتاج أيضًا إلى راحة ونوم وشخص تثق به. الليلة، أطفئ الشاشة مبكرًا قليلًا واسترح. احفظ هذا الفيديو وشاركه مع شخص قد يفيده. استشيري طبيبكِ قبل إجراء أي تغييرات. تابعنا على كريبتولين للحصول على المزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "在《马太福音》第十一章第二十八节中，耶稣邀请疲倦和担重担的人来到祂这里，并应许要使他们得安息。本周，我们回顾了有关螺旋藻与血压的科学研究，研究表明其效果甚微，例如在 2025 年的 Casas-Agustench 综述中。注意饮食很重要。但您的疲惫也需要休息、睡眠和可以信赖的人。 今晚，早一点关掉屏幕，好好休息。请保存此视频，并与可能需要的人分享。在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "마태복음 11장 28절에서 예수님께서는 수고하고 무거운 짐 진 자들을 당신께로 오라고 초대하시며 그들에게 안식을 주시겠다고 약속하십니다. 이번 주에는 스피룰리나와 혈압에 관한 과학적 연구를 살펴봤는데, 2025년 카사스-아구스텐치(Casas-Agustench)의 리뷰에서와 같이 연구 결과는 미미한 효과를 보여줍니다. 무엇을 먹는지 신경 쓰는 것이 중요합니다. 하지만 피곤한 몸에는 휴식과 수면, 그리고 믿을 수 있는 사람도 필요합니다. 오늘 밤에는 조금 일찍 화면을 끄고 휴식을 취하세요. 이 동영상을 저장하고 도움이 될 만한 사람과 공유하세요. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
