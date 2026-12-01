@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-02T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The church almost split. This is how they resolved it 🤝 #shorts",
+        "description": "The early church was on the verge of splitting over a single issue. How did they resolve it? Acts 15:1–29 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "A igreja quase se dividiu. Foi assim que eles resolveram a questão 🤝 #shorts",
+        "description": "A igreja primitiva esteve prestes a se dividir por causa de um único assunto. Como eles resolveram isso? Atos 15:1-29 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "كانت الكنيسة على وشك الانقسام. هكذا حلوا المشكلة 🤝 #shorts",
+        "description": "كانت الكنيسة الأولى على وشك الانقسام بسبب مسألة واحدة فقط. كيف حلوا الأمر؟ أعمال الرسل 15: 1-29 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "教会差点分裂。他们是这样解决问题的 🤝 #shorts",
+        "description": "初代教会曾因一个问题而濒临分裂。他们是如何解决这个问题的？使徒行传 15:1-29 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "교회가 거의 분열될 뻔했습니다. 그들은 이렇게 문제를 해결했습니다 🤝 #shorts",
+        "description": "초기 교회는 단 하나의 문제로 분열될 뻔했습니다. 그들은 어떻게 문제를 해결했을까요? 사도행전 15:1-29 1분 안식교 학교 콘텐츠를 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "people sitting around long wooden table in discussion"
-      }
+      },
+      "texto_en": "The early church was on the verge of splitting over a single issue. How did they resolve it?",
+      "texto_pt": "A igreja primitiva quase se dividiu por causa de um único assunto. Como eles resolveram isso?",
+      "texto_ar": "كانت الكنيسة الأولى على وشك الانقسام بسبب مسألة واحدة. كيف تم حلها؟",
+      "texto_zh": "早期教会曾因一个问题几近分裂。他们是如何解决这个问题的？",
+      "texto_ko": "초기 교회는 단 한 가지 문제로 분열될 뻔했습니다. 그들은 어떻게 해결했습니까?"
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "sealed letter with wax stamp"
-      }
+      },
+      "texto_en": "Today's topic is organizational authority. In Acts 15, a great debate arose: Should Gentile believers be circumcised in order to be saved? It was not resolved by a single leader or by a vote on the street. The apostles and the elders gathered in Jerusalem, listened to Peter, Barnabas, and Paul, and James showed what the Scriptures said. Then they sent a letter saying that it had seemed good to the Holy Spirit and to them. That is the authority of the church: not above God, but seeking Him together and under His Word. Comment \"Together\" if you pray for the unity of your church.",
+      "texto_pt": "O tema de hoje é a autoridade organizacional. Em Atos 15, surgiu uma grande discussão: os crentes não judeus deveriam ser circuncidados para serem salvos? Isso não foi resolvido por um único líder nem por uma votação na rua. Os apóstolos e os anciãos se reuniram em Jerusalém, ouviram Pedro, Barnabé e Paulo, e Tiago mostrou o que as Escrituras diziam. Então enviaram uma carta dizendo que parecia bem ao Espírito Santo e a eles. Essa é a autoridade da Igreja: não acima de Deus, mas buscando-O juntos e sob Sua Palavra. Comente \"Juntos\" se você ora pela unidade da sua igreja.",
+      "texto_ar": "موضوع اليوم هو السلطة التنظيمية. في سفر أعمال الرسل الإصحاح الخامس عشر، نشأ جدال كبير: هل يجب على المؤمنين غير اليهود أن يختتنوا لينالوا الخلاص؟ لم يحلها قائد واحد وحده ولم تحل بتصويت في الشارع. اجتمع الرسل والشيوخ في أورشليم، واستمعوا إلى بطرس وبرنابا وبولس، وأظهر يعقوب ما تقوله الكتب المقدسة. ثم أرسلوا رسالة تقول إنه بدا ذلك حسنًا للروح القدس ولهم. هذه هي سلطة الكنيسة: ليست فوق الله، بل البحث عنه معًا وتحت كلمته. علّق بكلمة \"معًا\" إذا كنت تصلي من أجل وحدة كنيستك.",
+      "texto_zh": "今天的主题是组织权威。在《使徒行传》第十五章中，出现了一场激烈的争论：非犹太信徒是否需要受割礼才能得救？这个问题不是由一位领袖独自解决的，也不是通过街头投票解决的。使徒和长老们在耶路撒冷聚会，听取了彼得、巴拿巴和保罗的意见，雅各则阐明了圣经的教导。然后他们发出一封信，说这在圣灵和他们看来是好的。 这就是教会的权威：不是凌驾于神之上，而是共同寻求神，并顺服于祂的话语。如果您为教会的合一祈祷，请在评论中写下“同心”。",
+      "texto_ko": "오늘의 주제는 조직의 권위입니다. 사도행전 15장에서는 큰 논쟁이 일어났습니다. 유대인이 아닌 신자들이 구원을 받기 위해 할례를 받아야 하는가? 이 문제는 한 지도자 혼자서도, 거리에서 투표를 통해서도 해결되지 않았습니다. 사도들과 장로들이 예루살렘에 모여 베드로와 바나바와 바울의 말을 듣고 야고보가 성경에 기록된 내용을 보여주었습니다. 그런 다음 그들은 성령과 그들에게 좋게 보였다고 말하는 서한을 보냈습니다. 그것이 교회의 권위입니다. 하나님 위에 있는 것이 아니라, 함께 하나님을 찾고 그분의 말씀 아래 있는 것입니다. 교회의 연합을 위해 기도하신다면 '함께'라고 댓글을 달아주세요."
     }
   ],
   "audios_extra": {
