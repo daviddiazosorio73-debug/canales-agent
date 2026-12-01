@@ -124,9 +124,9 @@ def main():
             textos.setdefault(lg, [])
             textos[lg] += [e.get(f"texto_{lg}", "") for e in g["escenas"]] + list((loc.get(lg) or {}).values())
         etiquetas = " ".join(seo.get("etiquetas") or seo.get("tags") or [])
-        for lg, palabras in veto.items():
+        for lg, vetadas in veto.items():
             t = " ".join(textos.get(lg, [])).lower() + (" " + etiquetas.lower() if lg in (g["lang"], "en") else "")
-            malas = sorted({w for w in palabras if re.search(rf"(?<!\w){re.escape(w.lower())}(?!\w)", t)})
+            malas = sorted({w for w in vetadas if re.search(rf"(?<!\w){re.escape(w.lower())}(?!\w)", t)})
             if malas:
                 err.append(f"{canal}: alimento fuera de la lista del canal ({lg}): {', '.join(malas)}. Cambiar por otro alimento, sin explicar.")
     for w in warn:
