@@ -19,9 +19,23 @@ sys.path.insert(0, str(Path(__file__).parent))
 from render import PAD, SKILL_DIR  # noqa: E402
 
 
-async def _tts(texto, voz, mp3):
+async def _tts1(texto, voz, mp3):
     import edge_tts
     await edge_tts.Communicate(texto, voz).save(str(mp3))
+
+
+def tts(texto, voz, mp3):
+    """edge-tts corta a veces la conexión (close 1006): reintenta con espera creciente."""
+    import time
+    for i, espera in enumerate((0, 5, 15, 40, 90)):
+        time.sleep(espera)
+        try:
+            asyncio.run(_tts1(texto, voz, mp3))
+            if mp3.exists() and mp3.stat().st_size > 0:
+                return
+        except Exception as e:
+            print(f"AVISO: voz {voz} intento {i + 1}: {str(e)[:120]}", flush=True)
+    raise RuntimeError(f"voz {voz} sin respuesta tras 5 intentos")
 
 
 def ajustar(src, dst, objetivo):
@@ -48,7 +62,9 @@ def main():
     tmp.mkdir(parents=True, exist_ok=True)
     musica = next(iter(sorted(proj.glob("musica.*")) + sorted((SKILL_DIR / "assets" / "musica").glob("*.mp3"))), None)
     seg_final = float(g.get("pantalla_final_seg", 0) or 0)
+    malos = []
     for lang, voz in extra.items():
+      try:
         partes, srt, t = [], [], 0.0
         for i, e in enumerate(g["escenas"]):
             objetivo = duration(proj / "audio" / f"{e['id']}.mp3") + PAD
@@ -60,7 +76,7 @@ def main():
                      "-t", f"{objetivo:.3f}", str(dst)])
             else:
                 mp3 = tmp / f"{lang}_{i:03d}.mp3"
-                asyncio.run(_tts(texto, voz, mp3))
+                tts(texto, voz, mp3)
                 r = ajustar(mp3, dst, objetivo)
                 if r > 1.30:
                     print(f"AVISO: escena {e['id']} en {lang} es {r:.2f}x más larga que la original; acorta texto_{lang}")
@@ -88,6 +104,13 @@ def main():
                  "-c:a", "aac", "-b:a", "192k", str(out)])
         (salida / f"subtitulos_{lang}.srt").write_text("\n".join(srt), encoding="utf-8")
         print(f"OK salida/audio_{lang}.m4a ({ts(t)}) + subtitulos_{lang}.srt")
+      except Exception as e:
+        malos.append(lang)
+        print(f"AVISO: pista {lang} omitida: {e}", flush=True)
+    if malos and len(malos) == len(extra):
+        sys.exit(f"ninguna pista salió ({', '.join(malos)})")
+    if malos:
+        (salida / "pistas_faltantes.txt").write_text(", ".join(malos))
 
 
 if __name__ == "__main__":

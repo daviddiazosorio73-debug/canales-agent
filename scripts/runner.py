@@ -82,6 +82,30 @@ def run_opc(script, proj, env, *extra):
         print(f"AVISO: {script} falló en {proj.name}; se continúa sin esa mejora", flush=True)
 
 
+_ISSUE = {}
+
+
+def avisar_ya(fallo, accion):
+    """Correo al instante (no al final de la corrida, que dura 1-3 h): abre un issue en GitHub
+    —GitHub avisa por correo al dueño del repo— y suma un comentario por cada fallo siguiente."""
+    run_url = f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{os.environ.get('GITHUB_REPOSITORY', '')}/actions/runs/{os.environ.get('GITHUB_RUN_ID', '')}"
+    cuerpo = f"**Fallo:** {fallo}\n\n**Qué hacer:** {accion}\n\nCorrida: {run_url}"
+    if not os.environ.get("GITHUB_RUN_ID"):
+        return
+    try:
+        if "n" not in _ISSUE:
+            r = subprocess.run(["gh", "issue", "create", "--title", f"Falla del motor {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC",
+                                "--body", cuerpo], capture_output=True, text=True)
+            if r.returncode == 0:
+                _ISSUE["n"] = r.stdout.strip().rsplit("/", 1)[-1]
+            else:
+                print("aviso issue:", r.stderr[-200:])
+        else:
+            subprocess.run(["gh", "issue", "comment", _ISSUE["n"], "--body", cuerpo], capture_output=True)
+    except Exception as e:
+        print("aviso issue:", e)
+
+
 def que_hacer(msg):
     """Traduce un fallo a una acción concreta para el Fundador (reporte legible)."""
     m = msg.lower()
@@ -189,7 +213,7 @@ def main():
                 resto.append(colas[k].pop(0))
     pendientes = urgentes + resto
     tocados = set()
-    hechos, fallos = [], []
+    hechos, fallos, avisos = [], [], []
     pausa = None
     import time as _time
     t0 = _time.monotonic()
@@ -209,6 +233,7 @@ def main():
             continue
         if propio and not token_file(canal, cfg):
             fallos.append(f"{canal}: falta el secreto {cfg['secreto']} (o GOOGLE_CLIENT_ID{suf(cfg)})")
+            avisar_ya(fallos[-1], que_hacer(fallos[-1]))
             continue
         env = dict(os.environ)
         env["TTS_MOTOR"] = "chatterbox" if g.get("voz_fundador") and (ROOT / "voces" / "david.wav").exists() else cfg.get("tts", "piper")
@@ -275,6 +300,7 @@ def main():
             for m in mis_espejos:  # copia en los canales espejo (mismo video ya renderizado)
                 if not token_file(m, canales[m]):
                     fallos.append(f"{m}: falta el secreto {canales[m]['secreto']} (o GOOGLE_CLIENT_ID{suf(canales[m])})")
+                    avisar_ya(fallos[-1], que_hacer(fallos[-1]))
                     continue
                 try:
                     run("upload.py", proj, env, "--canal", m)
@@ -289,6 +315,7 @@ def main():
                     pausados.add(cuota_f(canales[m]).name)
                 except Exception as ex:
                     fallos.append(f"{m} (espejo de {canal}): {proj.name}: {ex}")
+                    avisar_ya(fallos[-1], que_hacer(fallos[-1]))
             if not propio:
                 continue
             run("upload.py", proj, env, "--canal", canal)
@@ -310,9 +337,12 @@ def main():
                         subprocess.run(["gh", "release", "create", rel, "--title", f"Pistas de audio extra · {iso[0]} semana {iso[1]}",
                                         "--notes", "Un .zip por video con audios y subtítulos en otros idiomas para YouTube Studio → Idiomas."], env=env)
                     subprocess.run(["gh", "release", "upload", rel, str(zp), "--clobber"], env=env, check=True)
-                    hechos.append(f"{canal}: {proj.name}: pistas de idioma listas para Studio → release «{rel}»")
+                    falt = proj / "salida" / "pistas_faltantes.txt"
+                    hechos.append(f"{canal}: {proj.name}: pistas de idioma listas para Studio → release «{rel}»"
+                                  + (f" (sin: {falt.read_text()})" if falt.exists() else ""))
                 except Exception as ex:
-                    fallos.append(f"{canal}: {proj.name}: pistas de idioma: {ex}")
+                    # el video ya está subido: las pistas son un extra, no hacen fallar la corrida
+                    avisos.append(f"{canal}: {proj.name}: pistas de idioma no salieron ({ex}); el video sí se subió")
             if (cfg.get("meta") or {}).get("secreto") and env.get(cfg["meta"]["secreto"]):
                 r = subprocess.run([sys.executable, str(SCRIPTS / "meta.py"), "encolar", str(proj), "--canal", canal], env=env)
                 if r.returncode:
@@ -329,6 +359,7 @@ def main():
         except Exception as e:  # sigue con el siguiente
             msg = str(e)
             fallos.append(f"{canal}: {proj.name}: {msg}")
+            avisar_ya(fallos[-1], que_hacer(fallos[-1]))
             print("FALLO", msg, flush=True)
         finally:
             for sub in ("audio", "imagenes", "tmp", "salida"):
@@ -343,6 +374,7 @@ def main():
     rep = ROOT / "reporte.md"
     rep.write_text(f"# Último reporte ({ahora:%Y-%m-%d %H:%M} UTC)\n\n## Subidos\n"
                    + "".join(f"- {h}\n" for h in hechos) + "\n## Fallos\n" + "".join(f"- {f}\n  - Qué hacer: {que_hacer(f)}\n" for f in fallos)
+                   + ("\n## Avisos (no detienen nada)\n" + "".join(f"- {a}\n" for a in avisos) if avisos else "")
                    + (f"\n## En pausa\n- {pausa}\n" if pausa else "")
                    + "".join(f"\n## En pausa\n- {a}\n" for a in avisos_pausa))
     print(rep.read_text())
