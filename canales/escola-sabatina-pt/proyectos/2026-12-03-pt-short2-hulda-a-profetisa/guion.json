@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-03T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The king found a lost book and sent for a woman to be consulted 📜 #shorts",
+        "description": "The king found a lost book in the temple and didn't know what to do. He sent for a woman to be consulted. 2 Kings 22:8-20 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "وجد الملك كتابًا مفقودًا وأمر باستشارة امرأة 📜 #shorts",
+        "description": "وجد الملك كتابًا مفقودًا في الهيكل ولم يكن يعرف ماذا يفعل. أرسل ليستشير امرأة. 2 ملوك 22: 8-20 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "国王找到了一本失传的书，并派人去请教一位女子 📜 #shorts",
+        "description": "国王在圣殿里发现了一本遗失的书，却不知道该怎么办。他派人去请教一位女子。列王纪下 22:8-20 订阅，1 分钟内了解更多安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "왕은 잃어버린 책을 발견하고 한 여인에게 자문을 구했습니다. 📜 #shorts",
+        "description": "왕은 성전에서 잃어버린 책을 발견했지만 어떻게 해야 할지 몰랐습니다. 그는 한 여인에게 자문을 구하라고 명령했습니다. 열왕기하 22:8-20 1분 안식일학교 더 보시려면 구독하세요. 인공 음성으로 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient scroll found in stone temple dust"
-      }
+      },
+      "texto_en": "The king found a lost book in the temple and didn't know what to do. He sent for a woman to be consulted.",
+      "texto_ar": "وجد الملك كتابًا مفقودًا في المعبد ولم يكن يعرف ماذا يفعل. أرسل ليستشير امرأة.",
+      "texto_zh": "国王在寺庙里发现了一本遗失的书，不知道该怎么办。他派人去请教一位女子。",
+      "texto_ko": "왕은 성전에서 잃어버린 책을 발견했지만 어떻게 해야 할지 몰랐습니다. 그는 한 여인에게 자문을 구하라고 명령했습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,11 @@
       "emocion": "agil",
       "visual": {
         "query": "oil lamp in old stone hall"
-      }
+      },
+      "texto_en": "2 Kings 22 tells us that, during the reign of Josiah, the Book of the Law was found in the temple. Upon hearing it, the king tore his clothes and sent his men to consult the Lord. Who did they go to? To the prophetess Huldah. She gave them God's message, and that message spurred one of Judah's greatest reforms, as chapter twenty-three goes on to recount. Huldah did not write any books of the Bible, but she spoke with the authority of God and pointed to the Word that had already been written. This is how a true prophetic gift works. Comment \"Huldah\" if you didn't know this story.",
+      "texto_ar": "يذكر سفر الملوك الثاني الإصحاح الثاني والعشرون أنه في عهد الملك يوشيا، عُثر على سفر الناموس في الهيكل. عندما سمع الملك ذلك، مزق ثيابه وأرسل رجاله لاستشارة الرب. إلى من ذهبوا؟ إلى النبية حلدة. أعطتهم رسالة الله، وكانت هذه الرسالة الدافع لإحدى أكبر الإصلاحات في يهوذا، كما يواصل الإصحاح الثالث والعشرون سرد ذلك. لم تكتب حلدة أي سفر من أسفار الكتاب المقدس، لكنها تحدثت بسلطان الله وأشارت إلى الكلمة المكتوبة بالفعل. هذه هي الطريقة التي تعمل بها الموهبة النبوية الحقيقية. اكتبي \"حلدة\" في التعليقات إذا لم تكن تعرفي هذه القصة.",
+      "texto_zh": "列王纪下第二十二章记载，在约西亚在位期间，律法书在圣殿中被发现。王听见后，就撕裂衣服，派人去求问耶和华。他们去找了谁？他们去找女先知户勒大。她向他们传达了神的信息，而这则信息推动了犹大历史上最伟大的改革之一，正如第二十三章所继续讲述的那样。 户勒大没有撰写任何圣经书卷，但她以神的权威说话，并指明了已经写下的神的话语。这就是真正的先知恩赐的运作方式。如果您之前不知道这个故事，请在评论中写下“户勒大”。",
+      "texto_ko": "열왕기하 22장은 요시야 왕 통치 때 성전에서 율법책이 발견되었다고 전합니다. 그 소식을 들은 왕은 옷을 찢고 신하들을 보내 주님께 여쭈어 보게 했습니다. 그들은 누구에게 갔습니까? 여선지자 훌다에게 갔습니다. 그녀는 그들에게 하나님의 말씀을 전했고, 이 말씀은 유다에서 가장 큰 개혁 중 하나를 촉발했습니다. 23장이 계속해서 전하는 내용입니다. 훌다는 성경의 어떤 책도 쓰지 않았지만 하나님의 권위로 말씀하셨고 이미 기록된 말씀을 가리키셨습니다. 이것이 바로 진정한 예언의 은사가 작용하는 방식입니다. 이 이야기를 모르셨다면 \"훌다\"라고 댓글을 달아 주세요."
     }
   ],
   "audios_extra": {
