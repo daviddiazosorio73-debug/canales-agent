@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-03T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "True prophets who never wrote a book of the Bible 📚 #shorts",
+        "description": "There were true prophets who never wrote a book of the Bible. Did you know their names? 1 Chronicles 29:29; 2 Chronicles 9:29 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Profetas verdadeiros que nunca escreveram um livro da Bíblia 📚 #shorts",
+        "description": "Houve profetas verdadeiros que nunca escreveram um livro da Bíblia. Você sabia os nomes deles? 1 Crônicas 29:29; 2 Crônicas 9:29 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الأنبياء الحقيقيون الذين لم يؤلفوا أي سفر من أسفار الكتاب المقدس 📚 #shorts",
+        "description": "كان هناك أنبياء حقيقيون لم يكتبوا أي سفر من أسفار الكتاب المقدس. هل كنت تعرف أسمائهم؟ 1 أخبار الأيام 29: 29؛ 2 أخبار الأيام 9: 29 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "从未撰写过圣经书卷的真正先知 📚 #shorts",
+        "description": "有些真正的先知从未撰写过圣经中的任何一卷书。你知道他们的名字吗？历代志上 29:29；历代志下 9:29 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "성경의 책을 한 권도 쓰지 않은 참된 선지자들 📚 #shorts",
+        "description": "성경의 책을 한 권도 쓰지 않은 참된 선지자들이 있었습니다. 그들의 이름을 알고 계셨나요? 역대상 29:29; 역대하 9:29 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient scrolls stacked in old library"
-      }
+      },
+      "texto_en": "There were true prophets who never wrote a book of the Bible. Did you know their names?",
+      "texto_pt": "Houve profetas verdadeiros que nunca escreveram um livro da Bíblia. Você sabia os nomes deles?",
+      "texto_ar": "كان هناك أنبياء حقيقيون لم يكتبوا أي سفر من أسفار الكتاب المقدس. هل تعرف أسمائهم؟",
+      "texto_zh": "有些真正的先知从未撰写过圣经中的任何一卷书。您知道他们的名字吗？",
+      "texto_ko": "성경의 책을 한 권도 쓰지 않은 참된 선지자들이 있었습니다. 그들의 이름을 알고 계십니까?"
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "dusty clay jars in stone room"
-      }
+      },
+      "texto_en": "Today's topic is canonical and non-canonical prophets. Canonical prophets are those whose writings are included in the Bible, such as Isaiah or Jeremiah. But 1 Chronicles 29:29 mentions the records of the prophet Nathan and the seer Gad, and 2 Chronicles 9:29 also names Ahijah and the seer Iddo. They were prophets of God with real authority, although their writings are not part of the Bible. The lesson is clear: The prophetic gift is broader than the canon, but the canon is the measure by which everything is tested. Comment on the name of the prophet you didn't know.",
+      "texto_pt": "O tema de hoje são os profetas canônicos e não canônicos. Canônicos são aqueles que têm escritos na Bíblia, como Isaías ou Jeremias. Mas o Primeiro Livro das Crônicas, capítulo 29, versículo 29, menciona os registros do profeta Natã e do vidente Gade, e o Segundo Livro das Crônicas, capítulo 9, versículo 29, também menciona Aías e o vidente Ido. Eles eram profetas de Deus com autoridade real, embora seus escritos não façam parte da Bíblia. A lição é clara: o dom profético é mais amplo do que o cânon, mas o cânon é a medida com a qual tudo é testado. Comente o nome do profeta que você não conhecia.",
+      "texto_ar": "موضوع اليوم هو الأنبياء المدرجون في الكتاب المقدس وغير المدرجين فيه. الأنبياء القانونيون هم الذين لديهم كتابات في الكتاب المقدس، مثل إشعياء أو إرميا. لكن سفر أخبار الأيام الأول، الإصحاح التاسع والعشرين، الآية التاسعة والعشرين، يذكر سجلات النبي ناتان والرائي جاد، وسفر أخبار الأيام الثاني، الإصحاح التاسع، الآية التاسعة والعشرين، يذكر أيضًا أخيا والرائي إيدو. لقد كانوا أنبياء الله ذوي سلطة حقيقية، على الرغم من أن كتاباتهم ليست جزءًا من الكتاب المقدس. الدرس واضح: الموهبة النبوية أوسع من الكتاب المقدس، لكن الكتاب المقدس هو المقياس الذي يتم من خلاله اختبار كل شيء. علّق على اسم النبي الذي لم تكن تعرفه.",
+      "texto_zh": "今天的主题是正典先知和非正典先知。正典先知是指那些有著作被收录在圣经中的先知，例如以赛亚或耶利米。但是《历代志上》第二十九章第二十九节提到了先知拿单和先见迦得的记载，而《历代志下》第九章第二十九节也提到了亚希雅和先见易多。他们是具有真正权柄的神的先知，尽管他们的著作不属于圣经。 教训很明确：先知恩赐的范围比正典更广，但正典是检验一切的标准。谈谈你不知道的先知名字。",
+      "texto_ko": "오늘의 주제는 정경적 예언자와 비정경적 예언자입니다. 정경은 이사야나 예레미야와 같이 성경에 기록된 예언자들을 말합니다. 그러나 역대상 29장 29절은 선지자 나단과 선견자 갓의 기록을 언급하고 있으며, 역대상 9장 29절은 아히야와 선견자 잇도도 언급하고 있습니다. 그들은 그들의 기록이 성경에 포함되지 않았음에도 불구하고 진정한 권위를 가진 하나님의 선지자들이었습니다. 교훈은 분명합니다. 예언의 은사는 정경보다 더 광범위하지만, 정경은 모든 것을 시험하는 척도입니다. 당신이 몰랐던 선지자의 이름에 대해 이야기해 보세요."
     }
   ],
   "audios_extra": {
