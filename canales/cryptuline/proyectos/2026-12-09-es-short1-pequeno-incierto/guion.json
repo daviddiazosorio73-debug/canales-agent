@@ -35,7 +35,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-09T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulin and pressure: the meta-analysis that said \"small and uncertain\" #shorts",
+        "description": "Spirulin and pressure: the meta-analysis that said \"small and uncertain.\"\n\npubMed:\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trendade F, Saraiva F, et al. The Role of Chlorella and Spirulina as Adjuvants of Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nutrients. 2025, 17 (6): 943. https: / / pubmed.ncbi.nlm.nih.gov / 40289965 / · https: / / doi.org / 10.3390 / nu17060943\n\nEducational content for more than 18 years old. Do not substitute for medical care: check with your doctor before changing your food, physical activity or treatment. Narration with synthetic voice. Cryptline."
+      },
+      "pt": {
+        "title": "Espirulina e pressão: a meta-análise que dizia \"pequena e incerta\" #shorts",
+        "description": "Espirulina e pressão: a meta-análise que dizia \"pequeno e incerto\".\n\nPubMed:\n• Pinto- Leite M, Martins D, Ferreira AC, Silva C, Trendia F, Saraiva F, et al. O papel da chlorela e espirulina como adjuvantes do controle do fator de risco cardiovascular: revisão sistemática e meta-análise de ensaios controlados randomizados. Nutrientes. 2025, 17 (6): 943. https: // pubmed.ncbi. nlm. nih.gov / 40289965 / · https: // doi.org / 10.3390 / nu17060943\n\nConteúdo educacional para mais de 18 anos. Não substitua os cuidados médicos: consulte o seu médico antes de alterar a sua alimentação, actividade física ou tratamento. Narração com voz sintética. Criptalina."
+      },
+      "ar": {
+        "title": "البولين والضغوط: حلل الميثان الذي قال \"شيء غير مؤكد\" #shorts",
+        "description": "البولين والضغوط: حلل الميثان الذي قال \"حلوى وغير مؤكد\"\n\n-\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trendade F, Saraiva F, et al. The Role of Chlorella and Spirulina as Adjuvants of Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nutrients. 2025, 17 (6): 943. https: / pubmed.ncbi.nlm.nih.gov 40289965 / · https: / / doi.org / 10.3390 / nu17060943\n\nالمحتوى التعليمي لأكثر من 18 سنة. لا تستبدلي الرعاية الطبية: تفقدي مع طبيبك قبل تغيير طعامك أو نشاطك الجسدي أو العلاج الغضب مع الصوت الاصطناعي مشفرة"
+      },
+      "zh-Hans": {
+        "title": "螺旋素与压力:表示\"小而不确定\"的元分析. #shorts",
+        "description": "螺旋素和压力:说\"小而不确定\"的元分析.\n\n阴茎 :\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trendade F, Sariva F, et al. Chlorella和Spirulina作为心血管危险因素控制药剂的作用:对随机控制的试验进行系统审查和Meta分析。 Nutrients. 2025, 17 (6): 943. https: // pubmed.ncbi.nlm.nih.gov / 40289965 / · https: // doi.org / 10.3390 / nu17060943\n\n18岁以上教育内容. 不得替代医疗:在改变食物、身体活动或治疗之前与医生联系。 以合成声闻. 密码"
+      },
+      "ko": {
+        "title": "Spirulin 및 압력 : \"작은 및 uncertain\"라고 말하는 메타 분석 #shorts",
+        "description": "Spirulin 및 압력 : \"작은 및 uncertain\"라는 메타 분석.\n\npubMed:\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trendade F, Saraiva F 등. 심장 혈관 위험 요인 통제의 Adjuvants로 Chlorella와 Spirulina의 역할: 무작위 통제되는 예심의 체계적인 검토 그리고 메타 분석. 영양사. 2025, 17 (6) : 943. https : / pubmed.ncbi.nlm.nih.gov / 40289965 / · https : / doi.org / 10.3390 / nu17060943\n\n18 세 이상 교육 내용. 치료에 대 한 대체 하지 마십시오: 당신의 의사와 함께 당신의 음식, 신체 활동 또는 치료를 변경 하기 전에. 합성 목소리와 비교. 암호화."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "scientist writing notes laboratory"
-      }
+      },
+      "texto_en": "A meta-analysis of two thousand and twenty-five used two words that nearly nobody repeated: small and uncertain.",
+      "texto_pt": "Uma meta-análise de dois mil e vinte e cinco utilizou duas palavras que quase ninguém repetia: pequena e incerta.",
+      "texto_ar": "A meta-analysis of two thousand and twenty-five used two words that nearly nobody repeated: small and uncertain.",
+      "texto_zh": "一项二千二十五个元分析使用了几乎无人重复的两个词:小和不确定。",
+      "texto_ko": "2 천과 20 대의 메타 분석 거의 아무도 반복 된 두 단어를 사용했습니다. 작고 불확실한."
     },
     {
       "id": "mensaje",
@@ -55,7 +82,19 @@
       "emocion": "agil",
       "visual": {
         "query": "green microalgae microscope"
-      }
+      },
+      "texto_en": "Pinto-Leite and his team from the University of Porto put together nine essays about spirulina. The study found a statistically significant reduction in diastolic pressure but the authors wrote that the magnitude of the effect was small and of uncertain clinical importance. Moreover, cholesterol and triglycerides did not change significantly. Meaning doesn't always mean important to your health. Keep this video and share with someone I can serve. Check with your doctor before making changes. Follow us at Cryptline for more health science.",
+      "texto_pt": "Pinto-Leite e a sua equipa da Universidade do Porto reuniram nove ensaios sobre a espirulina. O estudo encontrou redução estatisticamente significativa da pressão diastólica, mas os autores escreveram que a magnitude do efeito era pequena e de importância clínica incerta. Além disso, o colesterol e os triglicérides não sofreram alterações significativas. Significado nem sempre significa importante para a sua saúde. Mantenha este vídeo e compartilhe com alguém que eu possa servir. Consulte o seu médico antes de fazer alterações. Siga-nos na Criptline para mais ciências da saúde.",
+      "texto_ar": "(بينتو ليت) وفريقه من جامعة (بورتو) جمعوا تسعة مقالات عن (سبولينا) وخلصت الدراسة إلى حدوث انخفاض كبير من الناحية الإحصائية في الضغط المناوئ، غير أن المؤلفين كتبا أن حجم الأثر ضئيل وذو أهمية سريرية غير مؤكدة. Moreover, cholesterol and triglycerides did not change significantly. المعنى لا يعني دائماً أهمية لصحتك احتفظي بهذا الفيديو واشاركي شخص يمكنني خدمته تحقق مع طبيبك قبل إجراء التغييرات إتبعنا في (كريبتلين) لمزيد من العلوم الصحية",
+      "texto_zh": "波尔图大学的平托-莱特和他的团队整理了九篇关于螺旋藻的散文. 研究发现,从统计学上看,糖尿病压力明显下降,但作者写道,这种影响的规模很小,临床重要性不确定。 此外,胆固醇和三甘油酸盐没有显著变化。 意思不是总对你的健康很重要 留着这段视频 和我能服务的人分享 在修改前先去找医生 跟随我们在密码线 更多的健康科学。",
+      "texto_ko": "Pinto-Leite와 Porto 대학에서 그의 팀은 spirulina에 대해 9 에세이를 함께 넣어. 연구는 diastolic 압력에 있는 statistically 뜻깊은 감소를 발견했습니다 그러나 저자는 효력의 규모가 작고 불확실한 임상 중요성이었습니다. 또한, 콜레스테롤과 트리글리세라이드는 크게 변화하지 않았다. 의미는 항상 당신의 건강에 중요하지 않습니다. 이 비디오를 유지하고 누군가와 공유 할 수 있습니다. 변경하기 전에 의사와 확인. 더 많은 건강 과학을위한 Cryptline에서 우리를 따르라."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
