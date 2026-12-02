@@ -11,6 +11,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   producir:
@@ -112,6 +113,7 @@ jobs:
           META_PAGE_TOKEN_SPRI: ${{ secrets.META_PAGE_TOKEN_SPRI }}
           META_PAGE_TOKEN_IASD_SANLUIS: ${{ secrets.META_PAGE_TOKEN_IASD_SANLUIS }}
           GH_TOKEN: ${{ github.token }}
+        id: motor
         run: python scripts/runner.py
 
       - name: Listas de reproducción
@@ -215,3 +217,9 @@ jobs:
           git add -A canales reporte.md scripts/versiones_ok.txt 2>/dev/null || git add -A canales reporte.md
           git diff --cached --quiet || git commit -m "Publicado: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4; do git pull --rebase -X theirs --autostash -q && git push -q && break; git rebase --abort 2>/dev/null; sleep 7; done || true
+
+      - name: Relanzar si queda cola
+        if: always() && steps.motor.outputs.restantes != '' && steps.motor.outputs.restantes != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run producir.yml --ref main -R ${{ github.repository }} || gh api -X POST repos/${{ github.repository }}/actions/workflows/producir.yml/dispatches -f ref=main

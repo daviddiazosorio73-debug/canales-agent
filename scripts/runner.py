@@ -175,16 +175,32 @@ def main():
     urg = ahora + timedelta(hours=URGENTE_HORAS)
     pendientes.sort(key=lambda x: (0, 0, x[0]) if x[0] <= urg else (1, x[2].get("prioridad", 9), x[0]))
     print(f"Pendientes en ventana: {len(pendientes)}")
+    # Reparto justo entre proyectos de cuota (A y B): tras lo urgente, se alternan para que la
+    # cola de A no deje sin turno a los canales de B (p. ej. Salud por el buen comer).
+    urgentes = [x for x in pendientes if x[0] <= urg]
+    colas = {}
+    for x in pendientes:
+        if x[0] > urg:
+            colas.setdefault(cuota_f(x[2]).name, []).append(x)
+    resto = []
+    while any(colas.values()):
+        for k in sorted(colas):
+            if colas[k]:
+                resto.append(colas[k].pop(0))
+    pendientes = urgentes + resto
+    tocados = set()
     hechos, fallos = [], []
     pausa = None
     import time as _time
     t0 = _time.monotonic()
     presupuesto = int(os.environ.get("PRESUPUESTO_MIN", "200"))  # el job muere a los 300 min: se para antes y guarda
     for fp, canal, cfg, proj, g in pendientes[:MAX_POR_CORRIDA]:
+        tocados.add(proj)
         usados = (_time.monotonic() - t0) / 60
         pesado = bool(g.get("voz_fundador")) and g.get("tipo") != "short"  # voz clonada en CPU: 1-2 h por largo
         if usados > presupuesto or (pesado and usados > presupuesto - 100):
             print(f"Tiempo de esta corrida usado ({usados:.0f} min): {proj.name} sigue en la próxima.", flush=True)
+            tocados.discard(proj)
             continue
         propio = bool(cfg.get("activo")) and cuota_f(cfg).name not in pausados
         mis_espejos = [m for m in espejos.get(canal, []) if espejo_vale(canales[m], proj)
@@ -318,6 +334,12 @@ def main():
             for sub in ("audio", "imagenes", "tmp", "salida"):
                 shutil.rmtree(proj / sub, ignore_errors=True)
             (proj / "creditos.json").unlink(missing_ok=True)
+    # Autoencadenado: GitHub se salta crons horarios; si queda cola, producir.yml se relanza solo.
+    restantes = sum(1 for x in pendientes if x[3] not in tocados and not (x[3] / "publicado.json").exists())
+    print(f"Quedan en cola: {restantes}")
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as fo:
+            fo.write(f"restantes={restantes}\n")
     rep = ROOT / "reporte.md"
     rep.write_text(f"# Último reporte ({ahora:%Y-%m-%d %H:%M} UTC)\n\n## Subidos\n"
                    + "".join(f"- {h}\n" for h in hechos) + "\n## Fallos\n" + "".join(f"- {f}\n  - Qué hacer: {que_hacer(f)}\n" for f in fallos)
