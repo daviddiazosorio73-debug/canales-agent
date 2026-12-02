@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-02 17:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-02 18:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mié 25 | [María y Judas: dos principios en la misma cena | Mayordomía ](https://youtu.be/Bjm4UTfAb8M) | [fijar](https://studio.youtube.com/video/Bjm4UTfAb8M/comments) | [editar](https://studio.youtube.com/video/Bjm4UTfAb8M/edit) | [revisar](https://studio.youtube.com/video/Bjm4UTfAb8M/translations) | — |
-| jue 26 | [Siembra de fe: ¿das para recibir multiplicado? Lo que dice l](https://youtu.be/5tjoPx-OzrE) | [fijar](https://studio.youtube.com/video/5tjoPx-OzrE/comments) | [editar](https://studio.youtube.com/video/5tjoPx-OzrE/edit) | — | — |
+| jue 26 | [Siembra de fe: ¿das para recibir multiplicado? Lo que dice l](https://youtu.be/5tjoPx-OzrE) | [fijar](https://studio.youtube.com/video/5tjoPx-OzrE/comments) | [editar](https://studio.youtube.com/video/5tjoPx-OzrE/edit) | [revisar](https://studio.youtube.com/video/5tjoPx-OzrE/translations) | — |
 | vie 27 | [Elige hoy a quién servirás: cómo vencer al egoísmo | Mayordo](https://youtu.be/g_Xd9S0V9ZA) | [fijar](https://studio.youtube.com/video/g_Xd9S0V9ZA/comments) | [editar](https://studio.youtube.com/video/g_Xd9S0V9ZA/edit) | — | — |
 | lun 30 | [¿Cristo vive en ti? La señal que no miente | Mayordomía cris](https://youtu.be/71_hsBLmDzU) | [fijar](https://studio.youtube.com/video/71_hsBLmDzU/comments) | [editar](https://studio.youtube.com/video/71_hsBLmDzU/edit) | — | — |
 | mar 01 | [«Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) | [fijar](https://studio.youtube.com/video/6OGpVDQIwKs/comments) | [editar](https://studio.youtube.com/video/6OGpVDQIwKs/edit) | — | sí |
+| mié 02 | [La iglesia donde nadie decía «es mío»: cuando Cristo la llen](https://youtu.be/MqW8ZpqDu7w) | [fijar](https://studio.youtube.com/video/MqW8ZpqDu7w/comments) | [editar](https://studio.youtube.com/video/MqW8ZpqDu7w/edit) | — | — |
 
 **Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Antes de ser misionero, Bernabé hizo esto con su terreno 🌾 #](https://youtube.com/shorts/NJwcNRYxhOU)
 
