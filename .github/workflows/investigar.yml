@@ -1,8 +1,7 @@
 name: Investigación semanal
 
 on:
-  schedule:
-    - cron: "0 23 * * 6"  # sábado 23:00 UTC (18:00 Lima), antes de que Claude escriba la semana a las 19:52
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
   workflow_dispatch: {}
   push:
     paths: ["canales/*/ruta.json", "scripts/pubmed.py"]

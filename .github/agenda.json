@@ -1,0 +1,75 @@
+{
+ "_nota": "Horarios en UTC. latido.py lanza cada workflow a su hora y recupera los perdidos (recuperar_h, por defecto 6).",
+ "tareas": [
+  {
+   "workflow": "comunidad.yml",
+   "cron": [
+    "23 15 * * *",
+    "23 1 * * *"
+   ]
+  },
+  {
+   "workflow": "investigar.yml",
+   "cron": [
+    "0 23 * * 6"
+   ]
+  },
+  {
+   "workflow": "leccion-semanal.yml",
+   "cron": [
+    "0 17 * * 3",
+    "0 17 * * 4",
+    "0 14 * * 6",
+    "0 20 * * 6",
+    "30 23 * * 6",
+    "0 12 * * 0"
+   ]
+  },
+  {
+   "workflow": "producir.yml",
+   "cron": [
+    "17 * * * *"
+   ],
+   "recuperar_h": 1
+  },
+  {
+   "workflow": "recorrido.yml",
+   "cron": [
+    "41 3 * * *"
+   ]
+  },
+  {
+   "workflow": "tecnologia.yml",
+   "cron": [
+    "41 * * * *"
+   ],
+   "recuperar_h": 1
+  },
+  {
+   "workflow": "top10-semanal.yml",
+   "cron": [
+    "7 12-23 * * 6",
+    "7 0-7 * * 0"
+   ],
+   "inputs": {
+    "prueba": "false",
+    "auto": "true"
+   },
+   "recuperar_h": 1
+  },
+  {
+   "workflow": "verificar-tokens.yml",
+   "cron": [
+    "20 8 * * 1"
+   ]
+  },
+  {
+   "workflow": "vigia-semana.yml",
+   "cron": [
+    "30 4 * * 0",
+    "0 0 * * 0"
+   ],
+   "input_cron": "cron"
+  }
+ ]
+}

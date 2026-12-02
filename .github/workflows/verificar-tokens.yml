@@ -1,9 +1,7 @@
 name: Verificar tokens de YouTube
 
 on:
-  schedule:
-    - cron: "20 7 2 11 *"   # 2-nov 07:20 UTC (02:20 Lima), después del reinicio de la cuota
-    - cron: "20 8 * * 1"    # cada lunes 03:20 Lima
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
   workflow_dispatch: {}
 
 jobs:

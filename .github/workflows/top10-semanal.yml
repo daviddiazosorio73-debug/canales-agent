@@ -3,18 +3,17 @@ name: Top 10 semanal (continentes + mundial)
 on:
   push:
     paths: [".github/top10_lanzar.json"]
-  schedule:
-    # Corte: sábado 23:59 hora LOCAL de cada continente (orden del Fundador, 27-nov-2026). Cada hora del sábado 12:07 UTC
-    # al domingo 07:07 UTC, --auto arma las ediciones cuyo corte ya pasó y las produce y publica al terminar (cascada):
-    # Oceanía (~13:00Z) → Asia (~18:30Z) → África (~22:00Z) → Europa (~23:00Z) → América (~05:00Z dom) → Mundial.
-    - cron: "7 12-23 * * 6"
-    - cron: "7 0-7 * * 0"
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
   workflow_dispatch:
     inputs:
       prueba:
         description: "Solo probar datos y guiones (no publica)"
         type: boolean
         default: true
+      auto:
+        description: "Corrida programada (la lanza latido.yml)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -40,7 +39,7 @@ jobs:
         run: |
           python -c "import json,sys;sys.path.insert(0,'scripts');from runner import token_file;token_file('top10-redes',json.load(open('canales.json'))['top10-redes'])"
           if [ "${{ inputs.prueba }}" = "true" ]; then python scripts/top10_semana.py --prueba; echo '[]' > top10_matriz.json; exit 0; fi
-          python scripts/top10_semana.py $([ "${{ github.event_name }}" = "push" ] && echo --lanzar) $([ "${{ github.event_name }}" = "schedule" ] && echo --auto)
+          python scripts/top10_semana.py $([ "${{ github.event_name }}" = "push" ] && echo --lanzar) $([ "${{ github.event_name }}" = "schedule" -o "${{ inputs.auto }}" = "true" ] && echo --auto)
           for d in $(python -c "import json;print(' '.join(json.load(open('top10_matriz.json'))))"); do python scripts/validate.py "$d"; done
       - id: m
         run: echo "matriz=$(cat top10_matriz.json)" >> "$GITHUB_OUTPUT"

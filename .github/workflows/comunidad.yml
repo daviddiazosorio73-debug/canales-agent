@@ -1,8 +1,6 @@
 name: Comunidad Top 10 (respuestas y metas)
 on:
-  schedule:
-    - cron: "23 15 * * *"   # 10:23 Lima
-    - cron: "23 1 * * *"    # 20:23 Lima
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
   workflow_dispatch: {}
 concurrency:
   group: comunidad

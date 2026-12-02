@@ -1,13 +1,7 @@
 name: Temas de la lección (Escuela Sabática)
 
 on:
-  schedule:
-    - cron: "0 17 * * 3"   # miércoles 12:00 Lima (respaldo ssnet.org con días de anticipación)
-    - cron: "0 17 * * 4"   # jueves 12:00 Lima
-    - cron: "0 14 * * 6"   # sábado 09:00 Lima
-    - cron: "0 20 * * 6"   # sábado 15:00 Lima
-    - cron: "30 23 * * 6"  # sábado 18:30 Lima (antes de la tarea semanal de las 19:52)
-    - cron: "0 12 * * 0"   # domingo 07:00 Lima (respaldo)
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
   workflow_dispatch:
     inputs:
       url:

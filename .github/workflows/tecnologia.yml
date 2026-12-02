@@ -1,8 +1,7 @@
 name: Tecno Log IA - Shorts (7 diarios dom-vie)
 
 on:
-  schedule:
-    - cron: "41 * * * *"   # cada hora
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
   workflow_dispatch: {}
 
 concurrency:

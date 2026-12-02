@@ -1,7 +1,6 @@
 name: MayorDom · Recorrido completo (lista desde la Noche 1)
 on:
-  schedule:
-    - cron: "41 3 * * *"   # 22:41 Lima: usa la cuota que sobra del día (orden del Fundador: empezar el domingo 29-nov en la noche)
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
   workflow_dispatch: {}
 concurrency:
   group: recorrido
