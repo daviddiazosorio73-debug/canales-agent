@@ -36,7 +36,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-09T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulin and pressure: how long did something come to light? #shorts",
+        "description": "Spirulin and pressure: how long did something come to light?\n\npubMed:\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina Supplementation on Blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Clinical Trials. Phytoher Res. 2025, 39 (1): 397-412 (online: nov-2024). https: / / pubmed.ncbi.nlm.nih.gov / 39529406 / · https: / / doi.org / 10.1002 / ptr.8377\n\nEducational content for more than 18 years old. Do not substitute for medical care: check with your doctor before changing your food, physical activity or treatment. Narration with synthetic voice. Cryptline."
+      },
+      "pt": {
+        "title": "Espirulina e pressão: quanto tempo algo veio à tona? #shorts",
+        "description": "Espirulina e pressão: quanto tempo algo veio à tona?\n\nPubMed:\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina Suplementation on Blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Clinical Trials. Phytoher Res. 2025, 39 (1): 397-412 (online: nov-2024). https: // pubmed. ncbi. nlm. nih. gov / 39529406 / · https: // doi.org / 10. 1002 / ptr. 8377\n\nConteúdo educacional para mais de 18 anos. Não substitua os cuidados médicos: consulte o seu médico antes de alterar a sua alimentação, actividade física ou tratamento. Narração com voz sintética. Criptalina."
+      },
+      "ar": {
+        "title": "سبولين والضغط: كم من الوقت جاء شيء إلى الضوء؟ #shorts",
+        "description": "سبولين والضغط: كم من الوقت جاء شيء إلى الضوء؟\n\n-\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina supplementation on blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analyv of Randomized Clinical Trial24. https: / pubmed.ncbi.nlm.nih.gov / 39529406 / · https: / / doi.org / 10.1002 / ptr.8377\n\nالمحتوى التعليمي لأكثر من 18 سنة. لا تستبدلي الرعاية الطبية: تفقدي مع طبيبك قبل تغيير طعامك أو نشاطك الجسدي أو العلاج الغضب مع الصوت الاصطناعي مشفرة"
+      },
+      "zh-Hans": {
+        "title": "螺旋素与压力:有什么东西曝光多久了?. #shorts",
+        "description": "螺旋素与压力:有什么东西曝光多久了?.\n\n阴茎 :\n• Shiri H、Yasbolagi Sharahi J、Alizadeh Sani M、Mousavi SMJ、Nematollahi MH、Soleimani AA等,《螺旋藻对成年人血压的补充:随机临床试验的GRADE评估系统审查和元分析》,Phytoher Res. 2025, 39(1): 397-412(在线:nov-2024)。 https: // pubmed.ncbi.nlm.nih.gov / 39529406 / / https: // doi.org / 10.1002 / ptr.8377 互联网档案馆的存檔,存档日期2013-07-02.\n\n18岁以上教育内容. 不得替代医疗:在改变食物、身体活动或治疗之前与医生联系。 以合成声闻. 密码"
+      },
+      "ko": {
+        "title": "Spirulin 및 압력 : 얼마나 오래 빛에 와서 했습니까? #shorts",
+        "description": "Spirulin 및 압력 : 얼마나 오래 빛에 와서 했습니까?\n\npubMed:\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA 등. 성인의 혈압에 Spirulina 보충의 효과 : 무작위 임상 시험의 GRADE-Assessed Systematic 검토 및 Meta-Analysis. Phytoher Res. 2025, 39 (1) : 397-412 (온라인 : nov-2024). https : / / pubmed.ncbi.nlm.nih.gov / 39529406 / · https : / / doi.org / 10.1002 / ptr.8377\n\n18 세 이상 교육 내용. 치료에 대 한 대체 하지 마십시오: 당신의 의사와 함께 당신의 음식, 신체 활동 또는 치료를 변경 하기 전에. 합성 목소리와 비교. 암호화."
+      }
+    }
   },
   "escenas": [
     {
@@ -47,7 +69,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "calendar pages weeks"
-      }
+      },
+      "texto_en": "If anyone tells you that your spirulin drops your pressure in a week, check this out.",
+      "texto_pt": "Se alguém lhe disser que a sua espirulina diminui a pressão dentro de uma semana, veja isto.",
+      "texto_ar": "إذا قال لك أحد أن سبيرولين الخاص بك قطرة الضغط الخاص بك في أسبوع، تحقق من هذا.",
+      "texto_zh": "如果有人告诉你 你的螺旋素一周后会减压 看看这个",
+      "texto_ko": "누군가가 당신의 spirulin이 일주일에 압력을 떨어뜨리면 이것을 확인하십시오."
     },
     {
       "id": "mensaje",
@@ -56,7 +83,19 @@
       "emocion": "agil",
       "visual": {
         "query": "hourglass sand time"
-      }
+      },
+      "texto_en": "At Shiri's review of two thousand and twenty-four, the drops of pressure remained at an intervention of more than eight weeks. On average, systolic decreased more than four millimeters and diastolic more than two, with moderate certainty and a great deal of variation between studies. And because of the few trials there were, they couldn't figure out what dose's best. It's a small and slow effect, not immediate. Keep this video and share with someone I can serve. Check with your doctor before making changes. Follow us at Cryptline for more health science.",
+      "texto_pt": "Na revisão de Shiri de dois mil e vinte e quatro, as quedas de pressão permaneceram em uma intervenção de mais de oito semanas. Em média, a sistólica diminuiu mais de quatro milímetros e a diastólica mais de dois, com moderada certeza e grande variação entre os estudos. E por causa dos poucos testes que houve, eles não conseguiram descobrir qual é a melhor dose. É um efeito pequeno e lento, não imediato. Mantenha este vídeo e compartilhe com alguém que eu possa servir. Consulte o seu médico antes de fazer alterações. Siga-nos na Criptline para mais ciências da saúde.",
+      "texto_ar": "في استعراض (شيري) لألفي وأربعة وعشرون، كانت قطرات الضغط لا تزال في تدخل لأكثر من ثمانية أسابيع. وفي المتوسط، تناقصت الأنسجة أكثر من أربعة مليمترات وتسببت في اضطرابات أكثر من مئتين، مع قدر معتدل من اليقين ودرجة كبيرة من التباين بين الدراسات. وبسبب التجارب القليلة هناك، لم يتمكنوا من معرفة ما هي أفضل الجرعة. إنه تأثير صغير وبطيء ليس فورياً احتفظي بهذا الفيديو واشاركي شخص يمكنني خدمته تحقق مع طبيبك قبل إجراء التغييرات إتبعنا في (كريبتلين) لمزيد من العلوم الصحية",
+      "texto_zh": "在希里检讨两千二十四人时,压力的下降仍然停留在8周以上的干预. 平均来说,节律下降超过4毫米,分泌超过2个,具有中等的确定性,并且研究之间有很大的差异. 并且因为试验次数很少,他们无法知道什么是最佳剂量. 这是一个小而缓慢的效果,不是即刻的. 留着这段视频 和我能服务的人分享 在修改前先去找医生 跟随我们在密码线 更多的健康科学。",
+      "texto_ko": "Shiri의 2 천과 20 4 월의 리뷰에서 압력의 방울은 8 주 이상의 개입에 남아 있습니다. 평균적으로, systolic는 4 밀리미터 이상 감소하고 2개 이상 diastolic, 온건한 특정과 학문 사이 변화의 중대한 거래. 몇몇 예심 때문에, 그들은 어떤 복용량의 베스트를 알아낼 수 없었습니다. 그것은 작고 느린 효과, 즉시. 이 비디오를 유지하고 누군가와 공유 할 수 있습니다. 변경하기 전에 의사와 확인. 더 많은 건강 과학을위한 Cryptline에서 우리를 따르라."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
