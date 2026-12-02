@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-02 12:35 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-02 14:39 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,19 +13,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | lun 30 | [¿Cristo vive en ti? La señal que no miente | Mayordomía cris](https://youtu.be/71_hsBLmDzU) | [fijar](https://studio.youtube.com/video/71_hsBLmDzU/comments) | [editar](https://studio.youtube.com/video/71_hsBLmDzU/edit) | — | — |
 | mar 01 | [«Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) | [fijar](https://studio.youtube.com/video/6OGpVDQIwKs/comments) | [editar](https://studio.youtube.com/video/6OGpVDQIwKs/edit) | — | sí |
 
-**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Una iglesia donde nadie decía: esto es mío 🤝 #shorts](https://youtube.com/shorts/K6DFA8Q38FY)
+**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Antes de ser misionero, Bernabé hizo esto con su terreno 🌾 #](https://youtube.com/shorts/NJwcNRYxhOU)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: La iglesia casi se divide. Así lo resolvieron 🤝 #shorts](https://youtube.com/shorts/0yUh1pwXY2Q)
+**Escuchar:** [Short: Una queja en la iglesia que terminó en crecimiento 📈 #shorts](https://youtube.com/shorts/f67p00UKDGI)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: A igreja quase se dividiu. Veja como resolveram 🤝 #shorts](https://youtube.com/shorts/tr5Oj-X12Gk)
+**Escuchar:** [Short: Uma reclamação na igreja que terminou em crescimento 📈 #shor](https://youtube.com/shorts/qK6GYyMOWRo)
 
 ## Top 10 Redes Sociales
 
@@ -54,7 +54,7 @@ Sin videos largos publicados esta semana.
 | dom 29 | [Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) | [fijar](https://studio.youtube.com/video/sNvZJREBPbY/comments) | [editar](https://studio.youtube.com/video/sNvZJREBPbY/edit) | — | sí |
 | mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | — | sí |
 
-**Escuchar:** [largo: ¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) · [Short: Espirulina: «pocos ensayos y calidad media». ¿Qué significa?](https://youtube.com/shorts/Dvvam2DyISA)
+**Escuchar:** [largo: ¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) · [Short: Espirulina: ¿de dónde sale lo de 3 a 10 gramos al día? #shor](https://youtube.com/shorts/5B7GdsB4LjQ)
 
 ## Salud por el buen comer
 

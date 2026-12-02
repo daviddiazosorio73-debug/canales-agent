@@ -8,6 +8,7 @@ PyJWT==2.10.1
 PyYAML==6.0.3
 Pygments==2.19.2
 Twisted==25.5.0
+WALinuxAgent==2.15.0.1
 aiofiles==24.1.0
 aiohappyeyeballs==2.7.1
 aiohttp==3.14.5
@@ -57,13 +58,12 @@ distlib==0.4.4
 distro-info==1.15+ubuntu0.1
 distro==1.9.0
 docopt==0.6.2
-ec2-hibinit-agent==1.0.9
 edge-tts==7.4.2
 einops==0.8.2
 emoji==2.16.0
 fastapi==0.163.2
 ffmpy==1.0.0
-filelock==4.3.2
+filelock==4.3.0
 flatbuffers==25.12.19
 frozenlist==1.8.0
 fsspec==2026.9.0
@@ -71,7 +71,7 @@ google-api-core==2.44.0
 google-api-python-client==2.202.0
 google-auth-httplib2==0.4.4
 google-auth-oauthlib==1.5.0
-google-auth==2.63.1
+google-auth==2.63.2
 googleapis-common-protos==1.76.0
 gradio==6.8.0
 gradio_client==2.2.0
@@ -135,7 +135,7 @@ pandas==3.1.2
 pexpect==4.9.0
 pillow==12.3.0
 pipx==1.17.10
-platformdirs==4.14.9
+platformdirs==4.14.8
 pooch==1.9.0
 pre_commit==4.7.0
 preshed==3.0.15
