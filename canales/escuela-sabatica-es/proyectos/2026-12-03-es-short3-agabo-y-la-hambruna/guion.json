@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-04T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A prophet announced a global famine. What the church did 🌾 #shorts",
+        "description": "A prophet foretold a great famine. What the church did is the real lesson. Acts 11:27–30; Acts 21:9 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Um profeta anunciou uma fome mundial. O que a Igreja fez 🌾 #shorts",
+        "description": "Um profeta anunciou uma grande fome. O que a igreja fez é a verdadeira lição. Atos 11:27-30; Atos 21:9 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "أعلن نبي عن مجاعة عالمية. ماذا فعلت الكنيسة 🌾 #shorts",
+        "description": "أعلن نبي عن مجاعة كبيرة. ما فعلته الكنيسة هو الدرس الحقيقي. أعمال الرسل 11: 27-30؛ أعمال الرسل 21: 9 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一位先知预言了全球饥荒。教会的举措 🌾 #shorts",
+        "description": "一位先知预言了一场大饥荒。教会所做的事情才是真正的教训。使徒行传 11:27-30；使徒行传 21:9 订阅以获取更多 1 分钟安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "한 선지자가 전 세계적인 기근을 예고했습니다. 교회가 한 일 🌾 #shorts",
+        "description": "한 선지자가 큰 기근을 예고했습니다. 교회가 한 일이 진정한 교훈입니다. 사도행전 11:27-30; 사도행전 21:9 1분 안식교 학교 콘텐츠를 더 보려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "dry cracked earth and wheat stalks"
-      }
+      },
+      "texto_en": "A prophet announced a great famine. What the church did is the real lesson.",
+      "texto_pt": "Um profeta anunciou uma grande fome. O que a igreja fez é a verdadeira lição.",
+      "texto_ar": "أعلن نبي عن مجاعة كبيرة. ما فعلته الكنيسة هو الدرس الحقيقي.",
+      "texto_zh": "一位先知预言了一场大饥荒。教会所做的事情才是真正的教训。",
+      "texto_ko": "한 선지자가 큰 기근을 예고했습니다. 교회가 한 일이 진정한 교훈입니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "hands passing sacks of grain"
-      }
+      },
+      "texto_en": "Acts 11:27–30 tells us that the prophet Agabus announced, by the Spirit, a great famine throughout the whole world, which occurred during the reign of Emperor Claudius. The disciples did not remain merely curious: each one, according to what he had, sent aid to the brothers in Judea. And Acts 21:9 mentions that Philip's four daughters were prophesying. The prophetic gift remained active in the church, even though those messages were not written in the Bible. Adventists recognize such a gift in Ellen G. White: authentic, but always subject to the Bible. Comment on \"The gift continues.\"",
+      "texto_pt": "Atos 11, 27 a 30, relata que o profeta Ágabo anunciou, pelo Espírito, uma grande fome em toda a terra, que ocorreu no tempo do imperador Cláudio. Os discípulos não se limitaram à curiosidade: cada um, de acordo com o que tinha, enviou ajuda aos irmãos da Judeia. E Atos 21:9 menciona que as quatro filhas de Filipe profetizavam. O dom profético permaneceu ativo na igreja, embora essas mensagens não tenham sido escritas na Bíblia. Os adventistas reconhecem um dom como esse em Elena G. de White: autêntico, mas sempre sujeito à Bíblia. Comente \"O dom continua\".",
+      "texto_ar": "في سفر أعمال الرسل الإصحاح الحادي عشر، والآيات من سبعة وعشرين إلى ثلاثين، يُروى أن النبي أغابوس تنبأ، بإلهام من الروح القدس، بمجاعة عظيمة في كل الأرض، والتي حدثت في عهد الإمبراطور كلوديوس. لم يكتفِ التلاميذ بالفضول: بل أرسل كل واحد منهم، حسب ما كان لديه، معونةً إلى الإخوة في اليهودية. ويذكر سفر أعمال الرسل الإصحاح الحادي والعشرين، الآية التاسعة، أن بنات فيلبس الأربع كن يتنبأن. ظلت الموهبة النبوية نشطة في الكنيسة، على الرغم من أن هذه الرسائل لم تُكتب في الكتاب المقدس. يعترف الأدفنتست بوجود مثل هذه الموهبة لدى إيلين جي. وايت: إنها موهبة حقيقية، ولكنها تخضع دائمًا للكتاب المقدس. علق قائلًا \"الموهبة مستمرة\".",
+      "texto_zh": "《使徒行传》第十一章第二十七节至第三十章记载，先知亚甲奉圣灵的感动预言，说天下将有大饥荒。这事在革老丢作皇帝的时候果然发生了。门徒们并没有止步于好奇：他们每个人都根据自己的能力向犹太的弟兄们提供了帮助。《使徒行传》二十一章九节提到腓利有四个女儿都在作先知。 先知恩赐在教会中仍然发挥作用，尽管这些信息并未被写入圣经。基督复临安息日会信徒承认怀爱伦（Elena G. de White）拥有这样的恩赐：这一恩赐是真实的，但始终以圣经为准。请评论“恩赐仍在”。",
+      "texto_ko": "사도행전 11장 27~30절은 선지자 아가보가 성령의 감동으로 온 세상에 큰 기근이 있을 것이라고 예언했는데, 이는 클라우디우스 황제 때에 일어났다고 전합니다. 제자들은 호기심에 그치지 않았습니다. 각자 가진 것을 따라 유대에 있는 형제들에게 구호품을 보냈습니다. 그리고 사도행전 21장 9절은 빌립의 네 딸이 예언했다고 언급합니다. 이러한 메시지가 성경에 기록되지 않았음에도 불구하고 예언의 은사는 교회에서 계속 활동했습니다. 재림교도들은 엘런 G. 화이트에게서 그러한 은사를 인정합니다. 그것은 진실되지만 항상 성경에 종속됩니다. \"은사는 계속됩니다\"에 대해 의견을 남겨주세요."
     }
   ],
   "audios_extra": {
