@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-01 06:29 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-02 05:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,25 +7,25 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 24 | [Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) | [fijar](https://studio.youtube.com/video/_-cCZx0ORcw/comments) | [editar](https://studio.youtube.com/video/_-cCZx0ORcw/edit) | [revisar](https://studio.youtube.com/video/_-cCZx0ORcw/translations) | sí |
-| mié 25 | [María y Judas: dos principios en la misma cena | Mayordomía ](https://youtu.be/Bjm4UTfAb8M) | [fijar](https://studio.youtube.com/video/Bjm4UTfAb8M/comments) | [editar](https://studio.youtube.com/video/Bjm4UTfAb8M/edit) | — | — |
+| mié 25 | [María y Judas: dos principios en la misma cena | Mayordomía ](https://youtu.be/Bjm4UTfAb8M) | [fijar](https://studio.youtube.com/video/Bjm4UTfAb8M/comments) | [editar](https://studio.youtube.com/video/Bjm4UTfAb8M/edit) | [revisar](https://studio.youtube.com/video/Bjm4UTfAb8M/translations) | — |
 | jue 26 | [Siembra de fe: ¿das para recibir multiplicado? Lo que dice l](https://youtu.be/5tjoPx-OzrE) | [fijar](https://studio.youtube.com/video/5tjoPx-OzrE/comments) | [editar](https://studio.youtube.com/video/5tjoPx-OzrE/edit) | — | — |
 | vie 27 | [Elige hoy a quién servirás: cómo vencer al egoísmo | Mayordo](https://youtu.be/g_Xd9S0V9ZA) | [fijar](https://studio.youtube.com/video/g_Xd9S0V9ZA/comments) | [editar](https://studio.youtube.com/video/g_Xd9S0V9ZA/edit) | — | — |
 | lun 30 | [¿Cristo vive en ti? La señal que no miente | Mayordomía cris](https://youtu.be/71_hsBLmDzU) | [fijar](https://studio.youtube.com/video/71_hsBLmDzU/comments) | [editar](https://studio.youtube.com/video/71_hsBLmDzU/edit) | — | — |
+| mar 01 | [«Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) | [fijar](https://studio.youtube.com/video/6OGpVDQIwKs/comments) | [editar](https://studio.youtube.com/video/6OGpVDQIwKs/edit) | — | sí |
 
-**Escuchar:** [largo: Diezmo y devorador: ¿Dios te castiga si no diezmas?](https://youtu.be/_-cCZx0ORcw) · [Short: Si Cristo entrara hoy a tu casa, ¿qué cambiaría primero? 🚪 #](https://youtube.com/shorts/KiBN4eCUWC8)
+**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Le regalaron todo para el sacrificio y el rey dijo que no. ¿](https://youtube.com/shorts/2U_-RbrnAak)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Una sola orden y la tormenta se calló 🌊 #shorts](https://youtube.com/shorts/Wn938zcZAjY)
+**Escuchar:** [Short: Jesús definió la verdad en 4 palabras ✨ #shorts](https://youtube.com/shorts/lH7EmixuH1A)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Uma ordem só e a tempestade se calou 🌊 #shorts](https://youtube.com/shorts/MRrzlVKkPbU)
+**Escuchar:** [Short: Jesus definiu a verdade numa frase curta ✨ #shorts](https://youtube.com/shorts/5RmfX3oTigA)
 
 ## Top 10 Redes Sociales
 
@@ -50,11 +50,11 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 24 | [Estar sentado 8 horas al día: ¿cuánto movimiento compensa el](https://youtu.be/R7AwvjAMLSA) | [fijar](https://studio.youtube.com/video/R7AwvjAMLSA/comments) | [editar](https://studio.youtube.com/video/R7AwvjAMLSA/edit) | [revisar](https://studio.youtube.com/video/R7AwvjAMLSA/translations) | sí |
-| vie 27 | [Frutas y verduras: ¿5 al día es un mito? Lo que dice la cien](https://youtu.be/qJGVwwkoZek) | [fijar](https://studio.youtube.com/video/qJGVwwkoZek/comments) | [editar](https://studio.youtube.com/video/qJGVwwkoZek/edit) | — | sí |
+| vie 27 | [Frutas y verduras: ¿5 al día es un mito? Lo que dice la cien](https://youtu.be/qJGVwwkoZek) | [fijar](https://studio.youtube.com/video/qJGVwwkoZek/comments) | [editar](https://studio.youtube.com/video/qJGVwwkoZek/edit) | [revisar](https://studio.youtube.com/video/qJGVwwkoZek/translations) | sí |
 | dom 29 | [Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) | [fijar](https://studio.youtube.com/video/sNvZJREBPbY/comments) | [editar](https://studio.youtube.com/video/sNvZJREBPbY/edit) | — | sí |
+| mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) · [Short: Espirulina: ¿natural significa seguro? Lo que pide una revis](https://youtube.com/shorts/4v6ePFnk3Mw)
+**Escuchar:** [largo: ¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) · [Short: Espirulina y seguridad: dos revisiones que no dicen lo mismo](https://youtube.com/shorts/9COIccvHUyU)
 
 ## Salud por el buen comer
 

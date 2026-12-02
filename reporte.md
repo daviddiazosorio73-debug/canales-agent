@@ -1,21 +1,22 @@
-# Último reporte (2026-12-01 10:55 UTC)
+# Último reporte (2026-12-02 09:00 UTC)
 
 ## Subidos
-- parachique (espejo de escuela-sabatica-es): 2026-12-02-es-short1-concilio-de-jerusalen → https://youtu.be/pMVdSSIdo2E
-- escuela-sabatica-es: 2026-12-02-es-short1-concilio-de-jerusalen: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
-- escuela-sabatica-es: 2026-12-02-es-short1-concilio-de-jerusalen → https://youtu.be/0yUh1pwXY2Q
-- escola-sabatina-pt: 2026-12-02-pt-short1-concilio-de-jerusalem: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
-- escola-sabatina-pt: 2026-12-02-pt-short1-concilio-de-jerusalem → https://youtu.be/tr5Oj-X12Gk
-- escuela-sabatica-es: 2026-12-02-es-short2-siete-servidores: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
-- escuela-sabatica-es: 2026-12-02-es-short2-siete-servidores → https://youtu.be/f67p00UKDGI
-- escola-sabatina-pt: 2026-12-02-pt-short2-sete-servidores: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
-- escola-sabatina-pt: 2026-12-02-pt-short2-sete-servidores → https://youtu.be/qK6GYyMOWRo
-- parachique (espejo de mayordom): 2026-12-02-es-short1-nadie-decia-mio → https://youtu.be/ArfUVh0c-uU
-- mayordom: 2026-12-02-es-short1-nadie-decia-mio: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
-- mayordom: 2026-12-02-es-short1-nadie-decia-mio → https://youtu.be/K6DFA8Q38FY
-- mayordom: 2026-12-02-es-short2-bernabe-vendio: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
-- mayordom: 2026-12-02-es-short2-bernabe-vendio → https://youtu.be/NJwcNRYxhOU
-- cryptuline: 2026-12-07-es-short3-cansados-y-cargados: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
-- cryptuline: 2026-12-07-es-short3-cansados-y-cargados → https://youtu.be/eiGqd9gwIZk
+- escuela-sabatica-es: 2026-12-02-es-short3-consejo-de-jetro: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
+- escuela-sabatica-es: 2026-12-02-es-short3-consejo-de-jetro → https://youtu.be/wrHzLS-NAHc
+- escola-sabatina-pt: 2026-12-02-pt-short3-conselho-de-jetro: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
+- escola-sabatina-pt: 2026-12-02-pt-short3-conselho-de-jetro → https://youtu.be/xY5S2h6mzmw
+- parachique (espejo de escuela-sabatica-es): 2026-12-03-es-short1-profetas-sin-libro → https://youtu.be/4k5oX9zjysQ
+- escuela-sabatica-es: 2026-12-03-es-short1-profetas-sin-libro: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
+- escuela-sabatica-es: 2026-12-03-es-short1-profetas-sin-libro → https://youtu.be/JHn44URtb70
+- escola-sabatina-pt: 2026-12-03-pt-short1-profetas-sem-livro: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
+- escola-sabatina-pt: 2026-12-03-pt-short1-profetas-sem-livro → https://youtu.be/okNAcVZuaGI
+- escuela-sabatica-es: 2026-12-03-es-short2-hulda-la-profetisa: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
+- escuela-sabatica-es: 2026-12-03-es-short2-hulda-la-profetisa → https://youtu.be/7feWqYnXSZE
+- escola-sabatina-pt: 2026-12-03-pt-short2-hulda-a-profetisa: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
+- escola-sabatina-pt: 2026-12-03-pt-short2-hulda-a-profetisa → https://youtu.be/zc9YHJ9g99A
+- mayordom: 2026-12-02-es-sermon-iglesia-llena-de-cristo: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
+- mayordom: 2026-12-02-es-sermon-iglesia-llena-de-cristo → https://youtu.be/MqW8ZpqDu7w
+- mayordom: 2026-12-02-es-short3-se-dieron-primero: pistas de idioma listas para Studio → release «audios-extra-2026-S49»
+- mayordom: 2026-12-02-es-short3-se-dieron-primero → https://youtu.be/jEPd7z7IZPU
 
 ## Fallos
