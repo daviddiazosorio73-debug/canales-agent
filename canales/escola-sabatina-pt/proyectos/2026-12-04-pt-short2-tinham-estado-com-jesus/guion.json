@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-04T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "No formal education, but they left the wise speechless 🎓 #shorts",
+        "description": "They had no degree or formal education. Even so, the wise men of the time were speechless. Acts 4:13, 20 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "بدون دراسة، لكنهم تركوا الحكماء عاجزين عن الكلام 🎓 #shorts",
+        "description": "لم يكن لديهم شهادة علمية أو دراسة رسمية. ومع ذلك، لم يتمكن حكماء ذلك العصر من الرد. أعمال الرسل 4: 13، 20 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "没有受过教育，却让智者哑口无言 🎓 #shorts",
+        "description": "他们既没有文凭，也没有接受过正规教育。尽管如此，当时的智者们也哑口无言。使徒行传 4:13、20 订阅，即可在 1 分钟内了解更多安息日学的内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "공부하지 않았지만 현자들을 할 말을 잃게 만들었습니다 🎓 #shorts",
+        "description": "그들은 학위도 없고 정규 교육도 받지 못했습니다. 그럼에도 불구하고 당시의 지식인들은 할 말을 잃었습니다. 사도행전 4:13, 20 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "fishermen nets on boat at dawn"
-      }
+      },
+      "texto_en": "They had no degree or formal education. Even so, the wise men of the time were speechless.",
+      "texto_ar": "لم يكن لديهم شهادة علمية أو دراسة رسمية. ومع ذلك، لم يكن لدى حكماء ذلك العصر ما يقولونه.",
+      "texto_zh": "他们既没有文凭，也没有接受过正规教育。尽管如此，当时的智者们也哑口无言。",
+      "texto_ko": "그들은 학위도 없고 정규 교육도 받지 못했습니다. 그럼에도 불구하고 당시의 현자들은 할 말을 잃었습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,11 @@
       "emocion": "agil",
       "visual": {
         "query": "two friends walking on stone road at sunrise"
-      }
+      },
+      "texto_en": "Acts 4:13 tells us that the council saw the courage of Peter and John and, knowing that they were uneducated, ordinary men, they were amazed. And then they recognized that they had been with Jesus. That was the secret. When they were ordered to be silent, they replied, in verse twenty, that they could not stop speaking about what they had seen and heard. Speaking with authority is not about raising your voice or using difficult words: it's about sharing what you have experienced with Jesus. No one can argue with your experience with Him. What have you seen and heard? Write a sentence in the comments.",
+      "texto_ar": "يروي سفر أعمال الرسل الأصحاح الرابع، الآية الثالثة عشر، أن المجلس رأى شجاعة بطرس ويوحنا، وعندما علم أنهما رجلان أميان ومن عامة الشعب، تعجب. وعندئذ أدركوا أنهم كانوا مع يسوع. كان هذا هو السر. عندما أمرهم أن يصمتوا، أجابوا، في الآية العشرين، أنهم لا يستطيعون التوقف عن الحديث عما رأوه وسمعوه. التحدث بسلطة لا يعني رفع الصوت أو استخدام كلمات صعبة: بل يعني سرد ما عشته مع يسوع. لا أحد يستطيع أن يناقش تجربتك معه. ما الذي رأيته وسمعته بالفعل؟ اكتب جملة واحدة في التعليقات.",
+      "texto_zh": "《使徒行传》第四章第十三节记载，公会看到彼得和约翰的勇气，知道他们是没学问的普通人，就感到很惊奇。于是他们认出他们曾与耶稣在一起。这就是秘密所在。当他们被命令闭嘴时，他们在第20节中回答说，他们不能不谈论自己所见所闻。有权威地说话并不是要提高嗓门或使用晦涩的词语：而是要讲述你与耶稣一同经历过的事情。 没有人能够质疑您与祂的经历。您都曾见过和听过什么？请在评论区用一句话写下来。",
+      "texto_ko": "사도행전 4장 13절은 공회가 베드로와 요한의 담대함을 보고, 그들이 학문이 없고 평범한 사람들임을 알고 놀랐다고 전합니다. 그리고 그들이 예수님과 함께 있었음을 알아챘습니다. 그것이 비밀이었습니다. 그들이 침묵하라고 명령하자, 20절에서 그들은 자기가 보고 들은 것을 말하지 않을 수 없다고 대답했습니다. 권위를 가지고 말한다는 것은 목소리를 높이거나 어려운 단어를 사용하는 것이 아니라 예수님과 함께 경험한 것을 이야기하는 것입니다. 아무도 그분과의 경험에 대해 논쟁할 수 없습니다. 여러분은 무엇을 보고 들으셨나요? 댓글에 한 문장으로 적어 주세요."
     }
   ],
   "audios_extra": {
