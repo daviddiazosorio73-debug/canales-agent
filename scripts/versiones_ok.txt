@@ -63,12 +63,12 @@ einops==0.8.2
 emoji==2.16.0
 fastapi==0.163.2
 ffmpy==1.0.0
-filelock==4.3.0
+filelock==4.3.2
 flatbuffers==25.12.19
 frozenlist==1.8.0
 fsspec==2026.9.0
 google-api-core==2.45.0
-google-api-python-client==2.202.0
+google-api-python-client==2.203.0
 google-auth-httplib2==0.4.4
 google-auth-oauthlib==1.5.0
 google-auth==2.63.2
@@ -135,7 +135,7 @@ pandas==3.1.2
 pexpect==4.9.0
 pillow==12.3.0
 pipx==1.17.10
-platformdirs==4.14.8
+platformdirs==4.14.9
 pooch==1.9.0
 pre_commit==4.7.0
 preshed==3.0.15
@@ -184,7 +184,7 @@ shellingham==1.5.4
 sherpa-onnx-core==1.13.8
 sherpa_onnx==1.13.8
 six==1.17.0
-smart_open==10.0.1
+smart_open==10.0.2
 sos==4.11.2
 soundfile==0.14.0
 soupsieve==4.1.4
