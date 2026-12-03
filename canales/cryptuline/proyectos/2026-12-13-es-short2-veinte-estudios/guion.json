@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-13",
+  "tema": "Espirulina y colesterol: 20 estudios y 1 076 personas",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "20 ESTUDIOS",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y colesterol: 20 estudios y 1 076 personas #shorts",
+    "descripcion": "Espirulina y colesterol: 20 estudios y 1 076 personas.\n\nEn resumen: Un metaanálisis de 2023 (20 estudios, 1 076 participantes) asoció la espirulina con menos LDL, colesterol total y triglicéridos y algo más de HDL; un metaanálisis de 2025 no halló efecto significativo.\n\n📚 Fuentes (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trindade F, Saraiva F, Vitorino R, Barros R, Lima PA, Leite-Moreira A, Ferreira JP, S Barros A, Miranda IM. The Role of Chlorella and Spirulina as Adjuvants of Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomised Controlled Trials. Nutrients. 2025;17(6):943. https://pubmed.ncbi.nlm.nih.gov/40289965/ · https://doi.org/10.3390/nu17060943\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Un metaanálisis de 2023 (20 estudios, 1 076 participantes) asoció la espirulina con menos LDL, colesterol total y triglicéridos y algo más de HDL; un metaanálisis de 2025 no halló efecto significativo.",
+    "preguntas": [
+      "¿La espirulina baja el colesterol?",
+      "¿Cuántos estudios hay sobre espirulina y colesterol?",
+      "¿La espirulina sube el HDL?"
+    ],
+    "tags": [
+      "colesterol",
+      "metaanálisis",
+      "triglicéridos",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-13T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "20 ESTUDIOS",
+      "texto": "Veinte estudios, más de mil personas y una sola pregunta: ¿la espirulina mejora el colesterol?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "blood test tube laboratory close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Rahnama y su equipo publicaron en dos mil veintitrés, en la revista Pharmacological Research, un metaanálisis de ensayos aleatorizados en humanos: veinte estudios y mil setenta y seis participantes. Este estudio encontró que la espirulina se asoció con menos colesterol LDL, colesterol total y triglicéridos, y algo más de colesterol HDL, frente a los grupos de control. Suena bien, pero no es toda la historia: otro metaanálisis, de dos mil veinticinco, no encontró un efecto significativo. El martes te explico por qué. Y nunca dejes un medicamento por un suplemento. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Rahnama I, 2023 · Pharmacol Res",
+      "emocion": "agil",
+      "visual": {
+        "query": "scientist reading research papers desk"
+      }
+    }
+  ]
+}

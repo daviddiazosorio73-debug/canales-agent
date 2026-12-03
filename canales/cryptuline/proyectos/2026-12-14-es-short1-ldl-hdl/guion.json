@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-14",
+  "tema": "LDL y HDL en 60 segundos: qué mide tu análisis",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿LDL O HDL?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "LDL y HDL en 60 segundos: qué mide tu análisis #shorts",
+    "descripcion": "LDL y HDL en 60 segundos: qué mide tu análisis.\n\nEn resumen: El LDL en exceso se asocia con placas en las arterias y el HDL ayuda a retirar colesterol; un metaanálisis de 2023 asoció la espirulina con menos LDL y algo más de HDL, con evidencia aún mixta.\n\n📚 Fuentes (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trindade F, Saraiva F, Vitorino R, Barros R, Lima PA, Leite-Moreira A, Ferreira JP, S Barros A, Miranda IM. The Role of Chlorella and Spirulina as Adjuvants of Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomised Controlled Trials. Nutrients. 2025;17(6):943. https://pubmed.ncbi.nlm.nih.gov/40289965/ · https://doi.org/10.3390/nu17060943\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "El LDL en exceso se asocia con placas en las arterias y el HDL ayuda a retirar colesterol; un metaanálisis de 2023 asoció la espirulina con menos LDL y algo más de HDL, con evidencia aún mixta.",
+    "preguntas": [
+      "¿Qué diferencia hay entre LDL y HDL?",
+      "¿La espirulina baja el LDL?",
+      "¿Qué es el colesterol bueno?"
+    ],
+    "tags": [
+      "LDL",
+      "HDL",
+      "colesterol",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-14T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿LDL O HDL?",
+      "texto": "Colesterol bueno y colesterol malo. ¿Sabes de verdad qué significa cada uno?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "heart anatomy model doctor desk"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El colesterol LDL es el llamado malo: en exceso se asocia con placas en las arterias. El HDL es el llamado bueno: ayuda a retirar colesterol. En el metaanálisis de Rahnama, de dos mil veintitrés, con veinte estudios en humanos, la espirulina se asoció con menos LDL y algo más de HDL. Pero son marcadores en sangre, no desenlaces como infartos, y otro metaanálisis no encontró un efecto significativo. Lo primero es conocer tus números: pide a tu médico que te explique tu último análisis. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Rahnama I, 2023 · Pharmacol Res",
+      "emocion": "agil",
+      "visual": {
+        "query": "doctor explaining lab results patient"
+      }
+    }
+  ]
+}

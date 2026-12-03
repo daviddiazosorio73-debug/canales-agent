@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-15",
+  "tema": "¿Bajó el colesterol con espirulina en este metaanálisis?",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿BAJÓ?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿Bajó el colesterol con espirulina en este metaanálisis? #shorts",
+    "descripcion": "¿Bajó el colesterol con espirulina en este metaanálisis?.\n\nEn resumen: Un metaanálisis de 2025 con 9 ensayos de espirulina no halló efecto significativo en los lípidos; solo una tendencia no confirmada a menos colesterol total.\n\n📚 Fuentes (PubMed):\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trindade F, Saraiva F, Vitorino R, Barros R, Lima PA, Leite-Moreira A, Ferreira JP, S Barros A, Miranda IM. The Role of Chlorella and Spirulina as Adjuvants of Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomised Controlled Trials. Nutrients. 2025;17(6):943. https://pubmed.ncbi.nlm.nih.gov/40289965/ · https://doi.org/10.3390/nu17060943\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Un metaanálisis de 2025 con 9 ensayos de espirulina no halló efecto significativo en los lípidos; solo una tendencia no confirmada a menos colesterol total.",
+    "preguntas": [
+      "¿La espirulina funciona para el colesterol?",
+      "¿Hay estudios que no encuentran efecto de la espirulina?",
+      "¿Qué es un resultado no significativo?"
+    ],
+    "tags": [
+      "evidencia científica",
+      "colesterol",
+      "Nutrients",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-15T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿BAJÓ?",
+      "texto": "Hay un metaanálisis de espirulina y colesterol del que casi nadie habla. ¿Qué encontró?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "empty chart paper desk pen"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Pinto-Leite y su equipo, de la Universidad de Oporto, publicaron en dos mil veinticinco en la revista Nutrients un metaanálisis con nueve ensayos de espirulina. Este estudio encontró que no hubo un efecto significativo en los lípidos; solo una tendencia, no confirmada, a menos colesterol total. Sí vieron una baja pequeña en la presión diastólica, de importancia clínica incierta, según los propios autores. Los resultados que no confirman también son ciencia, y merecen el mismo espacio. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Pinto-Leite M, 2025 · Nutrients",
+      "emocion": "agil",
+      "visual": {
+        "query": "researcher looking at data screen"
+      }
+    }
+  ]
+}

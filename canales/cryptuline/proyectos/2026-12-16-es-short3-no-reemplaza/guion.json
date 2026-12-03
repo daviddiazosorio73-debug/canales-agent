@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-16",
+  "tema": "¿Espirulina en vez de tus pastillas del colesterol?",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿LAS DEJO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿Espirulina en vez de tus pastillas del colesterol? #shorts",
+    "descripcion": "¿Espirulina en vez de tus pastillas del colesterol?.\n\nEn resumen: Los metaanálisis sobre espirulina no la comparan con tratamientos ni indican reemplazarlos; un metaanálisis de 2025 describe su efecto como pequeño y de importancia clínica incierta.\n\n📚 Fuentes (PubMed):\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trindade F, Saraiva F, Vitorino R, Barros R, Lima PA, Leite-Moreira A, Ferreira JP, S Barros A, Miranda IM. The Role of Chlorella and Spirulina as Adjuvants of Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomised Controlled Trials. Nutrients. 2025;17(6):943. https://pubmed.ncbi.nlm.nih.gov/40289965/ · https://doi.org/10.3390/nu17060943\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Los metaanálisis sobre espirulina no la comparan con tratamientos ni indican reemplazarlos; un metaanálisis de 2025 describe su efecto como pequeño y de importancia clínica incierta.",
+    "preguntas": [
+      "¿Puedo dejar las estatinas por espirulina?",
+      "¿La espirulina reemplaza los medicamentos?",
+      "¿Es seguro tomar espirulina con medicamentos?"
+    ],
+    "tags": [
+      "medicamentos",
+      "colesterol",
+      "seguridad",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-17T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿LAS DEJO?",
+      "texto": "¿Puedo dejar mis pastillas del colesterol y tomar espirulina? Esto dicen los estudios.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "pill bottles kitchen counter"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Los resúmenes de los metaanálisis que revisamos esta semana no comparan la espirulina con un tratamiento médico, ni dicen que lo reemplace. Pinto-Leite y su equipo, en dos mil veinticinco, describen el efecto que sí encontraron como pequeño y de importancia clínica incierta, y hablan de la espirulina solo como posible complemento. Además, estos estudios miden marcadores en sangre, no infartos. Si quieres probar espirulina, conversa con tu médico, y nunca suspendas un medicamento por tu cuenta. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Pinto-Leite M, 2025 · Nutrients",
+      "emocion": "agil",
+      "visual": {
+        "query": "doctor talking with patient clinic"
+      }
+    }
+  ]
+}

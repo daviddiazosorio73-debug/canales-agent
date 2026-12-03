@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-16",
+  "tema": "Espirulina + ejercicio: ¿qué pasó con el colesterol bueno?",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿+ EJERCICIO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina + ejercicio: ¿qué pasó con el colesterol bueno? #shorts",
+    "descripcion": "Espirulina + ejercicio: ¿qué pasó con el colesterol bueno?.\n\nEn resumen: En un metaanálisis de 2025 en adultos con sobrepeso u obesidad, en el subgrupo con ejercicio, los efectos de la espirulina en el HDL y el LDL fueron mayores, sin comparación directa con la espirulina sola.\n\n📚 Fuentes (PubMed):\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiometabolic health in overweight and obese adults: a systematic review and meta-analysis. Front Nutr. 2025;12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En un metaanálisis de 2025 en adultos con sobrepeso u obesidad, en el subgrupo con ejercicio, los efectos de la espirulina en el HDL y el LDL fueron mayores, sin comparación directa con la espirulina sola.",
+    "preguntas": [
+      "¿Espirulina y ejercicio juntos mejoran el colesterol?",
+      "¿Cómo subir el colesterol HDL?",
+      "¿La espirulina sirve si hago ejercicio?"
+    ],
+    "tags": [
+      "ejercicio",
+      "HDL",
+      "colesterol bueno",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-16T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿+ EJERCICIO?",
+      "texto": "¿Qué pasa si sumas espirulina y ejercicio? Un metaanálisis lo midió en el colesterol bueno.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "people jogging outdoor sunrise"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el metaanálisis de Fu y colaboradores, de dos mil veinticinco, en adultos con sobrepeso u obesidad, en el subgrupo de espirulina con ejercicio, los efectos en el colesterol HDL, el llamado bueno, y en el LDL fueron mayores que con espirulina sola, aunque sin una comparación directa entre ambos grupos. Ojo con el orden: el ejercicio ya tiene beneficios propios, y la espirulina no reemplaza moverse. Si tienes una enfermedad del corazón o hace tiempo que no haces actividad física, empieza con la guía de tu médico. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Fu Z, 2025 · Front Nutr",
+      "emocion": "agil",
+      "visual": {
+        "query": "running shoes and water bottle"
+      }
+    }
+  ]
+}

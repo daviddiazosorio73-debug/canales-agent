@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-16",
+  "tema": "¿Qué es una revisión paraguas? El caso de la espirulina",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿PARAGUAS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿Qué es una revisión paraguas? El caso de la espirulina #shorts",
+    "descripcion": "¿Qué es una revisión paraguas? El caso de la espirulina.\n\nEn resumen: Una revisión paraguas de 2021 (Hoang y Kim) asoció la espirulina con efectos favorables en lípidos y glucosa, pero pidió cautela por la alta heterogeneidad entre estudios.\n\n📚 Fuentes (PubMed):\n• Hoang T, Kim J. Phytonutrient supplements and metabolic biomarkers of cardiovascular disease: An umbrella review of meta-analyses of clinical trials. Phytother Res. 2021;35(8):4171-4182. https://pubmed.ncbi.nlm.nih.gov/33724587/ · https://doi.org/10.1002/ptr.7079\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Una revisión paraguas de 2021 (Hoang y Kim) asoció la espirulina con efectos favorables en lípidos y glucosa, pero pidió cautela por la alta heterogeneidad entre estudios.",
+    "preguntas": [
+      "¿Qué es una revisión paraguas?",
+      "¿Qué dice la ciencia de la espirulina en general?",
+      "¿Qué es la heterogeneidad en un metaanálisis?"
+    ],
+    "tags": [
+      "revisión paraguas",
+      "metaanálisis",
+      "heterogeneidad",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-16T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PARAGUAS?",
+      "texto": "Existe un estudio por encima del metaanálisis. Se llama revisión paraguas. ¿Qué dijo de la espirulina?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "umbrella rain close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Una revisión paraguas reúne varios metaanálisis sobre un tema. Hoang y Kim publicaron una en dos mil veintiuno en Phytotherapy Research: cincuenta revisiones y metaanálisis sobre suplementos de origen vegetal y marcadores del corazón. Concluyeron que la espirulina se asoció con efectos favorables en los lípidos y en el control de la glucosa. Pero advirtieron algo clave: los resultados deben interpretarse con cautela por la gran heterogeneidad, es decir, porque los estudios eran muy distintos entre sí. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hoang T, 2021 · Phytother Res",
+      "emocion": "agil",
+      "visual": {
+        "query": "library shelves research books"
+      }
+    }
+  ]
+}

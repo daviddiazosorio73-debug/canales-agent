@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-18",
+  "tema": "Heterogeneidad: la palabra que ayuda a leer los estudios de espirulina",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿HETERO...?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Heterogeneidad: la palabra que ayuda a leer los estudios de espirulina #shorts",
+    "descripcion": "Heterogeneidad: la palabra que ayuda a leer los estudios de espirulina.\n\nEn resumen: La heterogeneidad (estudios muy distintos entre sí) llevó a pedir cautela al interpretar los resultados de la espirulina (Hoang 2021); incluso la avena mostró un I² de 79 % para el LDL (Ho 2016).\n\n📚 Fuentes (PubMed):\n• Hoang T, Kim J. Phytonutrient supplements and metabolic biomarkers of cardiovascular disease: An umbrella review of meta-analyses of clinical trials. Phytother Res. 2021;35(8):4171-4182. https://pubmed.ncbi.nlm.nih.gov/33724587/ · https://doi.org/10.1002/ptr.7079\n• Ho HV, Sievenpiper JL, Zurbau A, Blanco Mejia S, Jovanovski E, Au-Yeung F, Jenkins AL, Vuksan V. The effect of oat β-glucan on LDL-cholesterol, non-HDL-cholesterol and apoB for CVD risk reduction: a systematic review and meta-analysis of randomised-controlled trials. Br J Nutr. 2016;116(8):1369-1382. https://pubmed.ncbi.nlm.nih.gov/27724985/ · https://doi.org/10.1017/S000711451600341X\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La heterogeneidad (estudios muy distintos entre sí) llevó a pedir cautela al interpretar los resultados de la espirulina (Hoang 2021); incluso la avena mostró un I² de 79 % para el LDL (Ho 2016).",
+    "preguntas": [
+      "¿Qué es la heterogeneidad en un metaanálisis?",
+      "¿Por qué los estudios de espirulina no siempre coinciden?",
+      "¿Qué significa I cuadrado?"
+    ],
+    "tags": [
+      "heterogeneidad",
+      "estadística",
+      "metaanálisis",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-19T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿HETERO...?",
+      "texto": "Hay una palabra que ayuda a entender por qué los estudios de espirulina no siempre coinciden.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "diverse group of people crowd street"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Heterogeneidad: cuando los estudios de un metaanálisis son muy distintos entre sí, en personas, dosis, duración y productos. La revisión paraguas de Hoang y Kim, de dos mil veintiuno, pidió cautela con la espirulina justamente por eso. Y hasta la avena la tiene: en el metaanálisis de Ho, la heterogeneidad del LDL fue del setenta y nueve por ciento. Si los estudios son muy distintos, el promedio quizá no se parece a ti. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hoang T, 2021 · Ho HV, 2016",
+      "emocion": "agil",
+      "visual": {
+        "query": "colorful puzzle pieces table"
+      }
+    }
+  ]
+}

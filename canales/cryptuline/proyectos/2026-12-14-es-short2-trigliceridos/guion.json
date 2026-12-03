@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-14",
+  "tema": "Triglicéridos: la otra grasa de tu análisis (y la espirulina)",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿TRIGLI...?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Triglicéridos: la otra grasa de tu análisis (y la espirulina) #shorts",
+    "descripcion": "Triglicéridos: la otra grasa de tu análisis (y la espirulina).\n\nEn resumen: En adultos con sobrepeso u obesidad, un metaanálisis de 2025 (23 estudios, 1 035 participantes) asoció la espirulina con menos triglicéridos, con estudios pequeños y heterogéneos.\n\n📚 Fuentes (PubMed):\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiometabolic health in overweight and obese adults: a systematic review and meta-analysis. Front Nutr. 2025;12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En adultos con sobrepeso u obesidad, un metaanálisis de 2025 (23 estudios, 1 035 participantes) asoció la espirulina con menos triglicéridos, con estudios pequeños y heterogéneos.",
+    "preguntas": [
+      "¿Qué son los triglicéridos?",
+      "¿La espirulina baja los triglicéridos?",
+      "¿Qué sube los triglicéridos?"
+    ],
+    "tags": [
+      "triglicéridos",
+      "sobrepeso",
+      "metaanálisis",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-14T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TRIGLI...?",
+      "texto": "Tu colesterol está bien, pero tus triglicéridos no. ¿Qué son y qué dicen los estudios de espirulina?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "white sugar cubes and bread close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Los triglicéridos son otra forma de grasa en la sangre; suelen subir con el exceso de azúcares, harinas refinadas y calorías. En el metaanálisis de Fu y colaboradores, de dos mil veinticinco, con veintitrés estudios y mil treinta y cinco adultos con sobrepeso u obesidad, la espirulina sola se asoció con menos triglicéridos. Pero los mismos autores dicen que hacen falta más estudios a largo plazo. La espirulina no reemplaza comer mejor ni moverse más, y nunca un tratamiento indicado. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Fu Z, 2025 · Front Nutr",
+      "emocion": "agil",
+      "visual": {
+        "query": "spirulina powder bowl green"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-18",
+  "tema": "Beta-glucano: la fibra que sí se estudió para el colesterol",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿BETA-QUÉ?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Beta-glucano: la fibra que sí se estudió para el colesterol #shorts",
+    "descripcion": "Beta-glucano: la fibra que sí se estudió para el colesterol.\n\nEn resumen: El beta-glucano de avena (dosis mediana 3,5 g/día) bajó el LDL unos 0,19 mmol/L en 58 ensayos (Ho 2016); la mezcla con espirulina no tiene ensayos propios.\n\n📚 Fuentes (PubMed):\n• Ho HV, Sievenpiper JL, Zurbau A, Blanco Mejia S, Jovanovski E, Au-Yeung F, Jenkins AL, Vuksan V. The effect of oat β-glucan on LDL-cholesterol, non-HDL-cholesterol and apoB for CVD risk reduction: a systematic review and meta-analysis of randomised-controlled trials. Br J Nutr. 2016;116(8):1369-1382. https://pubmed.ncbi.nlm.nih.gov/27724985/ · https://doi.org/10.1017/S000711451600341X\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "El beta-glucano de avena (dosis mediana 3,5 g/día) bajó el LDL unos 0,19 mmol/L en 58 ensayos (Ho 2016); la mezcla con espirulina no tiene ensayos propios.",
+    "preguntas": [
+      "¿Qué es el beta-glucano?",
+      "¿Cuánta avena baja el colesterol?",
+      "¿La cebada baja el colesterol?"
+    ],
+    "tags": [
+      "beta-glucano",
+      "fibra soluble",
+      "avena",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-18T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿BETA-QUÉ?",
+      "texto": "Tiene nombre raro, está en tu avena, y tiene más ensayos sobre el colesterol que la espirulina.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "barley grains close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El beta-glucano es una fibra soluble de la avena y la cebada; con el agua forma una especie de gel. En el metaanálisis de Ho, de dos mil dieciséis, con cincuenta y ocho ensayos, una dosis mediana de tres coma cinco gramos al día bajó el LDL unos cero coma diecinueve milimoles por litro: un efecto pequeño, con heterogeneidad considerable entre ensayos. Ojo: son gramos de beta-glucano, no de avena. Si combinas avena con espirulina, recuerda que esa mezcla no tiene ensayos propios. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Ho HV, 2016 · Br J Nutr",
+      "emocion": "agil",
+      "visual": {
+        "query": "oat porridge spoon bowl"
+      }
+    }
+  ]
+}

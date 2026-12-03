@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-15",
+  "tema": "Espirulina: ¿qué significa «menos 0,6» en un metaanálisis?",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿-0,6 DE QUÉ?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina: ¿qué significa «menos 0,6» en un metaanálisis? #shorts",
+    "descripcion": "Espirulina: ¿qué significa «menos 0,6» en un metaanálisis?.\n\nEn resumen: En el metaanálisis de Rahnama 2023, la espirulina redujo LDL, colesterol total y triglicéridos con una diferencia de medias estandarizada de -0,6, una escala en desviaciones estándar que no equivale a miligramos.\n\n📚 Fuentes (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En el metaanálisis de Rahnama 2023, la espirulina redujo LDL, colesterol total y triglicéridos con una diferencia de medias estandarizada de -0,6, una escala en desviaciones estándar que no equivale a miligramos.",
+    "preguntas": [
+      "¿Qué es una diferencia de medias estandarizada?",
+      "¿Cuánto baja el colesterol la espirulina?",
+      "¿Cómo leer un metaanálisis?"
+    ],
+    "tags": [
+      "estadística",
+      "metaanálisis",
+      "colesterol",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-15T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿-0,6 DE QUÉ?",
+      "texto": "Un estudio dice que la espirulina bajó el colesterol en menos cero coma seis. ¿Cero coma seis de qué?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "calculator and charts on desk close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el metaanálisis de Rahnama, de dos mil veintitrés, el LDL, el colesterol total y los triglicéridos bajaron con una diferencia de medias estandarizada de menos cero coma seis. Esa cifra no está en miligramos: está en desviaciones estándar, una escala que permite juntar estudios que midieron distinto. Por eso no se puede traducir directo a tu análisis. Regla de oro: ante un número llamativo, pregunta en qué unidad está, en quién se midió y cuánto duró el estudio. Hoy a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Rahnama I, 2023 · Pharmacol Res",
+      "emocion": "agil",
+      "visual": {
+        "query": "teacher explaining graph whiteboard"
+      }
+    }
+  ]
+}

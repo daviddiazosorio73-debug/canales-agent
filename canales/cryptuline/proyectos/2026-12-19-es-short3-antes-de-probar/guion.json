@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-19",
+  "tema": "Antes de probar espirulina: 3 preguntas para tu médico",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "3 PREGUNTAS",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Antes de probar espirulina: 3 preguntas para tu médico #shorts",
+    "descripcion": "Antes de probar espirulina: 3 preguntas para tu médico.\n\nEn resumen: Antes de usar espirulina conviene consultar al médico por medicamentos y enfermedades, calidad del producto (posibles contaminantes, Grosshagauer 2020) y B12 (no es fuente confiable, Watanabe 1999).\n\n📚 Fuentes (PubMed):\n• Grosshagauer S, Kraemer K, Somoza V. The True Value of Spirulina. J Agric Food Chem. 2020;68(14):4109-4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251\n• Watanabe F, Katsura H, Takenaka S, Fujita T, Abe K, Tamura Y, Nakatsuka T, Nakano Y. Pseudovitamin B(12) is the predominant cobamide of an algal health food, spirulina tablets. J Agric Food Chem. 1999;47(11):4736-41. https://pubmed.ncbi.nlm.nih.gov/10552882/ · https://doi.org/10.1021/jf990541b\n• Watanabe F, Takenaka S, Kittaka-Katsura H, Ebara S, Miyamoto E. Characterization and bioavailability of vitamin B12-compounds from edible algae. J Nutr Sci Vitaminol (Tokyo). 2002;48(5):325-31. https://pubmed.ncbi.nlm.nih.gov/12656203/ · https://doi.org/10.3177/jnsv.48.325\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Antes de usar espirulina conviene consultar al médico por medicamentos y enfermedades, calidad del producto (posibles contaminantes, Grosshagauer 2020) y B12 (no es fuente confiable, Watanabe 1999).",
+    "preguntas": [
+      "¿Qué preguntar al médico antes de tomar espirulina?",
+      "¿Quién no debe tomar espirulina?",
+      "¿Cómo elegir espirulina segura?"
+    ],
+    "tags": [
+      "consulta médica",
+      "seguridad",
+      "calidad",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "3 PREGUNTAS",
+      "texto": "¿Piensas probar espirulina? Lleva estas tres preguntas a tu próxima consulta.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "patient asking doctor questions clinic"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Primera: con mis medicamentos y mis enfermedades, ¿es prudente para mí? Segunda: ¿cómo elijo un producto con controles de calidad? Una revisión de Grosshagauer, de dos mil veinte, advierte sobre posibles contaminantes en algunos productos. Tercera: si no como productos animales, ¿cómo cubro la vitamina B doce? Porque la espirulina no es una fuente confiable. Y la próxima semana en Cryptuline: espirulina y glucosa. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Grosshagauer S, 2020 · Watanabe F, 1999",
+      "emocion": "agil",
+      "visual": {
+        "query": "notebook questions list pen"
+      }
+    }
+  ]
+}

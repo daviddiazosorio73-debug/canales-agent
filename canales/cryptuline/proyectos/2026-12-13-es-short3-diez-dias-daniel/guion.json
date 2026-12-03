@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-13",
+  "tema": "Daniel y la prueba de los diez días: ¿un ensayo clínico?",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿10 DÍAS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Daniel y la prueba de los diez días: ¿un ensayo clínico? #shorts",
+    "descripcion": "Daniel y la prueba de los diez días: ¿un ensayo clínico?.\n\nEn resumen: Daniel 1 narra una prueba de diez días con legumbres y agua: es una historia de fidelidad, no un ensayo clínico; la evidencia sobre espirulina y colesterol viene de ensayos aleatorizados y metaanálisis.\n\n📚 Fuentes (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n\n📖 Biblia (paráfrasis con referencia): Daniel 1:8-15\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Daniel 1 narra una prueba de diez días con legumbres y agua: es una historia de fidelidad, no un ensayo clínico; la evidencia sobre espirulina y colesterol viene de ensayos aleatorizados y metaanálisis.",
+    "preguntas": [
+      "¿Qué comió Daniel en la Biblia?",
+      "¿Qué es un ensayo clínico aleatorizado?",
+      "¿La espirulina tiene estudios en humanos?"
+    ],
+    "tags": [
+      "Daniel",
+      "salud espiritual",
+      "ensayo clínico",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-14T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿10 DÍAS?",
+      "texto": "Daniel pidió una prueba de diez días con su comida. ¿Fue el primer ensayo clínico de la historia?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bowl of lentils legumes and glass of water"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El libro de Daniel, capítulo uno, cuenta que Daniel no quiso contaminarse con la comida del rey y pidió diez días de legumbres y agua. Al final se veía más sano que los demás jóvenes. Pero cuidado: no es un ensayo clínico, no tiene grupo aleatorizado ni mediciones. Es una historia de fidelidad. Para saber si un alimento como la espirulina mejora el colesterol, la ciencia usa ensayos aleatorizados y metaanálisis, como el de Rahnama de dos mil veintitrés, con veinte estudios. Fe y ciencia no compiten: cada una responde su propia pregunta. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Daniel 1:8-15 · Rahnama I, 2023",
+      "emocion": "agil",
+      "visual": {
+        "query": "clinical research team meeting hospital"
+      }
+    }
+  ]
+}

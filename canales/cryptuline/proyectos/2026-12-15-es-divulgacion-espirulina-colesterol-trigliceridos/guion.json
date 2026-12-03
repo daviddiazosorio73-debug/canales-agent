@@ -1,0 +1,145 @@
+{
+  "lang": "es",
+  "tipo": "divulgacion",
+  "fecha": "2026-12-15",
+  "serie": "Salud con ciencia · Cryptuline",
+  "tema": "Espirulina, colesterol y triglicéridos: lo que encontraron los metaanálisis",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "titulos_alternativos": [
+    "Espirulina, LDL y triglicéridos: lo que dicen 20 ensayos (y lo que no)",
+    "¿La espirulina baja el colesterol? Cómo leer un metaanálisis",
+    "Colesterol y espirulina: la evidencia sin exageraciones"
+  ],
+  "miniatura": {
+    "linea1": "¿A CUÁL",
+    "linea2": "CREERLE?",
+    "etiqueta": "CRYPTULINE · CIENCIA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿A cuál creerle?",
+    "descripcion": "¿La espirulina (Arthrospira) baja el colesterol y los triglicéridos? Comparamos cuatro trabajos revisados por pares: el metaanálisis de Rahnama 2023 (20 estudios, 1 076 participantes), el de Pinto-Leite 2025 (9 ensayos con espirulina), el de Fu 2025 en adultos con sobrepeso u obesidad (23 estudios, 1 035 participantes) y la revisión paraguas de Hoang y Kim 2021. Te explicamos qué es una diferencia de medias estandarizada, por qué dos metaanálisis pueden discrepar, los límites de la evidencia y qué hacer con todo esto. No suspendas ni cambies tus medicamentos por tu cuenta: consulta a tu médico.\n\n💬 ¿Qué titular de salud quieres que revisemos con lupa? Escríbelo en los comentarios.\n\n📚 Fuentes (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trindade F, Saraiva F, Vitorino R, Barros R, Lima PA, Leite-Moreira A, Ferreira JP, S Barros A, Miranda IM. The Role of Chlorella and Spirulina as Adjuvants of Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomised Controlled Trials. Nutrients. 2025;17(6):943. https://pubmed.ncbi.nlm.nih.gov/40289965/ · https://doi.org/10.3390/nu17060943\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiometabolic health in overweight and obese adults: a systematic review and meta-analysis. Front Nutr. 2025;12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982\n• Hoang T, Kim J. Phytonutrient supplements and metabolic biomarkers of cardiovascular disease: An umbrella review of meta-analyses of clinical trials. Phytother Res. 2021;35(8):4171-4182. https://pubmed.ncbi.nlm.nih.gov/33724587/ · https://doi.org/10.1002/ptr.7079\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En ensayos en humanos, la espirulina se asoció con menos colesterol LDL, colesterol total y triglicéridos y algo más de HDL (Rahnama 2023: 20 estudios, 1 076 participantes; Fu 2025: 23 estudios, 1 035 adultos con sobrepeso u obesidad), pero un metaanálisis de 2025 con 9 ensayos no halló un efecto significativo en los lípidos. El efecto es incierto, probablemente modesto, y no reemplaza un tratamiento.",
+    "preguntas": [
+      "¿La espirulina baja el colesterol LDL?",
+      "¿La espirulina baja los triglicéridos?",
+      "¿Por qué dos metaanálisis dan resultados distintos?",
+      "¿Qué es una diferencia de medias estandarizada?",
+      "¿Puedo tomar espirulina en vez de estatinas?"
+    ],
+    "tags": [
+      "espirulina",
+      "colesterol",
+      "triglicéridos",
+      "LDL",
+      "HDL",
+      "metaanálisis",
+      "Arthrospira platensis",
+      "lípidos",
+      "salud cardiovascular",
+      "Cryptuline"
+    ],
+    "hashtags": [
+      "SaludConCiencia",
+      "Espirulina",
+      "Cryptuline"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-15T23:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Introducción",
+      "emocion": "gancho",
+      "visual": {
+        "query": "two documents side by side desk comparison"
+      },
+      "texto": "Imagina dos equipos de científicos serios. Los dos revisan los ensayos clínicos sobre espirulina y colesterol. Los dos usan métodos reconocidos. Y los dos publican en revistas revisadas por pares. Uno concluye que la espirulina se asoció con menos colesterol malo y menos triglicéridos. El otro concluye que no hubo un efecto significativo en los lípidos. ¿Quién tiene la razón? ¿Alguien se equivocó? ¿O hay algo que no nos están contando? Hoy en Cryptuline vamos a abrir esos estudios, a mirar sus cifras exactas y a aprender a leerlos. Al final te voy a responder a cuál creerle, y la respuesta te va a servir para cualquier noticia de salud que leas de ahora en adelante."
+    },
+    {
+      "id": "que_es",
+      "capitulo": "Qué medimos",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "blood sample tubes laboratory rack"
+      },
+      "texto": "Primero, las palabras. Los lípidos son las grasas de la sangre. El colesterol LDL, el llamado malo, en exceso se asocia con placas en las arterias. El HDL, el llamado bueno, ayuda a retirar colesterol. Los triglicéridos son otra grasa que se eleva con el exceso de azúcares y calorías. Un metaanálisis es un estudio de estudios: junta los resultados de varios ensayos para tener más poder que cualquiera de ellos por separado. Y un ensayo clínico aleatorizado es aquel en que las personas se asignan al azar a recibir espirulina o un control, para que la comparación sea justa. Hoy hablamos solo de ensayos en humanos. La espirulina, recuerda, es la cianobacteria Arthrospira, que se consume seca, en polvo o en tabletas."
+    },
+    {
+      "id": "estudio1",
+      "capitulo": "El metaanálisis de 2023",
+      "emocion": "narrativo",
+      "referencia": "Rahnama I, 2023 · Pharmacol Res",
+      "visual": {
+        "query": "researchers analyzing data charts computer screen"
+      },
+      "texto": "El primero es de Rahnama y colaboradores, publicado en dos mil veintitrés en la revista Pharmacological Research. Buscaron hasta enero de dos mil veintitrés en cuatro bases de datos y reunieron veinte estudios, con veintitrés grupos de intervención y mil setenta y seis participantes. Este metaanálisis encontró que la espirulina redujo el colesterol LDL, el colesterol total y los triglicéridos, con una diferencia de medias estandarizada de menos cero coma seis en cada uno, y aumentó el HDL en cero coma tres, un resultado cuyo intervalo de confianza llega casi a cero, así que es el más incierto de los cuatro. El título anuncia además un análisis de dosis y respuesta, pero el resumen público no detalla qué dosis funcionó mejor, así que no te voy a inventar una cifra. Ahora, ¿qué significa ese menos cero coma seis? Eso es lo más importante de hoy."
+    },
+    {
+      "id": "ensenanza",
+      "capitulo": "Cómo leer un estudio",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "teacher explaining chart whiteboard classroom"
+      },
+      "texto": "Cuando los estudios miden lo mismo con unidades o métodos distintos, los metaanálisis usan la diferencia de medias estandarizada. No está en miligramos por decilitro: está en desviaciones estándar, es decir, compara el cambio con lo mucho o poco que varían las personas entre sí. Por eso, menos cero coma seis no significa que tu colesterol baje cero coma seis de nada. Según la convención habitual en estadística, en esa escala sería un efecto moderado, pero que no se puede traducir directamente a tu análisis. Lección para la vida: cuando leas un titular con un porcentaje o un número llamativo, pregunta siempre en qué unidad está, en quién se midió y cuánto duró el estudio. Sin esas tres respuestas, el número dice muy poco."
+    },
+    {
+      "id": "estudio2",
+      "capitulo": "El metaanálisis que no coincide",
+      "emocion": "enfasis",
+      "referencia": "Pinto-Leite M, 2025 · Nutrients",
+      "visual": {
+        "query": "scientist thinking doubt laboratory notes"
+      },
+      "texto": "Ahora el segundo. Pinto-Leite y su equipo, de la Universidad de Oporto, publicaron en dos mil veinticinco en la revista Nutrients un metaanálisis de ensayos aleatorizados con chlorella y espirulina. Con espirulina hallaron nueve ensayos, y según la medida incluyeron entre ciento uno y doscientos noventa y nueve participantes. Este estudio encontró que la espirulina no cambió de forma significativa los lípidos. Hubo solo una tendencia a menos colesterol total, de menos cero coma diecisiete, que no alcanzó significación estadística. Los autores sí vieron una baja pequeña en la presión diastólica, y aclaran que su importancia clínica es incierta. Y dicen algo clave: hacen falta más ensayos."
+    },
+    {
+      "id": "otros",
+      "capitulo": "Sobrepeso, ejercicio y una revisión paraguas",
+      "emocion": "narrativo",
+      "referencia": "Fu Z, 2025 · Front Nutr · Hoang T, 2021 · Phytother Res",
+      "visual": {
+        "query": "adults exercising outdoor walking group park"
+      },
+      "texto": "Hay dos piezas más. Fu y colaboradores publicaron en dos mil veinticinco, en Frontiers in Nutrition, un metaanálisis solo en adultos con sobrepeso u obesidad: veintitrés estudios y mil treinta y cinco participantes. Encontraron que la espirulina sola se asoció con menos colesterol total, triglicéridos y LDL, y más HDL; y que, en el subgrupo combinado con ejercicio, el efecto en el HDL fue mayor. Pero también dicen que su efecto en la glucosa fue limitado. Y en dos mil veintiuno, Hoang y Kim publicaron en Phytotherapy Research una revisión paraguas, es decir, una revisión de metaanálisis. Concluyeron que la espirulina se asoció con efectos favorables en los lípidos, pero advirtieron que los resultados deben interpretarse con cautela por la gran heterogeneidad entre estudios."
+    },
+    {
+      "id": "limites",
+      "capitulo": "Los límites",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "puzzle pieces missing table close up"
+      },
+      "texto": "¿Por qué no coinciden? Hay posibles razones. Primero, cada equipo decide en qué bases de datos busca y qué estudios incluye: el de dos mil veintitrés buscó en cuatro bases de datos, y el de dos mil veinticinco, solo en PubMed. Segundo, los ensayos son pequeños, con decenas de personas cada uno, así que un estudio con resultados extremos puede mover el promedio. Tercero, cambian las dosis, la duración, el tipo de producto y el tipo de personas: no es lo mismo alguien con colesterol alto que alguien sano. A eso se le llama heterogeneidad. Y cuarto, ninguno de estos trabajos mide infartos ni muertes: miden marcadores en sangre. Un mejor marcador no garantiza un mejor desenlace. Por todo esto, la conclusión honesta es: posible efecto, probablemente modesto, con incertidumbre."
+    },
+    {
+      "id": "aplicacion",
+      "capitulo": "Qué hacer con esto",
+      "emocion": "calido",
+      "visual": {
+        "query": "doctor patient conversation clinic consultation"
+      },
+      "texto": "Entonces, ¿qué hago? Si tienes el colesterol o los triglicéridos altos, lo primero es tu médico: él o ella conoce tu riesgo completo y decide si necesitas tratamiento. Nunca cambies ni suspendas un medicamento por tu cuenta. Si te interesa la espirulina, conversa con tu médico, y recuerda dos cosas que ya vimos en este canal: la calidad del producto importa, porque se han reportado contaminantes, y la espirulina no es una fuente confiable de vitamina B doce. Y mientras tanto, lo que más peso tiene en la evidencia sigue siendo lo de siempre: comer bien, moverse, dormir y controlarse. El viernes, a las seis de la tarde, vamos a la cocina: desayunos con espirulina y fibra."
+    },
+    {
+      "id": "respuesta",
+      "capitulo": "La respuesta",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "scale balance justice symbol desk"
+      },
+      "texto": "Ahora sí: ¿a cuál de los dos metaanálisis creerle? A ninguno por separado, y a los dos juntos. La pregunta correcta no es quién ganó, sino qué nos dicen todos los estudios cuando los miramos completos. Y lo que dicen, hoy, es esto: hay señales de que la espirulina se asocia con mejores lípidos, sobre todo en algunos grupos, pero la evidencia es heterogénea, con ensayos pequeños, y un análisis riguroso reciente no encontró un efecto significativo. Cuando alguien te venda certezas absolutas sobre un alimento, desconfía. La buena ciencia habla con matices. Cuéntame en los comentarios qué otro titular de salud quieres que revisemos. Y consulta a tu médico antes de hacer cambios."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-14",
+  "tema": "Dos metaanálisis sobre espirulina, dos respuestas distintas",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿QUIÉN GANA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Dos metaanálisis sobre espirulina, dos respuestas distintas #shorts",
+    "descripcion": "Dos metaanálisis sobre espirulina, dos respuestas distintas.\n\nEn resumen: Dos metaanálisis sobre espirulina y lípidos discrepan (Rahnama 2023: mejoras; Pinto-Leite 2025: sin efecto significativo); entre las posibles razones están las bases de datos consultadas, los ensayos incluidos y las medidas usadas.\n\n📚 Fuentes (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trindade F, Saraiva F, Vitorino R, Barros R, Lima PA, Leite-Moreira A, Ferreira JP, S Barros A, Miranda IM. The Role of Chlorella and Spirulina as Adjuvants of Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomised Controlled Trials. Nutrients. 2025;17(6):943. https://pubmed.ncbi.nlm.nih.gov/40289965/ · https://doi.org/10.3390/nu17060943\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Dos metaanálisis sobre espirulina y lípidos discrepan (Rahnama 2023: mejoras; Pinto-Leite 2025: sin efecto significativo); entre las posibles razones están las bases de datos consultadas, los ensayos incluidos y las medidas usadas.",
+    "preguntas": [
+      "¿Por qué los estudios científicos se contradicen?",
+      "¿La espirulina baja el colesterol o no?",
+      "¿Qué es un metaanálisis?"
+    ],
+    "tags": [
+      "metaanálisis",
+      "evidencia científica",
+      "colesterol",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-15T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN GANA?",
+      "texto": "Dos equipos de científicos estudiaron lo mismo y llegaron a conclusiones distintas. ¿Cómo es posible?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "two paths fork in the road"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Un metaanálisis de dos mil veintitrés, con veinte estudios, asoció la espirulina con menos colesterol LDL y triglicéridos. Otro, de la Universidad de Oporto, publicado en dos mil veinticinco en la revista Nutrients, con nueve ensayos de espirulina, no encontró un efecto significativo en los lípidos. Ninguno hizo trampa: hay posibles razones, como buscar en bases de datos distintas, incluir distintos ensayos y medir de otra manera. Mañana martes, a las seis de la tarde, hora de Lima, te enseño a leer esto como un experto, en el video completo. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Pinto-Leite M, 2025 · Nutrients",
+      "emocion": "agil",
+      "visual": {
+        "query": "magnifying glass scientific paper"
+      }
+    }
+  ]
+}

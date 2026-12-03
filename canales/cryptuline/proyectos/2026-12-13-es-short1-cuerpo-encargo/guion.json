@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-13",
+  "tema": "Tu cuerpo: ¿propiedad o encargo? Espirulina, colesterol y fe",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿ES TUYO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Tu cuerpo: ¿propiedad o encargo? Espirulina, colesterol y fe #shorts",
+    "descripcion": "Tu cuerpo: ¿propiedad o encargo? Espirulina, colesterol y fe.\n\nEn resumen: La Biblia presenta el cuerpo como un encargo de Dios (1 Corintios 6:19-20); la evidencia sobre espirulina y lípidos es mixta: un metaanálisis de 20 estudios halló mejoras y otro de 9 ensayos no halló efecto significativo.\n\n📚 Fuentes (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trindade F, Saraiva F, Vitorino R, Barros R, Lima PA, Leite-Moreira A, Ferreira JP, S Barros A, Miranda IM. The Role of Chlorella and Spirulina as Adjuvants of Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomised Controlled Trials. Nutrients. 2025;17(6):943. https://pubmed.ncbi.nlm.nih.gov/40289965/ · https://doi.org/10.3390/nu17060943\n\n📖 Biblia (paráfrasis con referencia): 1 Corintios 6:19-20\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La Biblia presenta el cuerpo como un encargo de Dios (1 Corintios 6:19-20); la evidencia sobre espirulina y lípidos es mixta: un metaanálisis de 20 estudios halló mejoras y otro de 9 ensayos no halló efecto significativo.",
+    "preguntas": [
+      "¿Qué dice la Biblia sobre cuidar el cuerpo?",
+      "¿La espirulina baja el colesterol?",
+      "¿Qué es la mayordomía del cuerpo?"
+    ],
+    "tags": [
+      "mayordomía",
+      "salud espiritual",
+      "colesterol",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-13T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿ES TUYO?",
+      "texto": "¿Tu cuerpo es tuyo? La Biblia da una respuesta que cambia cómo miras tu análisis de colesterol.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hands holding small plant sunlight"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En la primera carta a los Corintios, capítulo seis, Pablo enseña que el cuerpo del creyente es templo del Espíritu Santo, que fuimos comprados por precio y que debemos honrar a Dios con el cuerpo. Eso se llama mayordomía: administrar algo que se nos confió. Y la ciencia ayuda a administrarlo bien. Un metaanálisis de dos mil veintitrés, con veinte estudios y más de mil personas, asoció la espirulina con mejores lípidos en sangre; otro de dos mil veinticinco no encontró un efecto significativo. La conclusión: no hay atajos, hay decisiones diarias. Hoy a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "1 Corintios 6:19-20 · Rahnama I, 2023",
+      "emocion": "agil",
+      "visual": {
+        "query": "open bible table morning light"
+      }
+    }
+  ]
+}
