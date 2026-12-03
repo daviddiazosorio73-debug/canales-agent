@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-04T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Do you feel like you don't know how to talk about God? Check this out 🙊 #shorts",
+        "description": "Do you feel like you don't know how to talk about God? Jeremiah felt exactly the same way. Jeremiah 1:6-9 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "هل تشعر أنك لا تعرف كيف تتحدث عن الله؟ انظر إلى هذا 🙊 #shorts",
+        "description": "هل تشعر أنك لا تعرف كيف تتحدث عن الله؟ شعر إرميا بنفس الشعور تمامًا. إرميا 1: 6-9 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "您是否觉得您不会谈论上帝？请看这里 🙊 #shorts",
+        "description": "您是否觉得不知道如何谈论神？耶利米也有同样的感受。耶利米书 1:6-9 订阅，1 分钟内了解更多安息日学的内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님에 대해 말하는 법을 모르겠다고 느끼시나요? 이것을 보세요. 🙊 #shorts",
+        "description": "하나님에 대해 어떻게 말해야 할지 모르겠다고 느끼십니까? 예레미야도 정확히 똑같이 느꼈습니다. 예레미야 1:6-9 1분 안식일학교 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "young person standing nervously before large crowd"
-      }
+      },
+      "texto_en": "Do you feel like you don't know how to talk about God? Jeremiah felt exactly the same way.",
+      "texto_ar": "هل تشعر أنك لا تعرف كيف تتحدث عن الله؟ شعر إرميا بنفس الشعور تمامًا.",
+      "texto_zh": "您是否觉得不知道如何谈论上帝？耶利米也有过一模一样的感受。",
+      "texto_ko": "하나님에 대해 어떻게 말해야 할지 모르겠다고 느끼십니까? 예레미야도 정확히 똑같이 느꼈습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,11 @@
       "emocion": "agil",
       "visual": {
         "query": "hand reaching toward light rays"
-      }
+      },
+      "texto_en": "Today's topic is speaking with authority. In Jeremiah 1, God calls him to be a prophet, and Jeremiah replies: I don't know how to speak; I'm just a child. God doesn't say that he's actually very eloquent. He says: Don't say you're a child; you will go where I send you and say what I command; don't be afraid, because I am with you. Then He touched his mouth and said that He was putting His words there. The authority to speak does not come from your talent, but from God's call and presence. Today, speak to someone about God, using your own simple words. Say, \"Send me.\"",
+      "texto_ar": "موضوع اليوم هو التحدث بسلطة. في إرميا الأصحاح الأول، يدعوه الله ليكون نبيًا، فيجيب إرميا: لا أعرف كيف أتكلم، فأنا مجرد طفل. لا يقول الله إنه في الواقع فصيح جدًا. بل يقول: لا تقل إنك طفل؛ اذهب إلى حيث أرسلك وقل ما آمرك به؛ لا تخف، لأني معك. ثم لمس فمه وقال إنه وضع كلماته هناك. لا تنبع سلطة الكلام من موهبتك، بل من دعوة الله وحضوره. تحدث اليوم عن الله مع شخص ما، بكلماتك البسيطة. قل \"أرسلني\".",
+      "texto_zh": "今天的主题是带着权威性说话。在《耶利米书》第一章中，上帝召他成为先知，耶利米回答说：我不会说话，我只是个孩子。上帝没有说，事实上，他非常善于言辞。祂说：不要说自己还是个孩子；你要去我派你去的任何地方，并说出我吩咐你的话；不要害怕，因为我与你同在。然后，祂触摸了耶利米的嘴，并说祂要把祂的话语放在那里。 说话的权威并非源于您的天赋，而是源于天主的召唤和临在。今天，请用您质朴的言语向某人讲述上帝。请说出“派遣我”。",
+      "texto_ko": "오늘의 주제는 권위를 가지고 말하는 것입니다. 예레미야 1장에서는 하나님께서 예레미야를 선지자로 부르시고, 예레미야는 \"저는 말할 줄 모르고, 저는 아직 어립니다\"라고 대답합니다. 하나님께서는 그가 사실 매우 유창하다고 말씀하지 않으십니다. 하나님께서는 이렇게 말씀하십니다. 네가 어리다고 말하지 말아라. 내가 너를 보내는 곳으로 가서 내가 너에게 명령하는 것을 말하여라. 두려워하지 말아라. 내가 너와 함께 있다. 그런 다음 하나님께서는 예레미야의 입에 손을 대시고 그곳에 당신의 말씀을 두신다고 말씀하셨습니다. 말할 권위는 여러분의 재능에서 나오는 것이 아니라 하느님의 부르심과 현존에서 나옵니다. 오늘 한 사람에게 당신의 단순한 말로 하느님에 대해 이야기하십시오. \"나를 보내소서\"라고 말씀하십시오."
     }
   ],
   "audios_extra": {
