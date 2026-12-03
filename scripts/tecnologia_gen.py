@@ -35,9 +35,49 @@ HORA_PROPIA = "12:30"
 DIAS_ADELANTE = 3
 INICIO = datetime(2026, 11, 24).date()  # empieza el martes 24-nov-2026
 NO_REPETIR_DIAS = 45
+INICIO_PROV = datetime(2026, 12, 4).date()  # Short de proveedores desde el viernes 4-dic-2026
 W, H, FPS = 1080, 1920, 30
 
 TEMAS_PROPIOS = ["catalogo", "orden", "multimarca", "cobertura", "ofertas", "asesoria"]
+
+# Short diario para captar PROVEEDORES (orden del Fundador, 3-dic-2026): de domingo a viernes, 11:00 Lima,
+# rota 6 mensajes y lleva al Portal de Proveedores.
+PORTAL = SITIO + "proveedores/"
+HORA_PROV = "11:00"
+FRASE_PROV = "PROVEEDORES · VENDE A DISTRIBUIDORES Y MAYORISTAS"
+TEMA_PROV = {
+    "fabricas": {"titulo": "¿Fabricas o importas? Vende a distribuidores de todo el Perú · Tecno Log IA #Shorts",
+                 "resumen": "Tecno Log IA invita a fabricantes e importadores a vender a su red de distribuidores y mayoristas del Perú: publicamos su catálogo, lo promovemos y les derivamos pedidos con orden de compra firmada.",
+                 "preguntas": ["¿Cómo vender mis productos a distribuidores en Perú?", "¿Dónde encontrar mayoristas para mi marca en Perú?", "¿Cómo ser proveedor de Tecno Log IA?"],
+                 "hook": ["¿FABRICAS", "O IMPORTAS?", "vende a distribuidores"],
+                 "puntos": [("✓", "Publicamos tu catálogo"), ("✓", "Lo promovemos a mayoristas"), ("✓", "Te llegan pedidos con orden firmada")]},
+    "minutos": {"titulo": "Sube tu catálogo en minutos: Portal de Proveedores · Tecno Log IA #Shorts",
+                "resumen": "En el Portal de Proveedores de Tecno Log IA un fabricante o importador sube su catálogo con precios, imágenes y stock arrastrando y soltando archivos de Excel, CSV o PDF.",
+                "preguntas": ["¿Cómo subir mi catálogo a un marketplace mayorista en Perú?", "¿Qué necesito para ser proveedor de Tecno Log IA?", "¿Puedo enviar mi lista de precios en Excel?"],
+                "hook": ["TU CATÁLOGO", "EN MINUTOS", "arrastra y suelta"],
+                "puntos": [("1", "Catálogo con precios (Excel, CSV o PDF)"), ("2", "Imágenes de tus productos"), ("3", "Stock y correo de ventas")]},
+    "stock": {"titulo": "Stock automático: tu hoja de Google se lee cada hora · Proveedores Tecno Log IA #Shorts",
+              "resumen": "Los proveedores de Tecno Log IA pueden conectar su stock con una hoja de Google que se lee cada hora, de 7 a. m. a 8 p. m., o subir un archivo diario; así solo se venden productos disponibles.",
+              "preguntas": ["¿Cómo compartir mi stock con mis canales de venta?", "¿Cómo evitar vender productos sin stock?", "¿Se puede actualizar el stock de forma automática?"],
+              "hook": ["TU STOCK", "AL DÍA", "sin esfuerzo"],
+              "puntos": [("✓", "Hoja de Google leída cada hora"), ("✓", "O un archivo diario"), ("✓", "Solo vendemos lo que tienes")]},
+    "comision": {"titulo": "Sin costo de entrada: vendemos por ti a distribuidores · Tecno Log IA #Shorts",
+                 "resumen": "Tecno Log IA trabaja con proveedores bajo un modelo de intermediación: sin pago inicial, con comisión por venta concretada; el proveedor conserva la venta, la facturación y el despacho.",
+                 "preguntas": ["¿Cuánto cuesta vender a través de Tecno Log IA?", "¿Qué es la intermediación comercial?", "¿Quién factura y despacha los pedidos?"],
+                 "hook": ["VENDEMOS", "POR TI", "sin costo de entrada"],
+                 "puntos": [("✓", "Sin pago inicial"), ("✓", "Comisión solo por venta concretada"), ("✓", "Tú facturas y despachas")]},
+    "marca": {"titulo": "Tu marca primero: imágenes oficiales y datos protegidos · Proveedores Tecno Log IA #Shorts",
+              "resumen": "En Tecno Log IA los productos de cada proveedor se muestran con su marca e imágenes oficiales; sus precios para Tecno Log IA y sus contactos no se publican.",
+              "preguntas": ["¿Se publican mis precios de proveedor?", "¿Cómo protege Tecno Log IA mis datos comerciales?", "¿Mi marca aparece en el catálogo?"],
+              "hook": ["TU MARCA", "PRIMERO", "información protegida"],
+              "puntos": [("✓", "Tu marca e imágenes oficiales"), ("✓", "Tus precios no se publican"), ("✓", "Contrato de no elusión")]},
+    "pedidos": {"titulo": "Pedidos con orden de compra firmada · Proveedores Tecno Log IA #Shorts",
+                "resumen": "Tecno Log IA deriva a sus proveedores pedidos de distribuidores con orden de compra firmada y los datos necesarios para facturar y despachar.",
+                "preguntas": ["¿Cómo recibo los pedidos de Tecno Log IA?", "¿Qué datos llegan para facturar?", "¿Cómo se coordina el despacho?"],
+                "hook": ["PEDIDOS", "ORDENADOS", "orden de compra firmada"],
+                "puntos": [("✓", "Orden firmada por el distribuidor"), ("✓", "Datos para facturar y despachar"), ("✓", "Seguimiento de lunes a jueves")]},
+}
+TEMAS_PROV = list(TEMA_PROV)
 
 
 # ----------------------------------------------------------------------------- datos
@@ -149,6 +189,18 @@ def seo(tipo, grupo, ps, tema=None):
     n_total = len(cat["todos"])
     marcas = sorted({p.get("marca") for p in cat["todos"] if p.get("marca")})
     link = SITIO + "?d=yt"
+    if tipo == "proveedores":
+        t = TEMA_PROV[tema]
+        tags = ["proveedores perú", "vender a distribuidores", "mayoristas perú", "fabricantes perú", "importadores perú",
+                "marketplace mayorista", "tecno log ia", "catálogo mayorista", "canal de distribución"]
+        desc = (f"En resumen: {t['resumen']}\n\n"
+                + "Preguntas que responde este video:\n" + "\n".join("• " + q for q in t["preguntas"]) + "\n\n"
+                + f"🏭 ¿Fabricas o importas? Vende con nosotros — Portal de Proveedores: {PORTAL}\n"
+                + f"📲 WhatsApp: {WA} · https://wa.me/51928146619\n"
+                + f"🛒 Nuestro catálogo (+{n_total} productos): {link}\n\n"
+                + "Tecno Log IA · Venta multimarca solo para distribuidores y mayoristas de todo el Perú.\n\n"
+                + "#TecnoLogIA #Proveedores #Fabricantes #Importadores #Mayoristas #Peru #Shorts")
+        return t["titulo"][:100], desc[:4900], tags, desc.replace("#Shorts", "").strip()
     if tipo == "propia":
         t = TEMA[tema]
         titulo = t["titulo"]
@@ -219,6 +271,15 @@ def planificar(cola):
             continue
         del_dia = [it for it in cola if not it.get("_reubicar") and it["publicar_en"] < "2099"
                    and dia_lima(it["publicar_en"]).date() == dia]
+        # Short de proveedores (aparte de los 7)
+        if dia >= INICIO_PROV and not any((it.get("gen") or {}).get("tipo") == "proveedores" for it in del_dia):
+            tema = TEMAS_PROV[sum(1 for x in cola if (x.get("gen") or {}).get("tipo") == "proveedores") % len(TEMAS_PROV)]
+            titulo, desc, tags, reel = seo("proveedores", None, [], tema)
+            clave = f"gen-{dia}-{HORA_PROV.replace(':', '')}-proveedores"
+            cola.append({"clave": clave, "archivo": f"gen/{clave}.mp4", "titulo": titulo, "descripcion": desc, "tags": tags,
+                         "publicar_en": a_utc(dia, HORA_PROV), "texto_reel": reel, "gen": {"tipo": "proveedores", "tema": tema, "ids": []}})
+            cambios += 1
+        del_dia = [it for it in del_dia if (it.get("gen") or {}).get("tipo") != "proveedores"]
         if len(del_dia) >= 7:
             continue
         ocupadas = [dia_lima(it["publicar_en"]) for it in del_dia]
@@ -352,21 +413,21 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:'Space Grotesk',Aria
 """
 
 
-def html(cuerpo):
+def html(cuerpo, frase=FRASE):
     return ("<!doctype html><html><head><meta charset='utf-8'>"
             "<link href='https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap' rel='stylesheet'>"
             f"<style>{CSS}</style></head><body><div class='top'><img src='{SITIO}assets/logo-wordmark.png'></div>{cuerpo}"
-            f"<div class='frase'>{FRASE}</div></body></html>")
+            f"<div class='frase'>{frase}</div></body></html>")
 
 
 def esc(s):
     return str(s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def qr_dataurl():
+def qr_dataurl(url=None):
     import base64, io
     import qrcode
-    img = qrcode.make(SITIO + "?d=short", box_size=10, border=1)  # escaneado desde un Short
+    img = qrcode.make(url or SITIO + "?d=short", box_size=10, border=1)  # escaneado desde un Short
     b = io.BytesIO(); img.save(b, format="PNG")
     return "data:image/png;base64," + base64.b64encode(b.getvalue()).decode()
 
@@ -376,6 +437,17 @@ def escenas(it, app=None):
     porid = {p["id"]: p for p in cat["productos"]}
     n_total = len(cat["todos"]); marcas = sorted({p.get("marca") for p in cat["todos"] if p.get("marca")})
     E = []
+    if g["tipo"] == "proveedores":
+        t = TEMA_PROV[g["tema"]]; hp = lambda c: html(c, FRASE_PROV)
+        E.append(hp(f"<div class='hook'><div class='k'>PROVEEDORES</div><div class='h1'>{t['hook'][0]}</div><div class='h2'>{t['hook'][1]}</div><div class='h3'>{t['hook'][2]}</div></div>"))
+        E.append(hp("<div class='pts'>" + "".join(f"<div class='pt'><b>{a}</b><span>{esc(b)}</span></div>" for a, b in t["puntos"]) + "</div>"))
+        if app:
+            E.append(hp(f"<div style='position:absolute;top:300px;left:270px;width:540px;height:1170px;border-radius:70px;background:#0b0c12;padding:22px;"
+                        f"box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 4px #3a4160'><img src='{app}' style='width:100%;height:100%;object-fit:cover;object-position:top;border-radius:50px'></div>"
+                        f"<div class='h3' style='position:absolute;top:1520px;left:0;right:0;text-align:center'>Portal de Proveedores</div>"))
+        E.append(hp(f"<div class='cta'><div class='t'>Vende con nosotros</div><div class='w'>WhatsApp {WA}</div>"
+                    f"<div class='q'><img src='{qr_dataurl(PORTAL + '?d=short')}'></div><div class='s'>Escanea y sube tu catálogo<br>{n_total}+ productos ya en nuestro catálogo</div></div>"))
+        return E
     if g["tipo"] == "propia":
         t = TEMA[g["tema"]]
         E.append(html(f"<div class='hook'><div class='k'>TECNO LOG IA</div><div class='h1'>{t['hook'][0]}</div><div class='h2'>{t['hook'][1]}</div><div class='h3'>{t['hook'][2]}</div></div>"))
@@ -473,7 +545,15 @@ def asegurar_video(it):
     with sync_playwright() as p:
         b = p.chromium.launch()
         app = None
-        if it["gen"]["tipo"] == "propia" and it["gen"]["tema"] in ("catalogo", "orden", "ofertas", "multimarca"):
+        if it["gen"]["tipo"] == "proveedores":
+            try:
+                import base64
+                m = b.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
+                m.goto(PORTAL, wait_until="networkidle", timeout=90000); m.wait_for_timeout(1500)
+                app = "data:image/png;base64," + base64.b64encode(m.screenshot()).decode(); m.close()
+            except Exception as e:
+                print("Captura del portal: no se pudo:", str(e)[:120])
+        elif it["gen"]["tipo"] == "propia" and it["gen"]["tema"] in ("catalogo", "orden", "ofertas", "multimarca"):
             try:
                 import base64
                 m = b.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
