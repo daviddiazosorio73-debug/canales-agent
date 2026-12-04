@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-05T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "According to the Bible, God does not act by surprise 🔔 #shorts",
+        "description": "According to the Bible, God does not act unexpectedly. He gives warning beforehand. Amos 3:7 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "De acordo com a Bíblia, Deus não age de forma inesperada 🔔 #shorts",
+        "description": "De acordo com a Bíblia, Deus não age de forma inesperada. Ele avisa antes. Amós 3:7 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "وفقًا للكتاب المقدس، لا يتصرف الله بشكل مفاجئ 🔔 #shorts",
+        "description": "وفقًا للكتاب المقدس، لا يتصرف الله بشكل مفاجئ. يُخبر مسبقًا. عاموس 3: 7 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "根据圣经，上帝不会出其不意地行事🔔 #shorts",
+        "description": "根据圣经，上帝不会出其不意地行事。祂会事先告知。阿摩司书 3:7 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "성경에 따르면 하나님께서는 갑작스럽게 행동하지 않으십니다. 🔔 #shorts",
+        "description": "성경에 따르면 하나님께서는 갑작스럽게 행동하지 않으십니다. 그분은 미리 알려주십니다. 아모스 3:7 1분짜리 안식일학교 영상을 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "lighthouse beam over dark sea"
-      }
+      },
+      "texto_en": "According to the Bible, God does not act by surprise. He gives warning beforehand.",
+      "texto_pt": "Segundo a Bíblia, Deus não age de forma inesperada. Ele avisa com antecedência.",
+      "texto_ar": "وفقًا للكتاب المقدس، لا يتصرف الله بشكل مفاجئ. بل يحذر مسبقًا.",
+      "texto_zh": "根据圣经，上帝不会出其不意地行事。祂会事先发出警告。",
+      "texto_ko": "성경에 따르면 하나님께서는 갑작스럽게 행동하지 않으십니다. 미리 알려주십니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "sunrise over quiet village rooftops"
-      }
+      },
+      "texto_en": "Today, lesson eleven begins: Prophetic Manifestation in Crucial Moments. Your memory verse is Amos 3:7, which teaches that the Lord will not do anything without first revealing his secret to his servants the prophets. Think about what that says about God. He is not a God who hides in order to catch us off guard. He is a God who warns, explains, and prepares, because He wants us to be ready. At every decisive moment in history, God sent a message beforehand. And if he warned us then, he also speaks to us today through his Word. Memorize Amos 3:7, and say, “God warns.”",
+      "texto_pt": "Hoje começa a lição onze, Manifestação profética em momentos cruciais. Seu versículo para memorizar é Amós 3:7, que ensina que o Senhor não fará nada sem antes revelar seu segredo a seus servos, os profetas. Pense no que isso diz sobre Deus. Ele não é um Deus que se esconde para nos pegar desprevenidos. É um Deus que adverte, explica e prepara, porque quer que estejamos preparados. Em cada momento decisivo da história, Deus enviou uma mensagem antes. E se Ele avisou naquela época, também nos fala hoje por meio de Sua Palavra. Memorize Amós 3:7 e comente: \"Deus avisa\".",
+      "texto_ar": "يبدأ اليوم الدرس الحادي عشر، الإعلان النبوي في الأوقات الحاسمة. الآية التي يجب حفظها هي عاموس الإصحاح الثالث، الآية السابعة، التي تعلمنا أن الرب لن يفعل شيئًا دون أن يكشف سره مسبقًا لعبيده الأنبياء. فكر فيما تقوله هذه الآية عن الله. إنه ليس إلهًا يختبئ ليأخذنا على حين غرة. إنه إله يحذر ويشرح ويُعِدّ، لأنه يريدنا أن نكون مستعدين. في كل لحظة حاسمة من التاريخ، أرسل الله رسالة مسبقًا. وإذا كان قد حذرنا آنذاك، فهو يخاطبنا أيضًا اليوم من خلال كلمته. احفظ سفر عاموس الإصحاح الثالث الآية السابعة، وعلق قائلًا \"الله يحذر\".",
+      "texto_zh": "今天开始第十一课，关键时刻的先知性显现。本课的背诵经文是阿摩司书第三章第七节，该节教导我们，耶和华神行事，必将奥秘指示祂的仆人众先知。想想这节经文对神说了什么。祂不是一个躲起来让我们措手不及的神。祂是一位发出警告、解释和预备的神，因为祂希望我们做好准备。 在历史的每一个关键时刻，上帝都会提前传达信息。如果祂当时发出了警告，那么祂今天也会通过祂的话语对我们说话。请背诵《阿摩司书》第三章第七节，并评论“上帝会发出警告”。",
+      "texto_ko": "오늘 11과, 결정적인 순간의 예언적 나타남이 시작됩니다. 암송할 성경 구절은 아모스서 3장 7절입니다. 이 구절은 주님께서 당신의 종인 선지자들에게 비밀을 알리지 않고서는 아무 일도 행하지 않으신다고 가르칩니다. 그 말씀이 하나님에 대해 무엇을 말하는지 생각해 보세요. 그분은 우리를 기습하기 위해 숨어 계시는 하나님이 아닙니다. 그분은 우리가 준비되기를 바라시기 때문에 경고하고, 설명하고, 준비시키시는 하나님이십니다. 역사의 모든 결정적인 순간에 하나님께서는 미리 메시지를 보내셨습니다. 그리고 그 당시 경고하셨다면, 오늘날에도 그분의 말씀으로 우리에게 말씀하십니다. 아모스 3장 7절을 암기하고 \"하나님께서 경고하신다\"라고 말씀하십시오."
     }
   ],
   "audios_extra": {
