@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-05T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Review: Who has the final say in your life? 🔁 #shorts",
+        "description": "One week, one question: Who has the final say in your life? Hebrews 4:12 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "مراجعة: من صاحب القرار النهائي في حياتك؟ 🔁 #shorts",
+        "description": "أسبوع واحد، سؤال واحد فقط: من صاحب القرار النهائي في حياتك؟ عبرانيين 4: 12 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "回顾：谁在您的生活中拥有最终决定权？🔁 #shorts",
+        "description": "一周，一个问题：谁在您的生活中拥有最终决定权？希伯来书 4:12 订阅，即可在 1 分钟内观看更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "복습: 내 삶에서 최종 결정권은 누구에게 있나요? 🔁 #shorts",
+        "description": "일주일, 단 한 가지 질문: 여러분의 삶에서 누가 최종 결정권을 가지고 있습니까? 히브리서 4:12 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "calendar pages turning on wooden desk"
-      }
+      },
+      "texto_en": "One week, one question: Who has the final say in your life?",
+      "texto_ar": "أسبوع واحد، سؤال واحد فقط: من صاحب القرار النهائي في حياتك؟",
+      "texto_zh": "一周一个问题：谁在您的生活中拥有最终决定权？",
+      "texto_ko": "일주일, 단 한 가지 질문: 당신의 삶에서 최종 결정권은 누구에게 있습니까?"
     },
     {
       "id": "mensaje",
@@ -69,7 +91,11 @@
       "emocion": "agil",
       "visual": {
         "query": "open bible with sunrise light through window"
-      }
+      },
+      "texto_en": "Let's review lesson ten, Prophetic Authority and Relevance. On Sunday, we saw that God speaks through messengers, but the authority is His. On Monday, we saw that Jesus taught with His own authority and that even the wind obeys Him. On Tuesday, we saw that all Scripture is inspired and is the standard for every message. On Wednesday, we saw that the church is organized under this authority, as in Acts 15. On Thursday, we saw that there were true prophets with and without a book in the Bible. And today, you too can speak with borrowed authority, if you have been with Jesus. Now tell me: Which day spoke to you the most? Comment on the day.",
+      "texto_ar": "لنراجع الدرس العاشر، السلطة والأهمية النبوية. رأينا يوم الأحد أن الله يتكلم عن طريق الرسل، ولكن السلطة له. يوم الإثنين، رأينا أن يسوع كان يعلّم بسلطانه الخاص وأن حتى الرياح تطيع أمره. يوم الثلاثاء، رأينا أن كل الكتاب المقدس موحى به وهو المقياس لكل رسالة. يوم الأربعاء، رأينا أن الكنيسة تنظم نفسها تحت هذه السلطة، كما في سفر أعمال الرسل الإصحاح الخامس عشر. يوم الخميس، رأينا أنه كان هناك أنبياء حقيقيون مع كتاب وبدون كتاب في الكتاب المقدس. واليوم، يمكنك أنت أيضًا التحدث بسلطة مستعارة، إذا كنت مع يسوع. الآن أخبرني: أي يوم كان أكثر تأثيرًا عليك؟ علق على اليوم.",
+      "texto_zh": "让我们来回顾一下第十课，先知的权威和相关性。周日，我们看到神通过使者说话，但权威属于祂。周一，我们看到耶稣以自己的权柄教导，就连风也听从祂的吩咐。周二，我们学习了所有经文都是神所默示的，并且是衡量所有信息的标准。周三，我们学习了教会是如何在这种权威之下组织起来的，正如《使徒行传》第十五章所记载的那样。周四，我们学习了圣经中有和没有书卷的真先知。 今天，如果您曾与耶稣同在，您也可以以借来的权威说话。现在请告诉我：哪一天对您来说最有启发？请就这一天发表评论。",
+      "texto_ko": "10과 '예언적 권위와 관련성'을 복습해 보겠습니다. 일요일에 우리는 하나님께서 사자들을 통해 말씀하시지만 권위는 하나님께 있음을 배웠습니다. 월요일에는 예수님께서 친히 권위를 가지고 가르치셨으며 바람조차도 그분께 순종한다는 것을 배웠습니다. 화요일에는 모든 성경이 영감되었으며 모든 메시지의 기준이 된다는 것을 배웠습니다. 수요일에는 사도행전 15장과 같이 교회가 이 권위를 바탕으로 조직된다는 것을 배웠습니다. 목요일에는 성경에 책이 있는 참 선지자도 있고 없는 참 선지자도 있다는 것을 살펴보았습니다. 그리고 오늘, 여러분도 예수님과 함께 있었다면 빌려온 권위를 가지고 말할 수 있습니다. 이제 말씀해 주세요. 어느 날이 가장 마음에 와닿으셨나요? 그 날에 대해 말씀해 주세요."
     }
   ],
   "audios_extra": {
