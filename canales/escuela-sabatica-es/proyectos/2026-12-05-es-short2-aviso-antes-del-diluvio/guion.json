@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-05T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Before the flood, God gave a warning 🌧️ #shorts",
+        "description": "Before the flood, not a single drop fell without God announcing it. Genesis 6:13–14; 2 Peter 2:5; Amos 3:7 Subscribe for more 1-Minute Sabbath School. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Antes do dilúvio, Deus deu um aviso 🌧️ #shorts",
+        "description": "Antes do dilúvio, nem uma única gota caiu sem que Deus a anunciasse. Gênesis 6:13-14; 2 Pedro 2:5; Amós 3:7 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "قبل الطوفان، حذر الله الناس 🌧️ #shorts",
+        "description": "قبل الطوفان، لم تسقط قطرة واحدة دون أن يعلن الله عنها. سفر التكوين 6: 13-14؛ رسالة بطرس الثانية 2: 5؛ سفر عاموس 3: 7 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "在洪水来临之前，上帝发出了警告🌧️ #shorts",
+        "description": "在洪水之前，没有一滴雨水落下而不经过上帝的宣告。创世记 6:13-14；彼得后书 2:5；阿摩司书 3:7 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "홍수 전에 하나님께서 경고하셨습니다 🌧️ #shorts",
+        "description": "홍수 이전에 하나님께서 예고하지 않으신 한 방울의 비도 내리지 않았습니다. 창세기 6:13-14; 베드로후서 2:5; 아모스 3:7 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "large wooden ark under dark storm clouds"
-      }
+      },
+      "texto_en": "Before the flood, not a single drop fell without God announcing it.",
+      "texto_pt": "Antes do dilúvio, nem uma única gota caiu sem que Deus a anunciasse.",
+      "texto_ar": "قبل الطوفان، لم تسقط قطرة واحدة دون أن يعلن الله عنها.",
+      "texto_zh": "在洪水之前，没有一滴雨水落下，除非上帝事先宣告。",
+      "texto_ko": "홍수 이전에 하나님께서 예고하지 않으신 한 방울의 비도 내리지 않았습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "rain drops falling on wooden planks"
-      }
+      },
+      "texto_en": "Lesson eleven discusses prophetic manifestation at crucial moments, and Amos 3:7 says that God reveals his plans to his servants the prophets. One of the earliest examples is Noah. In Genesis 6, God reveals to him what is going to happen and commands him to build the ark. And 2 Peter 2:5 calls Noah a preacher of righteousness: He not only built, he also warned. For years, people saw the ark and heard the message. The problem was never the lack of warning, but rather not heeding it. Today, God also speaks. Are you listening? Comment \"I'm listening.\"",
+      "texto_pt": "A décima primeira lição fala sobre a manifestação profética em momentos cruciais, e Amós 3:7 diz que Deus revela Seus planos aos Seus servos, os profetas. Um dos primeiros exemplos é Noé. Em Gênesis 6, Deus revela a ele o que vai acontecer e ordena que construa a arca. E 2 Pedro 2:5 chama Noé de pregador da justiça: ele não apenas construía, mas também advertia. Durante anos, as pessoas viram a arca e ouviram a mensagem. O problema nunca foi a falta de aviso, mas sim não prestar atenção a ele. Hoje Deus também fala. Você está ouvindo? Comente \"Estou ouvindo\".",
+      "texto_ar": "يتحدث الدرس الحادي عشر عن الظهور النبوي في الأوقات الحاسمة، ويقول سفر عاموس الإصحاح الثالث الآية السابعة إن الله يكشف خططه لعبيده الأنبياء. أحد الأمثلة الأولى هو نوح. في سفر التكوين الإصحاح السادس، يكشف الله له ما سيحدث ويأمره ببناء الفلك. وفي رسالة بطرس الثانية، الإصحاح الثاني، الآية الخامسة، يُطلق على نوح لقب \"كارز البرّ\": لم يكن يبني فحسب، بل كان يحذر أيضًا. لسنوات، رأى الناس السفينة وسمعوا الرسالة. لم تكن المشكلة أبدًا عدم وجود تحذير، بل عدم الانتباه إليه. اليوم أيضًا يتكلم الله. هل تستمع؟ اكتب في التعليقات \"أنا أستمع\".",
+      "texto_zh": "第十一课谈到在关键时刻的先知性显现，阿摩司书第三章第七节说，神将祂的旨意指示祂的仆人众先知。最早的例子之一是挪亚。在《创世记》第六章中，上帝向他启示即将发生的事情，并吩咐他建造方舟。彼得后书二章五节称挪亚为传义道的：他不仅建造方舟，还发出警告。多年来，人们看到了方舟，也听到了信息。 问题从来都不是缺乏警告，而是不予理会。今天，上帝也在说话。您在聆听吗？请评论“我在聆听”。",
+      "texto_ko": "11과에서는 중요한 시기에 나타나는 예언적 현상에 대해 다루며, 아모스 3장 7절은 하나님께서 당신의 종인 선지자들에게 당신의 계획을 계시하신다고 말씀합니다. 가장 이른 예 중 하나는 노아입니다. 창세기 6장에서는 하나님께서 노아에게 앞으로 일어날 일을 알려주시고 방주를 지으라고 명령하십니다. 그리고 베드로후서 2장 5절은 노아를 의의 전파자라고 부릅니다. 그는 방주를 지었을 뿐만 아니라 경고하기도 했습니다. 수년 동안 사람들은 방주를 보고 메시지를 들었습니다. 문제는 결코 경고가 없었던 것이 아니라 경고를 듣지 않았던 데 있었습니다. 오늘도 하나님께서는 말씀하십니다. 듣고 계십니까? \"듣고 있습니다\"라고 댓글을 달아주세요."
     }
   ],
   "audios_extra": {
