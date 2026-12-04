@@ -35,7 +35,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-11T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Whole spirulina or extract: Which showed the greater effect on blood pressure? #shorts",
+        "description": "Whole spirulina or spirulina extract: Which showed the greatest effect on blood pressure? 📚 Sources (PubMed):\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Edible Algae Reduce Blood Pressure in Humans: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Hum Nutr Diet. 2025;38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 Educational content for adults over 18. This is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthesized voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Espirulina integral ou extrato: qual mostrou maior efeito na pressão? #shorts",
+        "description": "Espirulina inteira ou extrato: qual mostrou maior efeito na pressão? 📚 Fontes (PubMed):\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. Edible Algae Reduce Blood Pressure in Humans: A Systematic Review and Meta-Analysis of Randomised Controlled Trials. J Hum Nutr Diet. 2025;38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "السبيرولينا الكاملة أو المستخلص: أيهما أظهر تأثيرًا أكبر على ضغط الدم؟ #shorts",
+        "description": "السبيرولينا الكاملة أو مستخلصها: أي منهما أظهر تأثيرًا أكبر على ضغط الدم؟ 📚 المصادر (PubMed):\n• كاساس-أغوستنتش ب، مينغيز س، بروكس ز، بيسكوس ر. الطحالب الصالحة للأكل تخفض ضغط الدم لدى البشر: مراجعة منهجية وتحليل تلوي للتجارب العشوائية المضبوطة. مجلة التغذية البشرية والنظام الغذائي. 2025؛38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشيري طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "全螺旋藻或螺旋藻提取物：哪种对血压的作用更大？ #shorts",
+        "description": "全螺旋藻或螺旋藻提取物：哪种对血压的影响更大？📚 资料来源（PubMed）：\n• Casas-Agustench P、Mínguez S、Brookes Z、Bescos R。《食用藻类可降低人体血压：随机对照试验的系统综述和荟萃分析》。《人类营养与饮食学杂志》。2025 年；38(4)：e70095。https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 18 岁以上人士的教育内容。 本产品不能替代医疗咨询：在改变饮食、体育锻炼或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "전체 스피룰리나 또는 추출물: 혈압에 더 큰 효과를 보인 것은 무엇인가요? #shorts",
+        "description": "통스피룰리나 또는 스피룰리나 추출물: 혈압에 더 큰 영향을 미친 것은 무엇일까요? 📚 출처(PubMed):\n• Casas-Agustench P, Mínguez S, Brookes Z, Bescos R. 식용 해조류가 인간의 혈압을 낮춥니다: 무작위배정 대조군 임상시험에 대한 체계적 문헌고찰 및 메타분석. J Hum Nutr Diet. 2025;38(4):e70095. https://pubmed.ncbi.nlm.nih.gov/40726022/ · https://doi.org/10.1111/jhn.70095 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식단, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성으로 된 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "green powder and capsules comparison"
-      }
+      },
+      "texto_en": "Whole spirulina or extract? In terms of blood pressure, the trials did not yield the same results.",
+      "texto_pt": "Espirulina inteira ou extrato? Em relação à pressão arterial, os testes não tiveram o mesmo resultado.",
+      "texto_ar": "السبيرولينا الكاملة أم المستخلص؟ فيما يتعلق بضغط الدم، لم تكن نتائج التجارب متطابقة.",
+      "texto_zh": "是全螺旋藻还是螺旋藻提取物？在血压方面，试验结果并不相同。",
+      "texto_ko": "스피룰리나 전체 또는 추출물? 혈압에 대한 시험 결과는 동일하지 않았습니다."
     },
     {
       "id": "mensaje",
@@ -55,7 +82,19 @@
       "emocion": "agil",
       "visual": {
         "query": "kitchen counter healthy ingredients"
-      }
+      },
+      "texto_en": "In the 2025 Casas-Agustench meta-analysis, which included twenty-nine trials on edible seaweed, whole seaweed had a greater effect on blood pressure than seaweed extracts. That compares forms of seaweed in different studies, not recipes. And what happens when you put it in food? Today at 6:00 p.m. Lima time, I'll tell you about a 2026 study that changes how we think about cooking with spirulina. Save this video and share it with someone who might find it useful. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Na metanálise de Casas-Agustench, de 2025, com vinte e nove estudos sobre algas comestíveis, a alga inteira teve mais efeito sobre a pressão do que os extratos. Isso compara formas de algas em diferentes estudos, não receitas. E o que acontece quando você a coloca dentro de um alimento? Hoje, às 18h, horário de Lima, vou contar a você sobre um estudo de 2026 que muda a forma como pensamos na culinária com espirulina. Salve este vídeo e compartilhe com alguém que possa se beneficiar dele. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "في التحليل التلوي الذي أجراه كاساس-أغوستينتش، في عام ألفين وخمسة وعشرين، والذي تضمن تسعة وعشرين تجربة على الأعشاب البحرية الصالحة للأكل، كان للعشب البحري الكامل تأثير أكبر على ضغط الدم مقارنة بالمستخلصات. يقارن ذلك أشكال الطحالب في دراسات مختلفة، وليس الوصفات. وماذا يحدث عندما تضعها داخل طعام؟ اليوم في الساعة السادسة مساءً بتوقيت ليما، سأخبرك عن تجربة أجريت في عام ألفين وستة وعشرين والتي تغير طريقة تفكيرنا في الطهي باستخدام سبيرولينا. احفظ هذا الفيديو وشاركه مع شخص قد يفيده. استشيري طبيبك قبل إجراء أي تغييرات. تابعنا على كريبتيولين للحصول على المزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "在卡萨斯-奥古斯滕奇（Casas-Agustench）2025 年的荟萃分析中，对可食用海藻进行了 29 项试验，结果显示，与提取物相比，整株海藻对血压的影响更大。该研究比较的是不同研究中的海藻形式，而不是食谱。那么，当您将其添加到食物中时会发生什么呢？今天利马时间下午六点，我将向您介绍一项 2026 年的研究，它将改变我们对使用螺旋藻烹饪的看法。 请保存此视频，并与可能需要的人分享。在做出改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "2025년 Casas-Agustench의 메타 분석에서 식용 해조류에 대한 29건의 시험을 통해, 전체 해조류가 추출물보다 혈압에 더 큰 영향을 미치는 것으로 나타났습니다. 이것은 레시피가 아니라 다양한 연구에서 해조류의 형태를 비교한 것입니다. 그렇다면 해조류를 음식에 넣으면 어떻게 될까요? 오늘 오후 6시(리마 시간)에, 스피룰리나를 활용한 요리에 대한 우리의 생각을 바꾸는 2026년의 한 연구에 대해 말씀드리겠습니다. 이 동영상을 저장하고 도움이 될 수 있는 사람과 공유하세요. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
