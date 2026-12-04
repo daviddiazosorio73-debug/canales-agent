@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-04 12:48 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-04 13:30 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,19 +13,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mié 02 | [La iglesia donde nadie decía «es mío»: cuando Cristo la llen](https://youtu.be/MqW8ZpqDu7w) | [fijar](https://studio.youtube.com/video/MqW8ZpqDu7w/comments) | [editar](https://studio.youtube.com/video/MqW8ZpqDu7w/edit) | — | — |
 | jue 03 | [«La caridad empieza por casa»: ¿enseñanza bíblica o excusa? ](https://youtu.be/o8niHh_IQPQ) | [fijar](https://studio.youtube.com/video/o8niHh_IQPQ/comments) | [editar](https://studio.youtube.com/video/o8niHh_IQPQ/edit) | — | — |
 
-**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Una mujer le hizo un cuarto al profeta… y Dios respondió 🛏️ ](https://youtube.com/shorts/XaAjKRFAsfE)
+**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Recibieron a desconocidos en su casa… y eran ángeles ✨ #shor](https://youtube.com/shorts/yG1XzZ6cEsg)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: ¿Sientes que no sabes hablar de Dios? Lee esto 🙊 #shorts](https://youtube.com/shorts/Pa8jNJAiGmI)
+**Escuchar:** [Short: Sin estudios, pero dejaron a los sabios sin palabras 🎓 #shor](https://youtube.com/shorts/Sl73NXBGj1o)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Sente que não sabe falar de Deus? Veja isto 🙊 #shorts](https://youtube.com/shorts/h0ZUi3e1uTs)
+**Escuchar:** [Short: Sem estudo, mas deixaram os sábios sem palavras 🎓 #shorts](https://youtube.com/shorts/gR0Dm6MsAx4)
 
 ## Top 10 Redes Sociales
 
@@ -54,7 +54,7 @@ Sin videos largos publicados esta semana.
 | dom 29 | [Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) | [fijar](https://studio.youtube.com/video/sNvZJREBPbY/comments) | [editar](https://studio.youtube.com/video/sNvZJREBPbY/edit) | — | sí |
 | mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | — | sí |
 
-**Escuchar:** [largo: ¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) · [Short: ¿La espirulina es fuente de vitamina B12? Lo que concluyó la](https://youtube.com/shorts/cECtGPKFFyA)
+**Escuchar:** [largo: ¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) · [Short: Pan al vapor con espirulina: ¿cuánta aguanta la masa? #short](https://youtube.com/shorts/CZ-9xhAOX9A)
 
 ## Salud por el buen comer
 
