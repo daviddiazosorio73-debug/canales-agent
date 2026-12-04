@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-06T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Before Jesus, God sent someone to prepare the way 🛤️ #shorts",
+        "description": "Before Jesus began His ministry, God had already sent someone to prepare the way. Malachi 3:1; Mark 1:2–4; Amos 3:7 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Antes de Jesus, Deus enviou alguém para preparar o caminho 🛤️ #shorts",
+        "description": "Antes de Jesus iniciar Seu ministério, Deus já havia enviado alguém para preparar o caminho. Malaquias 3:1; Marcos 1:2-4; Amós 3:7 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "قبل مجيء يسوع، أرسل الله شخصًا لتمهيد الطريق 🛤️ #shorts",
+        "description": "قبل أن يبدأ يسوع خدمته، كان الله قد أرسل بالفعل شخصًا لإعداد الطريق. ملاخي 3: 1؛ مرقس 1: 2-4؛ عاموس 3: 7 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "在耶稣之前，上帝派人来铺路🛤️ #shorts",
+        "description": "在耶稣开始传道之前，上帝已经派人来预备道路。玛拉基书 3:1；马可福音 1:2-4；阿摩司书 3:7 订阅以获取更多 1 分钟安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "예수님 전에 하나님께서는 길을 준비할 사람을 보내셨습니다. 🛤️ #shorts",
+        "description": "예수님께서 사역을 시작하시기 전에 하나님께서는 이미 길을 예비할 사람을 보내셨습니다. 말라기 3:1; 마가복음 1:2-4; 아모스 3:7 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "desert path at sunrise with river nearby"
-      }
+      },
+      "texto_en": "Before Jesus began His ministry, God had already sent someone to prepare the way.",
+      "texto_pt": "Antes de Jesus iniciar Seu ministério, Deus já havia enviado alguém para preparar o caminho.",
+      "texto_ar": "قبل أن يبدأ يسوع خدمته، كان الله قد أرسل بالفعل شخصًا ما لتمهيد الطريق.",
+      "texto_zh": "在耶稣开始传道之前，上帝已经派人来铺平道路。",
+      "texto_ko": "예수님께서 사역을 시작하시기 전에 하나님께서는 이미 길을 준비할 사람을 보내셨습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,12 @@
       "emocion": "agil",
       "visual": {
         "query": "river water flowing over stones at dawn"
-      }
+      },
+      "texto_en": "Malachi 3:1 announces that God would send His messenger to prepare the way before Him. Centuries later, Mark 1 applies that prophecy to John the Baptist, who called for repentance in the wilderness. Another crucial moment, another prophetic message beforehand. This is how this week's memory verse, Amos 3:7, is fulfilled: Surely the Lord GOD does nothing unless He reveals His secret counsel to His servants the prophets. And the Bible promises that Jesus will return. If God prepared His people for the first coming, He is also preparing them for the second. Are you ready? Comment \"Prepare the way.\"",
+      "texto_pt": "Malaquias 3:1 anuncia que Deus enviaria Seu mensageiro para preparar o caminho diante dEle. Séculos depois, Marcos 1 aplica essa profecia a João Batista, que no deserto chamava ao arrependimento. Outro momento crucial, outra mensagem profética antes. Assim se cumpre o versículo para memorizar desta semana, Amós 3:7: Deus não faz nada sem antes revelá-lo aos seus servos, os profetas. E a Bíblia promete que Jesus voltará. Se Deus preparou o Seu povo para a primeira vinda, Ele também o está preparando para a segunda. Você está pronto? Comente \"Prepare o caminho\".",
+      "texto_ar": "يعلن سفر ملاخي الإصحاح الثالث، الآية الأولى، أن الله سيرسل رسوله ليمهد الطريق أمامه. بعد قرون، يطبق إنجيل مرقس الأصحاح الأول هذه النبوة على يوحنا المعمدان، الذي كان يدعو إلى التوبة في البرية. لحظة حاسمة أخرى، رسالة نبوية أخرى من قبل. وهكذا يتحقق الآية التي يجب حفظها هذا الأسبوع، عاموس ثلاثة، سبعة: الله لا يفعل شيئًا دون أن يكشفه أولاً لعبيده الأنبياء. ويعد الكتاب المقدس بعودة يسوع. إذا كان الله قد أعد شعبه للمجيء الأول، فهو يعدهم أيضًا للمجيء الثاني. هل أنت مستعد؟ علّق بعبارة \"أعِدّ الطريق\".",
+      "texto_zh": "玛拉基书第三章第一节宣告，神将差遣祂的使者在祂前面预备道路。几个世纪后，马可福音第一章将这个预言与施洗约翰联系起来，他在旷野呼吁人们悔改。这是另一个关键时刻，也是另一个先前的预言信息。这就是本周背诵经文的应验，阿摩司书第三章第七节：主耶和华若不将奥秘指示他的仆人众先知，就绝不行事。圣经应许耶稣会再来。 如果神为祂的子民预备了第一次降临，祂也同样在为第二次降临作预备。你准备好了吗？请评论“预备道路”。",
+      "texto_ko": "말라기 3장 1절은 하나님께서 당신 앞길을 예비할 사자를 보내실 것이라고 예고합니다. 수세기 후 마가복음 1장은 이 예언을 광야에서 회개를 촉구하던 세례 요한에게 적용합니다. 또 다른 중요한 순간, 또 다른 선지자적 메시지가 앞서 있었습니다. 이렇게 해서 이번 주 암기 성구인 아모스 3장 7절이 성취됩니다. 하나님께서는 자기의 종 선지자들에게 비밀을 나타내시지 않고서는 아무것도 행하지 아니하신다. 그리고 성경은 예수님께서 다시 오실 것이라고 약속합니다. 하나님께서 당신의 백성을 첫 번째 오심에 대해 준비시키셨다면, 두 번째 오심에 대해서도 준비시키고 계십니다. 준비되셨나요? \"길을 예비하라\"에 대해 댓글을 달아주세요."
     }
   ],
   "audios_extra": {
