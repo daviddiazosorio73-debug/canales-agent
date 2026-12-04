@@ -35,7 +35,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-10T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "An average is not your result (spirulina and blood pressure) #shorts",
+        "description": "An average is not your result (spirulina and blood pressure). 📚 Sources (PubMed):\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina Supplementation on Blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Clinical Trials. Phytother Res. 2025;39(1):397-412 (online: Nov. 2024). https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 Educational content for people over 18. It does not replace a medical consultation: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthetic voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Uma média não é o seu resultado (espirulina e pressão) #shorts",
+        "description": "Uma média não é o seu resultado (espirulina e pressão). 📚 Fontes (PubMed):\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina Supplementation on Blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Clinical Trials. Phytother Res. 2025;39(1):397-412 (online: nov-2024). https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "المتوسط ليس نتيجتك (السبيرولينا والضغط) #shorts",
+        "description": "المتوسط ليس نتيجتك (السبيرولينا وضغط الدم). 📚 المصادر (PubMed):\n• شيري ح، ياسبولاغي شاراهاي ج، أليزاده ساني م، موسافي س م ج، نيماتولاهي م ح، سليماني أ أ، وآخرون. تأثير مكملات سبيرولينا على ضغط الدم لدى البالغين: مراجعة منهجية وتحليل تلوي للتجارب السريرية العشوائية بتقييم GRADE. Phytother Res. 2025;39(1):397-412 (عبر الإنترنت: نوفمبر 2024). https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 محتوى تعليمي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشيري طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتيولين."
+      },
+      "zh-Hans": {
+        "title": "平均值不是您的结果（螺旋藻和血压） #shorts",
+        "description": "平均值并不是您的结果（螺旋藻与血压）。📚 来源（PubMed）：\n• Shiri H、Yasbolaghi Sharahi J、Alizadeh Sani M、Mousavi SMJ、Nematollahi MH、Soleimani AA 等。螺旋藻补充剂对成年人血压的影响：一项基于 GRADE 评估的随机临床试验系统综述和荟萃分析。《植物疗法研究》。2025 年；39(1)：397-412（在线发布：2024 年 11 月）。 https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 适合 18 岁以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "평균은 여러분의 결과가 아닙니다(스피룰리나와 혈압) #shorts",
+        "description": "평균은 귀하의 결과가 아닙니다(스피룰리나와 혈압). 📚 출처(PubMed):\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, 외. 성인의 혈압에 대한 스피룰리나 보충의 효과: 무작위배정 임상시험에 대한 GRADE 평가 체계적 문헌고찰 및 메타분석. Phytother Res. 2025;39(1):397-412 (온라인: 2024년 11월). https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이요법, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "crowd people walking street blurred"
-      }
+      },
+      "texto_en": "If a study says that spirulina lowered blood pressure by four millimeters, will it lower yours by four?",
+      "texto_pt": "Se um estudo diz que a espirulina baixou a pressão em quatro milímetros, ela vai baixar quatro milímetros na sua pressão?",
+      "texto_ar": "إذا ذكرت إحدى الدراسات أن سبيرولينا خفضت ضغط الدم بمقدار أربعة ملليمترات، فهل سيخفضه بمقدار أربعة ملليمترات بالنسبة لك؟",
+      "texto_zh": "如果一项研究表明螺旋藻能使血压降低 4 毫米汞柱，那么它是否也能使您的血压降低 4 毫米汞柱呢？",
+      "texto_ko": "어떤 연구에서 스피룰리나가 혈압을 4mm 낮췄다고 한다면, 스피룰리나가 내 혈압도 4mm 낮춰줄까요?"
     },
     {
       "id": "mensaje",
@@ -55,7 +82,19 @@
       "emocion": "agil",
       "visual": {
         "query": "nurse measuring patient blood pressure"
-      }
+      },
+      "texto_en": "Not necessarily. That number is an average. In Shiri's 2024 meta-analysis, the effect was clearer in people with high blood pressure, who were overweight, or who were over 50 years old, and the trials varied widely from one another. For some people, it may drop more, while for others, it may drop hardly at all. That's why what matters is what your doctor measures in you, with your numbers and your history. Save this video and share it with someone who might find it useful. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Não necessariamente. Esse número é uma média. Na metanálise de Shiri, de 2024, o efeito foi mais evidente em pessoas com pressão alta, com sobrepeso ou com mais de 50 anos, e os estudos variaram muito entre si. Para algumas pessoas, pode diminuir mais, para outras, quase nada. É por isso que o que vale é o que o seu médico mede em você, com os seus números e o seu histórico. Salve este vídeo e compartilhe-o com alguém que possa se beneficiar dele. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "ليس بالضرورة. هذا الرقم هو متوسط. في التحليل التلوي الذي أجراه شيري في عام ألفين وأربعة وعشرين، كان التأثير أكثر وضوحًا لدى الأشخاص الذين يعانون من ارتفاع ضغط الدم أو زيادة الوزن أو الذين تزيد أعمارهم عن خمسين عامًا، وكانت التجارب تختلف اختلافًا كبيرًا عن بعضها البعض. قد ينخفض الضغط لدى بعض الأشخاص أكثر، بينما لا ينخفض لدى آخرين إلا قليلًا. لهذا السبب، ما يهم هو ما يقيسه طبيبك عليك، بناءً على أرقامك وتاريخك المرضي. احفظ هذا الفيديو وشاركه مع شخص قد يفيده. استشيري طبيبكِ قبل إجراء أي تغييرات. تابعنا على Cryptuline للحصول على المزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "不一定。这个数字是一个平均值。在 Shiri 于 2024 年进行的荟萃分析中，该效果在高血压、超重或 50 岁以上的人群中更为明显，且各试验之间存在很大差异。对于有些人来说，血压可能会下降更多，而对于另一些人来说，血压几乎不会下降。因此，重要的是您的医生根据您的具体数值和病史对您进行的测量结果。请保存此视频，并与可能需要的人分享。 在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "꼭 그렇지는 않습니다. 그 수치는 평균값입니다. 2024년 시리의 메타 분석에서 고혈압, 과체중 또는 50세 이상인 사람들에게서 효과가 더 뚜렷했으며, 시험 결과는 서로 크게 달랐습니다. 어떤 사람들에게는 혈압이 더 많이 내려갈 수 있고, 어떤 사람들에게는 거의 내려가지 않을 수 있습니다. 따라서 중요한 것은 의사가 귀하의 수치와 병력을 바탕으로 귀하에게서 측정한 것입니다. 이 동영상을 저장하고 도움이 될 수 있는 사람과 공유하세요. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
