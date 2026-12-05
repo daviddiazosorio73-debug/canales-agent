@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-06T09:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "O vídeo mais comentado na Oceania esta semana 🏆 #shorts",
+        "description": "O pódio dos vídeos mais comentados na Oceania esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/OkGtP_WbM_s Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "الفيديو الأكثر تعليقًا في أوقيانوسيا هذا الأسبوع 🏆 #shorts",
+        "description": "منصة الفائزين لأكثر مقاطع الفيديو التي حظيت بالتعليقات في أوقيانوسيا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/OkGtP_WbM_s البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "本周大洋洲评论最多的视频🏆 #shorts",
+        "description": "本周大洋洲评论数最多的视频榜单。完整倒计时，从第 10 名到第 1 名：https://youtu.be/OkGtP_WbM_s 数据来自 YouTube 官方 API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "이번 주 오세아니아에서 가장 많은 댓글을 받은 동영상 🏆 #shorts",
+        "description": "이번 주 오세아니아에서 가장 많은 댓글을 받은 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/OkGtP_WbM_s 공식 YouTube API에서 제공한 데이터입니다. 합성 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -44,7 +62,11 @@
       "texto": "Which was the most commented video in Oceania this week? Here is the podium. Watch until the end.",
       "emocion": "gancho",
       "video_id": "JTuMGOeWN94",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Qual foi o vídeo mais comentado na Oceania esta semana? Aqui está o pódio. Assista até o final.",
+      "texto_ar": "ما هو الفيديو الأكثر تعليقًا في أوقيانوسيا هذا الأسبوع؟ إليكم منصة التتويج. شاهد حتى النهاية.",
+      "texto_zh": "本周大洋洲评论最多的视频是哪一个？以下是前三名。请看到最后。",
+      "texto_ko": "이번 주 오세아니아에서 가장 많은 댓글을 받은 동영상은 무엇이었나요? 다음은 상위 3개 동영상입니다. 끝까지 시청하세요."
     },
     {
       "id": "p3",
@@ -54,7 +76,11 @@
       "puesto": 3,
       "creador": "James Ferrell",
       "cifra": 8326,
-      "categoria": "COMMENTS"
+      "categoria": "COMMENTS",
+      "texto_pt": "Em terceiro lugar, \"Here’s how we connected a river to the ocean from…\" (Veja como conectamos um rio ao oceano a partir de...), de James Ferrell, com mais de 8 mil comentários.",
+      "texto_ar": "في المرتبة الثالثة، إليكم كيف ربطنا نهرًا بالمحيط من...، بقلم جيمس فيريل، مع أكثر من 8 آلاف تعليق.",
+      "texto_zh": "排名第三的是James Ferrell的《我们是如何将一条河流与海洋相连的……》，该帖获得了8000多条评论。",
+      "texto_ko": "3위는 제임스 페럴(James Ferrell)의 '강을 바다와 연결한 방법'으로, 8천 개 이상의 댓글이 달렸습니다."
     },
     {
       "id": "p2",
@@ -64,7 +90,11 @@
       "puesto": 2,
       "creador": "penguinz0",
       "cifra": 8580,
-      "categoria": "COMMENTS"
+      "categoria": "COMMENTS",
+      "texto_pt": "Em segundo lugar, GTA 6 Review, de penguinz0, com mais de 8 mil comentários.",
+      "texto_ar": "في المرتبة الثانية، مراجعة GTA 6، بواسطة penguinz0، مع أكثر من 8 آلاف تعليق.",
+      "texto_zh": "排名第二的是penguinz0的《GTA 6》评测，评论数超过8000条。",
+      "texto_ko": "2위는 penguinz0의 'GTA 6 리뷰'로, 댓글이 8천 개 이상 달렸습니다."
     },
     {
       "id": "p1",
@@ -74,14 +104,28 @@
       "puesto": 1,
       "creador": "Global Secrets",
       "cifra": 13690,
-      "categoria": "COMMENTS"
+      "categoria": "COMMENTS",
+      "texto_pt": "E em primeiro lugar: \"Como a manobra ilegal de um piloto salvou este 747 de...\", do canal Global Secrets, com mais de 13 mil comentários.",
+      "texto_ar": "والرقم واحد: كيف أنقذت مناورة الطيار غير القانونية طائرة 747 من...، بواسطة جلوبال سيكريتس، مع أكثر من 13 ألف تعليق.",
+      "texto_zh": "第一个视频是：飞行员的非法操作如何拯救了这架747……，来自Global Secrets，有超过1.3万条评论。",
+      "texto_ko": "첫 번째 영상은 '조종사의 불법 기동이 어떻게 이 747기를 구해냈는가…'라는 제목으로 Global Secrets에서 제작했으며, 댓글이 13,000개 이상 달렸습니다."
     },
     {
       "id": "cierre",
       "texto": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "JTuMGOeWN94",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "A contagem regressiva completa, de dez a um, já está no canal. Você encontra na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "العد التنازلي الكامل، من عشرة إلى واحد، موجود بالفعل على القناة. ستجدونه في الوصف. هاشتاغ Top 10 RS.",
+      "texto_zh": "从十到一的完整倒计时已经发布到频道上了。在描述中可以找到。话题标签：Top 10 RS。",
+      "texto_ko": "10부터 1까지의 전체 카운트다운은 이미 채널에 올라와 있습니다. 설명에서 찾아보세요. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
