@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-05 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-05 13:44 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,19 +13,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | jue 03 | [«La caridad empieza por casa»: ¿enseñanza bíblica o excusa? ](https://youtu.be/o8niHh_IQPQ) | [fijar](https://studio.youtube.com/video/o8niHh_IQPQ/comments) | [editar](https://studio.youtube.com/video/o8niHh_IQPQ/edit) | — | — |
 | vie 04 | [Una casa donde Cristo vive: 4 señales de un hogar generoso |](https://youtu.be/TvsqOJ-CDHI) | [fijar](https://studio.youtube.com/video/TvsqOJ-CDHI/comments) | [editar](https://studio.youtube.com/video/TvsqOJ-CDHI/edit) | — | — |
 
-**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: El sábado también es generosidad: lo que casi nadie ve en el](https://youtube.com/shorts/xWZB6o_ZK4c)
+**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: El capítulo 5 de Consejos sobre mayordomía cristiana en 60 s](https://youtube.com/shorts/27fT1_Zx9wo)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Según la Biblia, Dios no actúa por sorpresa 🔔 #shorts](https://youtube.com/shorts/feK4kMOznIM)
+**Escuchar:** [Short: Antes del diluvio, Dios dio un aviso 🌧️ #shorts](https://youtube.com/shorts/nrhPnEv9oFM)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Segundo a Bíblia, Deus não age de surpresa 🔔 #shorts](https://youtube.com/shorts/X-a81q_PRto)
+**Escuchar:** [Short: Antes do dilúvio, Deus deu um aviso 🌧️ #shorts](https://youtube.com/shorts/vF8jG-MvN-s)
 
 ## Top 10 Redes Sociales
 
@@ -54,7 +54,7 @@ Sin videos largos publicados esta semana.
 | mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | — | sí |
 | vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) · [Short: Templanza en la mesa: lo que la espirulina nos recordó esta ](https://youtube.com/shorts/GmC1xoki27U)
+**Escuchar:** [largo: Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) · [Short: ¿Qué es de verdad la espirulina? La semana en 1 minuto #shor](https://youtube.com/shorts/w5VdG_txPHg)
 
 ## Salud por el buen comer
 
