@@ -1,0 +1,87 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "asia",
+  "fecha": "2026-12-07",
+  "tema": "Top 10 Asia · 2026-W49 · LIKES",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 LIKES",
+    "linea2": "ASIA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "The most liked video in Asia this week 🏆 #shorts",
+    "descripcion": "The podium of the most liked videos in Asia this week.\n\nFull countdown, from 10 to 1: https://youtu.be/KwgdbJW9Koc\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-07T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Which was the most liked video in Asia this week? Here is the podium. Watch until the end.",
+      "emocion": "gancho",
+      "video_id": "JTuMGOeWN94",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, 2 days in Udaipur and we met the lovely @FarahKhanK !, by Priya and Sid, with over 294 thousand likes.",
+      "emocion": "agil",
+      "video_id": "0qFEJeAjZmw",
+      "puesto": 3,
+      "creador": "Priya and Sid",
+      "cifra": 294567,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, गाँव के मिट्टी के किचन में बहू ने बनाया सूरन का ऐसा…, by PORTIA AI STORY LITH, with over 584 thousand likes.",
+      "emocion": "agil",
+      "video_id": "q3YnKiWYmt0",
+      "puesto": 2,
+      "creador": "PORTIA AI STORY LITH",
+      "cifra": 584946,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: How did a pilot's illegal maneuver save this 747 from…, by Global Secrets, with over 893 thousand likes.",
+      "emocion": "enfasis",
+      "video_id": "JTuMGOeWN94",
+      "puesto": 1,
+      "creador": "Global Secrets",
+      "cifra": 893454,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "cierre",
+      "texto": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "JTuMGOeWN94",
+      "solo_fondo": true
+    }
+  ]
+}
