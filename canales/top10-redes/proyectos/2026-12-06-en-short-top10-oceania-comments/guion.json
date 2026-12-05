@@ -1,0 +1,87 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "oceania",
+  "fecha": "2026-12-06",
+  "tema": "Top 10 Oceania · 2026-W49 · COMMENTS",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 COMMENTS",
+    "linea2": "OCEANIA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "The most commented video in Oceania this week 🏆 #shorts",
+    "descripcion": "The podium of the most commented videos in Oceania this week.\n\nFull countdown, from 10 to 1: https://youtu.be/OkGtP_WbM_s\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-06T09:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Which was the most commented video in Oceania this week? Here is the podium. Watch until the end.",
+      "emocion": "gancho",
+      "video_id": "JTuMGOeWN94",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, Here’s how we connected a river to the ocean from…, by James Ferrell, with over 8 thousand comments.",
+      "emocion": "agil",
+      "video_id": "I8NDvawfpRI",
+      "puesto": 3,
+      "creador": "James Ferrell",
+      "cifra": 8326,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, GTA 6 Review, by penguinz0, with over 8 thousand comments.",
+      "emocion": "agil",
+      "video_id": "0-DbFgPfz6k",
+      "puesto": 2,
+      "creador": "penguinz0",
+      "cifra": 8580,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: How did a pilot's illegal maneuver save this 747 from…, by Global Secrets, with over 13 thousand comments.",
+      "emocion": "enfasis",
+      "video_id": "JTuMGOeWN94",
+      "puesto": 1,
+      "creador": "Global Secrets",
+      "cifra": 13690,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "cierre",
+      "texto": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "JTuMGOeWN94",
+      "solo_fondo": true
+    }
+  ]
+}
