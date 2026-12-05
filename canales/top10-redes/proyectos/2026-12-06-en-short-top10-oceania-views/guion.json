@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-06T02:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "O vídeo mais visto na Oceania esta semana 🏆 #shorts",
+        "description": "O pódio dos vídeos mais vistos na Oceania esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/OkGtP_WbM_s Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "الفيديو الأكثر مشاهدة في أوقيانوسيا هذا الأسبوع 🏆 #shorts",
+        "description": "منصة الفائزين بأكثر مقاطع الفيديو مشاهدة في أوقيانوسيا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/OkGtP_WbM_s البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "本周大洋洲观看次数最多的视频🏆 #shorts",
+        "description": "本周大洋洲观看次数最多的视频榜单。完整倒数，从第 10 名到第 1 名：https://youtu.be/OkGtP_WbM_s数据来自 YouTube 官方 API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "이번 주 오세아니아에서 가장 많이 본 동영상 🏆 #shorts",
+        "description": "이번 주 오세아니아에서 가장 많이 본 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/OkGtP_WbM_s 공식 YouTube API에서 제공하는 데이터입니다. 인공 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -44,7 +62,11 @@
       "texto": "Which was the most viewed video in Oceania this week? Here is the podium. Watch until the end.",
       "emocion": "gancho",
       "video_id": "vrSkxUK5PCQ",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Qual foi o vídeo mais visto na Oceania esta semana? Aqui está o pódio. Assista até o final.",
+      "texto_ar": "ما هو الفيديو الأكثر مشاهدة في أوقيانوسيا هذا الأسبوع؟ إليكم منصة التتويج. شاهد حتى النهاية.",
+      "texto_zh": "本周大洋洲观看次数最多的视频是哪一个？这是前三名。请看到最后。",
+      "texto_ko": "이번 주 오세아니아에서 가장 많이 본 동영상은 무엇이었나요? 순위는 다음과 같습니다. 끝까지 시청하세요."
     },
     {
       "id": "p3",
@@ -54,7 +76,11 @@
       "puesto": 3,
       "creador": "James Ferrell",
       "cifra": 18047854,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em terceiro lugar, temos \"Here’s how we connected a river to the ocean from…\", de James Ferrell, com mais de 18 milhões de visualizações.",
+      "texto_ar": "في المركز الثالث، \"إليكم كيف ربطنا نهرًا بالمحيط من...\"، بقلم جيمس فيريل، مع أكثر من 18 مليون مشاهدة.",
+      "texto_zh": "排名第三的是James Ferrell的《Here’s how we connected a river to the ocean from…》，观看次数超过1800万次。",
+      "texto_ko": "3위는 제임스 페럴(James Ferrell)의 'Here’s how we connected a river to the ocean from…'로, 조회수가 1,800만 회를 넘었습니다."
     },
     {
       "id": "p2",
@@ -64,7 +90,11 @@
       "puesto": 2,
       "creador": "Global Secrets",
       "cifra": 18749052,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em segundo lugar, \"Como a manobra ilegal de um piloto salvou este 747 de...\", do canal Global Secrets, com mais de 18 milhões de visualizações.",
+      "texto_ar": "في المركز الثاني، كيف أنقذت مناورة غير قانونية للطيار طائرة 747 من...، بواسطة جلوبال سيكريتس، مع أكثر من 18 مليون مشاهدة.",
+      "texto_zh": "排名第二的是Global Secrets的《飞行员的非法操作如何拯救了这架747……》，该视频的观看次数超过1800万次。",
+      "texto_ko": "2위는 Global Secrets의 '조종사의 불법 기동이 이 747기를 어떻게 구했는가'로, 조회수가 1,800만 회를 넘었습니다."
     },
     {
       "id": "p1",
@@ -74,14 +104,28 @@
       "puesto": 1,
       "creador": "Hoodie Guy",
       "cifra": 22716655,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "E em primeiro lugar: \"The Craziest Childhood in Nature...\" (A infância mais maluca na natureza...), de Hoodie Guy, com mais de 22 milhões de visualizações.",
+      "texto_ar": "والرقم واحد: الطفولة الأكثر جنونًا في الطبيعة...، بقلم هودي جاي، مع أكثر من 22 مليون مشاهدة.",
+      "texto_zh": "排名第一的是《大自然中最疯狂的童年……》，作者是Hoodie Guy，观看次数超过2200万次。",
+      "texto_ko": "그리고 1위: 후드티를 입은 남자가 올린 '자연 속에서 보낸 가장 특별한 어린 시절...'은 조회수가 2,200만 회를 넘었습니다."
     },
     {
       "id": "cierre",
       "texto": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "vrSkxUK5PCQ",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "A contagem regressiva completa, de dez a um, já está no canal. Você encontra na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "العد التنازلي الكامل، من عشرة إلى واحد، موجود بالفعل على القناة. ستجدونه في الوصف. هاشتاغ Top 10 RS.",
+      "texto_zh": "从十到一的完整倒计时已经发布到频道上了。在描述中可以找到。话题标签：Top 10 RS。",
+      "texto_ko": "10부터 1까지의 전체 카운트다운은 이미 채널에 올라와 있습니다. 설명에서 찾아보세요. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
