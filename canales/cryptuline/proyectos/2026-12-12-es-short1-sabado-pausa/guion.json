@@ -37,7 +37,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-12T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A day to take a break from the pressure of the week #shorts",
+        "description": "A day to take a break from the stress of the week. Exodus 20:8–11 (paraphrase). 📚 Sources (PubMed):\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina Supplementation on Blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Clinical Trials. Phytother Res. 2025;39(1):397-412 (online: Nov. 2024). https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 Educational content for people over 18. It does not replace a medical consultation: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthetic voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Um dia para aliviar a pressão da semana #shorts",
+        "description": "Um dia para interromper a pressão da semana. Êxodo 20:8-11 (paráfrase). 📚 Fontes (PubMed):\n• Shiri H, Yasbolaghi Sharahi J, Alizadeh Sani M, Mousavi SMJ, Nematollahi MH, Soleimani AA, et al. The Effect of Spirulina Supplementation on Blood Pressure in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Clinical Trials. Phytother Res. 2025;39(1):397-412 (online: nov-2024). https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "يوم لوقف ضغوط الأسبوع #shorts",
+        "description": "يوم للتوقف عن ضغوط الأسبوع. سفر الخروج 20: 8-11 (إعادة صياغة). 📚 المصادر (PubMed):\n• شيري ح، ياسبلاغي شراهي ج، أليزاده ساني م، موسافي س م ج، نيماتولاهي م ح، سليماني أ أ، وآخرون. تأثير مكملات سبيرولينا على ضغط الدم لدى البالغين: مراجعة منهجية وتحليل تلوي للتجارب السريرية العشوائية بتقييم GRADE. مجلة أبحاث العلاج بالنباتات. 2025؛39(1):397-412 (على الإنترنت: نوفمبر 2024). https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشيري طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتيولين."
+      },
+      "zh-Hans": {
+        "title": "缓解一周压力的日子 #shorts",
+        "description": "用来缓解一周压力的日子。《出埃及记》20:8-11（意译）。📚 参考资料（PubMed）：\n• Shiri H、Yasbolaghi Sharahi J、Alizadeh Sani M、Mousavi SMJ、Nematollahi MH、Soleimani AA 等。螺旋藻补充剂对成年人血压的影响：一项基于 GRADE 评估的随机临床试验系统综述和荟萃分析。《植物疗法研究》。2025 年；39(1)：397-412（在线发布：2024 年 11 月）。 https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 18 岁以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "일주일 동안의 스트레스를 멈추는 날 #shorts",
+        "description": "일주일 동안의 스트레스를 멈추는 날. 출애굽기 20:8-11(의미 전달). 📚 출처(PubMed):\n• 시리 H, 야스볼라기 샤라히 J, 알리자데 사니 M, 무사비 SMJ, 네마톨라히 MH, 솔레이마니 AA, 외. 성인의 혈압에 대한 스피룰리나 보충제의 효과: GRADE 평가를 받은 무작위배정 임상시험에 대한 체계적 문헌고찰 및 메타분석. Phytother Res. 2025;39(1):397-412 (온라인: 2024년 11월). https://pubmed.ncbi.nlm.nih.gov/39529406/ · https://doi.org/10.1002/ptr.8377 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -48,7 +70,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "peaceful morning nature lake"
-      }
+      },
+      "texto_en": "Six days of work and one to take a break. The idea is not new.",
+      "texto_pt": "Seis dias de trabalho e um para descansar. A ideia não é nova.",
+      "texto_ar": "ستة أيام عمل ويوم للراحة. الفكرة ليست جديدة.",
+      "texto_zh": "工作六天，休息一天。这个想法并不新鲜。",
+      "texto_ko": "6일은 일하고 하루는 쉬는 것. 이 아이디어는 새로운 것이 아닙니다."
     },
     {
       "id": "mensaje",
@@ -57,7 +84,19 @@
       "emocion": "agil",
       "visual": {
         "query": "family walking forest trail"
-      }
+      },
+      "texto_en": "In Exodus 20, verses 8 to 11, the Sabbath rest applies to everyone: children, workers, foreigners, and even animals. This week, we saw that spirulina was associated with a small drop in blood pressure, by a few millimeters, in studies such as Shiri's from 2024. No food can replace rest. Today, give yourself a break with God, your family, and nature. Save this video and share it with someone who might find it useful. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Em Êxodo 20, dos versículos 8 a 11, o descanso do sábado alcança a todos: filhos, trabalhadores, estrangeiros e até animais. Esta semana, vimos que a espirulina foi associada a uma pequena queda na pressão, de alguns milímetros, em estudos como o de Shiri, de 2024. Nenhum alimento substitui o descanso. Hoje, dê a si mesmo uma pausa com Deus, sua família e a natureza. Salve este vídeo e compartilhe com alguém que possa se beneficiar dele. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "في سفر الخروج العشرين، من الآية الثامنة إلى الآية الحادية عشرة، تشمل راحة السبت الجميع: الأبناء والعمال والأجانب وحتى الحيوانات. رأينا هذا الأسبوع أن تناول سبيرولينا ارتبط بانخفاض طفيف في ضغط الدم، ببضعة ملليمترات، في دراسات مثل دراسة شيري، التي أجريت في عام ألفين وأربعة وعشرين. لا يوجد طعام يحل محل الراحة. اليوم، امنح نفسك استراحة مع الله وعائلتك والطبيعة. احفظ هذا الفيديو وشاركه مع شخص قد يفيده. استشيري طبيبكِ قبل إجراء أي تغييرات. تابعنا على Cryptuline لمزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "在《出埃及记》第二十章第八至十一节中，安息日的休息惠及所有人：子女、工人、外邦人和甚至动物。本周，我们在2024年Shiri等人的研究中看到，螺旋藻与血压的轻微下降（约几毫米）相关。任何食物都无法替代休息。今天，请给自己留出与上帝、家人和大自然相处的时间。 请保存此视频，并与可能需要的人分享。在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "출애굽기 20장 8절부터 11절까지는 안식일의 안식이 자녀, 일꾼, 이방인, 심지어 동물에 이르기까지 모든 사람에게 적용된다고 말씀합니다. 이번 주에는 2024년 시리의 연구와 같은 연구에서 스피룰리나가 혈압을 몇 밀리미터 정도 약간 낮추는 것과 관련이 있다는 사실을 확인했습니다. 어떤 음식도 휴식을 대신할 수 없습니다. 오늘 하나님, 가족, 자연과 함께 휴식을 취해 보세요. 이 동영상을 저장하고 도움이 될 만한 사람과 공유하세요. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
