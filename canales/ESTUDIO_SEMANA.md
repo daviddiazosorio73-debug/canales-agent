@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-04 17:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-04 20:14 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 27 | [Elige hoy a quién servirás: cómo vencer al egoísmo | Mayordo](https://youtu.be/g_Xd9S0V9ZA) | [fijar](https://studio.youtube.com/video/g_Xd9S0V9ZA/comments) | [editar](https://studio.youtube.com/video/g_Xd9S0V9ZA/edit) | [revisar](https://studio.youtube.com/video/g_Xd9S0V9ZA/translations) | — |
-| lun 30 | [¿Cristo vive en ti? La señal que no miente | Mayordomía cris](https://youtu.be/71_hsBLmDzU) | [fijar](https://studio.youtube.com/video/71_hsBLmDzU/comments) | [editar](https://studio.youtube.com/video/71_hsBLmDzU/edit) | — | — |
+| lun 30 | [¿Cristo vive en ti? La señal que no miente | Mayordomía cris](https://youtu.be/71_hsBLmDzU) | [fijar](https://studio.youtube.com/video/71_hsBLmDzU/comments) | [editar](https://studio.youtube.com/video/71_hsBLmDzU/edit) | [revisar](https://studio.youtube.com/video/71_hsBLmDzU/translations) | — |
 | mar 01 | [«Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) | [fijar](https://studio.youtube.com/video/6OGpVDQIwKs/comments) | [editar](https://studio.youtube.com/video/6OGpVDQIwKs/edit) | — | sí |
 | mié 02 | [La iglesia donde nadie decía «es mío»: cuando Cristo la llen](https://youtu.be/MqW8ZpqDu7w) | [fijar](https://studio.youtube.com/video/MqW8ZpqDu7w/comments) | [editar](https://studio.youtube.com/video/MqW8ZpqDu7w/edit) | — | — |
 | jue 03 | [«La caridad empieza por casa»: ¿enseñanza bíblica o excusa? ](https://youtu.be/o8niHh_IQPQ) | [fijar](https://studio.youtube.com/video/o8niHh_IQPQ/comments) | [editar](https://studio.youtube.com/video/o8niHh_IQPQ/edit) | — | — |
+| vie 04 | [Una casa donde Cristo vive: 4 señales de un hogar generoso |](https://youtu.be/TvsqOJ-CDHI) | [fijar](https://studio.youtube.com/video/TvsqOJ-CDHI/comments) | [editar](https://studio.youtube.com/video/TvsqOJ-CDHI/edit) | — | — |
 
 **Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Recibieron a desconocidos en su casa… y eran ángeles ✨ #shor](https://youtube.com/shorts/yG1XzZ6cEsg)
 
@@ -50,11 +50,11 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 27 | [Frutas y verduras: ¿5 al día es un mito? Lo que dice la cien](https://youtu.be/qJGVwwkoZek) | [fijar](https://studio.youtube.com/video/qJGVwwkoZek/comments) | [editar](https://studio.youtube.com/video/qJGVwwkoZek/edit) | [revisar](https://studio.youtube.com/video/qJGVwwkoZek/translations) | sí |
-| dom 29 | [Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) | [fijar](https://studio.youtube.com/video/sNvZJREBPbY/comments) | [editar](https://studio.youtube.com/video/sNvZJREBPbY/edit) | — | sí |
+| dom 29 | [Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) | [fijar](https://studio.youtube.com/video/sNvZJREBPbY/comments) | [editar](https://studio.youtube.com/video/sNvZJREBPbY/edit) | [revisar](https://studio.youtube.com/video/sNvZJREBPbY/translations) | sí |
 | mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | — | sí |
+| vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | — | sí |
 
-**Escuchar:** [largo: ¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) · [Short: Pan al vapor con espirulina: ¿cuánta aguanta la masa? #short](https://youtube.com/shorts/CZ-9xhAOX9A)
+**Escuchar:** [largo: Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) · [Short: Pan al vapor con espirulina: ¿cuánta aguanta la masa? #short](https://youtube.com/shorts/CZ-9xhAOX9A)
 
 ## Salud por el buen comer
 
