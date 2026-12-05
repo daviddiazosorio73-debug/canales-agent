@@ -1,34 +1,34 @@
-# Investigación Cryptuline · Salud con ciencia — 2026-11-29
+# Investigación Cryptuline · Salud con ciencia — 2026-12-05
 
 ## Tus 10 mejores videos (28 días)
 | Video | Vistas | Dur. media (s) | % visto | Subs |
 |---|---|---|---|---|
-| ¿Ir a la iglesia se relaciona con vivir más? #shorts | 350 | 16 | 40% | 3 |
-| Los adventistas de California y los años de vida #shorts | 188 | 27 | 65% | 0 |
-| ¿10.000 pasos al día es un mito? #shorts | 33 | 33 | 80% | 0 |
-| Lo que el estudio de los pasos NO demuestra #shorts | 26 | 49 | 139% | 0 |
-| ¿10.000 pasos al día es un mito? #shorts | 16 | 24 | 61% | 0 |
-| Lo que el estudio de los pasos NO demuestra #shorts | 15 | 11 | 33% | 0 |
-| Lo que el estudio de los pasos NO demuestra #shorts | 12 | 10 | 28% | 0 |
-| Lo que el estudio de los pasos NO demuestra #shorts | 9 | 18 | 49% | 0 |
-| Arroz blanco y harinas refinadas: lo que NO encontró el estudio #short | 8 | 13 | 39% | 0 |
-| Lo que el estudio de los pasos NO demuestra #shorts | 8 | 16 | 46% | 0 |
+| Espirulina: «pocos ensayos y calidad media». ¿Qué significa? #shorts | 171 | 34 | 83% | 1 |
+| Espirulina: ¿70 % de proteína? Mira la porción antes de emocionarte #s | 166 | 21 | 52% | 0 |
+| Espirulina y templanza: si algo es bueno, ¿más es mejor? | 37 | 98 | 22% | 0 |
+| Espirulina: ¿de dónde sale lo de 3 a 10 gramos al día? #shorts | 30 | 18 | 36% | 0 |
+| Espirulina: ¿alga, planta o bacteria? Lo que dicen las revisiones #sho | 26 | 28 | 62% | 1 |
+| Espirulina y B12: dos métodos de laboratorio, dos resultados distintos | 26 | 8 | 22% | 0 |
+| ¿Qué frutas y verduras destacaron en 95 estudios? #shorts | 14 | 20 | 51% | 0 |
+| Daniel y la prueba de los 10 días: lo que nos enseña sobre la espiruli | 12 | 512 | 1140% | 0 |
+| Espirulina y seguridad: dos revisiones que no dicen lo mismo #shorts | 9 | 26 | 63% | 0 |
+| Frutas, verduras y pulmones: el dato del estudio de Circulation #short | 8 | 19 | 43% | 0 |
 
 ## Lo más visto del nicho (7 días)
 | Video | Canal | Vistas | Vistas/hora |
 |---|---|---|---|
-| 🚨 FREIDORAS DE AIRE 😱 ¡LO QUE HAN DESCUBIERTO SOBRE SUS EFECTOS EN LA  | ALIMENTOS SALUDABLES Y SUS BEN | 1564475 | 15133 |
-| POSTRE BAJO EN CALORÍAS Y ALTO EN PROTEÍNAS 🍓#postre #receta #recetas  | ugar90 | 1148584 | 8435 |
-| Candy Machine or Apple Machine? 🍬🍎 | Healthy Eating & Good Habits Song | Cats Family 3D | 264543 | 4191 |
-| Los 10 alimentos que tu intestino agradecerá que comas #vidasaludable# | Alimentos Saludables | 387082 | 3994 |
-| 🌿💜 ¡La naturaleza una gran aliada de tu bienestar! #salud | Vive Mejor | 452576 | 3443 |
-| Pan saludable para bajar de peso #saludable #pan #masa #desayunosaluda | thonypantoja | 390545 | 3030 |
-| 10 Reglas De Oro Para La Salud Después De Los 60 | Consejos Sencillos  | Salud Para Siempre | 296992 | 3004 |
-| el reflujo puede provocar condiciones medicas importantes #salud #medi | medivida360 | 279496 | 2122 |
-| Cómo retrasar el envejecimiento de forma natural - 11 hábitos para env | JAMES ELORDI | 114481 | 1980 |
-| GOLOSINAS PARA TU MASCOTA 🐶 #perros #comidaparaperros #perrofeliz #gol | SaludconCris | 292258 | 1917 |
-| PRESIÓN ARTERIAL ALTA: 9 Alimentos y Errores que Debes Conocer ❤️ | health diet | 207814 | 1866 |
-| ALIMENTOS QUE ENGORDAN VS ALIMENTOS QUE ADELGAZAN #nutricion | AleEnForma | 269209 | 1706 |
-| 🌿🍎🥦¡Pequeños alimentos, grandes beneficios para tu salud!  #salud | Vive Mejor | 172747 | 1538 |
-| Desayuno SALUDABLE con AVENA 🍪🍫 #avena #desayunosaludable #recetassalu | Jess Carter | 158004 | 1492 |
-| ESTO ES LO QUE PASA SI COMES TRES HUEVOS DIARIOS  #vidasaludable # #sa | Alimentos Saludables | 101303 | 1406 |
+| La comida saludable no puede contra los tacos #shorts | CLIC DORADO | 1210152 | 48803 |
+| 💊 ¿Sabes para qué sirven los antibióticos más comunes? #salud | Vive Mejor | 1140000 | 34724 |
+| Chocolates buenos y malos para la salud | Salvatfit | 3229059 | 25675 |
+| 5 raíces poderosas que pueden mejorar tu salud 🌱 ¡La número 1 te sorpr | Alimentos Nutritivos | 1550577 | 9453 |
+| ✅⚠️ ¡Atencion ¡Escucha las señales de tu cuerpo! 🧠💚 #salud | Vive Mejor | 228224 | 7693 |
+| ¿Qué Pasa si Comes 2 Huevos Cocidos al Día? 10 Beneficios Nutricionale | health diet | 163454 | 5106 |
+| Best Foods for 10 Essential Vitamins | Are You Getting Enough Vitamins | WELLNESS WONDERS1024 | 359329 | 4696 |
+| Las 10 carnes más nutritivas del mundo, ¿te atreves con la 5? | Health Essence Spanish | 302088 | 4300 |
+| MALOS ALIMENTOS VS BUENOS ALIMENTOS #nutricion | AleEnForma | 104334 | 3535 |
+| Tu sobrepeso puede ser por eso!#cortisol#suplemento#saludable#receta#n | Denis Blanco | 403394 | 2659 |
+| ❇️🌱 ¡Descubre el poder de las hierbas medicinales! 🍃 #salud | Vive Mejor | 300743 | 2369 |
+| 10 alimentos esenciales para recuperar tus músculos. #vidasaludable #a | Alimentos Saludables | 368221 | 2255 |
+| 8 Alimentos que Debes Evitar si Tienes Problemas de Salud | Consejos d | FamoStory | 114131 | 1552 |
+| 🥗🥑🥦 ¡La buena alimentación una gran aliada de tu salud! #salud | Vive Mejor | 198233 | 1345 |
+| 10 Secretos Sencillos Para Mantenerte Sano En La Vejez | Consejos De E | Salud Para Siempre | 64857 | 1323 |
