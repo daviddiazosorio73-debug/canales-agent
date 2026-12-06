@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-06T11:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "O vídeo mais visto na África esta semana 🏆 #shorts",
+        "description": "O pódio dos vídeos mais vistos na África esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/xQLeTuABaIA Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "الفيديو الأكثر مشاهدة في أفريقيا هذا الأسبوع 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر مشاهدة في أفريقيا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/xQLeTuABaIA البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "本周在非洲观看次数最多的视频🏆 #shorts",
+        "description": "本周非洲观看次数最多的视频榜单。完整倒数，从第 10 名到第 1 名：https://youtu.be/xQLeTuABaIA数据来自 YouTube 官方 API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "이번 주 아프리카에서 가장 많이 본 동영상 🏆 #shorts",
+        "description": "이번 주 아프리카에서 가장 많이 본 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/xQLeTuABaIA 공식 YouTube API에서 제공하는 데이터입니다. 인공 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -44,7 +62,11 @@
       "texto": "Which was the most viewed video in Africa this week? Here is the podium. Watch until the end.",
       "emocion": "gancho",
       "video_id": "UvR_4FF96hc",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Qual foi o vídeo mais visto na África esta semana? Aqui está o pódio. Assista até o final.",
+      "texto_ar": "ما هو الفيديو الأكثر مشاهدة في أفريقيا هذا الأسبوع؟ إليكم منصة التتويج. شاهد حتى النهاية.",
+      "texto_zh": "本周非洲观看次数最多的视频是哪一个？这是前三名。请看到最后。",
+      "texto_ko": "이번 주 아프리카에서 가장 많이 본 동영상은 무엇이었나요? 순위는 다음과 같습니다. 끝까지 시청하세요."
     },
     {
       "id": "p3",
@@ -54,7 +76,11 @@
       "puesto": 3,
       "creador": "TXY 2",
       "cifra": 26754190,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em terceiro lugar, ficou \"Era uma noite quente de verão... Até o momento do apagão...\", de TXY 2, com mais de 26 milhões de visualizações.",
+      "texto_ar": "في المركز الثالث، كانت ليلة صيف حارة... حتى انقطاع التيار الكهربائي...، بواسطة TXY 2، مع أكثر من 26 مليون مشاهدة.",
+      "texto_zh": "排名第三的是TXY 2的《It was a hot summer night... Until the power cut part…》，播放量超过2600万次。",
+      "texto_ko": "3위는 TXY 2의 'It was a hot summer night... Until the power cut part…'로, 조회수가 2,600만 회를 넘었습니다."
     },
     {
       "id": "p2",
@@ -64,7 +90,11 @@
       "puesto": 2,
       "creador": "7amoda Gaming",
       "cifra": 37731738,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em segundo lugar, ازاااي ايس كريم الاوريو!! 😱🍦, de 7amoda Gaming, com mais de 37 milhões de visualizações.",
+      "texto_ar": "في المركز الثاني، ازاااي ايس كريم الاوريو !! 😱🍦، بواسطة 7amoda Gaming، مع أكثر من 37 مليون مشاهدة.",
+      "texto_zh": "排名第二的是7amoda Gaming的“ازاااي ايس كريم الاوريو！！😱🍦”，观看量超过3700万次。",
+      "texto_ko": "2위는 7amoda Gaming의 'ازاااي ايس كريم الاوريو !! 😱🍦'로, 조회수가 3,700만 회를 넘었습니다."
     },
     {
       "id": "p1",
@@ -74,14 +104,28 @@
       "puesto": 1,
       "creador": "Harry club Page",
       "cifra": 39901768,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "E número um: siga e inscreva-se no meu canal, Harry Club Page, com mais de 39 milhões de visualizações.",
+      "texto_ar": "وأولاً: تابعوا واشتركوا في قناتي، من قبل صفحة نادي هاري، التي تضم أكثر من 39 مليون مشاهدة.",
+      "texto_zh": "第一条：关注并订阅我的频道，由Harry Club Page运营，浏览量超过3900万次。",
+      "texto_ko": "첫 번째, 해리 클럽 페이지의 채널을 구독하고 팔로우하세요. 조회수가 3,900만 회가 넘습니다."
     },
     {
       "id": "cierre",
       "texto": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "UvR_4FF96hc",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "A contagem regressiva completa, de dez a um, já está no canal. Você encontra na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "العد التنازلي الكامل، من عشرة إلى واحد، موجود بالفعل على القناة. ستجدونه في الوصف. هاشتاغ Top 10 RS.",
+      "texto_zh": "从十到一的完整倒计时已经发布到频道上了。在描述中可以找到。话题标签：Top 10 RS。",
+      "texto_ko": "10부터 1까지의 전체 카운트다운은 이미 채널에 올라와 있습니다. 설명에서 찾아보세요. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
