@@ -378,10 +378,10 @@
     "asset": "top10-redes__2026-11-16-en-short-top10-mundial-likes.mp4",
     "publicar_en": "2026-11-16T12:00:00Z",
     "caption": "The most liked video in the world this week 🏆\n\nThe podium of the most liked videos in the world this week.\n\n#Top10RS",
-    "instagram": null,
-    "intentos": 0,
+    "instagram": "https://www.instagram.com/reel/DgmrAjaNbPb/",
+    "intentos": 1,
     "segundos": 30.8,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/reel/2219913622257339",
     "extra": {}
   },
   {
@@ -675,10 +675,10 @@
     "asset": "top10-redes__2026-12-06-en-short-top10-oceania-comments.mp4",
     "publicar_en": "2026-12-06T09:30:00Z",
     "caption": "The most commented video in Oceania this week 🏆\n\nThe podium of the most commented videos in Oceania this week.\n\n#Top10RS",
-    "instagram": null,
-    "intentos": 0,
+    "instagram": "https://www.instagram.com/reel/Dgmq3YNSxGj/",
+    "intentos": 1,
     "segundos": 35.3,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/reel/1942017197178138",
     "extra": {}
   },
   {
@@ -788,6 +788,39 @@
     "instagram": null,
     "intentos": 0,
     "segundos": 37.9,
+    "facebook": null,
+    "extra": {}
+  },
+  {
+    "proyecto": "2026-12-06-es-short-top10-america-views",
+    "asset": "top10-redes__2026-12-06-es-short-top10-america-views.mp4",
+    "publicar_en": "2026-12-06T18:00:00Z",
+    "caption": "El #1 más visto de América esta semana 🏆\n\nEl podio de los videos más visto de América esta semana.\n\n#Top10RS",
+    "instagram": null,
+    "intentos": 0,
+    "segundos": 35.9,
+    "facebook": null,
+    "extra": {}
+  },
+  {
+    "proyecto": "2026-12-07-es-short-top10-america-comments",
+    "asset": "top10-redes__2026-12-07-es-short-top10-america-comments.mp4",
+    "publicar_en": "2026-12-07T01:30:00Z",
+    "caption": "El #1 más comentado de América esta semana 🏆\n\nEl podio de los videos más comentado de América esta semana.\n\n#Top10RS",
+    "instagram": null,
+    "intentos": 0,
+    "segundos": 37.6,
+    "facebook": null,
+    "extra": {}
+  },
+  {
+    "proyecto": "2026-12-07-es-short-top10-america-likes",
+    "asset": "top10-redes__2026-12-07-es-short-top10-america-likes.mp4",
+    "publicar_en": "2026-12-07T12:00:00Z",
+    "caption": "El #1 con más likes de América esta semana 🏆\n\nEl podio de los videos con más likes de América esta semana.\n\n#Top10RS",
+    "instagram": null,
+    "intentos": 0,
+    "segundos": 36.1,
     "facebook": null,
     "extra": {}
   }
