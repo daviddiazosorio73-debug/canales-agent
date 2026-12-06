@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-06 02:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-06 03:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -40,7 +40,7 @@ Sin videos largos publicados esta semana.
 | sáb 05 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/xQLeTuABaIA) | [fijar](https://studio.youtube.com/video/xQLeTuABaIA/comments) | [editar](https://studio.youtube.com/video/xQLeTuABaIA/edit) | — | sí |
 | dom 06 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/dHih30FQl5M) | [fijar](https://studio.youtube.com/video/dHih30FQl5M/comments) | [editar](https://studio.youtube.com/video/dHih30FQl5M/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/dHih30FQl5M) · [Short: The most viewed video in Oceania this week 🏆 #shorts](https://youtube.com/shorts/TV8VAB7RygM)
+**Escuchar:** [largo: Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/dHih30FQl5M) · [Short: The most viewed video in Asia this week 🏆 #shorts](https://youtube.com/shorts/BLTEK4Zi9yI)
 
 ## Cryptuline · Salud con ciencia
 
