@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-06 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-06 13:33 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,7 +13,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | jue 03 | [«La caridad empieza por casa»: ¿enseñanza bíblica o excusa? ](https://youtu.be/o8niHh_IQPQ) | [fijar](https://studio.youtube.com/video/o8niHh_IQPQ/comments) | [editar](https://studio.youtube.com/video/o8niHh_IQPQ/edit) | — | — |
 | vie 04 | [Una casa donde Cristo vive: 4 señales de un hogar generoso |](https://youtu.be/TvsqOJ-CDHI) | [fijar](https://studio.youtube.com/video/TvsqOJ-CDHI/comments) | [editar](https://studio.youtube.com/video/TvsqOJ-CDHI/edit) | — | — |
 
-**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Tres verbos en el orden correcto: el secreto de Esdras 📜 #sh](https://youtube.com/shorts/GqWK7wTQH6I)
+**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: El sermón que casi nadie quiere escuchar 🤐 #shorts](https://youtube.com/shorts/YfQ0WVKRvFQ)
 
 ## Maestro DD Escuela Sabática (ES)
 
@@ -37,7 +37,7 @@ Sin videos largos publicados esta semana.
 | dom 06 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/dHih30FQl5M) | [fijar](https://studio.youtube.com/video/dHih30FQl5M/comments) | [editar](https://studio.youtube.com/video/dHih30FQl5M/edit) | — | sí |
 | dom 06 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) | [fijar](https://studio.youtube.com/video/crMv1sEikuo/comments) | [editar](https://studio.youtube.com/video/crMv1sEikuo/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) · [Short: The most commented video in Asia this week 🏆 #shorts](https://youtube.com/shorts/MvR8hWZvCSo)
+**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) · [Short: The most commented video in Africa this week 🏆 #shorts](https://youtube.com/shorts/YAmW-YQ-1Yk)
 
 ## Cryptuline · Salud con ciencia
 
@@ -47,7 +47,7 @@ Sin videos largos publicados esta semana.
 | mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | — | sí |
 | vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) · [Short: ¿Las algas bajan la presión? Lo que encontraron 29 ensayos #](https://youtube.com/shorts/rpPrjfCVW7s)
+**Escuchar:** [largo: Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) · [Short: El descanso que ninguna espirulina puede darte #shorts](https://youtube.com/shorts/tOGsWm0T-A4)
 
 ## Salud por el buen comer
 
