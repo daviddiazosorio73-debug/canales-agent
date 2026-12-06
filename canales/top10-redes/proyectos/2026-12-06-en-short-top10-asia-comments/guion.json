@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-06T15:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "O vídeo mais comentado na Ásia esta semana 🏆 #shorts",
+        "description": "O pódio dos vídeos mais comentados na Ásia esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/KwgdbJW9Koc Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "الفيديو الأكثر تعليقًا في آسيا هذا الأسبوع 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر تعليقًا في آسيا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/KwgdbJW9Koc البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "本周亚洲评论最多的视频🏆 #shorts",
+        "description": "本周亚洲评论数最多的视频榜单。完整倒数，从第 10 名到第 1 名：https://youtu.be/KwgdbJW9Koc 数据来自官方 YouTube API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "이번 주 아시아에서 가장 많은 댓글을 받은 동영상 🏆 #shorts",
+        "description": "이번 주 아시아에서 가장 많은 댓글을 받은 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/KwgdbJW9Koc 공식 YouTube API에서 제공한 데이터입니다. 합성 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -44,7 +62,11 @@
       "texto": "Which was the most commented video in Asia this week? Here is the podium. Watch until the end.",
       "emocion": "gancho",
       "video_id": "CLmvfGG0OZA",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Qual foi o vídeo mais comentado na Ásia esta semana? Aqui está o pódio. Assista até o final.",
+      "texto_ar": "ما هو الفيديو الأكثر تعليقًا في آسيا هذا الأسبوع؟ إليكم منصة التتويج. شاهد حتى النهاية.",
+      "texto_zh": "本周亚洲评论数最多的视频是哪一个？这是前三名。请看到最后。",
+      "texto_ko": "이번 주 아시아에서 가장 많은 댓글을 받은 동영상은 무엇이었을까요? 순위는 다음과 같습니다. 끝까지 시청하세요."
     },
     {
       "id": "p3",
@@ -54,7 +76,11 @@
       "puesto": 3,
       "creador": "Techno Gamerz",
       "cifra": 12050,
-      "categoria": "COMMENTS"
+      "categoria": "COMMENTS",
+      "texto_pt": "Em terceiro lugar, I STARTED ROBBING THE CITY | GTA 6 GAMEPLAY, de Techno Gamerz, com mais de 12 mil comentários.",
+      "texto_ar": "في المرتبة الثالثة، \"بدأتُ أسرق المدينة | طريقة لعب GTA 6\"، بواسطة تكنو غيمرز، مع أكثر من 12 ألف تعليق.",
+      "texto_zh": "排名第三的是Techno Gamerz的《我开始抢劫这座城市|GTA 6游戏演示》，该视频获得了超过1.2万条评论。",
+      "texto_ko": "3위는 Techno Gamerz의 'I STARTED ROBBING THE CITY | GTA 6 GAMEPLAY'로, 댓글이 12,000개가 넘었습니다."
     },
     {
       "id": "p2",
@@ -64,7 +90,11 @@
       "puesto": 2,
       "creador": "Global Secrets",
       "cifra": 14400,
-      "categoria": "COMMENTS"
+      "categoria": "COMMENTS",
+      "texto_pt": "Em segundo lugar, \"Como a manobra ilegal de um piloto salvou este 747 de...\", da Global Secrets, com mais de 14 mil comentários.",
+      "texto_ar": "في المركز الثاني، كيف أنقذت مناورة غير قانونية قام بها طيار هذه الطائرة من طراز 747 من...، بواسطة جلوبال سيكريتس، مع أكثر من 14 ألف تعليق.",
+      "texto_zh": "排名第二的是Global Secrets的《飞行员的非法操作是如何拯救这架747的……》，该视频获得了超过1.4万条评论。",
+      "texto_ko": "2위는 Global Secrets의 '조종사의 불법 기동이 이 747기를 어떻게 구했나…'로, 14,000건 이상의 댓글이 달렸습니다."
     },
     {
       "id": "p1",
@@ -74,14 +104,28 @@
       "puesto": 1,
       "creador": "Total Gaming",
       "cifra": 17171,
-      "categoria": "COMMENTS"
+      "categoria": "COMMENTS",
+      "texto_pt": "E em primeiro lugar: WELCOME HOME FREE FIRE INDIA ❤️, do Total Gaming, com mais de 17 mil comentários.",
+      "texto_ar": "والمرتبة الأولى: WELCOME HOME FREE FIRE INDIA ❤️، بواسطة Total Gaming، مع أكثر من 17 ألف تعليق.",
+      "texto_zh": "排名第一的是：WELCOME HOME FREE FIRE INDIA ❤️，由Total Gaming发布，有超过1.7万条评论。",
+      "texto_ko": "1위는 Total Gaming의 'WELCOM HOME FREE FIRE INDIA ❤️'로, 17,000개 이상의 댓글이 달렸습니다."
     },
     {
       "id": "cierre",
       "texto": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "CLmvfGG0OZA",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "A contagem regressiva completa, de dez a um, já está no canal. Você encontra na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "العد التنازلي الكامل، من عشرة إلى واحد، موجود بالفعل على القناة. ستجدونه في الوصف. هاشتاغ Top 10 RS.",
+      "texto_zh": "从十到一的完整倒计时已经发布到频道上了。在描述中可以找到。话题标签：Top 10 RS。",
+      "texto_ko": "10부터 1까지의 전체 카운트다운은 이미 채널에 올라와 있습니다. 설명에서 찾아보세요. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
