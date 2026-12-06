@@ -35,7 +35,29 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-07T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The most commented # 1 in America this week #shorts",
+        "description": "The podium of America's most commented videos this week.\n\nFull count, 10 to 1: https: / / youtu.be / crMv1sEikuo\n\nData from the official YouTube API. Narration with synthetic voice. # Top10RS # Shorts"
+      },
+      "pt": {
+        "title": "O mais comentado # 1 na América esta semana #shorts",
+        "description": "O pódio dos vídeos mais comentados da América esta semana.\n\nContagem completa, 10 a 1: https: // youtu. be / crMv1sEikuo\n\nDados da API oficial do YouTube. Narração com voz sintética. # Top10RS # Shorts"
+      },
+      "ar": {
+        "title": "الأكثر تعليقاً في أمريكا هذا الأسبوع #shorts",
+        "description": "صالة أشرطة فيديو أمريكا الأكثر تعليقا هذا الأسبوع\n\nالعدد الكامل، من 10 إلى 1: https: / youtu.be / crMv1sEikuo\n\nبيانات من مكتب \"يوتيوب\" الرسمي الغضب مع الصوت الاصطناعي # توب10RS # قصير"
+      },
+      "zh-Hans": {
+        "title": "这周美国最有评论的1号 #shorts",
+        "description": "美国本周评论最多的视频的讲台.\n\n完全计数, 10 到 1: https: / yutu.be / crMv1sEikuo\n\n数据来源于官方YouTube API. 以合成声闻. # TOP10RS # 短裤"
+      },
+      "ko": {
+        "title": "가장 논평 # 1 in America 이번 주 #shorts",
+        "description": "미국의 가장 논평한 동영상 이번 주.\n\n전체 조사, 10에서 1 : https : / youtu.be / crMv1sEikuo\n\n공식 YouTube API에서 데이터. 합성 목소리와 비교. # Top10RS # 반바지"
+      }
+    }
   },
   "escenas": [
     {
@@ -44,7 +66,12 @@
       "texto": "¿Cuál fue el video más comentado de América esta semana? Este es el podio. Mira hasta el final.",
       "emocion": "gancho",
       "video_id": "XORNnkhstIs",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_en": "What was America's most commented video this week? That's the podium. Look till the end.",
+      "texto_pt": "Qual foi o vídeo mais comentado da América esta semana? É o pódio. Olha até ao fim.",
+      "texto_ar": "ما هو أكثر الفيديو تعليق أمريكا هذا الأسبوع؟ هذه هي المنصة انظر حتى النهاية",
+      "texto_zh": "美国这周最受评论的视频是什么? 这是讲台。 看到最后为止",
+      "texto_ko": "이번 주에 미국의 가장 댓글을 달렸습니다. 그것은 유황입니다. 끝을 봐."
     },
     {
       "id": "p3",
@@ -54,7 +81,12 @@
       "puesto": 3,
       "creador": "Marvel Entertainment",
       "cifra": 35956,
-      "categoria": "COMENTARIOS"
+      "categoria": "COMENTARIOS",
+      "texto_en": "In the third place, Marvel's Iron Man) 124, Official Reveal Trailer from Marvel Entertainment with more than 35,000 comments.",
+      "texto_pt": "Em terceiro lugar, o Homem de Ferro da Marvel) 124, Official Reveal Trailer da Marvel Entertainment com mais de 35.000 comentários.",
+      "texto_ar": "في المركز الثالث، رجل (مارفيل) الحديدي 124، مُتجر التحقيق الرسمي من (مارفيل)",
+      "texto_zh": "第三位是马维尔的\"铁人\"(英語:Marvel's Iron Man)124,\"马尔维尔娱乐官方启示录\"(英語:Official Reveal Trailer),发表超过3.5万条评论.",
+      "texto_ko": "세 번째 장소에서 Marvel 's Iron Man) 124, Marvel Entertainment의 공식 공개 트레일러 35,000 이상의 의견."
     },
     {
       "id": "p2",
@@ -64,7 +96,12 @@
       "puesto": 2,
       "creador": "skibidi",
       "cifra": 43658,
-      "categoria": "COMENTARIOS"
+      "categoria": "COMENTARIOS",
+      "texto_en": "At second place, Skibedi toilet 83 (part 3), by Skibedi with more than 33,000 comments.",
+      "texto_pt": "No segundo lugar, Skibedi banheiro 83 (parte 3), por Skibedi com mais de 33.000 comentários.",
+      "texto_ar": "At second place, Skibedi toilet 83 (part 3), by Skibedi with more than 33,000 comments.",
+      "texto_zh": "第二位是斯基贝迪厕所83(第3部分),由斯基贝迪作词,评论超过33,000条.",
+      "texto_ko": "두 번째 장소 인 Skibedi 화장실 83 (part 3), Skibedi로 33,000 개의 댓글."
     },
     {
       "id": "p1",
@@ -74,14 +111,31 @@
       "puesto": 1,
       "creador": "Fede Vigevani",
       "cifra": 70447,
-      "categoria": "COMENTARIOS"
+      "categoria": "COMENTARIOS",
+      "texto_en": "And number one: ROXY REVIved BUFO from Fede Vigevani with more than 70 thousand comments.",
+      "texto_pt": "E número um: ROXY REVIVED BUFO da Fede Vigevani com mais de 70 mil comentários.",
+      "texto_ar": "والرقم الأول: ROXY REVIved BUFO from Fede Vigevani with more than 70 thousand comments.",
+      "texto_zh": "而第一:ROXY从费德·维杰瓦尼(英语:Fede Vigevani)的BUFO(英语:BUFO)以超过7万条评论.",
+      "texto_ko": "그리고 번호 하나: ROXY는 70 천개의 의견과 함께 Fede Vigevani에서 BUFO를 다시 시도했습니다."
     },
     {
       "id": "cierre",
       "texto": "El conteo completo, del diez al uno, ya está en el canal. Búscalo en la descripción. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "XORNnkhstIs",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_en": "The full count, ten to one,'s already on the channel. Check his description. Hashtag Top 10 RS.",
+      "texto_pt": "A contagem total, dez para um, já está no canal. Vê a descrição dele. Hashtag Top 10 RS.",
+      "texto_ar": "العد الكامل، 10 إلى 1، هو بالفعل على القناة. تحقق من وصفه (هاشتاغ توب 10 آر إس)",
+      "texto_zh": "满数,十比一,已上渠. 检查他的描述。 Hashtag Top 10 RS. (英语).",
+      "texto_ko": "가득 차있는 조사, 10에서 하나, 수로에 이미. 자주 묻는 질문 Hashtag 정상 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
