@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-06T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "O vídeo mais visto na Europa esta semana 🏆 #shorts",
+        "description": "O pódio dos vídeos mais vistos na Europa esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/dHih30FQl5M Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "الفيديو الأكثر مشاهدة في أوروبا هذا الأسبوع 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر مشاهدة في أوروبا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/dHih30FQl5M البيانات من واجهة برمجة تطبيقات YouTube الرسمية. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "本周欧洲观看次数最多的视频🏆 #shorts",
+        "description": "本周欧洲观看次数最多的视频排行榜。完整倒数，从第 10 名到第 1 名：https://youtu.be/dHih30FQl5M数据来自官方 YouTube API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "이번 주 유럽에서 가장 많이 본 동영상 🏆 #shorts",
+        "description": "이번 주 유럽에서 가장 많이 본 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/dHih30FQl5M 공식 YouTube API에서 제공하는 데이터입니다. 합성 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -44,7 +62,11 @@
       "texto": "Which was the most viewed video in Europe this week? Here is the podium. Watch until the end.",
       "emocion": "gancho",
       "video_id": "RJ42a7MqcmA",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Qual foi o vídeo mais visto na Europa esta semana? Aqui está o pódio. Assista até o final.",
+      "texto_ar": "ما هو الفيديو الأكثر مشاهدة في أوروبا هذا الأسبوع؟ إليكم منصة التتويج. شاهد حتى النهاية.",
+      "texto_zh": "本周欧洲观看次数最多的视频是哪一个？这是前三名。请看到最后。",
+      "texto_ko": "이번 주 유럽에서 가장 많이 본 동영상은 무엇이었나요? 여기 포디움이 있습니다. 끝까지 시청하세요."
     },
     {
       "id": "p3",
@@ -54,7 +76,11 @@
       "puesto": 3,
       "creador": "neanto",
       "cifra": 17488007,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em terceiro lugar, Corner Twist VS Robot !, de neanto, com mais de 17 milhões de visualizações.",
+      "texto_ar": "في المركز الثالث، Corner Twist VS Robot !، من إعداد neanto، مع أكثر من 17 مليون مشاهدة.",
+      "texto_zh": "排名第三的是neanto的《Corner Twist VS Robot！》，观看量超过1700万次。",
+      "texto_ko": "3위는 neanto의 'Corner Twist VS Robot !'으로, 조회수가 1,700만 회를 넘었습니다."
     },
     {
       "id": "p2",
@@ -64,7 +90,11 @@
       "puesto": 2,
       "creador": "Global Secrets",
       "cifra": 20236923,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em segundo lugar, \"Como a manobra ilegal de um piloto salvou este 747 de...\", do canal Global Secrets, com mais de 20 milhões de visualizações.",
+      "texto_ar": "في المركز الثاني، كيف أنقذت مناورة غير قانونية قام بها طيار طائرة 747 من...، بواسطة جلوبال سيكريتس، مع أكثر من 20 مليون مشاهدة.",
+      "texto_zh": "排名第二的是Global Secrets的《飞行员的非法操作如何拯救了这架747……》，该视频的观看次数超过2000万次。",
+      "texto_ko": "2위는 Global Secrets의 '조종사의 불법 기동이 이 747기를 어떻게 구했는가'로, 조회수가 2천만 회를 넘었습니다."
     },
     {
       "id": "p1",
@@ -74,14 +104,28 @@
       "puesto": 1,
       "creador": "TXY 2",
       "cifra": 27063164,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "E o número um: \"Era uma noite quente de verão... Até o momento do apagão...\", de TXY 2, com mais de 27 milhões de visualizações.",
+      "texto_ar": "والرقم واحد: كانت ليلة صيف حارة... حتى انقطاع التيار الكهربائي...، بواسطة TXY 2، مع أكثر من 27 مليون مشاهدة.",
+      "texto_zh": "第一名：《那是一个炎热的夏夜……直到停电的那一刻……》，作者TXY 2，播放量超过2700万次。",
+      "texto_ko": "첫 번째는 TXY 2의 'It was a hot summer night... Until the power cut part…'로, 조회수가 2,700만 회를 넘었습니다."
     },
     {
       "id": "cierre",
       "texto": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "RJ42a7MqcmA",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "A contagem regressiva completa, de dez a um, já está no canal. Você encontra na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "العد التنازلي الكامل، من عشرة إلى واحد، موجود بالفعل على القناة. اعثروا عليه في الوصف. هاشتاغ Top 10 RS.",
+      "texto_zh": "从十到一的完整倒计时已经发布到频道上了。在描述中可以找到。话题标签：Top 10 RS。",
+      "texto_ko": "10부터 1까지의 전체 카운트다운은 이미 채널에 올라와 있습니다. 설명에서 찾아보세요. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
