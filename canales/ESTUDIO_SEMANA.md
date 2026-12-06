@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-05 20:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-05 21:30 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,19 +13,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | jue 03 | [«La caridad empieza por casa»: ¿enseñanza bíblica o excusa? ](https://youtu.be/o8niHh_IQPQ) | [fijar](https://studio.youtube.com/video/o8niHh_IQPQ/comments) | [editar](https://studio.youtube.com/video/o8niHh_IQPQ/edit) | — | — |
 | vie 04 | [Una casa donde Cristo vive: 4 señales de un hogar generoso |](https://youtu.be/TvsqOJ-CDHI) | [fijar](https://studio.youtube.com/video/TvsqOJ-CDHI/comments) | [editar](https://studio.youtube.com/video/TvsqOJ-CDHI/edit) | — | — |
 
-**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: El capítulo 5 de Consejos sobre mayordomía cristiana en 60 s](https://youtube.com/shorts/27fT1_Zx9wo)
+**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: ¿Escuchas sermones o los vives? Lo que empieza el lunes 📖 #s](https://youtube.com/shorts/f2p3ARDcNjs)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Antes del diluvio, Dios dio un aviso 🌧️ #shorts](https://youtube.com/shorts/nrhPnEv9oFM)
+**Escuchar:** [Short: Antes de Jesús, Dios envió a alguien a preparar el camino 🛤️](https://youtube.com/shorts/fYhyQJ3r-jc)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Antes do dilúvio, Deus deu um aviso 🌧️ #shorts](https://youtube.com/shorts/vF8jG-MvN-s)
+**Escuchar:** [Short: Antes de Jesus, Deus enviou alguém para preparar o caminho 🛤](https://youtube.com/shorts/ZylanB9bEKE)
 
 ## Top 10 Redes Sociales
 
@@ -42,7 +42,7 @@ Sin videos largos publicados esta semana.
 | sáb 05 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/OkGtP_WbM_s) | [fijar](https://studio.youtube.com/video/OkGtP_WbM_s/comments) | [editar](https://studio.youtube.com/video/OkGtP_WbM_s/edit) | — | sí |
 | sáb 05 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/KwgdbJW9Koc) | [fijar](https://studio.youtube.com/video/KwgdbJW9Koc/comments) | [editar](https://studio.youtube.com/video/KwgdbJW9Koc/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/KwgdbJW9Koc) · [Short: The most liked video in the world this week 🏆 #shorts](https://youtube.com/shorts/wy5G0N4gfQg)
+**Escuchar:** [largo: Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/KwgdbJW9Koc) · [Short: The most viewed video in Oceania this week 🏆 #shorts](https://youtube.com/shorts/TV8VAB7RygM)
 
 ## Cryptuline · Salud con ciencia
 
@@ -52,7 +52,7 @@ Sin videos largos publicados esta semana.
 | mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | — | sí |
 | vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) · [Short: ¿Qué es de verdad la espirulina? La semana en 1 minuto #shor](https://youtube.com/shorts/w5VdG_txPHg)
+**Escuchar:** [largo: Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) · [Short: ¿Vegetariano o vegano? Tu vitamina B12 no viene de la espiru](https://youtube.com/shorts/YnGrBJlEdVw)
 
 ## Salud por el buen comer
 
