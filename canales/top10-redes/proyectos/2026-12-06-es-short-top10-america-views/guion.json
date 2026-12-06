@@ -35,7 +35,29 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-06T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The best-seen # 1 in America this week #shorts",
+        "description": "The best-seen video podium in America this week.\n\nFull count, 10 to 1: https: / / youtu.be / crMv1sEikuo\n\nData from the official YouTube API. Narration with synthetic voice. # Top10RS # Shorts"
+      },
+      "pt": {
+        "title": "O melhor visto # 1 na América esta semana #shorts",
+        "description": "O pódio de vídeo mais bem visto na América esta semana.\n\nContagem completa, 10 a 1: https: // youtu. be / crMv1sEikuo\n\nDados da API oficial do YouTube. Narração com voz sintética. # Top10RS # Shorts"
+      },
+      "ar": {
+        "title": "أفضل مرّة في أمريكا هذا الأسبوع #shorts",
+        "description": "أفضل مقطع فيديو في أمريكا هذا الأسبوع\n\nالعدد الكامل، من 10 إلى 1: https: / youtu.be / crMv1sEikuo\n\nبيانات من مكتب \"يوتيوب\" الرسمي الغضب مع الصوت الاصطناعي # توب10RS # قصير"
+      },
+      "zh-Hans": {
+        "title": "这周美国最畅销的一号 #shorts",
+        "description": "本周是美国最畅销的视频讲台.\n\n完全计数, 10 到 1: https: / yutu.be / crMv1sEikuo\n\n数据来源于官方YouTube API. 以合成声闻. # TOP10RS # 短裤"
+      },
+      "ko": {
+        "title": "이번 주 미국 베스트 세렌 # 1 #shorts",
+        "description": "이번 주 미국 최고의 비디오 podium.\n\n전체 조사, 10에서 1 : https : / youtu.be / crMv1sEikuo\n\n공식 YouTube API에서 데이터. 합성 목소리와 비교. # Top10RS # 반바지"
+      }
+    }
   },
   "escenas": [
     {
@@ -44,7 +66,12 @@
       "texto": "¿Cuál fue el video más visto de América esta semana? Este es el podio. Mira hasta el final.",
       "emocion": "gancho",
       "video_id": "K1hX54cdhA8",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_en": "What was America's best-seen video this week? That's the podium. Look till the end.",
+      "texto_pt": "Qual foi o vídeo mais bem visto da América esta semana? É o pódio. Olha até ao fim.",
+      "texto_ar": "ما هو أفضل فيديو أمريكي هذا الأسبوع؟ هذه هي المنصة انظر حتى النهاية",
+      "texto_zh": "这周美国最畅销的视频是什么? 这是讲台。 看到最后为止",
+      "texto_ko": "이번 주 미국 최고의 비디오는 무엇입니까? 그것은 유황입니다. 끝을 봐."
     },
     {
       "id": "p3",
@@ -54,7 +81,12 @@
       "puesto": 3,
       "creador": "Fact Me? Fact You!",
       "cifra": 32387907,
-      "categoria": "VISTAS"
+      "categoria": "VISTAS",
+      "texto_en": "At third place, Why Most Baby Kangaroos Never Leave the Pouch, by Fact Me? Fact You! with more than 32 million views.",
+      "texto_pt": "Em terceiro lugar, Por que a maioria dos cangurus bebês nunca deixar o Pouch, por Fact Me? Fact You! com mais de 32 milhões de visualizações.",
+      "texto_ar": "في المركز الثالث، لمَ لا يترك معظم الأطفال (كانغروس) الحقيبة أبداً؟",
+      "texto_zh": "第三名,为什么大多数婴儿Kangaroos 从不离开邮袋, 由事实我? 事实你!",
+      "texto_ko": "세 번째 장소에서, 왜 대부분의 아기 Kangaroos 결코 주머니를 남겨, Fact Me? 사실 당신! 이상으로 32 백만 전망."
     },
     {
       "id": "p2",
@@ -64,7 +96,12 @@
       "puesto": 2,
       "creador": "Stitch&Pause",
       "cifra": 43762627,
-      "categoria": "VISTAS"
+      "categoria": "VISTAS",
+      "texto_en": "At second place, More info in bio), from Stitch & Passe with more than 43 million views.",
+      "texto_pt": "Em segundo lugar, Mais informações em bio), da Stitch & Passe com mais de 43 milhões de visualizações.",
+      "texto_ar": "At second place, More info in bio), from Stitch & Passe with more than 43 million views.",
+      "texto_zh": "第二名,\"更多生物信息\",来自Stitch & Passe,浏览量超过4300万.",
+      "texto_ko": "두 번째 장소에서 더 많은 정보의 바이오), Stitch & Passe에서 43 백만 전망."
     },
     {
       "id": "p1",
@@ -74,14 +111,31 @@
       "puesto": 1,
       "creador": "MrBeast",
       "cifra": 69625861,
-      "categoria": "VISTAS"
+      "categoria": "VISTAS",
+      "texto_en": "And number one: Can Arnold Schwarzenegger Guest the Weight? from MrBeast with more than 69 million views.",
+      "texto_pt": "E número um: Arnold Schwarzenegger Convidar o Peso? de MrBeast com mais de 69 milhões de visualizações.",
+      "texto_ar": "ورقم واحد: هل يمكن لـ(أرنولد شوارزينغر) أن يضيف (وييت)؟ من السيد (بيست) مع أكثر من 69 مليون مشاهدة.",
+      "texto_zh": "第一,阿诺德·施瓦辛格能邀请重量级的客人吗?",
+      "texto_ko": "그리고 번호 하나: Arnold Schwarzenegger 게스트 무게? MrBeast에서 더 이상 69 백만 전망."
     },
     {
       "id": "cierre",
       "texto": "El conteo completo, del diez al uno, ya está en el canal. Búscalo en la descripción. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "K1hX54cdhA8",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_en": "The full count, ten to one,'s already on the channel. Check his description. Hashtag Top 10 RS.",
+      "texto_pt": "A contagem total, dez para um, já está no canal. Vê a descrição dele. Hashtag Top 10 RS.",
+      "texto_ar": "العد الكامل، 10 إلى 1، هو بالفعل على القناة. تحقق من وصفه (هاشتاغ توب 10 آر إس)",
+      "texto_zh": "满数,十比一,已上渠. 检查他的描述。 Hashtag Top 10 RS. (英语).",
+      "texto_ko": "가득 차있는 조사, 10에서 하나, 수로에 이미. 자주 묻는 질문 Hashtag 정상 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
