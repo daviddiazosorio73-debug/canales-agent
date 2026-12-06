@@ -12,7 +12,8 @@
   "OkGtP_WbM_s",
   "KwgdbJW9Koc",
   "xQLeTuABaIA",
-  "dHih30FQl5M"
+  "dHih30FQl5M",
+  "crMv1sEikuo"
  ],
  "enlazados": [
   "OkGtP_WbM_s>KwgdbJW9Koc",
@@ -20,6 +21,8 @@
   "KwgdbJW9Koc>xQLeTuABaIA",
   "xQLeTuABaIA>fin",
   "xQLeTuABaIA>dHih30FQl5M",
-  "dHih30FQl5M>fin"
+  "dHih30FQl5M>fin",
+  "dHih30FQl5M>crMv1sEikuo",
+  "crMv1sEikuo>fin"
  ]
 }
