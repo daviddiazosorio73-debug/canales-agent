@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-07 12:23 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-07 13:39 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,7 +13,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | jue 03 | [«La caridad empieza por casa»: ¿enseñanza bíblica o excusa? ](https://youtu.be/o8niHh_IQPQ) | [fijar](https://studio.youtube.com/video/o8niHh_IQPQ/comments) | [editar](https://studio.youtube.com/video/o8niHh_IQPQ/edit) | — | — |
 | vie 04 | [Una casa donde Cristo vive: 4 señales de un hogar generoso |](https://youtu.be/TvsqOJ-CDHI) | [fijar](https://studio.youtube.com/video/TvsqOJ-CDHI/comments) | [editar](https://studio.youtube.com/video/TvsqOJ-CDHI/edit) | — | — |
 
-**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Pablo no se guardó nada… ni siquiera este tema 🗣️ #shorts](https://youtube.com/shorts/U4qZ5Rlo25Y)
+**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Le pidieron a Jesús que repartiera una herencia. Su respuest](https://youtube.com/shorts/TiAa8JKhblE)
 
 ## Maestro DD Escuela Sabática (ES)
 
@@ -47,7 +47,7 @@ Sin videos largos publicados esta semana.
 | vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | — | sí |
 | dom 06 | [Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) | [fijar](https://studio.youtube.com/video/glvPP8kJPYU/comments) | [editar](https://studio.youtube.com/video/glvPP8kJPYU/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) · [Short: Los dos números de tu presión, explicados en 1 minuto #short](https://youtube.com/shorts/nMmIL4F1ld4)
+**Escuchar:** [largo: Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) · [Short: ¿Puedo dejar mis pastillas de la presión por la espirulina? ](https://youtube.com/shorts/HDHTfcRxSTE)
 
 ## Salud por el buen comer
 
