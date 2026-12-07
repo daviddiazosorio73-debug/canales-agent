@@ -59,6 +59,10 @@
       "ko": {
         "title": "사이트 맵 #shorts",
         "description": "사이트 맵\n\n사이트 맵\n\n사이트 맵\n사이트 맵\n사이트 맵\n\n사이트 맵"
+      },
+      "zh-Hans": {
+        "title": "60 秒了解低密度脂蛋白胆固醇（LDL）和高密度脂蛋白胆固醇（HDL）：您的化验结果衡量了哪些指标 #shorts",
+        "description": "60 秒了解低密度脂蛋白胆固醇 (LDL) 和高密度脂蛋白胆固醇 (HDL)：您的化验结果衡量了什么。简而言之：过量的低密度脂蛋白（LDL）与动脉斑块有关，而高密度脂蛋白（HDL）有助于清除胆固醇；2023 年的一项荟萃分析将螺旋藻与较低的 LDL 和略高的 HDL 相关联，但证据仍不尽相同。📚 来源（PubMed）：\n• Rahnama I、Arabi SM、Chambari M、Bahrami LS、Hadi V、Mirghazanfari SM、Rizzo M、Hadi S、Sahebkar A。 螺旋藻补充剂对血脂谱的影响：对随机对照试验数据的GRADE评估系统综述和剂量-反应荟萃分析。《药理学研究》。2023 年；193：106802。https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n• Pinto-Leite M、Martins D、Ferreira AC、Silva C、Trindade F、Saraiva F、Vitorino R、Barros R、Lima PA、Leite-Moreira A、Ferreira JP、S Barros A、Miranda IM。 小球藻和螺旋藻作为心血管风险因素控制辅助剂的作用：随机对照试验的系统综述和荟萃分析。《营养素》。2025 年；17(6)：943。https://pubmed.ncbi.nlm.nih.gov/40289965/ · https://doi.org/10.3390/nu17060943 适合 18 岁以上人士的科普内容。本内容不能替代医疗咨询：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。 合成语音旁白。Cryptuline。"
       }
     }
   },
@@ -75,7 +79,8 @@
       "texto_en": "Good cholesterol and bad cholesterol. Do you really know what each one means?",
       "texto_pt": "Colesterol bom e colesterol ruim. Você realmente sabe o que cada um significa?",
       "texto_ar": "المُدمن الرئيسي",
-      "texto_ko": "사이트 맵"
+      "texto_ko": "사이트 맵",
+      "texto_zh": "好胆固醇和坏胆固醇。您真的知道每种胆固醇的含义吗？"
     },
     {
       "id": "mensaje",
@@ -88,13 +93,15 @@
       "texto_en": "LDL cholesterol is known as the “bad” cholesterol: in excess, it is associated with plaque buildup in the arteries. HDL is known as the “good” cholesterol: it helps remove cholesterol. In Rahnama's meta-analysis from 2023, which included twenty studies in humans, spirulina was associated with lower LDL and slightly higher HDL. But these are blood markers, not outcomes like heart attacks, and another meta-analysis found no significant effect. The first thing is to know your numbers: Ask your doctor to explain your latest test results. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
       "texto_pt": "O colesterol LDL é o chamado colesterol ruim: em excesso, está associado à formação de placas nas artérias. O HDL é o chamado colesterol bom: ajuda a remover o colesterol. Na metanálise de Rahnama, de 2023, com vinte estudos em humanos, a espirulina foi associada a menos LDL e um pouco mais de HDL. Mas são marcadores sanguíneos, não desfechos como infartos, e outra metanálise não encontrou um efeito significativo. A primeira coisa é conhecer seus números: peça ao seu médico para explicar seu último exame. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
       "texto_ar": "المحافظ على",
-      "texto_ko": "사이트 맵"
+      "texto_ko": "사이트 맵",
+      "texto_zh": "低密度脂蛋白胆固醇（LDL）被称为“坏”胆固醇：过量与动脉斑块形成有关。高密度脂蛋白（HDL）被称为“好”胆固醇：它有助于清除胆固醇。在 Rahnama 于 2023 年进行的荟萃分析中，纳入了 20 项人体研究，结果显示螺旋藻与较低的低密度脂蛋白（LDL）和略高的髙密度脂蛋白（HDL）水平相关。但这些是血液指标，而不是像心脏病发作这样的结局，而另一项荟萃分析并未发现显著的效果。 首先要了解您的各项指标：请您的医生为您解释最近的化验结果。在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。"
     }
   ],
   "audios_extra": {
     "en": "en-US-AndrewNeural",
     "pt": "pt-BR-AntonioNeural",
     "ar": "ar-SA-HamedNeural",
-    "ko": "ko-KR-InJoonNeural"
+    "ko": "ko-KR-InJoonNeural",
+    "zh": "zh-CN-YunxiNeural"
   }
 }
