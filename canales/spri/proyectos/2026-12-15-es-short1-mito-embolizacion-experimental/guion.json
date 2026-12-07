@@ -1,0 +1,73 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2026-12-15",
+ "serie": "Shorts · SPRI",
+ "tema": "Mito vs evidencia: ¿la embolización de miomas es experimental?",
+ "contenido_sintetico": true,
+ "revision_medica": "pendiente",
+ "miniatura": {
+  "linea1": "¿EXPERIMENTAL?",
+  "linea2": "?",
+  "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+ },
+ "seo": {
+  "titulo": "Mito: «la embolización de miomas es experimental». Lo que dice Cochrane #shorts",
+  "descripcion": "Mito vs evidencia: ¿la embolización de miomas es experimental?.\n\nEn resumen: Falso: la revisión Cochrane de Gupta 2014 (7 ensayos aleatorizados, 793 mujeres) no halló diferencia clara en satisfacción entre embolización de las arterias uterinas y cirugía hasta los 2 años; la embolización tuvo recuperación más rápida y más reintervenciones.\n\n📚 Fuentes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+  "resumen": "Falso: la revisión Cochrane de Gupta 2014 (7 ensayos aleatorizados, 793 mujeres) no halló diferencia clara en satisfacción entre embolización de las arterias uterinas y cirugía hasta los 2 años; la embolización tuvo recuperación más rápida y más reintervenciones.",
+  "preguntas": [
+   "¿La embolización de miomas es experimental?",
+   "¿Qué dice Cochrane sobre la embolización de miomas?",
+   "¿Qué riesgos tiene la embolización uterina?"
+  ],
+  "tags": [
+   "miomas",
+   "embolización uterina",
+   "Cochrane",
+   "mito vs evidencia",
+   "radiología intervencionista",
+   "SPRI",
+   "interventional radiology",
+   "shorts"
+  ],
+  "hashtags": [
+   "RadiologíaIntervencionista",
+   "shorts"
+  ],
+  "categoria_id": "27",
+  "privacidad": "private",
+  "publicar_en": "2026-12-15T17:30:00Z",
+  "lista_id": null,
+  "localizaciones": {
+   "en": {
+    "title": "Myth: “fibroid embolization is experimental”. What Cochrane says #shorts",
+    "description": "False: the 2014 Cochrane review by Gupta (7 randomized trials, 793 women) found no clear difference in satisfaction between uterine artery embolization and surgery up to 2 years.\n\n📚 Sources (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nEducational content; it does not replace medical advice. Consult your doctor."
+   },
+   "pt": {
+    "title": "Mito: “a embolização de miomas é experimental”. O que diz a Cochrane #shorts",
+    "description": "Falso: a revisão Cochrane de Gupta 2014 (7 ensaios randomizados, 793 mulheres) não achou diferença clara de satisfação entre embolização das artérias uterinas e cirurgia até 2 anos.\n\n📚 Fontes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+   }
+  }
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto_pantalla": "MITO O EVIDENCIA",
+   "texto": "Mito: la embolización de miomas es un tratamiento experimental. ¿Verdad o mentira?",
+   "emocion": "gancho",
+   "visual": {
+    "query": "question mark sign concept"
+   }
+  },
+  {
+   "id": "mensaje",
+   "texto": "Mentira. Una revisión Cochrane de Gupta y colaboradores, de 2014, reunió siete ensayos aleatorizados con setecientas noventa y tres mujeres. Hasta los dos años, la satisfacción fue parecida con embolización y con cirugía, y no hubo una diferencia clara en complicaciones mayores. La embolización tuvo menos transfusiones y una vuelta más rápida a las actividades, pero más complicaciones menores y más cirugías posteriores. No es experimental: es una opción con evidencia, para pacientes bien seleccionadas. Consulta a tu médico.",
+   "referencia": "Gupta JK, Cochrane Database Syst Rev, 2014",
+   "emocion": "agil",
+   "visual": {
+    "query": "medical research documents desk"
+   }
+  }
+ ]
+}

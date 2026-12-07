@@ -1,0 +1,73 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2026-12-14",
+ "serie": "Shorts · SPRI",
+ "tema": "¿Sabías que…? El ensayo FEMME comparó embolización y miomectomía",
+ "contenido_sintetico": true,
+ "revision_medica": "pendiente",
+ "miniatura": {
+  "linea1": "¿QUIÉN GANÓ?",
+  "linea2": "?",
+  "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+ },
+ "seo": {
+  "titulo": "¿Embolización o cirugía para los miomas? Lo que halló el NEJM #shorts",
+  "descripcion": "¿Sabías que…? El ensayo FEMME comparó embolización y miomectomía.\n\nEn resumen: El ensayo FEMME (N Engl J Med 2020; 254 mujeres, 29 hospitales del Reino Unido) halló que la miomectomía dio una calidad de vida algo mejor a 2 años que la embolización de las arterias uterinas (8 puntos más en una escala de 100).\n\n📚 Fuentes (PubMed):\n• Manyonda I, et al. Uterine-Artery Embolization or Myomectomy for Uterine Fibroids. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+  "resumen": "El ensayo FEMME (N Engl J Med 2020; 254 mujeres, 29 hospitales del Reino Unido) halló que la miomectomía dio una calidad de vida algo mejor a 2 años que la embolización de las arterias uterinas (8 puntos más en una escala de 100).",
+  "preguntas": [
+   "¿Qué es el ensayo FEMME?",
+   "¿Es mejor la embolización o la miomectomía?",
+   "¿Qué es la embolización de miomas?"
+  ],
+  "tags": [
+   "miomas",
+   "embolización de arterias uterinas",
+   "miomectomía",
+   "ensayo FEMME",
+   "radiología intervencionista",
+   "SPRI",
+   "interventional radiology",
+   "shorts"
+  ],
+  "hashtags": [
+   "RadiologíaIntervencionista",
+   "shorts"
+  ],
+  "categoria_id": "27",
+  "privacidad": "private",
+  "publicar_en": "2026-12-14T17:30:00Z",
+  "lista_id": null,
+  "localizaciones": {
+   "en": {
+    "title": "Embolization or surgery for fibroids? What the NEJM trial found #shorts",
+    "description": "The FEMME trial (N Engl J Med 2020; 254 women, 29 UK hospitals) found myomectomy gave somewhat better quality of life at 2 years than uterine artery embolization.\n\n📚 Sources (PubMed):\n• Manyonda I, et al. Uterine-Artery Embolization or Myomectomy for Uterine Fibroids. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735\n\nEducational content; it does not replace medical advice. Consult your doctor."
+   },
+   "pt": {
+    "title": "Embolização ou cirurgia para miomas? O que achou o NEJM #shorts",
+    "description": "O ensaio FEMME (N Engl J Med 2020; 254 mulheres, 29 hospitais do Reino Unido) achou que a miomectomia deu qualidade de vida um pouco melhor aos 2 anos que a embolização das artérias uterinas.\n\n📚 Fontes (PubMed):\n• Manyonda I, et al. Uterine-Artery Embolization or Myomectomy for Uterine Fibroids. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+   }
+  }
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto_pantalla": "¿CIRUGÍA O CATÉTER?",
+   "texto": "¿Sabías que un ensayo publicado en el New England Journal of Medicine comparó cara a cara dos tratamientos para los miomas?",
+   "emocion": "gancho",
+   "visual": {
+    "query": "scientific journal reading hospital"
+   }
+  },
+  {
+   "id": "mensaje",
+   "texto": "Se llamó FEMME y lo publicaron Manyonda y colaboradores en 2020. Incluyó a doscientas cincuenta y cuatro mujeres en veintinueve hospitales del Reino Unido, asignadas al azar a miomectomía o a embolización de las arterias uterinas. A los dos años, la miomectomía dio una calidad de vida algo mejor: ocho puntos más en una escala de cien. Pero eso no es toda la historia: la recuperación, las reintervenciones y la fertilidad también cuentan. Mañana martes, a las ocho de la noche, lo explicamos completo en el video largo. Consulta siempre a tu médico.",
+   "referencia": "Manyonda I, N Engl J Med, 2020",
+   "emocion": "agil",
+   "visual": {
+    "query": "woman patient talking doctor clinic"
+   }
+  }
+ ]
+}

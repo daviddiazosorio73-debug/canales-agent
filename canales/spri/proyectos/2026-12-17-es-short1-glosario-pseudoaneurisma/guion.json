@@ -1,0 +1,73 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2026-12-17",
+ "serie": "Shorts · SPRI",
+ "tema": "Glosario IR: ¿qué es un pseudoaneurisma?",
+ "contenido_sintetico": true,
+ "revision_medica": "pendiente",
+ "miniatura": {
+  "linea1": "PSEUDO",
+  "linea2": "ANEURISMA",
+  "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+ },
+ "seo": {
+  "titulo": "¿Qué es un pseudoaneurisma? Glosario de radiología intervencionista #shorts",
+  "descripcion": "Glosario IR: ¿qué es un pseudoaneurisma?.\n\nEn resumen: Un pseudoaneurisma es un saco de sangre comunicado con una arteria pero sin su pared completa, por lo que puede romperse; en la pancreatitis crónica la arteria más afectada es la esplénica (literatura revisada en Ierardi, J Med Case Rep 2015).\n\n📚 Fuentes (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+  "resumen": "Un pseudoaneurisma es un saco de sangre comunicado con una arteria pero sin su pared completa, por lo que puede romperse; en la pancreatitis crónica la arteria más afectada es la esplénica (literatura revisada en Ierardi, J Med Case Rep 2015).",
+  "preguntas": [
+   "¿Qué es un pseudoaneurisma?",
+   "¿En qué se diferencia un aneurisma de un pseudoaneurisma?",
+   "¿Por qué la pancreatitis causa pseudoaneurismas?"
+  ],
+  "tags": [
+   "pseudoaneurisma",
+   "arteria esplénica",
+   "pancreatitis",
+   "glosario IR",
+   "radiología intervencionista",
+   "SPRI",
+   "interventional radiology",
+   "shorts"
+  ],
+  "hashtags": [
+   "RadiologíaIntervencionista",
+   "shorts"
+  ],
+  "categoria_id": "27",
+  "privacidad": "private",
+  "publicar_en": "2026-12-17T17:30:00Z",
+  "lista_id": null,
+  "localizaciones": {
+   "en": {
+    "title": "What is a pseudoaneurysm? Interventional radiology glossary #shorts",
+    "description": "A pseudoaneurysm is a blood sac communicating with an artery but lacking its complete wall, so it can rupture; in chronic pancreatitis the splenic artery is the most affected.\n\n📚 Sources (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nEducational content; it does not replace medical advice. Consult your doctor."
+   },
+   "pt": {
+    "title": "O que é um pseudoaneurisma? Glossário de radiologia intervencionista #shorts",
+    "description": "Um pseudoaneurisma é um saco de sangue comunicado com uma artéria mas sem sua parede completa, por isso pode romper; na pancreatite crônica a artéria mais afetada é a esplênica.\n\n📚 Fontes (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+   }
+  }
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto_pantalla": "GLOSARIO IR",
+   "texto": "Glosario de radiología intervencionista. Hoy: pseudoaneurisma. ¿En qué se diferencia de un aneurisma?",
+   "emocion": "gancho",
+   "visual": {
+    "query": "blood vessel artery 3D render"
+   }
+  },
+  {
+   "id": "mensaje",
+   "texto": "Un aneurisma verdadero es una arteria dilatada que conserva sus tres capas. Un pseudoaneurisma es un saco de sangre comunicado con la arteria, pero sin pared completa: lo contienen los tejidos vecinos, por eso es frágil y puede romperse. En la pancreatitis, las enzimas pueden erosionar las arterias cercanas. Según la literatura que revisan Ierardi y colaboradores en 2015, en la pancreatitis crónica la arteria más afectada es la esplénica. Esta noche, a las ocho, te mostramos un caso publicado, paso a paso. Consulta a tu médico.",
+   "referencia": "Ierardi AM, J Med Case Rep, 2015",
+   "emocion": "agil",
+   "visual": {
+    "query": "human pancreas anatomy illustration"
+   }
+  }
+ ]
+}
