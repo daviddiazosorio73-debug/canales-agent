@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-07 05:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-07 08:08 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,7 +13,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | jue 03 | [«La caridad empieza por casa»: ¿enseñanza bíblica o excusa? ](https://youtu.be/o8niHh_IQPQ) | [fijar](https://studio.youtube.com/video/o8niHh_IQPQ/comments) | [editar](https://studio.youtube.com/video/o8niHh_IQPQ/edit) | — | — |
 | vie 04 | [Una casa donde Cristo vive: 4 señales de un hogar generoso |](https://youtu.be/TvsqOJ-CDHI) | [fijar](https://studio.youtube.com/video/TvsqOJ-CDHI/comments) | [editar](https://studio.youtube.com/video/TvsqOJ-CDHI/edit) | — | — |
 
-**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Un profeta, una historia y un rey que se condenó solo 🐑 #sho](https://youtube.com/shorts/Fmyj4zGpGyM)
+**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Pablo no se guardó nada… ni siquiera este tema 🗣️ #shorts](https://youtube.com/shorts/U4qZ5Rlo25Y)
 
 ## Maestro DD Escuela Sabática (ES)
 
@@ -37,7 +37,7 @@ Sin videos largos publicados esta semana.
 | dom 06 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/dHih30FQl5M) | [fijar](https://studio.youtube.com/video/dHih30FQl5M/comments) | [editar](https://studio.youtube.com/video/dHih30FQl5M/edit) | — | sí |
 | dom 06 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) | [fijar](https://studio.youtube.com/video/crMv1sEikuo/comments) | [editar](https://studio.youtube.com/video/crMv1sEikuo/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) · [Short: The most liked video in Europe this week 🏆 #shorts](https://youtube.com/shorts/ltwH4W5y04g)
+**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) · [Short: El #1 con más likes de América esta semana 🏆 #shorts](https://youtube.com/shorts/pTDEu9H5ATM)
 
 ## Cryptuline · Salud con ciencia
 
@@ -47,7 +47,7 @@ Sin videos largos publicados esta semana.
 | vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | — | sí |
 | dom 06 | [Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) | [fijar](https://studio.youtube.com/video/glvPP8kJPYU/comments) | [editar](https://studio.youtube.com/video/glvPP8kJPYU/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) · [Short: Espirulina y presión: ¿importa la dosis y la forma? #shorts](https://youtube.com/shorts/Y1aUmYKQA7c)
+**Escuchar:** [largo: Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) · [Short: Los dos números de tu presión, explicados en 1 minuto #short](https://youtube.com/shorts/nMmIL4F1ld4)
 
 ## Salud por el buen comer
 
