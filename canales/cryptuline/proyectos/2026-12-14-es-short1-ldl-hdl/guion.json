@@ -42,7 +42,25 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-14T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "LDL and HDL in 60 seconds: What your test measures #shorts",
+        "description": "LDL and HDL in 60 seconds: What your test measures. In summary: Excess LDL is associated with plaque in the arteries, and HDL helps remove cholesterol; a 2023 meta-analysis associated spirulina with lower LDL and slightly higher HDL, with evidence still mixed. 📚 Sources (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802\n• Pinto-Leite M, Martins D, Ferreira AC, Silva C, Trindade F, Saraiva F, Vitorino R, Barros R, Lima PA, Leite-Moreira A, Ferreira JP, S Barros A, Miranda IM. The Role of Chlorella and Spirulina as Adjuvants in Cardiovascular Risk Factor Control: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nutrients. 2025;17(6):943. https://pubmed.ncbi.nlm.nih.gov/40289965/ · https://doi.org/10.3390/nu17060943 Educational content for adults over 18. This does not replace a medical consultation: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthesized voice. Cryptuline."
+      },
+      "pt": {
+        "title": "LDL e HDL em 60 segundos: o que seu exame mede #shorts",
+        "description": "No que diz respeito ao sector em questão,apre-ci-ta-sequeain-ta-seain-ta-sequeapre-\n\nNo que diz respeito ao sector em questão,apreciou-se queapre-\n\nNo que diz respeito ao sector em questão,apreciou-se queapre-\nNo que diz respeito ao sector em questão,apreciou-se queapre-\nNo que diz respeito ao sector em questão,apreciou-se queapre-\n\nNo que diz respeito ao sector em questão,apreciou-se queapre-"
+      },
+      "ar": {
+        "title": "المُدمن الرئيسي #shorts",
+        "description": "المُدمن الرئيسي\n\nالمُدمن الرئيسي\n\nالمُدمن الرئيسي\nالمُدمن الرئيسي\nالمُدمن الرئيسي\n\nالمُدمن الرئيسي"
+      },
+      "ko": {
+        "title": "사이트 맵 #shorts",
+        "description": "사이트 맵\n\n사이트 맵\n\n사이트 맵\n사이트 맵\n사이트 맵\n\n사이트 맵"
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +71,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "heart anatomy model doctor desk"
-      }
+      },
+      "texto_en": "Good cholesterol and bad cholesterol. Do you really know what each one means?",
+      "texto_pt": "Colesterol bom e colesterol ruim. Você realmente sabe o que cada um significa?",
+      "texto_ar": "المُدمن الرئيسي",
+      "texto_ko": "사이트 맵"
     },
     {
       "id": "mensaje",
@@ -62,7 +84,17 @@
       "emocion": "agil",
       "visual": {
         "query": "doctor explaining lab results patient"
-      }
+      },
+      "texto_en": "LDL cholesterol is known as the “bad” cholesterol: in excess, it is associated with plaque buildup in the arteries. HDL is known as the “good” cholesterol: it helps remove cholesterol. In Rahnama's meta-analysis from 2023, which included twenty studies in humans, spirulina was associated with lower LDL and slightly higher HDL. But these are blood markers, not outcomes like heart attacks, and another meta-analysis found no significant effect. The first thing is to know your numbers: Ask your doctor to explain your latest test results. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "O colesterol LDL é o chamado colesterol ruim: em excesso, está associado à formação de placas nas artérias. O HDL é o chamado colesterol bom: ajuda a remover o colesterol. Na metanálise de Rahnama, de 2023, com vinte estudos em humanos, a espirulina foi associada a menos LDL e um pouco mais de HDL. Mas são marcadores sanguíneos, não desfechos como infartos, e outra metanálise não encontrou um efeito significativo. A primeira coisa é conhecer seus números: peça ao seu médico para explicar seu último exame. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "المحافظ على",
+      "texto_ko": "사이트 맵"
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
