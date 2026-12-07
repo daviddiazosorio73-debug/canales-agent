@@ -1,73 +1,102 @@
 {
- "lang": "es",
- "tipo": "short",
- "fecha": "2026-12-14",
- "serie": "Shorts · SPRI",
- "tema": "¿Sabías que…? El ensayo FEMME comparó embolización y miomectomía",
- "contenido_sintetico": true,
- "revision_medica": "pendiente",
- "miniatura": {
-  "linea1": "¿QUIÉN GANÓ?",
-  "linea2": "?",
-  "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
- },
- "seo": {
-  "titulo": "¿Embolización o cirugía para los miomas? Lo que halló el NEJM #shorts",
-  "descripcion": "¿Sabías que…? El ensayo FEMME comparó embolización y miomectomía.\n\nEn resumen: El ensayo FEMME (N Engl J Med 2020; 254 mujeres, 29 hospitales del Reino Unido) halló que la miomectomía dio una calidad de vida algo mejor a 2 años que la embolización de las arterias uterinas (8 puntos más en una escala de 100).\n\n📚 Fuentes (PubMed):\n• Manyonda I, et al. Uterine-Artery Embolization or Myomectomy for Uterine Fibroids. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
-  "resumen": "El ensayo FEMME (N Engl J Med 2020; 254 mujeres, 29 hospitales del Reino Unido) halló que la miomectomía dio una calidad de vida algo mejor a 2 años que la embolización de las arterias uterinas (8 puntos más en una escala de 100).",
-  "preguntas": [
-   "¿Qué es el ensayo FEMME?",
-   "¿Es mejor la embolización o la miomectomía?",
-   "¿Qué es la embolización de miomas?"
-  ],
-  "tags": [
-   "miomas",
-   "embolización de arterias uterinas",
-   "miomectomía",
-   "ensayo FEMME",
-   "radiología intervencionista",
-   "SPRI",
-   "interventional radiology",
-   "shorts"
-  ],
-  "hashtags": [
-   "RadiologíaIntervencionista",
-   "shorts"
-  ],
-  "categoria_id": "27",
-  "privacidad": "private",
-  "publicar_en": "2026-12-14T17:30:00Z",
-  "lista_id": null,
-  "localizaciones": {
-   "en": {
-    "title": "Embolization or surgery for fibroids? What the NEJM trial found #shorts",
-    "description": "The FEMME trial (N Engl J Med 2020; 254 women, 29 UK hospitals) found myomectomy gave somewhat better quality of life at 2 years than uterine artery embolization.\n\n📚 Sources (PubMed):\n• Manyonda I, et al. Uterine-Artery Embolization or Myomectomy for Uterine Fibroids. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735\n\nEducational content; it does not replace medical advice. Consult your doctor."
-   },
-   "pt": {
-    "title": "Embolização ou cirurgia para miomas? O que achou o NEJM #shorts",
-    "description": "O ensaio FEMME (N Engl J Med 2020; 254 mulheres, 29 hospitais do Reino Unido) achou que a miomectomia deu qualidade de vida um pouco melhor aos 2 anos que a embolização das artérias uterinas.\n\n📚 Fontes (PubMed):\n• Manyonda I, et al. Uterine-Artery Embolization or Myomectomy for Uterine Fibroids. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
-   }
-  }
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Inicio",
-   "texto_pantalla": "¿CIRUGÍA O CATÉTER?",
-   "texto": "¿Sabías que un ensayo publicado en el New England Journal of Medicine comparó cara a cara dos tratamientos para los miomas?",
-   "emocion": "gancho",
-   "visual": {
-    "query": "scientific journal reading hospital"
-   }
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-14",
+  "serie": "Shorts · SPRI",
+  "tema": "¿Sabías que…? El ensayo FEMME comparó embolización y miomectomía",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿QUIÉN GANÓ?",
+    "linea2": "?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
   },
-  {
-   "id": "mensaje",
-   "texto": "Se llamó FEMME y lo publicaron Manyonda y colaboradores en 2020. Incluyó a doscientas cincuenta y cuatro mujeres en veintinueve hospitales del Reino Unido, asignadas al azar a miomectomía o a embolización de las arterias uterinas. A los dos años, la miomectomía dio una calidad de vida algo mejor: ocho puntos más en una escala de cien. Pero eso no es toda la historia: la recuperación, las reintervenciones y la fertilidad también cuentan. Mañana martes, a las ocho de la noche, lo explicamos completo en el video largo. Consulta siempre a tu médico.",
-   "referencia": "Manyonda I, N Engl J Med, 2020",
-   "emocion": "agil",
-   "visual": {
-    "query": "woman patient talking doctor clinic"
-   }
+  "seo": {
+    "titulo": "¿Embolización o cirugía para los miomas? Lo que halló el NEJM #shorts",
+    "descripcion": "¿Sabías que…? El ensayo FEMME comparó embolización y miomectomía.\n\nEn resumen: El ensayo FEMME (N Engl J Med 2020; 254 mujeres, 29 hospitales del Reino Unido) halló que la miomectomía dio una calidad de vida algo mejor a 2 años que la embolización de las arterias uterinas (8 puntos más en una escala de 100).\n\n📚 Fuentes (PubMed):\n• Manyonda I, et al. Uterine-Artery Embolization or Myomectomy for Uterine Fibroids. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "El ensayo FEMME (N Engl J Med 2020; 254 mujeres, 29 hospitales del Reino Unido) halló que la miomectomía dio una calidad de vida algo mejor a 2 años que la embolización de las arterias uterinas (8 puntos más en una escala de 100).",
+    "preguntas": [
+      "¿Qué es el ensayo FEMME?",
+      "¿Es mejor la embolización o la miomectomía?",
+      "¿Qué es la embolización de miomas?"
+    ],
+    "tags": [
+      "miomas",
+      "embolización de arterias uterinas",
+      "miomectomía",
+      "ensayo FEMME",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-14T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Embolization or surgery for fibroids? What the NEJM trial found #shorts",
+        "description": "The FEMME trial (N Engl J Med 2020; 254 women, 29 UK hospitals) found myomectomy gave somewhat better quality of life at 2 years than uterine artery embolization.\n\n📚 Sources (PubMed):\n• Manyonda I, et al. Uterine-Artery Embolization or Myomectomy for Uterine Fibroids. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Embolização ou cirurgia para miomas? O que achou o NEJM #shorts",
+        "description": "O ensaio FEMME (N Engl J Med 2020; 254 mulheres, 29 hospitais do Reino Unido) achou que a miomectomia deu qualidade de vida um pouco melhor aos 2 anos que a embolização das artérias uterinas.\n\n📚 Fontes (PubMed):\n• Manyonda I, et al. Uterine-Artery Embolization or Myomectomy for Uterine Fibroids. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "هل يجب إجراء الانصمام أم الجراحة لعلاج الأورام الليفية؟ ما الذي اكتشفته مجلة نيو إنجلاند الطبية #sho",
+        "description": "هل كنتِ تعلمين أن...؟ قارنت تجربة FEMME بين الانصمام واستئصال الورم العضلي الرحمي. باختصار: وجدت تجربة FEMME (N Engl J Med 2020؛ 254 امرأة، 29 مستشفى في المملكة المتحدة) أن استئصال الورم العضلي أدى إلى تحسين نوعية الحياة بشكل أفضل إلى حد ما بعد عامين مقارنةً بانسداد الشرايين الرحمية (8 نقاط أكثر على مقياس من 100 نقطة). 📚 المصادر (PubMed):\n• مانيوندا إي، وآخرون. انصمام الشريان الرحمي أو استئصال الورم العضلي للورم الليفي الرحمي. مجلة نيو إنجلاند الطبية. 2020؛383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735 محتوى تثقيفي؛ لا يحل محل استشارة الطبيب. استشيري طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "子宫肌瘤应选择栓塞术还是手术治疗？《新英格兰医学杂志》（NEJM）的研究结果 #shorts",
+        "description": "您知道吗……？FEMME试验比较了子宫动脉栓塞术和子宫肌瘤切除术。综上所述：FEMME试验（《新英格兰医学杂志》2020年；254名女性，英国29家医院）发现，与子宫动脉栓塞术相比，肌瘤切除术在2年时的生活质量略有改善（在100分制中高出8分）。📚 来源（PubMed）：\n• Manyonda I，等。子宫肌瘤的子宫动脉栓塞术或子宫肌瘤切除术。《新英格兰医学杂志》。2020；383(5)：440-451。 https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735 教育性内容；不能替代医疗咨询。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "자궁근종 치료, 색전술과 수술 중 어느 쪽이 나을까요? NEJM이 밝혀낸 것 #shorts",
+        "description": "알고 계셨나요...? FEMME 임상시험에서는 자궁동맥색전술과 자궁근종절제술을 비교했습니다. 요약: FEMME 임상시험(N Engl J Med 2020, 영국 내 29개 병원의 여성 254명 대상) 결과, 자궁근종절제술이 자궁동맥색전술보다 2년 시점에서 삶의 질이 다소 더 나은 것으로 나타났습니다(100점 만점 기준 8점 더 높음). 📚 출처(PubMed):\n• Manyonda I, 외. 자궁근종에 대한 자궁동맥색전술 또는 자궁근종절제술. N Engl J Med. 2020;383(5):440-451. https://pubmed.ncbi.nlm.nih.gov/32726530/ · https://doi.org/10.1056/NEJMoa1914735 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하십시오. 인공 음성 내레이션."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CIRUGÍA O CATÉTER?",
+      "texto": "¿Sabías que un ensayo publicado en el New England Journal of Medicine comparó cara a cara dos tratamientos para los miomas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "scientific journal reading hospital"
+      },
+      "texto_en": "Did you know that a trial published in the New England Journal of Medicine compared two treatments for fibroids head-to-head?",
+      "texto_pt": "Você sabia que um estudo publicado no New England Journal of Medicine comparou lado a lado dois tratamentos para miomas?",
+      "texto_ar": "هل تعلم أن دراسة نُشرت في مجلة نيو إنجلاند الطبية قارنت وجهًا لوجه بين علاجين للأورام الليفية؟",
+      "texto_zh": "您知道吗？发表在《新英格兰医学杂志》上的一项试验对两种子宫肌瘤的治疗方法进行了面对面的比较。",
+      "texto_ko": "뉴잉글랜드 의학 저널(New England Journal of Medicine)에 실린 한 연구에서 자궁근종 치료법 두 가지를 직접 비교한 것을 알고 계셨나요?"
+    },
+    {
+      "id": "mensaje",
+      "texto": "Se llamó FEMME y lo publicaron Manyonda y colaboradores en 2020. Incluyó a doscientas cincuenta y cuatro mujeres en veintinueve hospitales del Reino Unido, asignadas al azar a miomectomía o a embolización de las arterias uterinas. A los dos años, la miomectomía dio una calidad de vida algo mejor: ocho puntos más en una escala de cien. Pero eso no es toda la historia: la recuperación, las reintervenciones y la fertilidad también cuentan. Mañana martes, a las ocho de la noche, lo explicamos completo en el video largo. Consulta siempre a tu médico.",
+      "referencia": "Manyonda I, N Engl J Med, 2020",
+      "emocion": "agil",
+      "visual": {
+        "query": "woman patient talking doctor clinic"
+      },
+      "texto_en": "It was called FEMME and was published by Manyonda et al. in 2020. It included two hundred and fifty-four women in twenty-nine hospitals across the United Kingdom, who were randomly assigned to myomectomy or uterine artery embolization. At two years, myomectomy resulted in a somewhat better quality of life: eight points higher on a scale of one hundred. But that's not the whole story: recovery, repeat procedures, and fertility also matter. Tomorrow, Tuesday, at 8:00 p.m., we'll explain it all in the long video. Always consult your doctor.",
+      "texto_pt": "Ele se chamava FEMME e foi publicado por Manyonda e colaboradores em 2020. Ele incluiu duzentas e cinquenta e quatro mulheres em vinte e nove hospitais do Reino Unido, randomizadas para miomectomia ou embolização das artérias uterinas. Após dois anos, a miomectomia proporcionou uma qualidade de vida ligeiramente melhor: oito pontos a mais em uma escala de cem. Mas essa não é a história completa: a recuperação, as reintervenções e a fertilidade também contam. Amanhã, terça-feira, às 20h, explicamos tudo detalhadamente no vídeo longo. Sempre consulte o seu médico.",
+      "texto_ar": "كانت تسمى FEMME ونشرها مانيوندا وزملاؤه في عام 2020. وشملت الدراسة مائتين وأربع وخمسين امرأة في تسعة وعشرين مستشفى في المملكة المتحدة، تم تخصيصهن عشوائيًا لإجراء استئصال الورم العضلي الرحمي أو انصمام الشرايين الرحمية. بعد عامين، أدى استئصال الورم العضلي إلى تحسين نوعية الحياة إلى حد ما: ثماني نقاط إضافية على مقياس من مائة نقطة. لكن هذه ليست القصة الكاملة: فالتعافي وإعادة التدخلات والخصوبة لها أهميتها أيضًا. غدًا الثلاثاء، في الساعة الثامنة مساءً، سنشرح الأمر بالكامل في الفيديو الطويل. استشر طبيبك دائمًا.",
+      "texto_zh": "该研究名为 FEMME，由 Manyonda 及其合作者于 2020 年发表。该研究纳入了英国二十九家医院的二百五十四名女性，她们被随机分配接受子宫肌瘤切除术或子宫动脉栓塞术。两年后，子宫肌瘤切除术使生活质量略有改善：在 100 分的评分标准中提高了 8 分。但这并不是故事的全部：康复、再次干预和生育能力也同样重要。 明天周二晚上八点，我们将在长视频中全面讲解。请务必咨询您的医生。",
+      "texto_ko": "이 연구는 FEMME라고 불리며 2020년에 마니온다(Manyonda)와 공동 연구자들이 발표했습니다. 이 연구에는 영국의 29개 병원에 있는 254명의 여성이 참여했으며, 이들은 무작위로 자궁근종절제술 또는 자궁동맥색전술을 받도록 배정되었습니다. 2년 후, 자궁근종절제술을 받은 환자들의 삶의 질이 다소 향상되었습니다. 100점 만점 기준으로 8점 더 높게 나타났습니다. 하지만 그것이 전부는 아닙니다. 회복, 재수술 및 가임력도 중요합니다. 내일 화요일 밤 8시에 긴 동영상에서 자세히 설명해 드리겠습니다. 항상 의사와 상의하세요."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
- ]
 }
