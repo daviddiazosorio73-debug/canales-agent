@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-06 17:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-06 19:35 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -43,11 +43,11 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| dom 29 | [Espirulina y templanza: si algo es bueno, ¿más es mejor?](https://youtu.be/sNvZJREBPbY) | [fijar](https://studio.youtube.com/video/sNvZJREBPbY/comments) | [editar](https://studio.youtube.com/video/sNvZJREBPbY/edit) | [revisar](https://studio.youtube.com/video/sNvZJREBPbY/translations) | sí |
-| mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | — | sí |
+| mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | [revisar](https://studio.youtube.com/video/cRDB4W25Wfg/translations) | sí |
 | vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | — | sí |
+| dom 06 | [Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) | [fijar](https://studio.youtube.com/video/glvPP8kJPYU/comments) | [editar](https://studio.youtube.com/video/glvPP8kJPYU/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) · [Short: El descanso que ninguna espirulina puede darte #shorts](https://youtube.com/shorts/tOGsWm0T-A4)
+**Escuchar:** [largo: Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) · [Short: El descanso que ninguna espirulina puede darte #shorts](https://youtube.com/shorts/tOGsWm0T-A4)
 
 ## Salud por el buen comer
 
