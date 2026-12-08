@@ -3383,7 +3383,9 @@
       "ids": []
     },
     "youtube_id": "nWEhv4NDXUI",
-    "youtube_url": "https://youtube.com/shorts/nWEhv4NDXUI"
+    "youtube_url": "https://youtube.com/shorts/nWEhv4NDXUI",
+    "facebook_url": "https://www.facebook.com/reel/1453270446968749",
+    "instagram_url": "https://www.instagram.com/reel/DgsnZQrz8Eb/"
   },
   {
     "clave": "gen-2026-12-08-1230-propia",
@@ -3733,7 +3735,8 @@
         "V-300T",
         "VSPH-16S"
       ]
-    }
+    },
+    "render_error": "productos no disponibles: VCF-480L,V-300T,VSPH-16S"
   },
   {
     "clave": "gen-2026-12-09-2000-linea",
