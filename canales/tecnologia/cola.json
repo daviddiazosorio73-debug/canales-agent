@@ -2648,7 +2648,9 @@
       ]
     },
     "youtube_id": "G0dbtqorgy0",
-    "youtube_url": "https://youtube.com/shorts/G0dbtqorgy0"
+    "youtube_url": "https://youtube.com/shorts/G0dbtqorgy0",
+    "facebook_url": "https://www.facebook.com/reel/1035672078821197",
+    "instagram_url": "https://www.instagram.com/reel/DgroNKQpslN/"
   },
   {
     "clave": "gen-2026-12-04-1800-linea",
@@ -3588,7 +3590,8 @@
         "VP-70",
         "VERTW-120C"
       ]
-    }
+    },
+    "render_error": "productos no disponibles: VP-1500C,VP-70,VERTW-120C"
   },
   {
     "clave": "gen-2026-12-09-1100-proveedores",
