@@ -2577,7 +2577,9 @@
       "ids": []
     },
     "youtube_id": "mFTer_Xv6Zo",
-    "youtube_url": "https://youtube.com/shorts/mFTer_Xv6Zo"
+    "youtube_url": "https://youtube.com/shorts/mFTer_Xv6Zo",
+    "facebook_url": "https://www.facebook.com/reel/1160590039711637",
+    "instagram_url": "https://www.instagram.com/reel/Dgraxt7oT9U/"
   },
   {
     "clave": "gen-2026-12-04-1230-propia",
@@ -3553,7 +3555,8 @@
         "DKI-100",
         "DKI-350"
       ]
-    }
+    },
+    "render_error": "productos no disponibles: DKI-450,DKI-100,DKI-350"
   },
   {
     "clave": "gen-2026-12-09-0930-linea",
