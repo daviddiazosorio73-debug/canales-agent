@@ -593,7 +593,8 @@ def asegurar_video(it):
         filtros.append(f"[{prev}][{i}:v]xfade=transition={'slideleft' if i % 2 else 'fade'}:duration={X}:offset={off:.2f}[v{i}]")
         prev = f"v{i}"
     total = sum(d for _, d in clips) - X * (len(clips) - 1)
-    wav = tmp / "m.wav"; musica(wav, total, it["clave"])
+    wav = tmp / "m.wav"
+    import musica_marca; musica_marca.generar(wav, total, it["clave"], "tecnologia")  # música de marca (9-dic-2026)
     tmpout = tmp / "out.mp4"
     # Botón de suscripción (orden del Fundador, 1-dic-2026)
     from boton_suscribir import filtro, pngs

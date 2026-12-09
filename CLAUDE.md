@@ -70,6 +70,7 @@
 
 ## Sankys (tienda online usuario final, canal UCgdLai7Q6Rw1BjujAqD9WQg, cuenta sankys01) · orden del Fundador 9-dic-2026
 - 1 Short por hora de 07:00 a 22:00 Lima (16/día), todos los días, sin voz, con PVP con IGV. Ciclos de 5: producto · colección de la semana · producto · **app Sankys (20 %, orden del Fundador)** · producto. Nunca mencionar distribuidores ni mayoristas.
+- Música de marca (orden del Fundador 9-dic-2026, «usa la ciencia»): `scripts/musica_marca.py`, original y generada (sin Content ID), modo mayor + tempo rápido (Liu et al., EJM 2022; Frontiers in Psychology 2023). Sankys: pop-house tropical 124 BPM con marimba; Tecno Log IA: electrónica corporativa 104 BPM con arpegio. Nunca la misma para ambas.
 - `scripts/sankys_gen.py` (plan 30 h adelante desde el feed público sankys01.github.io/sankys/feeds/*.json; no repite productos en 30 días; MP4 al subir) + `scripts/sankys.py` (máx. 6 subidas por corrida, programadas con publishAt; verifica que la llave sea del canal Sankys) + `.github/workflows/sankys.yml` (agenda: minuto 53 de cada hora). Proyecto Google Cloud B: `GOOGLE_CLIENT_ID_B/SECRET_B` + `REFRESH_TOKEN_SANKYS` (OAuth Playground con el cliente B, eligiendo el canal Sankys). Reels FB/IG cuando exista `META_PAGE_TOKEN_SANKYS`.
 
 ## Canales nuevos y espejos (orden del Fundador, 25-nov-2026) · inventario vivo en Google Sheets «Inventario_canales_redes_2026-11-29» (Drive de daviddiazosorio73, id 1mXrPEsBvjrq6UQFCfszlc66e9I8ls1beyq9-IFNDxE0; manda sobre `canales/INVENTARIO.md`)

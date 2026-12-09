@@ -328,7 +328,8 @@ def asegurar_video(it):
         filtros.append(f"[{prev}][{i}:v]xfade=transition={'slideleft' if i % 2 else 'fade'}:duration={X}:offset={off:.2f}[v{i}]")
         prev = f"v{i}"
     total = sum(d for _, d in clips) - X * (len(clips) - 1)
-    wav = tmp / "m.wav"; tg.musica(wav, total, it["clave"])
+    wav = tmp / "m.wav"
+    import musica_marca; musica_marca.generar(wav, total, it["clave"], "sankys")
     from boton_suscribir import filtro, pngs as btn
     rojo, gris = btn(W, H, "es", tmp, **BTN)
     ib = len(clips) + 1
