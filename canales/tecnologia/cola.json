@@ -3674,7 +3674,9 @@
       "ids": []
     },
     "youtube_id": "hXpQ5TiNs_o",
-    "youtube_url": "https://youtube.com/shorts/hXpQ5TiNs_o"
+    "youtube_url": "https://youtube.com/shorts/hXpQ5TiNs_o",
+    "facebook_url": "https://www.facebook.com/reel/1963488011300946",
+    "instagram_url": "https://www.instagram.com/reel/DgvMS-_yox3/"
   },
   {
     "clave": "gen-2026-12-09-1530-marca",
@@ -3994,7 +3996,8 @@
         "VRF4PS-1000",
         "VR2PS-1400"
       ]
-    }
+    },
+    "render_error": "productos no disponibles: VF2PS-1400,VRF4PS-1000,VR2PS-1400"
   },
   {
     "clave": "gen-2026-12-10-2000-linea",
