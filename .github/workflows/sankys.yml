@@ -2,7 +2,11 @@ name: Sankys - Shorts (1 por hora, 07:00-22:00 Lima)
 
 on:
   # horario: .github/agenda.json (lo lanza latido.yml)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      rehacer:
+        description: "1 = borrar y volver a subir los Shorts aún no publicados"
+        default: "0"
 
 concurrency:
   group: sankys
@@ -30,6 +34,7 @@ jobs:
           GOOGLE_CLIENT_SECRET_B: ${{ secrets.GOOGLE_CLIENT_SECRET_B }}
           REFRESH_TOKEN_SANKYS: ${{ secrets.REFRESH_TOKEN_SANKYS }}
           META_PAGE_TOKEN_SANKYS: ${{ secrets.META_PAGE_TOKEN_SANKYS }}
+          REHACER: ${{ github.event.inputs.rehacer || '0' }}
         run: python scripts/sankys.py
 
       - name: Guardar estado

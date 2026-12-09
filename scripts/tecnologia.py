@@ -90,6 +90,9 @@ def youtube(cola):
         desc = it["descripcion"]
         if CID[0] and "sub_confirmation" not in desc:
             desc = f"🔔 Suscríbete: https://www.youtube.com/channel/{CID[0]}?sub_confirmation=1\n\n" + desc
+        import musica_marca
+        if it.get("gen") and "Música original" not in desc:
+            desc += "\n\n" + musica_marca.credito("tecnologia")
         body = {"snippet": {"title": it["titulo"][:100], "description": desc[:4900],
                             "tags": it.get("tags", []), "categoryId": "26",
                             "defaultLanguage": "es", "defaultAudioLanguage": "es"}, "status": status}

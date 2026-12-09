@@ -95,7 +95,9 @@ def youtube(cola):
                 it.setdefault("saltado", "atrasado"); continue
             atrasados += 1
             status["privacyStatus"] = "public"
-        desc = f"🔔 Suscríbete: https://www.youtube.com/channel/{CANAL_ID}?sub_confirmation=1\n\n" + it["descripcion"]
+        import musica_marca
+        desc = (f"🔔 Suscríbete: https://www.youtube.com/channel/{CANAL_ID}?sub_confirmation=1\n\n" + it["descripcion"]
+                + "\n\n" + musica_marca.credito("sankys"))
         body = {"snippet": {"title": it["titulo"][:100], "description": desc[:4900], "tags": it.get("tags", []),
                             "categoryId": "26", "defaultLanguage": "es", "defaultAudioLanguage": "es"}, "status": status}
         try:
@@ -156,8 +158,35 @@ def meta_reels(cola):
         return
 
 
+def rehacer(cola):
+    """REHACER=1: borra de YouTube los Shorts aún no publicados para volver a subirlos (p. ej. música nueva)."""
+    rt, cid = os.environ.get("REFRESH_TOKEN_SANKYS"), os.environ.get("GOOGLE_CLIENT_ID_B")
+    if not (rt and cid):
+        return
+    d = Path.home() / ".yt-agent"; d.mkdir(exist_ok=True)
+    (d / "token_sankys.json").write_text(json.dumps({
+        "client_id": cid, "client_secret": os.environ["GOOGLE_CLIENT_SECRET_B"], "refresh_token": rt,
+        "token_uri": "https://oauth2.googleapis.com/token",
+        "scopes": ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]}))
+    import upload
+    yt = upload.service("sankys")
+    if yt.channels().list(part="id", mine=True).execute()["items"][0]["id"] != CANAL_ID:
+        print("Rehacer: la llave no es del canal Sankys"); return
+    for it in cola:
+        if it.get("youtube_id") and fecha(it["publicar_en"]) > ahora() + timedelta(minutes=15):
+            try:
+                yt.videos().delete(id=it["youtube_id"]).execute()
+                print("Rehacer: borrado", it["clave"], it["youtube_id"])
+                it.pop("youtube_id"); it.pop("youtube_url", None)
+            except Exception as e:
+                print("Rehacer: no se pudo borrar", it["clave"], str(e)[:150])
+    guardar(cola)
+
+
 if __name__ == "__main__":
     cola = json.loads(COLA.read_text()) if COLA.exists() else []
+    if os.environ.get("REHACER") == "1":
+        rehacer(cola)
     import sankys_gen
     try:
         print("Plan:", sankys_gen.planificar(cola), "Shorts agregados")

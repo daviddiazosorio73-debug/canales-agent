@@ -28,6 +28,23 @@ ESTILOS = {
                    "progs": [[0, 9, 5, 7], [0, 4, 5, 7], [5, 7, 0, 9]], "bombo": "1y3", "lead": "pluck", "arpegio": True},
 }
 MAYOR = [0, 2, 4, 5, 7, 9, 11]
+# Tema principal de cada marca = la muestra 1 aprobada por el Fundador (9-dic-2026); sale en el 60 % de los Shorts
+# y el resto son variaciones al azar. Autoría a nombre del Fundador (metadatos del MP4 y crédito en la descripción).
+PRINCIPAL = 0.6
+SEMILLA_PRINCIPAL = "demo1"
+AUTOR = "David Díaz Osorio"
+TITULO = {"sankys": "Sankys · Tema principal", "tecnologia": "Tecno Log IA · Tema principal"}
+
+
+def metadatos(estilo):
+    """Argumentos de ffmpeg con la autoría de la música (y del video)."""
+    return ["-metadata", f"composer={AUTOR}", "-metadata", f"artist={AUTOR}",
+            "-metadata", f"copyright=© 2026 {AUTOR}. Música original.", "-metadata", f"comment={TITULO[estilo]}"]
+
+
+def credito(estilo):
+    return f"🎵 Música original «{TITULO[estilo]}» · Autor: {AUTOR}"
+
 PENTA = [0, 2, 4, 7, 9]
 
 
@@ -90,6 +107,8 @@ def _poner(buf, x, i):
 
 def generar(ruta, dur, semilla, estilo="sankys"):
     E = ESTILOS[estilo]
+    if semilla != SEMILLA_PRINCIPAL and random.Random(f"p-{semilla}").random() < PRINCIPAL:
+        semilla = SEMILLA_PRINCIPAL
     rnd = random.Random(f"{estilo}-{semilla}")
     nr = np.random.default_rng(zlib.crc32(f"{estilo}-{semilla}".encode()))
     bpm = E["bpm"]; tono = rnd.choice(E["tonos"]); prog = rnd.choice(E["progs"])

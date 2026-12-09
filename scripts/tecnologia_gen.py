@@ -605,7 +605,7 @@ def asegurar_video(it):
     prev = "vb"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *entradas, "-i", str(wav), *entradas_b, "-filter_complex", ";".join(filtros),
                     "-map", f"[{prev}]", "-map", f"{len(clips)}:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
-                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(tmpout)], check=True)
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", *musica_marca.metadatos("tecnologia"), str(tmpout)], check=True)
     tmpout.rename(ruta)
     for f in tmp.iterdir():
         f.unlink()
