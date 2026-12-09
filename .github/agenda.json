@@ -46,6 +46,13 @@
    "recuperar_h": 1
   },
   {
+   "workflow": "sankys.yml",
+   "cron": [
+    "53 * * * *"
+   ],
+   "recuperar_h": 1
+  },
+  {
    "workflow": "top10-semanal.yml",
    "cron": [
     "7 12-23 * * 6",
