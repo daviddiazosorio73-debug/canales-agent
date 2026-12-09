@@ -37,6 +37,6 @@ jobs:
         run: |
           git config user.name "canales-bot"
           git config user.email "canales-bot@users.noreply.github.com"
-          git add canales/sankys/cola.json canales/cuota_B.json canales/sankys/pausa.json 2>/dev/null || true
+          for f in canales/sankys/cola.json canales/cuota_B.json canales/sankys/pausa.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet || git commit -m "Sankys: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase --autostash -q && git push -q && break; sleep 5; done || true
