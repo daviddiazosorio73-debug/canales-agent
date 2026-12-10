@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "tema": "Espirulina y diabetes: el error que nunca debes cometer",
+  "miniatura": {
+    "linea1": "¿EL ERROR?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y diabetes: el error que nunca debes cometer #shorts",
+    "descripcion": "Espirulina y diabetes: el error que nunca debes cometer\n\nEn resumen: La espirulina no cambió de forma significativa la HbA1c en diabetes tipo 2 (Hatami 2021). No reemplaza ningún tratamiento: no dejes tus medicamentos sin indicación médica.\n\n📚 Fuentes (PubMed):\n• Hatami E, Ghalishourani SS, Najafgholizadeh A, Pourmasoumi M, Hadi A, Clark CCT, Assaroudi M, Salehi-Sahlabadi A, Joukar F, Mansour-Ghanaei F. The effect of spirulina on type 2 diabetes: a systematic review and meta-analysis. J Diabetes Metab Disord. 2021;20(1):883-892. https://pubmed.ncbi.nlm.nih.gov/34178867/ · https://doi.org/10.1007/s40200-021-00760-z\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La espirulina no cambió de forma significativa la HbA1c en diabetes tipo 2 (Hatami 2021). No reemplaza ningún tratamiento: no dejes tus medicamentos sin indicación médica.",
+    "preguntas": [
+      "¿Puedo reemplazar mi medicamento para la diabetes con espirulina?",
+      "¿La espirulina interactúa con medicamentos para la glucosa?",
+      "¿La espirulina controla la diabetes?"
+    ],
+    "tags": [
+      "diabetes",
+      "medicamentos",
+      "seguridad",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿EL ERROR?",
+      "texto": "Hay un error con la espirulina y la diabetes que puede ser peligroso. Y no tiene que ver con la dosis.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "pill organizer and glass of water"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El error es dejar o cambiar tu tratamiento por un suplemento. En personas con diabetes tipo dos, el metaanálisis de Hatami, de dos mil veintiuno, no encontró un efecto significativo de la espirulina en la HbA1c, que es el control de los últimos meses. Y si ya tomas medicamentos para bajar la glucosa, cualquier cambio debe ser vigilado por tu médico. La espirulina no es un tratamiento para la diabetes. El video completo de hoy, humanos contra animales, ya está en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hatami E, 2021 · J Diabetes Metab Disord",
+      "emocion": "agil",
+      "visual": {
+        "query": "doctor consultation hands on desk"
+      }
+    }
+  ]
+}

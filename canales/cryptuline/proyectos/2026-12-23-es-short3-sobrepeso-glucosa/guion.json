@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-23",
+  "tema": "Espirulina y glucosa con sobrepeso: ¿qué dicen 23 estudios?",
+  "miniatura": {
+    "linea1": "23 ESTUDIOS",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y glucosa con sobrepeso: ¿qué dicen 23 estudios? #shorts",
+    "descripcion": "Espirulina y glucosa con sobrepeso: ¿qué dicen 23 estudios?\n\nEn resumen: En 23 estudios con 1 035 adultos con sobrepeso u obesidad (Fu 2025), el impacto de la espirulina en el control de la glucosa fue limitado, aunque mejoraron peso y lípidos.\n\n📚 Fuentes (PubMed):\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiometabolic health in overweight and obese adults: a systematic review and meta-analysis. Front Nutr. 2025;12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 23 estudios con 1 035 adultos con sobrepeso u obesidad (Fu 2025), el impacto de la espirulina en el control de la glucosa fue limitado, aunque mejoraron peso y lípidos.",
+    "preguntas": [
+      "¿La espirulina baja la glucosa en personas con sobrepeso?",
+      "¿La espirulina ayuda a bajar de peso?",
+      "¿Qué encontró el metaanálisis de Fu 2025?"
+    ],
+    "tags": [
+      "sobrepeso",
+      "obesidad",
+      "glucosa",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-24T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "23 ESTUDIOS",
+      "texto": "Veintitrés estudios con mil treinta y cinco adultos con sobrepeso u obesidad. ¿Qué pasó con la glucosa?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "measuring tape and apple on table"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El metaanálisis de Fu, de dos mil veinticinco, encontró que la espirulina se asoció con menos peso, mejores lípidos y menor presión diastólica. Pero los autores concluyeron que su impacto en el control de la glucosa y en la composición corporal parece limitado, y pidieron más estudios a largo plazo. Un mismo suplemento puede asociarse con cambios en unos marcadores y no en otros. El viernes a las seis de la tarde, hora de Lima, batidos verdes sin picos de azúcar en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Fu Z, 2025 · Front Nutr",
+      "emocion": "agil",
+      "visual": {
+        "query": "woman reviewing health notes notebook"
+      }
+    }
+  ]
+}

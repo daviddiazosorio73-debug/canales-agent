@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-23",
+  "tema": "Espirulina «en dosis bajas funciona mejor»: ¿cuidado?",
+  "miniatura": {
+    "linea1": "¿MENOS ES MÁS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina «en dosis bajas funciona mejor»: ¿cuidado? #shorts",
+    "descripcion": "Espirulina «en dosis bajas funciona mejor»: ¿cuidado?\n\nEn resumen: En Ghanbari 2022, la glucosa en ayunas bajó en subgrupos con menos de 2 g y menos de 2 meses; los subgrupos generan hipótesis, no recomiendan dosis.\n\n📚 Fuentes (PubMed):\n• Ghanbari F, Amerizadeh A, Behshood P, Moradi S, Asgary S. Effect of Microalgae Arthrospira on Biomarkers of Glycemic Control and Glucose Metabolism: A Systematic Review and Meta-analysis. Curr Probl Cardiol. 2022;47(10):100942. https://pubmed.ncbi.nlm.nih.gov/34538515/ · https://doi.org/10.1016/j.cpcardiol.2021.100942\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En Ghanbari 2022, la glucosa en ayunas bajó en subgrupos con menos de 2 g y menos de 2 meses; los subgrupos generan hipótesis, no recomiendan dosis.",
+    "preguntas": [
+      "¿Cuál es la dosis de espirulina para la glucosa?",
+      "¿Qué es un análisis de subgrupos?",
+      "¿Más espirulina es mejor?"
+    ],
+    "tags": [
+      "dosis",
+      "subgrupos",
+      "cómo leer un estudio",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿MENOS ES MÁS?",
+      "texto": "Un metaanálisis encontró que la glucosa bajó más con dosis de espirulina menores de dos gramos. ¿Menos es más?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "small measuring spoon with green powder"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el metaanálisis de Ghanbari, de dos mil veintidós, en el análisis por subgrupos la glucosa en ayunas bajó en las intervenciones de menos de dos meses y con dosis menores de dos gramos. Pero un subgrupo no prueba causa: se basa en pocos estudios, y la diferencia puede deberse a quiénes participaron o a cómo se midió. Los subgrupos sirven para generar preguntas, no para fijar una dosis. La dosis, solo con tu médico. El viernes a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Ghanbari F, 2022 · Curr Probl Cardiol",
+      "emocion": "agil",
+      "visual": {
+        "query": "researcher looking at statistics chart"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "Ficocianina de la espirulina: ¿hay estudios en personas?",
+  "miniatura": {
+    "linea1": "¿PERSONAS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Ficocianina de la espirulina: ¿hay estudios en personas? #shorts",
+    "descripcion": "Ficocianina de la espirulina: ¿hay estudios en personas?\n\nEn resumen: La revisión de Ziyaei 2023 sobre ficocianina y diabetes solo encontró estudios en animales y células; no hay evidencia incluida en humanos.\n\n📚 Fuentes (PubMed):\n• Ziyaei K, Abdi F, Mokhtari M, Daneshmehr MA, Ataie Z. Phycocyanin as a nature-inspired antidiabetic agent: A systematic review. Phytomedicine. 2023;119:154964. https://pubmed.ncbi.nlm.nih.gov/37544212/ · https://doi.org/10.1016/j.phymed.2023.154964\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La revisión de Ziyaei 2023 sobre ficocianina y diabetes solo encontró estudios en animales y células; no hay evidencia incluida en humanos.",
+    "preguntas": [
+      "¿Qué es la ficocianina?",
+      "¿La ficocianina sirve para la diabetes?",
+      "¿Hay estudios en humanos sobre ficocianina?"
+    ],
+    "tags": [
+      "ficocianina",
+      "diabetes",
+      "estudios en animales",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-22T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PERSONAS?",
+      "texto": "El pigmento azul de la espirulina, la ficocianina, se promociona contra la diabetes. ¿Cuántos estudios hay en personas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "blue phycocyanin powder in glass"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La revisión sistemática de Ziyaei y colaboradores, de dos mil veintitrés, en Phytomedicine, buscó en cinco bases de datos y encontró solo estudios en animales y en células. En animales, la ficocianina se asoció con menos glucosa en ayunas y más insulina en ayunas. Pero en personas no había estudios incluidos. Así que, cuando alguien te diga que la ficocianina controla la diabetes, recuerda: por ahora es una hipótesis de laboratorio. Mañana a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Ziyaei K, 2023 · Phytomedicine",
+      "emocion": "agil",
+      "visual": {
+        "query": "microscope in modern research laboratory"
+      }
+    }
+  ]
+}

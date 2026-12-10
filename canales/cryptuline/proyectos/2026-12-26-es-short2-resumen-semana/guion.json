@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "Espirulina y glucosa: el resumen de la semana en 60 segundos",
+  "miniatura": {
+    "linea1": "¿RESUMEN?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y glucosa: el resumen de la semana en 60 segundos #shorts",
+    "descripcion": "Espirulina y glucosa: el resumen de la semana en 60 segundos\n\nEn resumen: Espirulina y glucosa: baja pequeña de la glucosa en ayunas en humanos (Shiri 2025), sin cambio significativo en HbA1c ni glucosa posprandial en diabetes tipo 2 (Hatami 2021).\n\n📚 Fuentes (PubMed):\n• Shiri H, Soleimani AA, Omidi Sarajar B, Talebi Taheri A, Esmaeili F, Nematollahi MH, Alizadeh Sani M. Spirulina's impacts on cardiovascular health: Insights from a systematic meta-analysis of RCT. Complement Ther Med. 2025;94:103242. https://pubmed.ncbi.nlm.nih.gov/40953712/ · https://doi.org/10.1016/j.ctim.2025.103242\n• Hatami E, Ghalishourani SS, Najafgholizadeh A, Pourmasoumi M, Hadi A, Clark CCT, Assaroudi M, Salehi-Sahlabadi A, Joukar F, Mansour-Ghanaei F. The effect of spirulina on type 2 diabetes: a systematic review and meta-analysis. J Diabetes Metab Disord. 2021;20(1):883-892. https://pubmed.ncbi.nlm.nih.gov/34178867/ · https://doi.org/10.1007/s40200-021-00760-z\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Espirulina y glucosa: baja pequeña de la glucosa en ayunas en humanos (Shiri 2025), sin cambio significativo en HbA1c ni glucosa posprandial en diabetes tipo 2 (Hatami 2021).",
+    "preguntas": [
+      "¿Qué dice la ciencia sobre espirulina y glucosa?",
+      "¿La espirulina sirve para la diabetes?",
+      "¿Cuál es el resumen de la evidencia sobre espirulina?"
+    ],
+    "tags": [
+      "resumen",
+      "glucosa",
+      "diabetes",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-26T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿RESUMEN?",
+      "texto": "Una semana entera sobre espirulina y glucosa. ¿Qué nos quedó claro?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "notebook summary with pen on desk"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Uno: en humanos, la glucosa en ayunas bajó poco, unos cinco miligramos en treinta y cinco ensayos, según Shiri, dos mil veinticinco, con certeza baja. Dos: en diabetes tipo dos no cambió de forma significativa la HbA1c ni la glucosa después de comer, según Hatami, dos mil veintiuno. Tres: en ratas sí bajó la HbA1c; en personas no se confirmó. Cuatro: en un batido, lo que más pesa es la receta, no la espirulina. Mañana domingo, nueva edición de Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Shiri H, 2025 · Complement Ther Med",
+      "emocion": "agil",
+      "visual": {
+        "query": "checklist on clipboard close up"
+      }
+    }
+  ]
+}

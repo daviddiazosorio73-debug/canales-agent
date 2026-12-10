@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "Espirulina y glucosa: lo que encontraron 35 ensayos",
+  "miniatura": {
+    "linea1": "35 ENSAYOS",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y glucosa: lo que encontraron 35 ensayos #shorts",
+    "descripcion": "Espirulina y glucosa: lo que encontraron 35 ensayos\n\nEn resumen: El metaanálisis de Shiri 2025 (35 ensayos aleatorizados en adultos) halló una glucosa en ayunas unos 5 mg/dl más baja con espirulina, con certeza GRADE baja.\n\n📚 Fuentes (PubMed):\n• Shiri H, Soleimani AA, Omidi Sarajar B, Talebi Taheri A, Esmaeili F, Nematollahi MH, Alizadeh Sani M. Spirulina's impacts on cardiovascular health: Insights from a systematic meta-analysis of RCT. Complement Ther Med. 2025;94:103242. https://pubmed.ncbi.nlm.nih.gov/40953712/ · https://doi.org/10.1016/j.ctim.2025.103242\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "El metaanálisis de Shiri 2025 (35 ensayos aleatorizados en adultos) halló una glucosa en ayunas unos 5 mg/dl más baja con espirulina, con certeza GRADE baja.",
+    "preguntas": [
+      "¿Cuánto baja la glucosa la espirulina?",
+      "¿Qué dicen los ensayos clínicos sobre espirulina y azúcar?",
+      "¿Qué es la certeza GRADE?"
+    ],
+    "tags": [
+      "glucosa",
+      "metaanálisis",
+      "ensayos clínicos",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "35 ENSAYOS",
+      "texto": "Treinta y cinco ensayos clínicos con espirulina y glucosa. ¿Cuánto bajó el azúcar, de verdad?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "glucose meter and notebook on table"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el metaanálisis de Shiri y colaboradores, publicado en dos mil veinticinco en Complementary Therapies in Medicine, con ensayos aleatorizados en adultos, la glucosa en ayunas fue unos cinco miligramos por decilitro más baja con espirulina que con placebo. Es una diferencia pequeña. Además, con el sistema GRADE, la certeza para la glucosa en ayunas y la HbA1c fue baja. Interesante, sí; definitivo, no. Hoy a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Shiri H, 2025 · Complement Ther Med",
+      "emocion": "agil",
+      "visual": {
+        "query": "scientist reading research paper office"
+      }
+    }
+  ]
+}

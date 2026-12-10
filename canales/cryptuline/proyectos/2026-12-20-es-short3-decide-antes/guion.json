@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "Fiestas y glucosa: decide antes de sentarte a la mesa",
+  "miniatura": {
+    "linea1": "¿ANTES?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Fiestas y glucosa: decide antes de sentarte a la mesa #shorts",
+    "descripcion": "Fiestas y glucosa: decide antes de sentarte a la mesa\n\nEn resumen: La espirulina no tuvo efecto significativo en la glucosa después de comer ni en la HbA1c en diabetes tipo 2 (Hatami 2021, 8 estudios). Planear la comida y moverse dependen de ti.\n\n📚 Fuentes (PubMed):\n• Hatami E, Ghalishourani SS, Najafgholizadeh A, Pourmasoumi M, Hadi A, Clark CCT, Assaroudi M, Salehi-Sahlabadi A, Joukar F, Mansour-Ghanaei F. The effect of spirulina on type 2 diabetes: a systematic review and meta-analysis. J Diabetes Metab Disord. 2021;20(1):883-892. https://pubmed.ncbi.nlm.nih.gov/34178867/ · https://doi.org/10.1007/s40200-021-00760-z\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La espirulina no tuvo efecto significativo en la glucosa después de comer ni en la HbA1c en diabetes tipo 2 (Hatami 2021, 8 estudios). Planear la comida y moverse dependen de ti.",
+    "preguntas": [
+      "¿La espirulina evita subir de azúcar en Navidad?",
+      "¿Cómo cuidar la glucosa en las fiestas?",
+      "¿La espirulina baja la HbA1c?"
+    ],
+    "tags": [
+      "Navidad",
+      "glucosa",
+      "diabetes tipo 2",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿ANTES?",
+      "texto": "Un consejo para estas fiestas que vale más que cualquier suplemento: decide antes de sentarte a la mesa.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "family christmas dinner table overhead"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "¿Por qué? Porque los datos no respaldan la idea de compensar con espirulina. En personas con diabetes tipo dos, el metaanálisis de Hatami, de dos mil veintiuno, con ocho estudios, no encontró un efecto significativo de la espirulina en la HbA1c ni en la glucosa después de comer. Lo que sí depende de ti: decidir qué y cuánto vas a comer, caminar después de la cena y descansar. Si tienes diabetes o tomas medicamentos, no cambies nada por tu cuenta. El video completo de hoy ya está en el canal de Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hatami E, 2021 · J Diabetes Metab Disord",
+      "emocion": "agil",
+      "visual": {
+        "query": "family walking together evening street lights"
+      }
+    }
+  ]
+}

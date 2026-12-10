@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "Espirulina: en ratas bajó la HbA1c. ¿Y en personas?",
+  "miniatura": {
+    "linea1": "¿Y EN TI?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina: en ratas bajó la HbA1c. ¿Y en personas? #shorts",
+    "descripcion": "Espirulina: en ratas bajó la HbA1c. ¿Y en personas?\n\nEn resumen: En 27 estudios con ratas y ratones diabéticos, la espirulina bajó la HbA1c; en 7 estudios en humanos, no de forma significativa (Ghanbari 2022).\n\n📚 Fuentes (PubMed):\n• Ghanbari F, Amerizadeh A, Behshood P, Moradi S, Asgary S. Effect of Microalgae Arthrospira on Biomarkers of Glycemic Control and Glucose Metabolism: A Systematic Review and Meta-analysis. Curr Probl Cardiol. 2022;47(10):100942. https://pubmed.ncbi.nlm.nih.gov/34538515/ · https://doi.org/10.1016/j.cpcardiol.2021.100942\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 27 estudios con ratas y ratones diabéticos, la espirulina bajó la HbA1c; en 7 estudios en humanos, no de forma significativa (Ghanbari 2022).",
+    "preguntas": [
+      "¿La espirulina funciona igual en animales y en humanos?",
+      "¿Por qué los estudios en ratas no se aplican a personas?",
+      "¿La espirulina baja la HbA1c en humanos?"
+    ],
+    "tags": [
+      "estudios en animales",
+      "HbA1c",
+      "diabetes",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿Y EN TI?",
+      "texto": "En ratas y ratones diabéticos, la espirulina bajó la HbA1c. ¿Pasó lo mismo en personas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "white laboratory mouse close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El metaanálisis de Ghanbari, de dos mil veintidós, juntó veintisiete estudios en ratas y ratones y siete en humanos. En los animales diabéticos bajaron la glucosa en ayunas y la HbA1c. En los humanos bajó la glucosa en ayunas, pero la HbA1c no cambió de forma significativa. Lección: un resultado en animales es una pista, no una prueba para personas. Las dosis, el tipo de diabetes y el control del laboratorio son distintos. Mañana martes a las seis de la tarde, hora de Lima, humanos contra animales en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Ghanbari F, 2022 · Curr Probl Cardiol",
+      "emocion": "agil",
+      "visual": {
+        "query": "person reading lab results at home"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "tema": "Espirulina y diabetes tipo 2: lo que hallaron 8 estudios",
+  "miniatura": {
+    "linea1": "8 ESTUDIOS",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y diabetes tipo 2: lo que hallaron 8 estudios #shorts",
+    "descripcion": "Espirulina y diabetes tipo 2: lo que hallaron 8 estudios\n\nEn resumen: En 8 estudios con diabetes tipo 2 (Hatami 2021), la espirulina bajó la glucosa en ayunas unos 17 mg/dl, sin efecto significativo en la HbA1c ni en la glucosa después de comer.\n\n📚 Fuentes (PubMed):\n• Hatami E, Ghalishourani SS, Najafgholizadeh A, Pourmasoumi M, Hadi A, Clark CCT, Assaroudi M, Salehi-Sahlabadi A, Joukar F, Mansour-Ghanaei F. The effect of spirulina on type 2 diabetes: a systematic review and meta-analysis. J Diabetes Metab Disord. 2021;20(1):883-892. https://pubmed.ncbi.nlm.nih.gov/34178867/ · https://doi.org/10.1007/s40200-021-00760-z\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 8 estudios con diabetes tipo 2 (Hatami 2021), la espirulina bajó la glucosa en ayunas unos 17 mg/dl, sin efecto significativo en la HbA1c ni en la glucosa después de comer.",
+    "preguntas": [
+      "¿La espirulina sirve para la diabetes tipo 2?",
+      "¿Cuánto baja la glucosa la espirulina en diabéticos?",
+      "¿Puedo dejar mi medicamento si tomo espirulina?"
+    ],
+    "tags": [
+      "diabetes tipo 2",
+      "glucosa",
+      "HbA1c",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-22T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "8 ESTUDIOS",
+      "texto": "Ocho estudios con espirulina en personas con diabetes tipo dos. Una cifra bajó; dos no. ¿Cuáles?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "diabetic person checking glucose meter"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el metaanálisis de Hatami, de dos mil veintiuno, la glucosa en ayunas bajó unos diecisiete miligramos por decilitro. Pero no hubo un efecto significativo en la HbA1c, el promedio de los últimos meses, ni en la glucosa después de comer. Es decir, la espirulina no reemplaza el tratamiento de la diabetes. Si tienes diabetes, nunca dejes ni cambies tus medicamentos por tu cuenta. Hoy a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hatami E, 2021 · J Diabetes Metab Disord",
+      "emocion": "agil",
+      "visual": {
+        "query": "doctor and patient reviewing chart"
+      }
+    }
+  ]
+}

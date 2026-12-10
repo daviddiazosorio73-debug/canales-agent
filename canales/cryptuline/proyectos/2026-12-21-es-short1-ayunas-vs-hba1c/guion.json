@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "Glucosa en ayunas vs HbA1c: ¿cuál importa más?",
+  "miniatura": {
+    "linea1": "¿CUÁL?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Glucosa en ayunas vs HbA1c: ¿cuál importa más? #shorts",
+    "descripcion": "Glucosa en ayunas vs HbA1c: ¿cuál importa más?\n\nEn resumen: La glucosa en ayunas es una medición puntual; la HbA1c refleja 2-3 meses. En 7 estudios en humanos (Ghanbari 2022), la espirulina bajó la glucosa en ayunas pero no la HbA1c de forma significativa.\n\n📚 Fuentes (PubMed):\n• Ghanbari F, Amerizadeh A, Behshood P, Moradi S, Asgary S. Effect of Microalgae Arthrospira on Biomarkers of Glycemic Control and Glucose Metabolism: A Systematic Review and Meta-analysis. Curr Probl Cardiol. 2022;47(10):100942. https://pubmed.ncbi.nlm.nih.gov/34538515/ · https://doi.org/10.1016/j.cpcardiol.2021.100942\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La glucosa en ayunas es una medición puntual; la HbA1c refleja 2-3 meses. En 7 estudios en humanos (Ghanbari 2022), la espirulina bajó la glucosa en ayunas pero no la HbA1c de forma significativa.",
+    "preguntas": [
+      "¿Qué diferencia hay entre glucosa en ayunas y HbA1c?",
+      "¿La espirulina baja la HbA1c?",
+      "¿Qué mide la hemoglobina glicosilada?"
+    ],
+    "tags": [
+      "HbA1c",
+      "glucosa en ayunas",
+      "análisis de sangre",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CUÁL?",
+      "texto": "Tu análisis dice glucosa en ayunas y HbA1c. ¿Son lo mismo? No, y la diferencia cambia cómo leer los estudios de espirulina.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "blood test tubes laboratory close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La glucosa en ayunas es una foto del momento. La HbA1c refleja el promedio de los últimos dos a tres meses. En el metaanálisis de Ghanbari, de dos mil veintidós, con siete estudios en humanos, la espirulina bajó la glucosa en ayunas, pero la HbA1c no cambió de forma significativa. Por eso los autores pidieron más estudios. Cuando leas «baja el azúcar», pregunta: ¿cuál de las dos? Mañana a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Ghanbari F, 2022 · Curr Probl Cardiol",
+      "emocion": "agil",
+      "visual": {
+        "query": "calendar pages turning months"
+      }
+    }
+  ]
+}

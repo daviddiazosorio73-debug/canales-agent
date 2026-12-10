@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "Sábado de descanso: la glucosa también necesita pausas",
+  "miniatura": {
+    "linea1": "¿PAUSA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Sábado de descanso: la glucosa también necesita pausas #shorts",
+    "descripcion": "Sábado de descanso: la glucosa también necesita pausas\n\nEn resumen: La espirulina se asoció con una glucosa en ayunas unos 5 mg/dl más baja en 35 ensayos, con certeza baja (Shiri 2025); los hábitos diarios pesan más.\n\n📚 Fuentes (PubMed):\n• Shiri H, Soleimani AA, Omidi Sarajar B, Talebi Taheri A, Esmaeili F, Nematollahi MH, Alizadeh Sani M. Spirulina's impacts on cardiovascular health: Insights from a systematic meta-analysis of RCT. Complement Ther Med. 2025;94:103242. https://pubmed.ncbi.nlm.nih.gov/40953712/ · https://doi.org/10.1016/j.ctim.2025.103242\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La espirulina se asoció con una glucosa en ayunas unos 5 mg/dl más baja en 35 ensayos, con certeza baja (Shiri 2025); los hábitos diarios pesan más.",
+    "preguntas": [
+      "¿El descanso influye en la salud?",
+      "¿Cuánto baja la glucosa la espirulina?",
+      "¿Qué hábitos ayudan a cuidar la glucosa?"
+    ],
+    "tags": [
+      "descanso",
+      "sábado",
+      "hábitos",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-26T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PAUSA?",
+      "texto": "Un día de descanso a la semana. ¿Qué tiene que ver con el azúcar en la sangre y con la espirulina?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "peaceful nature walk morning sunlight"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Esta semana vimos que la espirulina se asoció con cambios pequeños en la glucosa en ayunas: unos cinco miligramos en treinta y cinco ensayos, con certeza baja, según el metaanálisis de Shiri, de dos mil veinticinco. Lo que más pesa son los hábitos de cada día: comida sencilla, movimiento, sueño y descanso. Hoy es un buen día para detenerse, caminar al aire libre y agradecer. Mañana domingo, nueva edición de Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Shiri H, 2025 · Complement Ther Med",
+      "emocion": "agil",
+      "visual": {
+        "query": "family resting in park sunlight"
+      }
+    }
+  ]
+}

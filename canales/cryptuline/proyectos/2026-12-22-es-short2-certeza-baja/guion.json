@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "tema": "Espirulina y glucosa: ¿qué significa «certeza baja»?",
+  "miniatura": {
+    "linea1": "¿BAJA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y glucosa: ¿qué significa «certeza baja»? #shorts",
+    "descripcion": "Espirulina y glucosa: ¿qué significa «certeza baja»?\n\nEn resumen: En Shiri 2025 (35 ensayos), la certeza GRADE para el efecto de la espirulina sobre la glucosa en ayunas y la HbA1c fue baja: futuros estudios podrían cambiar el resultado.\n\n📚 Fuentes (PubMed):\n• Shiri H, Soleimani AA, Omidi Sarajar B, Talebi Taheri A, Esmaeili F, Nematollahi MH, Alizadeh Sani M. Spirulina's impacts on cardiovascular health: Insights from a systematic meta-analysis of RCT. Complement Ther Med. 2025;94:103242. https://pubmed.ncbi.nlm.nih.gov/40953712/ · https://doi.org/10.1016/j.ctim.2025.103242\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En Shiri 2025 (35 ensayos), la certeza GRADE para el efecto de la espirulina sobre la glucosa en ayunas y la HbA1c fue baja: futuros estudios podrían cambiar el resultado.",
+    "preguntas": [
+      "¿Qué significa certeza baja en un metaanálisis?",
+      "¿Qué es el sistema GRADE?",
+      "¿Es confiable el efecto de la espirulina en la glucosa?"
+    ],
+    "tags": [
+      "GRADE",
+      "metaanálisis",
+      "cómo leer un estudio",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-22T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿BAJA?",
+      "texto": "Un metaanálisis dice que la espirulina bajó la glucosa, pero con certeza baja. ¿Qué significa eso?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "scale balance weighing documents"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El metaanálisis de Shiri, de dos mil veinticinco, con treinta y cinco ensayos, calificó sus resultados con el sistema GRADE. Para la glucosa en ayunas y la HbA1c, la certeza fue baja. Eso quiere decir que nuevos estudios podrían cambiar la cifra. En general, GRADE baja la certeza por estudios pequeños, resultados muy distintos entre sí o riesgo de sesgo. Ante cualquier titular de salud, pregunta: ¿cuál es la certeza? Hoy a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Shiri H, 2025 · Complement Ther Med",
+      "emocion": "agil",
+      "visual": {
+        "query": "student taking notes from textbook"
+      }
+    }
+  ]
+}

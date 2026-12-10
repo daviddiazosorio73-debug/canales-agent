@@ -1,0 +1,69 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-23",
+  "tema": "Espirulina más ejercicio: un ensayo de 12 semanas",
+  "miniatura": {
+    "linea1": "¿O FUE EL EJERCICIO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina más ejercicio: un ensayo de 12 semanas #shorts",
+    "descripcion": "Espirulina más ejercicio: un ensayo de 12 semanas\n\nEn resumen: En un ensayo de 12 semanas con 44 hombres con obesidad (Tayebi 2025), espirulina más ejercicio por intervalos mejoró la resistencia a la insulina frente al control; con grupos de 11 y el ejercicio presente.\n\n📚 Fuentes (PubMed):\n• Tayebi SM, Bagherian P, Bassami M, Basereh A, Ahmadabadi S. Impact of a 12-week High-Intensity Interval Training With Spirulina Supplementation on Insulin Resistance-Mediated by Apo-A, -B, and -J in Men With Obesity. Eur J Sport Sci. 2025;25(4):e12285. https://pubmed.ncbi.nlm.nih.gov/40123054/ · https://doi.org/10.1002/ejsc.12285\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En un ensayo de 12 semanas con 44 hombres con obesidad (Tayebi 2025), espirulina más ejercicio por intervalos mejoró la resistencia a la insulina frente al control; con grupos de 11 y el ejercicio presente.",
+    "preguntas": [
+      "¿La espirulina mejora la resistencia a la insulina?",
+      "¿Espirulina y ejercicio funcionan mejor juntos?",
+      "¿Qué es el HIIT?"
+    ],
+    "tags": [
+      "resistencia a la insulina",
+      "ejercicio",
+      "HIIT",
+      "obesidad",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿O FUE EL EJERCICIO?",
+      "texto": "Hombres con obesidad, doce semanas, espirulina y ejercicio por intervalos. ¿Mejoró la resistencia a la insulina?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "man doing interval training sprint"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el ensayo de Tayebi, de dos mil veinticinco, cuarenta y cuatro hombres con obesidad se dividieron en cuatro grupos de once: control, solo espirulina, solo ejercicio de alta intensidad tres veces por semana, y espirulina más ejercicio. El grupo combinado mejoró el peso, la grasa corporal y el índice de resistencia a la insulina frente al control. Ojo: grupos pequeños, solo hombres, y el ejercicio estaba presente. No se le puede atribuir todo a la espirulina. El viernes a las seis de la tarde, hora de Lima, batidos verdes en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Tayebi SM, 2025 · Eur J Sport Sci",
+      "emocion": "agil",
+      "visual": {
+        "query": "athlete resting after workout towel"
+      }
+    }
+  ]
+}

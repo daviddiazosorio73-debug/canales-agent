@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-24",
+  "tema": "¿La espirulina evita el pico de azúcar después de comer?",
+  "miniatura": {
+    "linea1": "¿EL PICO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿La espirulina evita el pico de azúcar después de comer? #shorts",
+    "descripcion": "¿La espirulina evita el pico de azúcar después de comer?\n\nEn resumen: En diabetes tipo 2, la espirulina no tuvo efecto significativo en la glucosa después de comer (Hatami 2021, 8 estudios).\n\n📚 Fuentes (PubMed):\n• Hatami E, Ghalishourani SS, Najafgholizadeh A, Pourmasoumi M, Hadi A, Clark CCT, Assaroudi M, Salehi-Sahlabadi A, Joukar F, Mansour-Ghanaei F. The effect of spirulina on type 2 diabetes: a systematic review and meta-analysis. J Diabetes Metab Disord. 2021;20(1):883-892. https://pubmed.ncbi.nlm.nih.gov/34178867/ · https://doi.org/10.1007/s40200-021-00760-z\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En diabetes tipo 2, la espirulina no tuvo efecto significativo en la glucosa después de comer (Hatami 2021, 8 estudios).",
+    "preguntas": [
+      "¿La espirulina baja el azúcar después de comer?",
+      "¿Cómo evitar picos de azúcar en Nochebuena?",
+      "¿Qué es la glucosa posprandial?"
+    ],
+    "tags": [
+      "Nochebuena",
+      "glucosa posprandial",
+      "picos de azúcar",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-24T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿EL PICO?",
+      "texto": "Esta noche hay cena especial. ¿Una cucharada de espirulina evita el pico de azúcar después de comer?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "christmas eve dinner plates close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el metaanálisis de Hatami, de dos mil veintiuno, con ocho estudios en personas con diabetes tipo dos, la espirulina no tuvo un efecto significativo en la glucosa después de comer. Es decir, no hay evidencia de que evite el pico. Lo que sí está en tus manos: porciones moderadas, menos bebidas azucaradas y una caminata después de la cena. Mañana a las seis de la tarde, hora de Lima, batidos verdes sin picos de azúcar en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hatami E, 2021 · J Diabetes Metab Disord",
+      "emocion": "agil",
+      "visual": {
+        "query": "family walking after dinner night"
+      }
+    }
+  ]
+}

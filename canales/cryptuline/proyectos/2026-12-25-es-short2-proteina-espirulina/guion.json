@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "tema": "Proteína de espirulina: ¿tan buena como la de arveja?",
+  "miniatura": {
+    "linea1": "¿PROTEÍNA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Proteína de espirulina: ¿tan buena como la de arveja? #shorts",
+    "descripcion": "Proteína de espirulina: ¿tan buena como la de arveja?\n\nEn resumen: En 22 adultos, 30 g de proteína de espirulina elevaron los aminoácidos en sangre tanto como la de arveja y más que la de chlorella (van der Heijden 2024).\n\n📚 Fuentes (PubMed):\n• van der Heijden I, West S, Monteyne AJ, Finnigan TJA, Abdelrahman DR, Murton AJ, Stephens FB, Wall BT. Ingestion of a variety of non-animal-derived dietary protein sources results in diverse postprandial plasma amino acid responses which differ between young and older adults. Br J Nutr. 2024;131(9):1540-1553. https://pubmed.ncbi.nlm.nih.gov/38220222/ · https://doi.org/10.1017/S0007114524000163\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 22 adultos, 30 g de proteína de espirulina elevaron los aminoácidos en sangre tanto como la de arveja y más que la de chlorella (van der Heijden 2024).",
+    "preguntas": [
+      "¿La espirulina es buena fuente de proteína?",
+      "¿Qué proteína vegetal se absorbe mejor?",
+      "¿Espirulina o chlorella para proteína?"
+    ],
+    "tags": [
+      "proteína vegetal",
+      "aminoácidos",
+      "batido",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PROTEÍNA?",
+      "texto": "Treinta gramos de proteína de espirulina, de arveja, de leche y de chlorella. ¿Cuál elevó más los aminoácidos en sangre?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "pea protein and green powder bowls"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el ensayo de van der Heijden, de dos mil veinticuatro, con veintidós adultos jóvenes y mayores, los picos de aminoácidos totales y esenciales en sangre fueron los más altos con la arveja y la espirulina, y los más bajos con la chlorella. Ojo: se usaron treinta gramos de proteína, mucho más que lo que lleva un batido con una porción pequeña de espirulina. Hoy a las seis de la tarde, hora de Lima, batidos verdes con espirulina en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "van der Heijden I, 2024 · Br J Nutr",
+      "emocion": "agil",
+      "visual": {
+        "query": "green smoothie ingredients on counter"
+      }
+    }
+  ]
+}

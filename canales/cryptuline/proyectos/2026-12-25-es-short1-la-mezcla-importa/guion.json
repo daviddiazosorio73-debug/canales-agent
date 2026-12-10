@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "tema": "Espirulina en yogur: ¿la mezcla cambia su efecto?",
+  "miniatura": {
+    "linea1": "¿LA MEZCLA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina en yogur: ¿la mezcla cambia su efecto? #shorts",
+    "descripcion": "Espirulina en yogur: ¿la mezcla cambia su efecto?\n\nEn resumen: En 64 adultos con sobrepeso u obesidad, 4 g/día de espirulina en un postre tipo yogur no bajaron la presión en 8 semanas; la mezcla anuló la actividad vista en el laboratorio (Papakonstantinou 2026).\n\n📚 Fuentes (PubMed):\n• Papakonstantinou E, Lympaki F, Savvidou A, Dalaka E, Georgiopoulos G, Giannoglou M, Karatzi K, Chaloulakou S, Delialis D, Keramida K, Zampelas A, Katsaros G, Theodorou G. Impact of spirulina-enriched yogurt-like dessert on blood pressure in overweight individuals with high cardiometabolic risk: results from in vitro studies and a randomized, placebo-controlled clinical trial. Nutr Metab Cardiovasc Dis. 2026;36(11):104824. https://pubmed.ncbi.nlm.nih.gov/42321101/ · https://doi.org/10.1016/j.numecd.2026.104824\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 64 adultos con sobrepeso u obesidad, 4 g/día de espirulina en un postre tipo yogur no bajaron la presión en 8 semanas; la mezcla anuló la actividad vista en el laboratorio (Papakonstantinou 2026).",
+    "preguntas": [
+      "¿Mezclar espirulina con yogur cambia su efecto?",
+      "¿La espirulina baja la presión arterial?",
+      "¿Qué es la matriz de un alimento?"
+    ],
+    "tags": [
+      "matriz alimentaria",
+      "yogur",
+      "presión arterial",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿LA MEZCLA?",
+      "texto": "En el laboratorio, la espirulina actuó sobre una enzima de la presión. Mezclada en un postre, ese efecto desapareció.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "yogurt bowl with green powder spoon"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Es el ensayo de Papakonstantinou, de dos mil veintiséis, con sesenta y cuatro adultos con sobrepeso u obesidad y riesgo cardiometabólico alto: cuatro gramos diarios de espirulina en un postre tipo yogur durante ocho semanas, frente al mismo postre sin espirulina. La presión arterial no bajó. Midieron presión, no glucosa, pero la lección vale para la cocina: el alimento donde mezclas la espirulina puede cambiar lo que hace. Hoy a las seis de la tarde, hora de Lima, batidos verdes con espirulina en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Papakonstantinou E, 2026 · Nutr Metab Cardiovasc Dis",
+      "emocion": "agil",
+      "visual": {
+        "query": "scientist with test tubes laboratory"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "Antes de probar espirulina: lo que dice la ciencia sobre su calidad",
+  "miniatura": {
+    "linea1": "¿CALIDAD?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Antes de probar espirulina: lo que dice la ciencia sobre su calidad #shorts",
+    "descripcion": "Antes de probar espirulina: lo que dice la ciencia sobre su calidad\n\nEn resumen: Algunos productos de espirulina pueden contener contaminantes como toxinas de cianobacterias o metales pesados (Grosshagauer 2020); la calidad importa y conviene consultar al médico.\n\n📚 Fuentes (PubMed):\n• Grosshagauer S, Kraemer K, Somoza V. The True Value of Spirulina. J Agric Food Chem. 2020;68(14):4109-4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Algunos productos de espirulina pueden contener contaminantes como toxinas de cianobacterias o metales pesados (Grosshagauer 2020); la calidad importa y conviene consultar al médico.",
+    "preguntas": [
+      "¿La espirulina puede estar contaminada?",
+      "¿Qué riesgos tiene la espirulina?",
+      "¿Cómo saber si una espirulina es de calidad?"
+    ],
+    "tags": [
+      "calidad",
+      "seguridad",
+      "contaminantes",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CALIDAD?",
+      "texto": "Antes de comprar espirulina, hay algo que importa más que el precio o el color.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "green powder in glass jar laboratory"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La calidad. En su revisión de dos mil veinte, Grosshagauer y colaboradores advirtieron que algunos productos de espirulina pueden contener contaminantes, como toxinas de cianobacterias, metales pesados, pesticidas o hidrocarburos aromáticos, y que su consumo regular en gramos exige una vigilancia más estrecha. No recomendamos marcas. Si estás pensando en probarla, pregúntale a tu médico si es adecuada para ti. Mañana domingo, nueva edición de Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Grosshagauer S, 2020 · J Agric Food Chem",
+      "emocion": "agil",
+      "visual": {
+        "query": "doctor discussing with patient office"
+      }
+    }
+  ]
+}

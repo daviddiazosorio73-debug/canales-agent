@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-24",
+  "tema": "Batido verde: ¿el jugo cuenta como azúcar libre?",
+  "miniatura": {
+    "linea1": "¿JUGO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Batido verde: ¿el jugo cuenta como azúcar libre? #shorts",
+    "descripcion": "Batido verde: ¿el jugo cuenta como azúcar libre?\n\nEn resumen: La OMS (2015) cuenta los jugos de fruta, la miel y los jarabes como azúcares libres; la espirulina no evitó la subida de glucosa después de comer en diabetes tipo 2 (Hatami 2021).\n\n📚 Fuentes (PubMed):\n• Hatami E, Ghalishourani SS, Najafgholizadeh A, Pourmasoumi M, Hadi A, Clark CCT, Assaroudi M, Salehi-Sahlabadi A, Joukar F, Mansour-Ghanaei F. The effect of spirulina on type 2 diabetes: a systematic review and meta-analysis. J Diabetes Metab Disord. 2021;20(1):883-892. https://pubmed.ncbi.nlm.nih.gov/34178867/ · https://doi.org/10.1007/s40200-021-00760-z\n• Organización Mundial de la Salud. Guideline: Sugars intake for adults and children. Ginebra: OMS; 2015. https://www.who.int/publications/i/item/9789241549028 (guía oficial, no es un estudio)\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La OMS (2015) cuenta los jugos de fruta, la miel y los jarabes como azúcares libres; la espirulina no evitó la subida de glucosa después de comer en diabetes tipo 2 (Hatami 2021).",
+    "preguntas": [
+      "¿El jugo de fruta cuenta como azúcar libre?",
+      "¿Qué base usar para un batido verde?",
+      "¿La espirulina compensa el azúcar del jugo?"
+    ],
+    "tags": [
+      "azúcares libres",
+      "OMS",
+      "batido verde",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-24T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿JUGO?",
+      "texto": "Tu batido verde lleva jugo de naranja como base. ¿Eso cuenta como azúcar añadida?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "orange juice glass and whole oranges"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según la guía de la Organización Mundial de la Salud de dos mil quince, los azúcares libres incluyen los añadidos y también los de la miel, los jarabes y los jugos de fruta; los de la fruta entera y fresca no cuentan. La OMS recomienda que sean menos del diez por ciento de la energía del día. Y la espirulina no compensa ese azúcar: en diabetes tipo dos no tuvo efecto significativo en la glucosa después de comer, según Hatami, de dos mil veintiuno. Mejor agua y fruta entera. Mañana a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hatami E, 2021 · J Diabetes Metab Disord",
+      "emocion": "agil",
+      "visual": {
+        "query": "whole fruits and spinach on cutting board"
+      }
+    }
+  ]
+}
