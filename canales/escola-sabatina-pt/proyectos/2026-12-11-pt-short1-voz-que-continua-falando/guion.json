@@ -46,9 +46,27 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-11T12:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "God spoke through prophets… and how does He speak today? 📣 #shorts",
+        "description": "Hebrews 1:1-2: God spoke through the prophets and, in these last days, through the Son. Hebrews 1:1-2; Amos 3:7 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "تكلم الله عن طريق الأنبياء... وكيف يتكلم اليوم؟ 📣 #shorts",
+        "description": "عبرانيين 1: 1-2: تكلم الله بواسطة الأنبياء، وفي هذه الأيام الأخيرة، بواسطة الابن. عبرانيين 1: 1-2؛ عاموس 3: 7 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "神曾通过先知说话……那么，祂今天是如何说话的呢？📣 #shorts",
+        "description": "希伯来书 1:1-2：神藉着众先知说话，在这末世，又藉着祂的儿子说话。希伯来书 1:1-2；阿摩司书 3:7 订阅，1 分钟内了解更多安息日学的内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께서는 선지자들을 통해 말씀하셨습니다... 그리고 오늘날에는 어떻게 말씀하시나요? 📣 #shorts",
+        "description": "히브리서 1:1-2: 하나님께서는 선지자들을 통해 말씀하셨고, 이 마지막 때에는 아들을 통해 말씀하셨습니다. 히브리서 1:1-2; 아모스 3:7 1분 안식일학교 더 보기를 구독하세요. 인공 음성으로 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "old parchment scroll unrolled on stone"
-      }
+      },
+      "texto_en": "God spoke many times and in many ways. But there was one way that changed everything.",
+      "texto_ar": "تكلم الله مرات عديدة وبطرق عديدة. ولكن كانت هناك طريقة غيرت كل شيء.",
+      "texto_zh": "神曾多次以多种方式说话。但有一种方式改变了一切。",
+      "texto_ko": "하나님께서는 여러 번, 여러 방식으로 말씀하셨습니다. 그러나 모든 것을 바꾼 한 가지 방법이 있었습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "sunlight rays breaking through clouds"
-      }
+      },
+      "texto_en": "Today's topic in Lesson Eleven is The Prophetic Voice. Hebrews 1:1-2 says that God spoke many times and in many ways, in the past, to the fathers through the prophets, and that in these last days he has spoken to us through the Son. In other words, the prophetic voice was not just random noise in history. It was a single conversation between God and His people, which reaches its highest point in Jesus. Therefore, every biblical prophecy points to Him. And as Amos 3:7 reminds us, God does not act without first revealing his plan. Comment on \"God speaks.\"",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو الصوت النبوي. تقول رسالة العبرانيين الإصحاح الأول، الآيتان الأولى والثانية، إن الله قد تكلم كثيرًا وبطرق عديدة، في الماضي، إلى الآباء عن طريق الأنبياء، وأنه في هذه الأيام الأخيرة كلمنا عن طريق الابن. بمعنى آخر، لم يكن الصوت النبوي مجرد صوت عابر في التاريخ. لقد كان حوارًا واحدًا بين الله وشعبه، بلغ ذروته في يسوع. لذلك، تشير كل نبوءة في الكتاب المقدس إليه. وكما يذكرنا سفر عاموس الإصحاح الثالث والآية السابعة، فإن الله لا يتصرف دون أن يكشف عن خطته مسبقًا. علق على عبارة \"الله يتكلم\".",
+      "texto_zh": "今天第十一课的主题是先知的声音。希伯来书第一章第一节和第二节说，神在古时曾多次用多方gridLayout法，藉着众先知晓谕列祖；但在末世，却藉着祂的儿子晓谕我们。也就是说，先知的声音并不是历史长河中的一阵杂音。这是神与祂子民的一次对话，并在耶稣身上达到了巅峰。因此，圣经中的每一处预言都指向祂。 正如阿摩司书第三章第七节所说，上帝不会在不事先揭示祂的计划的情况下行事。请就“上帝说话”发表评论。",
+      "texto_ko": "오늘 11과에서 다룰 주제는 '선지자의 음성'입니다. 히브리서 1장 1절과 2절은 하나님께서 옛적 선지자들을 통하여 여러 차례 여러 모양으로 조상들에게 말씀하셨고, 이 마지막 때에는 아들을 통하여 우리에게 말씀하셨다고 말합니다. 즉, 선지자의 음성은 역사 속에서 우연히 들려온 소리가 아니었습니다. 하나님께서 당신의 백성에게 하신 단 한 번의 대화였으며, 그 대화는 예수님 안에서 절정에 달합니다. 그러므로 성경의 모든 예언은 그분을 가리킵니다. 그리고 아모스 3장 7절에서 기억하시는 것처럼, 하느님께서는 당신의 계획을 먼저 계시하지 않고는 행동하지 않으십니다. \"하느님께서 말씀하신다\"에 대해 설명해 주십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
