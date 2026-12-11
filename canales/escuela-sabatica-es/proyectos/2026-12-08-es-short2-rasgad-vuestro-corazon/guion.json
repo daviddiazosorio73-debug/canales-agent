@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-08T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "God doesn't ask for torn clothes; He asks for this 💔 #shorts",
+        "description": "Joel 2:12–13 calls us to rend our hearts and not our garments, because God is gracious, merciful, and slow to anger. Joel 2:12–13 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Deus não pede roupas rasgadas, Ele pede isso 💔 #shorts",
+        "description": "Joel 2:12-13 nos exorta a rasgar o coração e não as vestes, porque Deus é misericordioso, clemente e tardio em irar-se. Joel 2:12-13 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الله لا يطلب ملابس ممزقة، بل يطلب هذا 💔 #shorts",
+        "description": "يشوع 2: 12-13 يدعو إلى تمزيق القلب وليس الثياب، لأن الله رحيم ورؤوف وبطيء الغضب. يوئيل 2: 12-13 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "上帝不想要破衣服，祂要的是这个💔 #shorts",
+        "description": "约珥书 2:12-13 呼吁撕裂心肠，而不是撕裂衣服，因为神有怜悯、有恩典，不轻易发怒。约珥书 2:12-13 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께서는 낡은 옷을 요구하지 않으시고 이것을 요구하십니다 💔 #shorts",
+        "description": "요엘 2:12-13은 하나님께서 자비로우시고 은혜로우시며 노하기를 더디 하시므로 옷이 아니라 마음을 찢으라고 말씀하십니다. 요엘 2:12-13 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성으로 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "torn cloth fabric close up"
-      }
+      },
+      "texto_en": "In the Bible, people tore their clothes to show grief. But God asked for something else.",
+      "texto_pt": "Na Bíblia, as pessoas rasgavam suas roupas para demonstrar tristeza. Mas Deus pediu outra coisa.",
+      "texto_ar": "في الكتاب المقدس، كان الناس يمزقون ملابسهم للتعبير عن الحزن. لكن الله طلب شيئًا آخر.",
+      "texto_zh": "在圣经中，人们会撕裂衣服以表达悲痛。但上帝要求的是别的东西。",
+      "texto_ko": "성경에서는 사람들이 슬픔을 표현하기 위해 옷을 찢었습니다. 그러나 하나님께서는 다른 것을 요구하셨습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "sunrise light through window on open book"
-      }
+      },
+      "texto_en": "Today's topic in lesson eleven is \"A Call to Repentance.\" In Joel 2:12–13, God says: “Return to me with all your heart, with fasting and weeping and mourning.” Rend your hearts, and not your garments. And He gives the reason: because He is gracious and compassionate, slow to anger and abounding in love. Repentance is not an outward performance. It is turning the heart back to God. And we don't do it out of fear, but because we know His goodness. Today, you can come back. Comment \"I'm coming back.\"",
+      "texto_pt": "O tema de hoje na lição onze é \"Um chamado ao arrependimento\". Em Joel 2:12 e 13, Deus diz: \"Agora, pois, diz o Senhor, convertei-vos a mim de todo o coração, com jejum, com choro e com lamento.\" Rasgai o vosso coração, e não as vossas vestes. E Ele dá o motivo: porque é misericordioso e compassivo, tardio para a ira e grande em misericórdia. O arrependimento não é uma ação externa. É voltar o coração para Deus. E não fazemos isso por medo, mas porque conhecemos a Sua bondade. Hoje você pode voltar. Comente \"Eu volto\".",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"دعوة إلى التوبة\". في سفر يوئيل الإصحاح الثاني، الآيتان الثانية عشرة والثالثة عشرة، يقول الله: ارجعوا إلي بكل قلوبكم وبالصوم والبكاء والنحيب. مزقوا قلوبكم لا ثيابكم. ويذكر السبب: لأنه رحيم ورؤوف، بطيء الغضب وكثير الرحمة. التوبة ليست تصرفًا ظاهريًا. بل هو إعادة القلب إلى الله. ولا نفعل ذلك بدافع الخوف، بل لأننا نعرف لطفه. يمكنك العودة اليوم. اكتب في التعليقات \"سأعود\".",
+      "texto_zh": "今天第十一课的主题是“呼吁悔改”。在约珥书第二章第十二节和第十三节中，神说：“你们应当……全心全意地归向我；要禁食、哭泣、悲哀。” 你们要撕裂心肠，不撕裂衣服。祂给出了理由：因为祂有怜悯有恩典，不轻易发怒，有丰盛的慈爱。悔改不是一种外在的表演。而是将心转向神。 我们这样做不是出于恐惧，而是因为我们知道祂的良善。今天您可以回来。请留言“我回来了”。",
+      "texto_ko": "오늘 11과에서 다룰 주제는 '회개의 부르심'입니다. 요엘 2장 12절과 13절에서 하나님께서는 이렇게 말씀하십니다. \"이제라도 너희의 마음을 다하여 금식하며 울며 애통하여 내게로 돌아오라.\" 너희 옷이 아니라 너희 마음을 찢어라. 그리고 그 이유는 하나님께서 자비로우시고 은혜로우시며, 노하기를 더디 하시며 인자하심이 크시기 때문입니다. 회개는 겉으로 드러나는 행동이 아닙니다. 마음을 하나님께 돌리는 것입니다. 그리고 우리는 두려워서가 아니라 그분의 선하심을 알기 때문에 그렇게 합니다. 오늘 돌아오실 수 있습니다. \"돌아옵니다\"라고 댓글을 달아 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
