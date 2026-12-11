@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-07T01:30:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The atelaya that doesn't touch the trumpet #shorts",
+        "description": "Ezekiel 33: 6-7 compares the prophet with an atala that should play the trumpet as danger sees come.\n\nEzekiel 33: 6-7\n\nSubscribe for more Sabbatical School in 1 minute. Narration with synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "O atelaya que não toca na trombeta #shorts",
+        "description": "Ezequiel 33: 6-7 compara o profeta com uma atala que deve tocar a trombeta como o perigo vê vir.\n\nEzequiel 33: 6-7\n\nInscreva-se para mais Escola Sabática em 1 minuto. Narração com voz sintética. Calções"
+      },
+      "ar": {
+        "title": "الـ(أطلايا) التي لا تلمس الترومبيت #shorts",
+        "description": "Ezekiel 33: 6-7 يقارن النبي مع أتالا التي ينبغي أن تلعب الترامبيت كما يرى الخطر.\n\nEzekiel 33: 6-7\n\nSubscribe for more Sabbatical School in 1 minute. الغضب مع الصوت الاصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "不触碰小号的星座 #shorts",
+        "description": "以西结33:6-7将先知比作阿塔拉,随着危险降临,该演奏小号.\n\n以西结 33: 6-7\n\n在1分钟内订阅更多萨巴蒂克学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "trumpet을 만지지 않는 atelaya #shorts",
+        "description": "Ezekiel 33 : 6-7 위험으로 trumpet을 재생해야하는 atala와 prophet를 비교합니다.\n\n에제키엘 33 : 6-7\n\n1 분에 더 Sabbatical 학교에 가입하십시오. 합성 목소리와 비교. 이름 *"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "watchtower on ancient city wall at dusk"
-      }
+      },
+      "texto_en": "What if someone sees danger come and doesn't notify them? God explain that at Ezekiel.",
+      "texto_pt": "E se alguém vir o perigo vir e não os notificar? Deus explica isso em Ezequiel.",
+      "texto_ar": "ماذا لو رأى شخص ما الخطر يأتي ولا يخطرهم؟ الله يفسر ذلك في (إيزيكيل)",
+      "texto_zh": "如果有人看到危险来而不通知他们呢? 上帝在以西结解释",
+      "texto_ko": "누군가가 위험이 와서 그들을 통지하지 않는 경우? 하나님은 Ezekiel에 대해 설명합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "brass trumpet on stone"
-      }
+      },
+      "texto_en": "Today's theme in lesson 11 is \"Disaster Warning.\" At Ezekiel thirty-three, God compares his prophet with an atala, the sentinel on the town wall. If the atala sees the sword come and plays the trumpet, whoever hears and doesn't get ready is responsible for what happens to him. But if the atalayas sees her come and doesn't touch the trumpet, she's got to be held accountable as well. And God says to Ezekiel, I have put you as an atala to the house of Israel. The warning of God is an act of love. He comments \"Atalaya.\"",
+      "texto_pt": "O tema de hoje na lição 11 é \"Aviso de Desastre\". Em Ezequiel trinta e três, Deus compara seu profeta com um atala, o sentinela no muro da cidade. Se o atala vê a espada vir e tocar a trombeta, quem ouve e não se prepara é responsável pelo que lhe acontece. Mas se os atalaias a virem chegar e não tocarem no trompete, ela também tem de ser responsabilizada. E Deus disse a Ezequiel: Eu te pus como atala à casa de Israel. A advertência de Deus é um ato de amor. Ele comenta \"Atalaya\".",
+      "texto_ar": "موضوع اليوم في الدرس الـ11 هو \"تحذير الـ ديزستر\" في (إيزيكيل) ثلاثة وثلاثون، يقارن الرب نبيه بـ(أتالا)، الرسل على حائط المدينة. إذا رأى (أطلا) السيف يأتي ويلعب الـ (ترومبت) أياً كان من يسمع ولا يستعد فهو المسؤول عما يحدث له لكن إذا رآها آل (أطلايا) تأتي ولا تلمس الترامبيت، يجب أن تكون مسؤولة أيضاً والرب يقول لـ(إيزيكيل) لقد وضعتك كـ(أتالا) في منزل إسرائيل تحذير الرب هو فعل حب \"يعلق \"أطلايا",
+      "texto_zh": "今天的课11的主题是\"灾难警告\". 在33号以西结,上帝把他的先知比作一个阿塔拉,镇墙上的哨兵. 如果阿塔拉看到剑来吹小号,无论谁听到,谁没有准备好,都要为他的后果负责. 但是如果阿塔拉亚斯看到她来而不碰小号,她也必须承担责任. 上帝对以西结说 我把你当成以色列家的阿塔拉 神的警告是一种爱的行为. 他评论\"阿塔拉亚\".",
+      "texto_ko": "오늘 수업 11의 주제는 \"Disaster Warning\"입니다. Ezekiel thirty-three에서, 하나님은 마을 벽에 보낸 성 아날라와 그의 선지자를 비교합니다. 칼이 와서 trumpet을 재생하는 경우, 누구든지 듣고 그를 위해 무슨 일이 일어날 책임이 없다. 그러나 atalayas가 그녀가 와서 trumpet을 만지지 않는 경우, 그녀는 회계뿐만 아니라 개최되기 위해 얻었다. 하나님은 에제로키엘에게 이르시되 이스라엘의 집으로 너희를 거두었노라 하나님의 경고는 사랑의 행위입니다. 그는 \"아탈라야.\""
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
