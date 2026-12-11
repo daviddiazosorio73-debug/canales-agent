@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-13T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A promise from Joel that Paul repeated 📣 #shorts",
+        "description": "Joel 2:32 promises that everyone who calls on the name of the Lord will be saved, and Paul quotes it in Romans 10:13. Joel 2:32; Romans 10:12–13 Subscribe for more Sabbath School in 1 Minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Uma promessa de Joel que Paulo repetiu 📣 #shorts",
+        "description": "Joel 2:32 promete que todo aquele que invocar o nome do Senhor será salvo, e Paulo o cita em Romanos 10:13. Joel 2:32; Romanos 10:12-13 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "وعد من يوئيل كرره بولس 📣 #shorts",
+        "description": "يعد سفر يوئيل 2: 32 بأن كل من يدعو باسم الرب سيخلص، ويستشهد به بولس الرسول في رسالة رومية 10: 13. يوئيل 2: 32؛ رومية 10: 12-13 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "保罗重申的约珥的应许 📣 #shorts",
+        "description": "约珥书 2:32 应许凡求告耶和华名的都必得救，保罗在罗马书 10:13 中引用了这句话。约珥书 2:32；罗马书 10:12-13 订阅以获取更多“1 分钟安息日学”。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "바울이 반복한 요엘의 약속 📣 #shorts",
+        "description": "요엘 2장 32절은 여호와의 이름을 부르는 자마다 구원을 얻을 것이라고 약속하며, 바울은 로마서 10장 13절에서 이 말씀을 인용합니다. 요엘 2:32; 로마서 10:12-13 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "open door with bright light"
-      }
+      },
+      "texto_en": "In the midst of a message about the end, Joel left one of the broadest promises in the Bible.",
+      "texto_pt": "No meio de uma mensagem sobre o fim, Joel deixou uma das promessas mais abrangentes da Bíblia.",
+      "texto_ar": "وسط رسالة عن النهاية، ترك يوئيل واحدة من أوسع الوعود في الكتاب المقدس.",
+      "texto_zh": "在关于末世的信息中，约珥留下了圣经中最宏大的应许之一。",
+      "texto_ko": "끝에 대한 메시지의 한가운데에서 요엘은 성경에서 가장 광범위한 약속 중 하나를 남겼습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "starry night sky over hills"
-      }
+      },
+      "texto_en": "Today's topic in Lesson Twelve is “Joel's Promise.” Joel 2 speaks of signs in the sky and of the great and terrible day of the Lord. But in verse thirty-two, this promise appears: And everyone who calls on the name of the Lord will be saved. Centuries later, Paul quotes it in Romans 10:13, and before that he explains that there is no distinction between Jew and Greek, because the same Lord is rich toward all who call on him. In the last days, the door remains open to all. Comment “I call upon Him.”",
+      "texto_pt": "O tema de hoje na lição doze é \"A promessa de Joel\". Joel 2 fala de sinais no céu e do grande e terrível dia do Senhor. Mas no versículo trinta e dois aparece esta promessa: e todo aquele que invocar o nome do Senhor será salvo. Séculos depois, Paulo a cita em Romanos 10:13 e, antes, explica que não há diferença entre judeus e gregos, porque o mesmo Senhor é rico para com todos os que o invocam. Nos dias do fim, a porta continua aberta para todos. Comente \"Eu o invoco\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"وعد يوئيل\". يتحدث سفر يوئيل الإصحاح الثاني عن علامات في السماء وعن يوم الرب العظيم والمخيف. لكن في الآية الثانية والثلاثين تظهر هذه الوعد: وكل من يدعو باسم الرب يخلص. بعد قرون، اقتبسها بولس في رسالة رومية الإصحاح العاشر، الآية الثالثة عشر، وشرح قبل ذلك أنه لا فرق بين اليهودي واليوناني، لأن الرب نفسه غني للجميع الذين يدعونه. في الأيام الأخيرة، لا يزال الباب مفتوحًا للجميع. علق \"أدعوه\".",
+      "texto_zh": "今天第十二课的主题是“约珥的应许”。约珥书第二章谈到了天上的异象以及耶和华大而可畏的日子。但在第32节中出现了这样的应许：凡求告耶和华名的就必得救。几个世纪后，保罗在《罗马书》第十章第十三节中引用了这句话，在此之前，他解释说，犹太人和希腊人之间没有区别，因为同一位主对所有呼求祂名的人都慷慨施恩。 在末世，大门仍然向所有人敞开。请留言“我祈求祂”。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '요엘의 약속'입니다. 요엘 2장은 하늘의 징조와 주님의 크고 두려운 날에 대해 이야기합니다. 그러나 32절에는 이런 약속이 나옵니다. 여호와의 이름을 부르는 자마다 구원을 얻으리라. 수세기 후 바울은 로마서 10장 13절에서 이 말씀을 인용하고, 그 전에 유대인과 헬라인 사이에 차별이 없다고 설명합니다. 이는 같은 주님께서 그분을 부르는 모든 사람에게 풍성하시기 때문입니다. 마지막 때에도 문은 모든 사람에게 열려 있습니다. \"저는 주님을 부릅니다\"라고 댓글을 달아 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
