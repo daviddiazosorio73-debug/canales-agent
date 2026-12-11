@@ -1,22 +1,24 @@
-# Último reporte (2026-12-11 10:44 UTC)
+# Último reporte (2026-12-11 11:25 UTC)
 
 ## Subidos
-- escuela-sabatica-es: 2026-12-08-es-short3-no-queriendo-que-ninguno-perezca: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-08-es-short3-no-queriendo-que-ninguno-perezca → https://youtu.be/xBwQaZlPJkw
-- escola-sabatina-pt: 2026-12-08-pt-short3-nao-querendo-que-nenhum-pereca: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-08-pt-short3-nao-querendo-que-nenhum-pereca → https://youtu.be/LUiA5Wvs3bQ
-- parachique (espejo de escuela-sabatica-es): 2026-12-09-es-short1-pensamientos-de-paz → https://youtu.be/X1jpPxTrRxw
-- escuela-sabatica-es: 2026-12-09-es-short1-pensamientos-de-paz: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-09-es-short1-pensamientos-de-paz → https://youtu.be/XbO7YKuHzzo
-- escola-sabatina-pt: 2026-12-09-pt-short1-pensamentos-de-paz: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-09-pt-short1-pensamentos-de-paz → https://youtu.be/miaBZdF5YC8
-- escuela-sabatica-es: 2026-12-09-es-short2-daniel-leyo-a-jeremias: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-09-es-short2-daniel-leyo-a-jeremias → https://youtu.be/PbREHXHsgfI
-- escola-sabatina-pt: 2026-12-09-pt-short2-daniel-leu-jeremias: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-09-pt-short2-daniel-leu-jeremias → https://youtu.be/V1M0waJynww
-- escuela-sabatica-es: 2026-12-09-es-short3-huesos-secos: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-09-es-short3-huesos-secos → https://youtu.be/AaiCOgQNW8Q
-- escola-sabatina-pt: 2026-12-09-pt-short3-ossos-secos: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-09-pt-short3-ossos-secos → https://youtu.be/2pFM9pRX4mI
+- parachique (espejo de escuela-sabatica-es): 2026-12-10-es-short1-aunque-tardare-esperalo → https://youtu.be/BsET2lm1urs
+- escuela-sabatica-es: 2026-12-10-es-short1-aunque-tardare-esperalo: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-10-es-short1-aunque-tardare-esperalo → https://youtu.be/xef4tqhtz5k
+- escola-sabatina-pt: 2026-12-10-pt-short1-ainda-que-tarde-espera: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-10-pt-short1-ainda-que-tarde-espera → https://youtu.be/_VuWpeICKlc
+- escuela-sabatica-es: 2026-12-10-es-short2-el-profeta-elias-vendra: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-10-es-short2-el-profeta-elias-vendra → https://youtu.be/m4nTCEPg6zM
+- escola-sabatina-pt: 2026-12-10-pt-short2-o-profeta-elias-vira: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-10-pt-short2-o-profeta-elias-vira → https://youtu.be/UlPtuxWtuDY
+- escuela-sabatica-es: 2026-12-10-es-short3-ana-la-profetisa: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-10-es-short3-ana-la-profetisa → https://youtu.be/GzYtQg1FACg
+- escola-sabatina-pt: 2026-12-10-pt-short3-ana-a-profetisa: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-10-pt-short3-ana-a-profetisa → https://youtu.be/XHtDDinymZ4
+- parachique (espejo de mayordom): 2026-12-11-es-short1-david-dio-primero → https://youtu.be/Hx4Q2mleGNo
+- mayordom: 2026-12-11-es-short1-david-dio-primero: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- mayordom: 2026-12-11-es-short1-david-dio-primero → https://youtu.be/OzQLTiBf-ig
+- parachique (espejo de escuela-sabatica-es): 2026-12-11-es-short1-voz-que-sigue-hablando → https://youtu.be/UNdzYUlfxuo
+- escuela-sabatica-es: 2026-12-11-es-short1-voz-que-sigue-hablando: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-11-es-short1-voz-que-sigue-hablando → https://youtu.be/0SKrXMPQ-hc
 
 ## Fallos
