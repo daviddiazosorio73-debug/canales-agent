@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-11 06:59 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-11 08:17 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -11,13 +11,13 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | lun 07 | [¿Por qué predicar sobre el dinero? Jesús no lo evitó | Mayor](https://youtu.be/KxZE864o93s) | [fijar](https://studio.youtube.com/video/KxZE864o93s/comments) | [editar](https://studio.youtube.com/video/KxZE864o93s/edit) | — | — |
 | mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Hace 2700 años un profeta ya denunció esto 😮 #shorts](https://youtube.com/shorts/05Vh8_8EMG8)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Antes de pedir, David hizo esto 👑 #shorts](https://youtube.com/shorts/OzQLTiBf-ig)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Antes de Jesús, Dios envió a alguien a preparar el camino 🛤️](https://youtube.com/shorts/fYhyQJ3r-jc)
+**Escuchar:** [Short: Dios habló por profetas… ¿y hoy cómo habla? 📣 #shorts](https://youtube.com/shorts/0SKrXMPQ-hc)
 
 ## A Escola Sabatina (PT)
 
@@ -45,7 +45,7 @@ Sin videos largos publicados esta semana.
 | dom 06 | [Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) | [fijar](https://studio.youtube.com/video/glvPP8kJPYU/comments) | [editar](https://studio.youtube.com/video/glvPP8kJPYU/edit) | — | sí |
 | mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) · [Short: Pusieron espirulina en un postre para la presión: ¿qué pasó?](https://youtube.com/shorts/d7XTNaD5uqE)
+**Escuchar:** [largo: Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) · [Short: Espirulina entera o extracto: ¿cuál mostró más efecto en la ](https://youtube.com/shorts/nxybhqtivUg)
 
 ## Salud por el buen comer
 

@@ -1,24 +1,29 @@
-# Último reporte (2026-12-11 11:25 UTC)
+# Último reporte (2026-12-11 12:13 UTC)
 
 ## Subidos
-- parachique (espejo de escuela-sabatica-es): 2026-12-10-es-short1-aunque-tardare-esperalo → https://youtu.be/BsET2lm1urs
-- escuela-sabatica-es: 2026-12-10-es-short1-aunque-tardare-esperalo: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-10-es-short1-aunque-tardare-esperalo → https://youtu.be/xef4tqhtz5k
-- escola-sabatina-pt: 2026-12-10-pt-short1-ainda-que-tarde-espera: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-10-pt-short1-ainda-que-tarde-espera → https://youtu.be/_VuWpeICKlc
-- escuela-sabatica-es: 2026-12-10-es-short2-el-profeta-elias-vendra: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-10-es-short2-el-profeta-elias-vendra → https://youtu.be/m4nTCEPg6zM
-- escola-sabatina-pt: 2026-12-10-pt-short2-o-profeta-elias-vira: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-10-pt-short2-o-profeta-elias-vira → https://youtu.be/UlPtuxWtuDY
-- escuela-sabatica-es: 2026-12-10-es-short3-ana-la-profetisa: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-10-es-short3-ana-la-profetisa → https://youtu.be/GzYtQg1FACg
-- escola-sabatina-pt: 2026-12-10-pt-short3-ana-a-profetisa: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-10-pt-short3-ana-a-profetisa → https://youtu.be/XHtDDinymZ4
-- parachique (espejo de mayordom): 2026-12-11-es-short1-david-dio-primero → https://youtu.be/Hx4Q2mleGNo
-- mayordom: 2026-12-11-es-short1-david-dio-primero: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-11-es-short1-david-dio-primero → https://youtu.be/OzQLTiBf-ig
-- parachique (espejo de escuela-sabatica-es): 2026-12-11-es-short1-voz-que-sigue-hablando → https://youtu.be/UNdzYUlfxuo
-- escuela-sabatica-es: 2026-12-11-es-short1-voz-que-sigue-hablando: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-11-es-short1-voz-que-sigue-hablando → https://youtu.be/0SKrXMPQ-hc
+- escola-sabatina-pt: 2026-12-11-pt-short1-voz-que-continua-falando: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-11-pt-short1-voz-que-continua-falando → https://youtu.be/j7o6lwnY09w
+- mayordom: 2026-12-11-es-short2-se-ejemplo: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- mayordom: 2026-12-11-es-short2-se-ejemplo → https://youtu.be/IPDS3Y_yUwo
+- escuela-sabatica-es: 2026-12-11-es-short2-creed-a-sus-profetas: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-11-es-short2-creed-a-sus-profetas → https://youtu.be/X7SZrArjnVk
+- escola-sabatina-pt: 2026-12-11-pt-short2-crede-nos-seus-profetas: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-11-pt-short2-crede-nos-seus-profetas → https://youtu.be/8BJD46cRCT8
+- mayordom: 2026-12-11-es-sermon-sermon-con-la-vida: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- mayordom: 2026-12-11-es-sermon-sermon-con-la-vida → https://youtu.be/NrfPYubvdAI
+- escuela-sabatica-es: 2026-12-11-es-short3-no-menosprecieis-las-profecias: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-11-es-short3-no-menosprecieis-las-profecias → https://youtu.be/F1tn7Q9nctI
+- escola-sabatina-pt: 2026-12-11-pt-short3-nao-desprezeis-as-profecias: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-11-pt-short3-nao-desprezeis-as-profecias → https://youtu.be/Zn7kgDsYTqQ
 
 ## Fallos
+
+## En pausa
+- Cuota diaria de YouTube agotada (cuota_B): espera hasta las 02:05 de Lima y sigue solo.
+
+## Instagram/Facebook
+- mayordom: 2026-11-19-es-short3-pablo-y-la-ofrenda: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'mayordom__2026-11-19-es-short3-pablo-y-la-ofrenda.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
+- escuela-sabatica-es: 2026-11-19-es-short1-moises-profetas-salmos: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'escuela-sabatica-es__2026-11-19-es-short1-moises-profetas-salmos.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
+- escola-sabatina-pt: 2026-11-20-pt-short3-revisao-interpretacao-profetica: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'escola-sabatina-pt__2026-11-20-pt-short3-revisao-interpretacao-profetica.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
+- top10-redes: 2026-11-23-en-short-top10-africa-likes: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'top10-redes__2026-11-23-en-short-top10-africa-likes.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
+- cryptuline: 2026-11-23-es-short3-sentado-cigarrillo: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'cryptuline__2026-11-23-es-short3-sentado-cigarrillo.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
