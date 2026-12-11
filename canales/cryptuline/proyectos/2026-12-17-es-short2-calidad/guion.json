@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-17T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulina: Why product quality matters #shorts",
+        "description": "Spirulina: Why product quality matters. In summary: A 2020 review (Grosshagauer) warns that there is little information about contaminants in spirulina products, that some studies have found high levels, and that regular consumption requires more monitoring. 📚 Sources (PubMed):\n• Grosshagauer S, Kraemer K, Somoza V. The True Value of Spirulina. J Agric Food Chem. 2020;68(14):4109–4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251 Educational content for people over 18 years of age. It is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Synthetic voice narration. Cryptuline."
+      },
+      "pt": {
+        "title": "Espirulina: por que a qualidade do produto é importante #shorts",
+        "description": "Espirulina: por que a qualidade do produto é importante. Resumindo: Uma revisão de 2020 (Grosshagauer) alerta que há poucas informações sobre contaminantes em produtos de espirulina, que alguns estudos encontraram níveis elevados e que o seu consumo regular requer mais vigilância. 📚 Fontes (PubMed):\n• Grosshagauer S, Kraemer K, Somoza V. The True Value of Spirulina. J Agric Food Chem. 2020;68(14):4109–4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintetizada. Cryptuline."
+      },
+      "ar": {
+        "title": "السبيرولينا: لماذا تعد جودة المنتج مهمة #shorts",
+        "description": "السبيرولينا: لماذا تُعدّ جودة المنتج مهمة. باختصار: تحذر مراجعة أجريت عام 2020 (غروسهاغاور) من أن هناك معلومات قليلة عن الملوثات في منتجات سبيرولينا، وأن بعض الدراسات وجدت مستويات عالية منها، وأن استهلاكها المنتظم يتطلب المزيد من اليقظة. 📚 المصادر (PubMed):\n• غروسهوغاور س، كرايمر ك، سوموزا ف. القيمة الحقيقية للسبيرولينا. مجلة الكيمياء الزراعية والغذائية. 2020؛68(14):4109-4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251 محتوى تعليمي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشر طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "螺旋藻：产品质量为何至关重要 #shorts",
+        "description": "螺旋藻：为什么产品质量很重要。综上所述：2020 年的一项综述（Grosshagauer）警告称，关于螺旋藻产品中污染物的信息很少，一些研究发现污染物含量较高，因此定期食用螺旋藻需要更加谨慎。📚 资料来源（PubMed）：\n• Grosshagauer S、Kraemer K、Somoza V。《螺旋藻的真正价值》。《农业与食品化学杂志》。2020 年；68(14)：4109-4115。 https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251 18 岁以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育锻炼或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "스피룰리나: 제품 품질이 중요한 이유 #shorts",
+        "description": "스피룰리나: 제품의 품질이 중요한 이유. 요약: 2020년의 한 검토(Grosshagauer)는 스피룰리나 제품의 오염 물질에 대한 정보가 거의 없으며, 일부 연구에서 높은 수준의 오염 물질이 발견되었고, 스피룰리나를 정기적으로 섭취하는 경우 더 많은 주의가 필요하다고 경고합니다. 📚 출처(PubMed):\n• Grosshagauer S, Kraemer K, Somoza V. 스피룰리나의 진정한 가치. J Agric Food Chem. 2020;68(14):4109-4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이요법, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "food quality control laboratory"
-      }
+      },
+      "texto_en": "Before asking how much spirulina, ask what else the product can offer.",
+      "texto_pt": "Antes de perguntar quanta espirulina, pergunte o que mais o produto pode oferecer.",
+      "texto_ar": "قبل أن تسأل عن كمية الإسبيرولينا، اسأل عما يمكن أن يوفره المنتج أيضًا.",
+      "texto_zh": "在询问螺旋藻的含量之前，请先了解该产品还能带来哪些益处。",
+      "texto_ko": "스피룰리나 함량이 얼마나 되는지 묻기 전에, 이 제품이 어떤 다른 효과를 줄 수 있는지 물어보세요."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "green powder sample petri dish"
-      }
+      },
+      "texto_en": "In 2020, Grosshagauer and colleagues from the University of Vienna published a review in the Journal of Agricultural and Food Chemistry. They warn that little is known about the contamination of spirulina products with cyanobacterial toxins, heavy metals, pesticides, or hydrocarbons; that some studies have reported high levels; and that regular consumption of spirulina calls for better monitoring of these components. Ask your doctor or nutritionist for guidance on choosing products with quality controls. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Grosshagauer e colaboradores, da Universidade de Viena, publicaram uma revisão no Journal of Agricultural and Food Chemistry em 2020. Eles alertam que pouco se sabe sobre a contaminação de produtos de espirulina com toxinas de cianobactérias, metais pesados, pesticidas ou hidrocarbonetos; que alguns estudos relataram níveis elevados; e que o seu consumo regular exige um melhor monitoramento desses componentes. Peça orientação ao seu médico ou nutricionista para escolher produtos com controles de qualidade. Consulte seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "نشر غروشهوغاور وزملاؤه من جامعة فيينا مراجعة في مجلة الكيمياء الزراعية والغذائية في عام ألفين وعشرين. ويحذرون من أن المعلومات المتوفرة حول تلوث منتجات سبيرولينا بسموم البكتيريا الزرقاء أو المعادن الثقيلة أو المبيدات الحشرية أو الهيدروكربونات قليلة؛ وأن بعض الدراسات أبلغت عن مستويات عالية؛ وأن استهلاكها المنتظم يتطلب مراقبة أفضل لهذه المكونات. اطلبي من طبيبك أو أخصائي التغذية تقديم إرشادات لكِ لاختيار المنتجات التي تخضع لضوابط الجودة. استشيري طبيبك قبل إجراء أي تغييرات. تابعنا على Cryptuline للحصول على المزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "2020 年，维也纳大学的 Grosshagauer 及其合作者在《农业与食品化学杂志》上发表了一篇综述。他们警告说，人们对螺旋藻产品受到蓝藻毒素、重金属、农药或碳氢化合物污染的情况知之甚少；一些研究报告称污染水平较高；因此，定期食用螺旋藻产品需要更好地监测这些成分。 请向您的医生或营养师咨询，以获得有关选择经过质量控制的产品方面的指导。在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "빈 대학교의 그로스하가우어(Grosshagauer)와 공동 연구자들은 2020년에 Journal of Agricultural and Food Chemistry에 한 건의 리뷰를 발표했습니다. 그들은 스피룰리나 제품이 남조류 독소, 중금속, 농약 또는 탄화수소로 오염되는 것에 대해 알려진 바가 거의 없으며, 일부 연구에서 높은 수준의 오염이 보고되었고, 스피룰리나를 정기적으로 섭취하는 경우 이러한 성분을 더 잘 모니터링해야 한다고 경고합니다. 품질 관리가 이루어진 제품을 선택하는 데 있어 의사나 영양사에게 조언을 구하세요. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
