@@ -46,9 +46,27 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-09T01:30:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Why hasn't Jesus come back yet? 🕰️ #shorts",
+        "description": "2 Peter 3:9 explains that the Lord is not slow in keeping his promise, but is patient because he does not want anyone to perish, but wants everyone to repent. 2 Peter 3:3-9 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "لماذا لم يعد يسوع بعد؟ 🕰️ #shorts",
+        "description": "يشرح سفر 2 بطرس 3: 9 أن الرب لا يؤخر وعده، ولكنه صبور لأنه لا يريد أن يهلك أحد، بل أن يتوب الجميع. 2 بطرس 3: 3-9 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "为什么耶稣还没有再来？🕰️ #shorts",
+        "description": "彼得后书 3:9 解释说，主并不迟延祂的应许，而是满有耐心，因为祂不愿有一人沉沦，乃愿人人都悔改。彼得后书 3:3-9 订阅，1 分钟内即可获得更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "예수님께서 왜 아직 돌아오지 않으셨을까요? 🕰️ #shorts",
+        "description": "베드로후서 3장 9절은 주님께서 약속을 지키지 않으시는 것이 아니라, 아무도 멸망하지 않고 모두 회개하기를 원하시기 때문에 인내하신다고 설명합니다. 베드로후서 3:3-9 1분 안식일학교 더 보기를 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "old clock on wall soft light"
-      }
+      },
+      "texto_en": "Many people ask why Jesus hasn't returned yet. The Bible gives a straightforward answer.",
+      "texto_ar": "يتساءل الكثير من الناس عن سبب عدم عودة يسوع حتى الآن. يعطي الكتاب المقدس إجابة مباشرة.",
+      "texto_zh": "很多人都在问，为什么耶稣还没有回来。圣经给出了一个直接的答案。",
+      "texto_ko": "많은 사람들이 왜 예수님께서 아직 돌아오지 않으셨는지 묻습니다. 성경은 이에 대해 직접적인 답을 줍니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "open door with sunlight streaming in"
-      }
+      },
+      "texto_en": "Today's theme in lesson eleven is \"A Call to Repentance.\" In 2 Peter 3, some mocked: \"Where is the promise of his coming?\" And Peter answers in verse nine: The Lord is not slow in keeping his promise, as some understand slowness. Instead he is patient with you, not wanting anyone to perish, but everyone to come to repentance. The apparent delay is patience. Each additional day is another opportunity to return to God. Don't miss out. Comment \"Today I'm coming back.\"",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"دعوة إلى التوبة\". في رسالة بطرس الثانية الإصحاح الثالث، سخر البعض قائلين: أين وعد مجيئه؟ ويجيب بطرس في الآية التاسعة: \"لا يبطئ الرب بوعده، كما يحسب قوم الإبطاء، بل هو يتأنى عليكم، وهو لا يريد أن يهلك أحد، بل أن يقبل الجميع إلى التوبة\". التأخير الظاهري هو الصبر. كل يوم إضافي هو فرصة أخرى للعودة إلى الله. لا تدعها تفوتك. اكتب في التعليقات \"سأعود اليوم\".",
+      "texto_zh": "第十一课的今日主题是“呼吁悔改”。在《彼得后书》第三章中，有些人嘲笑说：祂来临的应许在哪里呢？彼得在第9节中回答说：主并不迟延祂的应许，有的人以为祂迟延；其实祂是宽容你们，不愿有一人沉沦，乃愿人人都悔改。看似的迟延其实是耐心。 每一天都是回归上帝的又一次机会。不要错过。请留言“今天我将回归”。",
+      "texto_ko": "오늘 11과에서 다룰 주제는 '회개의 부르심'입니다. 베드로후서 3장에서는 어떤 사람들이 조롱하며 말했습니다. \"그가 오신다는 약속은 어디에 있습니까?\" 그리고 베드로는 9절에서 이렇게 대답합니다. \"주님께서 약속을 늦추시는 것이 아니라 어떤 이들이 생각하는 것과 같이 지체하시는 것이 아니라, 아무도 멸망하지 않고 모두 회개하기를 바라시어 너희에게 참으시는 것이다.\" 겉보기에는 지체되는 것처럼 보이지만 사실은 인내심입니다. 하루하루가 하나님께 돌아갈 또 하나의 기회입니다. 놓치지 마세요. \"오늘 저는 돌아갑니다\"라고 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
