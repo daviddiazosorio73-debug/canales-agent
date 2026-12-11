@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-14T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "They spoke in languages they had never learned. #shorts",
+        "description": "Acts 2:5-11 shows that at Pentecost people of many nations heard the disciples speak the greatness of God in their own language.\n\nActs 2:5-11\n\nSign up for more Sabatina School in one minute. Narration with a synthetic voice. #shorts"
+      },
+      "ar": {
+        "title": "وتحدثوا بلغات لم يتعلموها قط. #shorts",
+        "description": "فالأفعال 2: 5-11 تبين أن شعب بنتكوس في العديد من الدول سمع أن الانضباط يتحدثون عن الله في لغتهم.\n\nالأفعال 2:5-11\n\nوقّعْ للمزيد من مدرسةِ ساباتينا في دقيقةِ واحدة. الغضب مع صوت اصطناعي #"
+      },
+      "zh-Hans": {
+        "title": "他们用从未学过的语言说话。 #shorts",
+        "description": "2:5-11的法案表明,在许多国家的五旬节派人听到门徒们用自己的语言说出上帝的伟大.\n\n法案2:5-11\n\n一分钟后报名参加更多的萨巴蒂纳学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "그들은 결코 배웠던 언어로 말했습니다. #shorts",
+        "description": "행위 2:5-11 많은 국가의 Pentecost 사람들에 따르면, 제자들은 자신의 언어로 하나님의 큰 말을 들었다.\n\n행 2:5-11\n\n1 분에 Sabatina 학교에 가입하십시오. 합성 음성과 비교. #짧은"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "globe on desk warm light"
-      }
+      },
+      "texto_en": "At Pentecost visitors from many nations heard the message in their own language.",
+      "texto_ar": "وفي زوار بينتيكوس من دول عديدة سمعوا الرسالة بلغتهم.",
+      "texto_zh": "来自许多国家的宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法尼亚州宾夕法州宾州宾夕法尼亚州宾州宾夕法尼亚州宾夕法尼亚州宾夕法州宾夕法州宾夕法州宾夕法州宾夕法州宾夕法州宾夕法州宾夕法州宾达州宾州宾州宾",
+      "texto_ko": "많은 국가의 Pentecost 방문자는 자신의 언어로 메시지를 들었다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "crowd in ancient marketplace"
-      }
+      },
+      "texto_en": "Today’s theme in lesson twelve is “Pentecosts”. Acts two says that in Jerusalem there were Jews from all nations under heaven. And when the disciples spoke, each heard them speak in their own language. Astonished, they said: Are not all these Galileans speaking? How do we hear them each in our own mother tongue? And the list includes births, fears, Egyptians, Romans, Cretans and Arabs. The gift of tongues was not a strange sound: it was for everyone to understand the greatness of God. Comment “My language”.",
+      "texto_ar": "وموضوع اليوم في الدرس الثاني عشر هو &quot; التكاليف &quot; . القانون الثاني يقول أنه في القدس كان هناك يهود من جميع الدول تحت السماء و عندما تحدث التأديبات كل منهم سمعهم يتحدثون بلغتهم مذهولون، قالوا: هل كل هؤلاء الغاليين يتحدثون؟ كيف نسمع كل منهم في لغتنا الأم؟ وتشمل القائمة الولادات، والمخاوف، والمصريين، والرومان، والكروتان، والعرب. هدية اللسان لم تكن صوتاً غريباً كان من أجل الجميع أن يفهموا عظمة الرب تعليق &quot; لغتي &quot; .",
+      "texto_zh": "课程12的今天主题是 \" 温和成本 \" 。 第二幕说,在耶路撒冷,有来自天下所有国家的犹太人。 弟子说话时,各闻其语. 他们说:难道不是所有的加利利人吗? 我们如何以自己的母语听到他们各自的声音? 而列表中包括出生,恐惧,埃及人,罗马人,克里坦人和阿拉伯人. 舌头的天赋并不是一个奇怪的声音:每个人都应该理解上帝的伟大. 评论“我的语言”。",
+      "texto_ko": "오늘 수업 12의 테마는 \"Pentecosts\"입니다. 법 2는 예루살렘에서 천국의 모든 나라에서 유대인이었다고 말합니다. 그리고 불신자들이 그들에게 말씀 하셨을 때 그들은 그들의 자신의 언어로 말하기를. Astonished, 그들은 말했다: 이 모든 갈릴리언은 말하지 않습니까? 우리는 우리의 자신의 어머니 혀에서 그들 각각을 듣는 방법? 그리고 목록은 출생, 두려움, 이집트, 로마인, Cretans 및 Arabs를 포함합니다. 혀의 선물은 이상한 소리가 없었다 : 그것은 하나님의 큰 이해하기 위해 모든 사람이 있었다. 댓글 “내 언어”."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
