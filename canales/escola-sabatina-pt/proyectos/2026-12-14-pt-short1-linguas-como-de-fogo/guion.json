@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-14T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Wind, fire and a close-knit group 🔥 #shorts",
+        "description": "Acts 2:1-4 recounts that at Pentecost, while gathered together, the disciples saw tongues as of fire and were filled with the Holy Spirit. Acts 2:1-4 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "الرياح والنار وفريق متماسك 🔥 #shorts",
+        "description": "يروي سفر أعمال الرسل 2: 1-4 أنه في يوم العنصرة، وبينما كانوا مجتمعين، رأى التلاميذ ألسنة كألسنة نار وامتلأوا بالروح القدس. أعمال الرسل 2: 1-4 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "风、火和团结的团队 🔥 #shorts",
+        "description": "使徒行传 2:1-4 记载，在五旬节那天，门徒聚集在一起，看见了舌头般的火焰，并被圣灵充满。使徒行传 2:1-4 订阅，即可在 1 分钟内观看更多安息日学堂内容。合成语音旁白。#shorts"
+      },
+      "ko": {
+        "title": "바람, 불, 그리고 단합된 팀 🔥 #shorts",
+        "description": "사도행전 2:1-4은 오순절에 제자들이 모여 있을 때 불꽃 같은 혀를 보고 성령으로 충만해졌다고 기록하고 있습니다. 사도행전 2:1-4 1분 안식일학교를 더 보려면 구독하세요. 인공 음성으로 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "candle flames in dark room"
-      }
+      },
+      "texto_en": "Before the wind and the fire, the Bible highlights one detail: they were all gathered together in one place.",
+      "texto_ar": "قبل الريح والنار، يسلط الكتاب المقدس الضوء على تفصيلة: كانوا جميعًا مجتمعين في مكان واحد.",
+      "texto_zh": "在风和火之前，圣经强调了一个细节：他们都聚集在同一个地方。",
+      "texto_ko": "바람과 불이 오기 전에 성경은 한 가지 세부 사항을 강조합니다. 그들이 모두 한곳에 모여 있었다는 것입니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "strong wind moving through trees"
-      }
+      },
+      "texto_en": "Today's topic in Lesson Twelve is \"Pentecost.\" Acts 2:1-4 says that when the day of Pentecost had come, they were all together in one place. Suddenly a sound like the blowing of a violent wind came from heaven and filled the whole house where they were sitting. They saw what seemed to be tongues of fire that separated and came to rest on each of them. All of them were filled with the Holy Spirit. This is how Joel's promise began to be fulfilled. Before power, there was unity and prayer. The Spirit continues to come where His people gather to seek Him. Comment “United.”",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"عيد العنصرة\". يقول سفر أعمال الرسل الإصحاح الثاني، من الآية الأولى إلى الرابعة، إنه عندما حلّ عيد العنصرة، كانوا جميعًا مجتمعين في المكان نفسه. وفجأة جاء صوت من السماء كصوت ريح عاصفة، وظهرت ألسنة كأنها من نار، واستقرت على كل واحد منهم، وامتلأ الجميع بالروح القدس. وهكذا بدأ وعد يوئيل في التحقق. قبل القوة، كان هناك وحدة وصلاة. لا يزال الروح القدس يأتي حيث يجتمع شعبه للبحث عنه. علّق على كلمة \"مجتمعين\".",
+      "texto_zh": "第十二课的今日主题是“五旬节”。《使徒行传》第二章第一至四节说，五旬节到了，他们就都在一处聚集。忽然，从天上有声音响来，像一阵大风吹过，充满了他们所坐的屋子。又有舌头如火焰显现出来，分开落在他们各人身上。他们就都被圣灵充满。于是，约珥的应许开始应验。在能力降临之前，存在着合一和祷告。 圣灵不断地临到祂的子民聚集寻求祂的地方。请评论“团结”。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '오순절'입니다. 사도행전 2장 1~4절은 오순절이 이르렀을 때 모두 한곳에 모여 있었다고 말합니다. 갑자기 하늘에서 거센 바람이 부는 듯한 소리가 나더니 불꽃 같은 혀들이 나타나 각 사람 위에 내려앉았고, 모두 성령으로 충만해졌습니다. 이렇게 요엘의 약속이 성취되기 시작했습니다. 능력 이전에 단합과 기도가 있었습니다. 성령께서는 당신의 백성들이 함께 모여 그분을 찾을 때 계속 오십니다. «함께»에 대해 의견을 남겨 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
