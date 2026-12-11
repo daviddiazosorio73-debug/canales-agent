@@ -1107,7 +1107,11 @@
       "ids": []
     },
     "youtube_id": "W2FgPkD6xoQ",
-    "youtube_url": "https://youtube.com/shorts/W2FgPkD6xoQ"
+    "youtube_url": "https://youtube.com/shorts/W2FgPkD6xoQ",
+    "extra_fb": {
+      "iasd": "https://www.facebook.com/reel/1596004242335373",
+      "club": "https://www.facebook.com/reel/2925769787796628"
+    }
   },
   {
     "clave": "sk-20261211T1900-producto",
@@ -1691,6 +1695,33 @@
       "tipo": "producto",
       "ids": [
         "BC-3200"
+      ],
+      "col": null
+    }
+  },
+  {
+    "clave": "sk-20261213T0000-producto",
+    "archivo": "gen/sk-20261213T0000-producto.mp4",
+    "titulo": "Máquina paletera con 3 moldes de 40 piezas doble/motor… · S/ 8,000.00 | Sankys Perú #Shorts",
+    "descripcion": "En resumen: Máquina paletera con 3 moldes de 40 piezas doble/motor… de Dakota cuesta S/ 8,000.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Máquina paletera y bingsu. Ideal para: Negocios de paletas heladas y postres coreanos (bingsu): heladerías, cafeterías y emprendimientos de postres.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta máquina paletera con 3 moldes de 40 piezas doble/motor… en Perú?\n• ¿Dónde comprar máquina paletera y bingsu con envío a todo el Perú?\n• ¿Qué máquina paletera y bingsu me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=DK180-3M2&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Dakota #MáquinaPaleteraYBingsu #Sankys #Peru #Shorts",
+    "tags": [
+      "máquina paletera y bingsu",
+      "máquina paletera y bingsu perú",
+      "máquina paletera y bingsu precio",
+      "dakota",
+      "DK180-3M2",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-13T00:00:00Z",
+    "texto_reel": "En resumen: Máquina paletera con 3 moldes de 40 piezas doble/motor… de Dakota cuesta S/ 8,000.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Máquina paletera y bingsu. Ideal para: Negocios de paletas heladas y postres coreanos (bingsu): heladerías, cafeterías y emprendimientos de postres.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta máquina paletera con 3 moldes de 40 piezas doble/motor… en Perú?\n• ¿Dónde comprar máquina paletera y bingsu con envío a todo el Perú?\n• ¿Qué máquina paletera y bingsu me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=DK180-3M2&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Dakota #MáquinaPaleteraYBingsu #Sankys #Peru",
+    "gen": {
+      "tipo": "producto",
+      "ids": [
+        "DK180-3M2"
       ],
       "col": null
     }
