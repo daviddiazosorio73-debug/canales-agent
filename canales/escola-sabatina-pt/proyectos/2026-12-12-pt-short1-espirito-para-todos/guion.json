@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-12T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A promise from God to children, the elderly, and the young 🔥 #shorts",
+        "description": "Joel 2:28-29 promises that God will pour out His Spirit on all flesh: sons, daughters, the elderly, the young, male servants and female servants. Joel 2:28-29 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "وعد من الله للأبناء وكبار السن والشباب 🔥 #shorts",
+        "description": "يعد سفر يوئيل 2: 28-29 بأن الله سيصب روحه على كل البشر: الأبناء والبنات وكبار السن والشباب والعبيد والإماء. يوئيل 2: 28-29 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "神对儿女、老人和年轻人的应许 🔥 #shorts",
+        "description": "约珥书 2:28-29 应许神必将祂的灵浇灌凡有血气的：儿女、老年人、少年人、仆人和婢女。约珥书 2:28-29 订阅，1 分钟内获取更多安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "자녀, 노인, 청소년을 위한 하나님의 약속 🔥 #shorts",
+        "description": "요엘 2:28-29은 하나님께서 모든 육체, 곧 아들딸, 노인, 청년, 남종과 여종에게 성령을 부어 주시겠다고 약속합니다. 요엘 2:28-29 1분 안식일학교 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "dawn light breaking through clouds over open field"
-      }
+      },
+      "texto_en": "God made a promise that leaves no one out: neither young people, nor the elderly, nor servants.",
+      "texto_ar": "لقد قطع الله وعدًا لا يستثني أحدًا: لا الشباب ولا كبار السن ولا العبيد.",
+      "texto_zh": "上帝许下了一个不将任何人排除在外的应许：无论是年轻人、老年人还是仆人。",
+      "texto_ko": "하나님께서는 젊은이도, 노인도, 종도 아무도 소외시키지 않는 약속을 하셨습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "people of different ages silhouettes at sunset hill"
-      }
+      },
+      "texto_en": "Today begins Lesson 12, Prophetic Revelations of the End Times. The verse to memorize is Joel 2:28–29. There, God promises to pour out His Spirit on all flesh. Your sons and daughters will prophesy, your old men will dream dreams, and your young men will see visions. And He adds that He will do this also to the male and female servants. Look at who is included: men and women, old and young, people without titles or positions. God does not reserve His voice for a few. He wants to speak to His people in the time of the end. Memorize Joel 2:28, and comment \"For everyone.\"",
+      "texto_ar": "يبدأ اليوم الدرس الثاني عشر، الرؤى النبوية لأيام القيامة. الآية التي يجب حفظها هي سفر يوئيل الإصحاح الثاني، الآيتان الثامنة والعشرون والتاسعة والعشرون. هناك، يعد الله بصب روحه على كل البشر. سوف يتنبأ الأبناء والبنات، وسيرى الشيوخ أحلامًا، ويرى الشباب رؤى. ويضيف أنه سيفعل ذلك أيضًا مع العبيد والإماء. انظر من هم المشمولون: الرجال والنساء، الكبار والصغار، الأشخاص الذين ليس لديهم ألقاب أو مناصب. لا يحتفظ الله بصوته للقليلين. إنه يريد أن يتحدث إلى شعبه في زمن النهاية. احفظ سفر يوئيل الإصحاح الثاني، الآية الثامنة والعشرين، وعلق بكلمة \"للجميع\".",
+      "texto_zh": "今天开始第十二课，末世的预言启示。需要背诵的经文是约珥书第二章二十八节和二十九节。在那里，神应许要把祂的灵浇灌凡有血气的。儿女都要说预言，老年人要做梦，少年人要见异象。他还补充说，祂也会将圣灵浇灌在男仆和女仆身上。看看都包括了哪些人：男人和女人、老人和年轻人、没有头衔和地位的人。 上帝不会只对少数人发声。祂希望在末世与祂的子民说话。请记住约珥书第二章二十八节，并评论“对所有人”。",
+      "texto_ko": "오늘 12과, 종말의 예언적 계시가 시작됩니다. 암기할 성구는 요엘서 2장 28절과 29절입니다. 그곳에서 하나님께서는 모든 육체에 당신의 영을 부어 주시겠다고 약속하십니다. 아들딸들이 예언하고, 노인들은 꿈을 꾸고, 청년들은 환상을 볼 것입니다. 그리고 하나님께서는 남종과 여종에게도 그렇게 하실 것이라고 덧붙이십니다. 누가 포함되어 있는지 보세요. 남성과 여성, 노인과 청년, 직함이나 지위가 없는 사람들입니다. 하나님께서는 당신의 음성을 소수에게만 허락하지 않으십니다. 그분은 종말의 때에 당신의 백성에게 말씀하시고자 하십니다. 요엘서 2장 28절을 암기하고 \"모든 사람에게\"라고 말하십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
