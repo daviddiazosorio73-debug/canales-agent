@@ -46,9 +46,27 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-06T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Jesus gave a sign to flee Jerusalem #shorts",
+        "description": "In Luke 21:20-21, Jesus announced that when they saw Jerusalem besieged, their followers should flee to the mountains; Rome destroyed the city in the year 70.\n\nLuke 21:20-21\n\nSign up for more Sabatina School in one minute. Narration with a synthetic voice. #shorts"
+      },
+      "ar": {
+        "title": "يسوع أعطى إشارة للهروب من القدس #shorts",
+        "description": "في لوك 21:20-21، أعلن يسوع أنه عندما رأوا القدس محاصرة، يجب على أتباعهم الفرار إلى الجبال؛ روما دمرت المدينة في عام 70\n\nلوك 21: 20-21\n\nوقّعْ للمزيد من مدرسةِ ساباتينا في دقيقةِ واحدة. الغضب مع صوت اصطناعي #"
+      },
+      "zh-Hans": {
+        "title": "耶稣给了一个逃离耶路撒冷的信号 #shorts",
+        "description": "在路加德21:20-21中,耶稣宣布,当他们看到耶路撒冷被围困时,他们的追随者应该逃到山上; 罗马在70年摧毁了这座城市.\n\n卢克21: 20-21\n\n一分钟后报名参加更多的萨巴蒂纳学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "예수님은 예루살렘을 피하기 위해 서명을 준 #shorts",
+        "description": "누가복음 21:20-21에서, 예수는 예루살렘을 보았을 때, 그들의 추종자는 산에 흩어져야한다; 로마는 70 년의 도시를 파괴했다.\n\n누가복음 21:20-21\n\n1 분에 Sabatina 학교에 가입하십시오. 합성 음성과 비교. #짧은"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient stone city walls at sunset"
-      }
+      },
+      "texto_en": "Jesus gave an exact signal to know when to flee an entire city.",
+      "texto_ar": "يسوع أعطى إشارة دقيقة لمعرفة متى للهروب من مدينة كاملة.",
+      "texto_zh": "耶稣给出了一个确切的信号,以知道何时可以逃离整个城市.",
+      "texto_ko": "예수는 전체 도시를 피할 때 정확한 신호를 받았습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "mountain path at dawn"
-      }
+      },
+      "texto_en": "Today's theme in lesson eleven is 'Aviso for disaster'. In Luke twenty-one, Jesus warns that Jerusalem will be destroyed and gives a sign: when you see Jerusalem besieged by armies, know that their devastation is near; then let those in Judea flee to the mountains. Jerusalem was destroyed by Rome in the year seventy. And the historian Eusebius of Caesarea records that the Christians of Jerusalem first left for the city of Pela. Listening to Jesus saved lives. His word is still the best warning. Comment «I hear Jesus».",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"أفيسو\" للكارثة في لوك 21، يحذر المسيح من أن القدس سوف تدمر وتعطي علامة: عندما ترى القدس تحاصرها الجيوش، تعرف أن دمارهم قريب، ثم تدع أولئك الموجودين في يهودا يهربون إلى الجبال. ودمرت روما القدس في عام السبعين. وتاريخ (إيوسيبيوس) من (قيصريا) يسجل أن مسيحيين القدس غادروا لأول مرة لمدينة (بيلا) الاستماع إلى المسيح أنقذ الأرواح. كلمته لا تزال أفضل تحذير. &quot; أسمع يسوع &quot; .",
+      "texto_zh": "今天11课的主题是\"灾难的阿维索\". 在\"路加二十一\"中,耶稣警告说耶路撒冷将被摧毁,并给出一个迹象:当你看到耶路撒冷被军队围困时,知道他们的毁灭已经临近;然后让犹大的人逃到山上. 耶路撒冷在70年被罗马摧毁. 而历史学家凯撒耶亚的尤塞比乌斯记载,耶路撒冷的基督徒首先前往佩拉城. 听耶稣的救赎 他的话仍然是最好的警告。 评论“我听到耶稣的声音”。",
+      "texto_ko": "오늘 수업의 주제는 ‘재난을 위한 아비스오’입니다. 루크 20-하나에서, 예수는 예루살렘이 파괴되고 서명을 제공 할 것이라고 경고합니다. 당신은 군대에 의해 예루살렘을 볼 때, 그들의 devastation이 가까이 있다는 것을 알고; 그 후 Judea의 산에 그들을하자. 예루살렘은 7 년 로마에 의해 파괴되었다. 그리고 시저아의 역사는 예루살렘의 기독교인이 Pela의 도시를 떠났음을 기록합니다. 예수가 생명을 구합니다. 그의 말은 여전히 최고의 경고입니다. 댓글 «나는 예수님을 듣고»."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
