@@ -1,30 +1,23 @@
-# Último reporte (2026-12-11 07:47 UTC)
+# Último reporte (2026-12-11 09:19 UTC)
 
 ## Subidos
-- parachique (espejo de mayordom): 2026-12-09-es-short1-segun-lo-que-tiene → https://youtu.be/kd8rWt2e0og
-- mayordom: 2026-12-09-es-short1-segun-lo-que-tiene: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-09-es-short1-segun-lo-que-tiene → https://youtu.be/3npV3vHVHPc
-- mayordom: 2026-12-09-es-short2-igualdad-del-mana: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-09-es-short2-igualdad-del-mana → https://youtu.be/gT1sEiUAarc
-- mayordom: 2026-12-09-es-sermon-siete-claves-2-corintios: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-09-es-sermon-siete-claves-2-corintios → https://youtu.be/pbk1_f-4Tag
-- mayordom: 2026-12-09-es-short3-honrado-ante-todos: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-09-es-short3-honrado-ante-todos → https://youtu.be/lZqvSCCFQz4
-- parachique (espejo de mayordom): 2026-12-10-es-short1-digno-de-su-salario → https://youtu.be/nQxheL8JAM4
-- mayordom: 2026-12-10-es-short1-digno-de-su-salario: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-10-es-short1-digno-de-su-salario → https://youtu.be/ILzhFkGf3oI
-- mayordom: 2026-12-10-es-short2-pablo-hacia-tiendas: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-10-es-short2-pablo-hacia-tiendas → https://youtu.be/XBVdsMk-Ru8
-- mayordom: 2026-12-10-es-analisis-pastor-predicar-gratis: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-10-es-analisis-pastor-predicar-gratis → https://youtu.be/TdixCSk8_AU
-- mayordom: 2026-12-10-es-short3-levitas-abandonaron: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-10-es-short3-levitas-abandonaron → https://youtu.be/evD3oMasm64
+- parachique (espejo de escuela-sabatica-es): 2026-12-06-es-short1-siete-vacas-y-un-aviso → https://youtu.be/_Hd02MKkAZU
+- escuela-sabatica-es: 2026-12-06-es-short1-siete-vacas-y-un-aviso: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-06-es-short1-siete-vacas-y-un-aviso → https://youtu.be/zglVgVxV9_Q
+- escola-sabatina-pt: 2026-12-06-pt-short1-sete-vacas-e-um-aviso: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-06-pt-short1-sete-vacas-e-um-aviso → https://youtu.be/_z_DpDh8qY0
+- escuela-sabatica-es: 2026-12-06-es-short2-cuando-veais-jerusalen-rodeada: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-06-es-short2-cuando-veais-jerusalen-rodeada → https://youtu.be/BjTaeyirFxU
+- escola-sabatina-pt: 2026-12-06-pt-short2-quando-virdes-jerusalem-sitiada: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-06-pt-short2-quando-virdes-jerusalem-sitiada → https://youtu.be/2JV1P94Yk-w
+- escuela-sabatica-es: 2026-12-06-es-short3-el-atalaya: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-06-es-short3-el-atalaya → https://youtu.be/aC9Fwy7Ag1c
+- escola-sabatina-pt: 2026-12-06-pt-short3-o-atalaia: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-06-pt-short3-o-atalaia → https://youtu.be/Qm-XwHO4kG0
+- parachique (espejo de escuela-sabatica-es): 2026-12-07-es-short1-debora-madre-en-israel → https://youtu.be/_ocRt_510hM
+- escuela-sabatica-es: 2026-12-07-es-short1-debora-madre-en-israel: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-07-es-short1-debora-madre-en-israel → https://youtu.be/NHxLl5xLSTU
+- escola-sabatina-pt: 2026-12-07-pt-short1-debora-mae-em-israel: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-07-pt-short1-debora-mae-em-israel → https://youtu.be/1sPeHYah8wc
 
 ## Fallos
-
-## Instagram/Facebook
-- mayordom: 2026-11-19-es-short3-pablo-y-la-ofrenda: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'mayordom__2026-11-19-es-short3-pablo-y-la-ofrenda.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
-- escuela-sabatica-es: 2026-11-19-es-short1-moises-profetas-salmos: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'escuela-sabatica-es__2026-11-19-es-short1-moises-profetas-salmos.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
-- escola-sabatina-pt: 2026-11-20-pt-short3-revisao-interpretacao-profetica: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'escola-sabatina-pt__2026-11-20-pt-short3-revisao-interpretacao-profetica.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
-- top10-redes: 2026-11-23-en-short-top10-africa-likes: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'top10-redes__2026-11-23-en-short-top10-africa-likes.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
-- cryptuline: 2026-11-23-es-short3-sentado-cigarrillo: Command '['gh', 'release', 'download', 'meta-cola', '-p', 'cryptuline__2026-11-23-es-short3-sentado-cigarrillo.mp4', '-D', '/home/runner/work/canales-agent/canales-agent/tmp_meta', '--clobber']' returned non-zero exit status 1.
