@@ -1,22 +1,22 @@
-# Último reporte (2026-12-11 09:56 UTC)
+# Último reporte (2026-12-11 10:44 UTC)
 
 ## Subidos
-- escuela-sabatica-es: 2026-12-07-es-short2-debora-y-barac: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-07-es-short2-debora-y-barac → https://youtu.be/mQdjkJ_FCQE
-- escola-sabatina-pt: 2026-12-07-pt-short2-debora-e-baraque: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-07-pt-short2-debora-e-baraque → https://youtu.be/Lwi6kVFd9vI
-- escuela-sabatica-es: 2026-12-07-es-short3-como-el-sol-cuando-sale: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-07-es-short3-como-el-sol-cuando-sale → https://youtu.be/QgRAM2CLAk4
-- escola-sabatina-pt: 2026-12-07-pt-short3-como-o-sol-quando-sai: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-07-pt-short3-como-o-sol-quando-sai → https://youtu.be/Lo5wzBb0Mfc
-- parachique (espejo de escuela-sabatica-es): 2026-12-08-es-short1-cuarenta-dias-ninive → https://youtu.be/rg4nzphvktE
-- escuela-sabatica-es: 2026-12-08-es-short1-cuarenta-dias-ninive: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-08-es-short1-cuarenta-dias-ninive → https://youtu.be/g7kfG_dbpJE
-- escola-sabatina-pt: 2026-12-08-pt-short1-quarenta-dias-ninive: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-08-pt-short1-quarenta-dias-ninive → https://youtu.be/Rn9-jq7WSKs
-- escuela-sabatica-es: 2026-12-08-es-short2-rasgad-vuestro-corazon: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-08-es-short2-rasgad-vuestro-corazon → https://youtu.be/kaovc2VBihI
-- escola-sabatina-pt: 2026-12-08-pt-short2-rasgai-o-vosso-coracao: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-08-pt-short2-rasgai-o-vosso-coracao → https://youtu.be/p2TTJSlYSLo
+- escuela-sabatica-es: 2026-12-08-es-short3-no-queriendo-que-ninguno-perezca: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-08-es-short3-no-queriendo-que-ninguno-perezca → https://youtu.be/xBwQaZlPJkw
+- escola-sabatina-pt: 2026-12-08-pt-short3-nao-querendo-que-nenhum-pereca: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-08-pt-short3-nao-querendo-que-nenhum-pereca → https://youtu.be/LUiA5Wvs3bQ
+- parachique (espejo de escuela-sabatica-es): 2026-12-09-es-short1-pensamientos-de-paz → https://youtu.be/X1jpPxTrRxw
+- escuela-sabatica-es: 2026-12-09-es-short1-pensamientos-de-paz: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-09-es-short1-pensamientos-de-paz → https://youtu.be/XbO7YKuHzzo
+- escola-sabatina-pt: 2026-12-09-pt-short1-pensamentos-de-paz: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-09-pt-short1-pensamentos-de-paz → https://youtu.be/miaBZdF5YC8
+- escuela-sabatica-es: 2026-12-09-es-short2-daniel-leyo-a-jeremias: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-09-es-short2-daniel-leyo-a-jeremias → https://youtu.be/PbREHXHsgfI
+- escola-sabatina-pt: 2026-12-09-pt-short2-daniel-leu-jeremias: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-09-pt-short2-daniel-leu-jeremias → https://youtu.be/V1M0waJynww
+- escuela-sabatica-es: 2026-12-09-es-short3-huesos-secos: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-09-es-short3-huesos-secos → https://youtu.be/AaiCOgQNW8Q
+- escola-sabatina-pt: 2026-12-09-pt-short3-ossos-secos: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-09-pt-short3-ossos-secos → https://youtu.be/2pFM9pRX4mI
 
 ## Fallos
