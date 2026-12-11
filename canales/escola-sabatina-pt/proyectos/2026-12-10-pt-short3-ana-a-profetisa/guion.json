@@ -46,9 +46,27 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-11T01:30:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A prophetess who waited her whole life 🙏 #shorts",
+        "description": "Luke 2:36-38 introduces Anna, an elderly prophetess who served in the temple with fasting and prayer and spoke of the child Jesus to those who were waiting for redemption. Luke 2:36-38 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "نبية انتظرت طوال حياتها 🙏 #shorts",
+        "description": "يقدم إنجيل لوقا 2: 36-38 حنة، وهي نبية عجوز كانت تخدم في الهيكل بالصوم والصلاة وتحدثت عن الطفل يسوع لأولئك الذين كانوا ينتظرون الخلاص. لوقا 2: 36-38 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一位等待了一生的女先知 🙏 #shorts",
+        "description": "路加福音 2:36-38 介绍了年迈的女先知亚拿，她禁食祷告，在圣殿里侍奉，并向那些盼望救赎的人讲述了婴孩耶稣的事。路加福音 2:36-38 订阅，1 分钟内即可获得更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "평생을 기다려 온 여선지자 🙏 #shorts",
+        "description": "누가복음 2:36-38은 금식과 기도로 성전에서 섬기며 구속을 기다리는 사람들에게 어린 예수님에 대해 이야기한 노령의 여선지자 안나를 소개합니다. 누가복음 2:36-38 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient temple columns morning light"
-      }
+      },
+      "texto_en": "A woman spent years in the temple, praying and waiting. One day, her wait was over.",
+      "texto_ar": "قضت امرأة سنوات في الهيكل، تصلي وتنتظر. في أحد الأيام، انتهى انتظارها.",
+      "texto_zh": "一位女士在寺庙里度过了数年时光，祈祷并等待。有一天，她的等待结束了。",
+      "texto_ko": "한 여인이 성전에서 기도하며 기다리며 수년을 보냈습니다. 어느 날, 그녀의 기다림은 끝났습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "candle burning in quiet room"
-      }
+      },
+      "texto_en": "Today's theme in lesson eleven is \"A prophet for the time of waiting.\" Luke 2 introduces Anna, a prophetess of a very advanced age. She never left the temple, worshiping night and day with fasting and prayer. When Joseph and Mary brought the child Jesus to the temple, Anna arrived at that very moment, gave thanks to God, and spoke of the child to all who were waiting for the redemption of Jerusalem. Her waiting was not in vain: she ended up seeing the Savior. Your waiting is not in vain either. Comment “I’m waiting.”",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"نبية في زمن الانتظار\". يقدم إنجيل لوقا الإصحاح الثاني حنة، وهي نبية في سن متقدمة جدًا. لم تكن تغادر الهيكل، وكانت تعبد الله ليلًا ونهارًا بالصوم والصلاة. عندما أحضر يوسف ومريم الطفل يسوع إلى الهيكل، جاءت حنة في تلك الساعة بالذات، وحمدت الله وتحدثت عن الطفل لكل الذين كانوا ينتظرون خلاص أورشليم. لم يكن انتظارها عبثًا: انتهى بها الأمر برؤية المخلّص. انتظارك أيضًا ليس عبثًا. علّق بكلمة \"أنا أنتظر\".",
+      "texto_zh": "第十一课的今日主题是“等待时期的先知”。路加福音第二章介绍了年事已高的女先知亚拿。她常在圣殿里，昼夜以禁食和祷告敬拜上帝。当约瑟和马利亚带着婴孩耶稣来到圣殿时，安娜正好也到了那里。她感谢上帝，并向所有盼望耶路撒冷得救赎的人讲述了这个婴孩。她的等待并非徒劳：最终她见到了救主。 您的等待也不会徒劳无功。请评论“我在等待”。",
+      "texto_ko": "제11과에서 오늘의 주제는 '기다림의 시대를 위한 예언자'입니다. 누가복음 2장은 매우 연로한 여선지자 안나를 소개합니다. 그녀는 성전을 떠나지 않고 밤낮으로 금식과 기도로 예배했습니다. 요셉과 마리아가 아기 예수를 성전에 데려왔을 때, 마침 안나가 와서 하느님께 감사를 드리고 예루살렘의 구원을 기다리는 모든 사람에게 그 아기에 대해 이야기했습니다. 그녀의 기다림은 헛되지 않았습니다. 마침내 구주를 보게 되었습니다. 여러분의 기다림도 헛되지 않습니다. '나는 기다립니다'라고 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
