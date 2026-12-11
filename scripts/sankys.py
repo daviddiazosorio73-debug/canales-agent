@@ -158,6 +158,49 @@ def meta_reels(cola):
         return
 
 
+# Páginas extra de Facebook (orden del Fundador, 11-dic-2026): 1-2 Reels de Sankys al día, solo de aquí en adelante.
+# Se usa la llave de MayorDom (ya tiene asignadas esas Páginas). El perfil personal no se puede: la API de Meta no publica en perfiles.
+EXTRA_FB = {"iasd": ("947670215326110", "Iglesia Adventista San Luis"),
+            "club": ("595880837242385", "Club de Aventureros y Conquistadores Josué")}
+EXTRA_DESDE = "2026-12-11T15:00:00Z"
+EXTRA_TIPOS = ("coleccion", "app")  # 1 de cada tipo por día de Lima = 2 diarios
+
+
+def meta_extra(cola):
+    tok = os.environ.get("META_PAGE_TOKEN_MAYORDOM")
+    if not tok:
+        print("Meta extra: falta META_PAGE_TOKEN_MAYORDOM; no se publica en San Luis ni en el club.")
+        return
+    import meta
+    import sankys_gen
+    dia = lambda it: (fecha(it["publicar_en"]) - timedelta(hours=5)).date()  # noqa: E731
+    for clave, (pagina, nombre) in EXTRA_FB.items():
+        try:
+            pid, _, ptok = meta.ids(tok, pagina)
+        except Exception as e:
+            print(f"Meta extra: no pude abrir «{nombre}»:", meta.limpio(str(e))[:200]); continue
+        for it in sorted(cola, key=lambda x: x["publicar_en"]):
+            t = fecha(it["publicar_en"])
+            tipo = it["clave"].rsplit("-", 1)[-1]
+            if (tipo not in EXTRA_TIPOS or it["publicar_en"] < EXTRA_DESDE or t > ahora()
+                    or t < ahora() - timedelta(hours=ATRASO_MAX_H)):
+                continue
+            ex = it.setdefault("extra_fb", {})
+            if ex.get(clave) or ex.get(clave + "_intentos", 0) >= 3:
+                continue
+            if any(o is not it and (o.get("extra_fb") or {}).get(clave) and dia(o) == dia(it)
+                   and o["clave"].rsplit("-", 1)[-1] == tipo for o in cola):
+                continue  # ya salió el de este tipo hoy en esa Página
+            texto = (it.get("texto_reel") or it["descripcion"]).replace("d=yt", "d=" + clave)
+            try:
+                ex[clave] = meta.reel_facebook(pid, ptok, sankys_gen.asegurar_video(it), texto)
+                print(f"Meta extra OK {nombre}", it["clave"], ex[clave])
+            except Exception as e:
+                ex[clave + "_intentos"] = ex.get(clave + "_intentos", 0) + 1
+                print(f"Meta extra: error {nombre}", it["clave"], meta.limpio(str(e))[:200])
+            guardar(cola)
+
+
 def rehacer(cola):
     """REHACER=1: borra de YouTube los Shorts aún no publicados para volver a subirlos (p. ej. música nueva)."""
     rt, cid = os.environ.get("REFRESH_TOKEN_SANKYS"), os.environ.get("GOOGLE_CLIENT_ID_B")
@@ -195,6 +238,7 @@ if __name__ == "__main__":
     guardar(cola)
     youtube(cola)
     meta_reels(cola)
+    meta_extra(cola)
     # limpieza: la cola guarda 35 días de historial (el plan no repite productos en 30 días)
     lim = ahora() - timedelta(days=35)
     cola[:] = [it for it in cola if fecha(it["publicar_en"]) >= lim]

@@ -34,6 +34,7 @@ jobs:
           GOOGLE_CLIENT_SECRET_B: ${{ secrets.GOOGLE_CLIENT_SECRET_B }}
           REFRESH_TOKEN_SANKYS: ${{ secrets.REFRESH_TOKEN_SANKYS }}
           META_PAGE_TOKEN_SANKYS: ${{ secrets.META_PAGE_TOKEN_SANKYS }}
+          META_PAGE_TOKEN_MAYORDOM: ${{ secrets.META_PAGE_TOKEN_MAYORDOM }}
           REHACER: ${{ github.event.inputs.rehacer || '0' }}
         run: python scripts/sankys.py
 
