@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-09T12:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The promise God made at the worst possible time 🕊️ #shorts",
+        "description": "Jeremiah 29:10–11, written to the exiles in Babylon, announces seventy years of exile and promises thoughts of peace and a future with hope. Jeremiah 29:10–11 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "A promessa que Deus fez no pior momento 🕊️ #shorts",
+        "description": "Jeremias 29:10-11, escrito aos exilados na Babilônia, anuncia setenta anos de exílio e promete pensamentos de paz e um futuro com esperança. Jeremias 29:10-11 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الوعد الذي قطعه الله في أسوأ الأوقات 🕊️ #shorts",
+        "description": "إرميا 29: 10-11، المكتوب للمنفين في بابل، يعلن عن سبعين عامًا من المنفى ويعد بأفكار السلام ومستقبل مليء بالأمل. إرميا 29: 10-11 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "上帝在最艰难的时刻所作的应许 🕊️ #shorts",
+        "description": "耶利米书 29:10-11 写给被掳到巴比伦的人，宣告了七十年的流亡，并应许赐平安的意念和有指望的未来。耶利米书 29:10-11 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "가장 힘든 시기에 하나님께서 주신 약속 🕊️ #shorts",
+        "description": "바빌론의 포로들에게 보내진 예레미야 29장 10~11절은 70년의 포로 생활을 예고하고 평안을 생각하는 마음과 소망이 있는 미래를 약속합니다. 예레미야 29:10-11 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "road through desert toward horizon at dawn"
-      }
+      },
+      "texto_en": "One of the most quoted verses in the Bible was written for people in exile.",
+      "texto_pt": "Um dos versículos mais citados da Bíblia foi escrito para pessoas que estavam no exílio.",
+      "texto_ar": "واحدة من أكثر الآيات اقتباسًا في الكتاب المقدس كُتبت للناس في المنفى.",
+      "texto_zh": "圣经中最常被引用的经文之一是写给流亡者看的。",
+      "texto_ko": "성경에서 가장 많이 인용되는 구절 중 하나는 유배 중인 사람들을 위해 기록되었습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "letter paper old parchment with quill"
-      }
+      },
+      "texto_en": "Today's topic in lesson eleven is \"Hope in Exile.\" Jeremiah 29 is a letter to the Jews taken to Babylon. God tells them that the exile would last seventy years, and then he would bring them back. And in verse eleven, He promises: For I know the plans I have for you, declares the LORD, plans for welfare and not for evil, to give you a future and a hope. It was not said on a happy day, but in the midst of loss. If you are far from what you love, God also has plans for peace for you. Comment on \"Plans for peace.\"",
+      "texto_pt": "O tema de hoje na lição onze é \"Esperança no exílio\". Jeremias 29 é uma carta aos judeus levados para a Babilônia. Deus lhes diz que o exílio duraria setenta anos e, depois, Ele os faria voltar. E no versículo onze Ele promete: Porque eu sei os pensamentos que tenho a vosso respeito, pensamentos de paz e não de mal, para vos dar o futuro que esperais. Isso não foi dito em um dia feliz, mas em meio à perda. Se você está longe do que ama, Deus também tem planos de paz para você. Comente \"Planos de paz\".",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"الرجاء في المنفى\". إرميا الإصحاح التاسع والعشرون هو رسالة إلى اليهود الذين تم أسرهم إلى بابل. يخبرهم الله أن السبي سيستمر سبعين عامًا، وبعد ذلك سيعيدهم. وفي الآية الحادية عشرة، يعدهم: \"لأني أعرف الأفكار التي أفكر بها من جهتكم، أفكار سلام لا شرّ، لأعطيكم مستقبلًا ورجاءً\". لم يُقال ذلك في يوم سعيد، بل في خضم الفقدان. إذا كنت بعيدًا عما تحب، فإن الله لديه أيضًا خطط سلام لك. علّق بكلمة \"خطط السلام\".",
+      "texto_zh": "第十一课的今天主题是“流亡中的希望”。耶利米书第二十九章是一封写给被掳到巴比伦的犹太人的信。神告诉他们，流亡将持续七十年，然后祂会让他们归来。在第11节中，祂应许说：“我知道我向你们所怀的意念是赐平安的意念，不是降灾祸的意念，要叫你们末后有指望。” 这句话不是在欢乐的日子说的，而是在失去亲人的悲痛中说的。 如果你远离所爱之人，上帝也为你安排了平安的计划。请评论“和平的计划”。",
+      "texto_ko": "오늘 11과에서 다룰 주제는 '유배 중의 소망'입니다. 예레미야 29장은 바빌론으로 끌려간 유대인들에게 보내는 편지입니다. 하나님께서는 그들에게 포로 생활이 70년 동안 지속될 것이며, 그 후 그들을 돌아오게 하실 것이라고 말씀하십니다. 그리고 11절에서 하나님께서는 이렇게 약속하십니다. 이는 내가 너희를 향한 나의 생각을 알고 있나니 이는 재앙이 아니라 평안이요 너희가 나에게 바라는 것을 너희에게 주리라. 이 말씀은 기쁜 날에 하신 것이 아니라 상실의 한가운데에서 하신 것입니다. 여러분이 사랑하는 것들로부터 멀리 떨어져 있더라도, 하나님께서는 여러분을 위한 평안의 계획을 가지고 계십니다. '평화의 계획'에 대해 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
