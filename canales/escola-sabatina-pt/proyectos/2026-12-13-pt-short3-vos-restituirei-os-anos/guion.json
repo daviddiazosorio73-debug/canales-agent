@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-14T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "God promises to restore the lost years 🌱 #shorts",
+        "description": "In Joel 2:25-26, after a plague of locusts, God promises to restore the lost years to his people when he returns. Joel 1:4; Joel 2:25-26 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "الله يعد بإعادة السنوات الضائعة 🌱 #shorts",
+        "description": "في سفر يوئيل 2: 25-26، بعد وباء الجراد، يعد الله برد السنوات الضائعة لشعبه عند عودته. يوئيل 1: 4؛ يوئيل 2: 25-26 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "上帝应许归还失去的岁月 🌱 #shorts",
+        "description": "在约珥书 2:25-26 中，蝗灾过后，神应许祂再来时将归还祂子民所失去的年日。约珥书 1:4；约珥书 2:25-26 订阅，即可在 1 分钟内了解更多安息日学的内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께서는 잃어버린 세월을 돌려주시겠다고 약속하십니다 🌱 #shorts",
+        "description": "요엘 2:25-26에서 메뚜기 재앙 이후 하나님께서는 그분이 돌아오실 때 그분의 백성에게 잃어버린 세월을 돌려주겠다고 약속하십니다. 요엘 1:4; 요엘 2:25-26 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "green sprout in dry cracked soil"
-      }
+      },
+      "texto_en": "Do you feel like you've lost years of your life? Joel has a promise for you.",
+      "texto_ar": "هل تشعر أنك أضعت سنوات من حياتك؟ لدى جويل وعد لك.",
+      "texto_zh": "您是否觉得虚度了自己的人生岁月？乔尔向您做出一个承诺。",
+      "texto_ko": "인생의 몇 년을 잃었다고 느끼시나요? 요엘이 여러분에게 약속을 드립니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "lush green field after rain"
-      }
+      },
+      "texto_en": "Today's theme in Lesson Twelve is \"The Promise of Joel.\" The Book of Joel begins with a plague of locusts that devoured the fields of Israel. Everything was devastated. But when the people turn back to God, the promise of Joel 2:25 comes: I will restore to you the years that the swarming locust has eaten. And then: You will eat abundantly and be satisfied, and you will praise the name of the Lord. God not only forgives; he also restores. What seemed lost can bear fruit again in his hands. Comment «Restore».",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"وعد يوئيل\". يبدأ سفر يوئيل بوَبة الجراد التي التهمت حقول إسرائيل. دُمر كل شيء. ولكن عندما يعود الشعب إلى الله، تأتي وعد يوئيل 2: 25: \"وأعوِّضكم عن السنين التي أكلها الجراد\". ثم: ستأكلون حتى الشبع وتشبعون، وتمجدون اسم الرب. الله لا يغفر فحسب: بل يرمم أيضًا. ما بدا أنه قد ضاع يمكن أن يعود ليؤتي ثماره بين يديه. علق بكلمة \"استعادة\".",
+      "texto_zh": "第十二课的今日主题是“约珥的应许”。约珥书以蝗虫灾害为开篇，蝗虫吞噬了以色列的田野。一切都被摧毁了。但当人民归向天主时，约珥书第二章第二十五节的应许就实现了：我必将蝗虫所吃的那些年归还你们。然后：你们必多吃而得饱，并赞美耶和华你们神的名。上帝不仅宽恕，祂还会使人复原。 看似已失去的东西，在他手中可能会再次结出果实。请评论“恢复”。",
+      "texto_ko": "제12과에서 오늘 다룰 주제는 '요엘의 약속'입니다. 요엘서는 이스라엘의 들판을 휩쓸어 버린 메뚜기 떼의 재앙으로 시작합니다. 모든 것이 황폐해졌습니다. 그러나 백성이 하느님께로 돌아왔을 때, 요엘 2장 25절의 약속이 이루어졌습니다. \"메뚜기 떼가 먹어 치운 햇수를 내가 너희에게 돌려주겠다.\" 그리고 이어지는 말씀: 너희가 배불리 먹고 흡족히 먹고 너희 하나님 여호와의 이름을 찬송하리니. 하느님께서는 용서하실 뿐만 아니라 회복시켜 주십니다. 잃어버린 것 같았던 것이 그분의 손에서 다시 열매를 맺을 수 있습니다. '회복'에 대해 의견을 남겨 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
