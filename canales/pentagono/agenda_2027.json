@@ -1,0 +1,675 @@
+{
+ "estado": "aprobado por el Fundador 11-dic-2026",
+ "produccion": "doble desde 4-ene-2027: largos lunes y jueves 19:00 Lima (00:00Z mar y vie) + Shorts lunes a sábado 07:30 Lima (12:30Z)",
+ "reglas": "Fuentes oficiales: MINEM, OSINERGMIN, SUNAFIL, MTC, OIT, MSHA, El Peruano; organismos internacionales para casos de otros países. Cifras con año y enlace. REINFO: neutral, sin opinión propia. No reemplaza la capacitación obligatoria.",
+ "meses": {
+  "2027-01": [
+   "Lluvias en la sierra: tormentas eléctricas y huaicos",
+   "Carreteras mineras y de altura: bermas, pendientes y frenado"
+  ],
+  "2027-02": [
+   "IPERC, PETS y PETAR en la práctica",
+   "Derechos y deberes del trabajador minero (DS 024-2016-EM, OIT C176)"
+  ],
+  "2027-03": [
+   "Fatiga y somnolencia al volante (MTC, solo lo verificado)",
+   "Heladas, friaje y mal de altura"
+  ],
+  "2027-04": [
+   "Primeros auxilios básicos en mina y carretera (sin reemplazar la capacitación)",
+   "Ventilación y gases en minería subterránea"
+  ],
+  "2027-05": [
+   "Desprendimiento de rocas: sostenimiento e inspección",
+   "Maquinaria en movimiento y camiones de acarreo (MSHA, Osinergmin)"
+  ],
+  "2027-06": [
+   "Explosivos y polvorines: normas y prevención",
+   "Viajes y fin de la temporada de lluvias: carretera, alcohol cero, cansancio"
+  ],
+  "2027-07": [
+   "Seguimiento del REINFO en el Perú (normas verificadas, posturas de cada lado)"
+  ],
+  "2027-08": [
+   "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL)"
+  ],
+  "2027-09": [
+   "Actualización para pequeños productores mineros y mineros artesanales"
+  ],
+  "2027-10": [
+   "Casos positivos de minería artesanal en otros países (fuentes oficiales y organismos internacionales)"
+  ],
+  "2027-11": [
+   "Coexistencia de minería, agro y turismo: casos documentados"
+  ],
+  "2027-12": [
+   "Minería artesanal marítima: oro en playas y ríos costeros, y minería en el fondo marino"
+  ]
+ },
+ "semanas": [
+  {
+   "semana_lunes": "2027-01-04",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Lluvias en la sierra: tormentas eléctricas y huaicos"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Carreteras mineras y de altura: bermas, pendientes y frenado"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-01-11",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Lluvias en la sierra: tormentas eléctricas y huaicos"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Carreteras mineras y de altura: bermas, pendientes y frenado"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-01-18",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Lluvias en la sierra: tormentas eléctricas y huaicos"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Carreteras mineras y de altura: bermas, pendientes y frenado"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-01-25",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Lluvias en la sierra: tormentas eléctricas y huaicos"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Carreteras mineras y de altura: bermas, pendientes y frenado"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-02-01",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "IPERC, PETS y PETAR en la práctica"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Derechos y deberes del trabajador minero (DS 024-2016-EM, OIT C176)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-02-08",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "IPERC, PETS y PETAR en la práctica"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Derechos y deberes del trabajador minero (DS 024-2016-EM, OIT C176)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-02-15",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "IPERC, PETS y PETAR en la práctica"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Derechos y deberes del trabajador minero (DS 024-2016-EM, OIT C176)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-02-22",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "IPERC, PETS y PETAR en la práctica"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Derechos y deberes del trabajador minero (DS 024-2016-EM, OIT C176)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-01",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Fatiga y somnolencia al volante (MTC, solo lo verificado)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Heladas, friaje y mal de altura"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-08",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Fatiga y somnolencia al volante (MTC, solo lo verificado)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Heladas, friaje y mal de altura"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-15",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Fatiga y somnolencia al volante (MTC, solo lo verificado)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Heladas, friaje y mal de altura"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-22",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Fatiga y somnolencia al volante (MTC, solo lo verificado)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Heladas, friaje y mal de altura"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-29",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Fatiga y somnolencia al volante (MTC, solo lo verificado)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Heladas, friaje y mal de altura"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-04-05",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Primeros auxilios básicos en mina y carretera (sin reemplazar la capacitación)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Ventilación y gases en minería subterránea"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-04-12",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Primeros auxilios básicos en mina y carretera (sin reemplazar la capacitación)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Ventilación y gases en minería subterránea"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-04-19",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Primeros auxilios básicos en mina y carretera (sin reemplazar la capacitación)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Ventilación y gases en minería subterránea"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-04-26",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Primeros auxilios básicos en mina y carretera (sin reemplazar la capacitación)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Ventilación y gases en minería subterránea"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-03",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Desprendimiento de rocas: sostenimiento e inspección"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Maquinaria en movimiento y camiones de acarreo (MSHA, Osinergmin)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-10",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Desprendimiento de rocas: sostenimiento e inspección"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Maquinaria en movimiento y camiones de acarreo (MSHA, Osinergmin)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-17",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Desprendimiento de rocas: sostenimiento e inspección"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Maquinaria en movimiento y camiones de acarreo (MSHA, Osinergmin)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-24",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Desprendimiento de rocas: sostenimiento e inspección"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Maquinaria en movimiento y camiones de acarreo (MSHA, Osinergmin)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-31",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Desprendimiento de rocas: sostenimiento e inspección"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Maquinaria en movimiento y camiones de acarreo (MSHA, Osinergmin)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-06-07",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Explosivos y polvorines: normas y prevención"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Viajes y fin de la temporada de lluvias: carretera, alcohol cero, cansancio"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-06-14",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Explosivos y polvorines: normas y prevención"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Viajes y fin de la temporada de lluvias: carretera, alcohol cero, cansancio"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-06-21",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Explosivos y polvorines: normas y prevención"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Viajes y fin de la temporada de lluvias: carretera, alcohol cero, cansancio"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-06-28",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Explosivos y polvorines: normas y prevención"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Viajes y fin de la temporada de lluvias: carretera, alcohol cero, cansancio"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-07-05",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Seguimiento del REINFO en el Perú (normas verificadas, posturas de cada lado)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Seguimiento del REINFO en el Perú (normas verificadas, posturas de cada lado) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-07-12",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Seguimiento del REINFO en el Perú (normas verificadas, posturas de cada lado)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Seguimiento del REINFO en el Perú (normas verificadas, posturas de cada lado) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-07-19",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Seguimiento del REINFO en el Perú (normas verificadas, posturas de cada lado)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Seguimiento del REINFO en el Perú (normas verificadas, posturas de cada lado) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-07-26",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Seguimiento del REINFO en el Perú (normas verificadas, posturas de cada lado)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Seguimiento del REINFO en el Perú (normas verificadas, posturas de cada lado) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-02",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-09",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-16",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-23",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-30",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Nuevas normas mineras (El Peruano, MINEM, Osinergmin, SUNAFIL) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-09-06",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Actualización para pequeños productores mineros y mineros artesanales"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Actualización para pequeños productores mineros y mineros artesanales (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-09-13",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Actualización para pequeños productores mineros y mineros artesanales"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Actualización para pequeños productores mineros y mineros artesanales (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-09-20",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Actualización para pequeños productores mineros y mineros artesanales"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Actualización para pequeños productores mineros y mineros artesanales (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-09-27",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Actualización para pequeños productores mineros y mineros artesanales"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Actualización para pequeños productores mineros y mineros artesanales (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-10-04",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Casos positivos de minería artesanal en otros países (fuentes oficiales y organismos internacionales)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Casos positivos de minería artesanal en otros países (fuentes oficiales y organismos internacionales) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-10-11",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Casos positivos de minería artesanal en otros países (fuentes oficiales y organismos internacionales)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Casos positivos de minería artesanal en otros países (fuentes oficiales y organismos internacionales) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-10-18",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Casos positivos de minería artesanal en otros países (fuentes oficiales y organismos internacionales)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Casos positivos de minería artesanal en otros países (fuentes oficiales y organismos internacionales) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-10-25",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Casos positivos de minería artesanal en otros países (fuentes oficiales y organismos internacionales)"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Casos positivos de minería artesanal en otros países (fuentes oficiales y organismos internacionales) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-01",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-08",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-15",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-22",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-29",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Coexistencia de minería, agro y turismo: casos documentados (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-12-06",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Minería artesanal marítima: oro en playas y ríos costeros, y minería en el fondo marino"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Minería artesanal marítima: oro en playas y ríos costeros, y minería en el fondo marino (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-12-13",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Minería artesanal marítima: oro en playas y ríos costeros, y minería en el fondo marino"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Minería artesanal marítima: oro en playas y ríos costeros, y minería en el fondo marino (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-12-20",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Minería artesanal marítima: oro en playas y ríos costeros, y minería en el fondo marino"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Minería artesanal marítima: oro en playas y ríos costeros, y minería en el fondo marino (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-12-27",
+   "largo_1": {
+    "dia": "lunes",
+    "tema": "Minería artesanal marítima: oro en playas y ríos costeros, y minería en el fondo marino"
+   },
+   "largo_2": {
+    "dia": "jueves",
+    "tema": "Minería artesanal marítima: oro en playas y ríos costeros, y minería en el fondo marino (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  }
+ ]
+}

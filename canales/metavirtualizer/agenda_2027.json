@@ -1,0 +1,675 @@
+{
+ "estado": "aprobado por el Fundador 11-dic-2026 (canal aún inactivo: falta youtube_id y llave)",
+ "produccion": "doble: largos miércoles y domingo 20:00 Lima (01:00Z jue y lun) + Shorts lunes a sábado 12:30 Lima (17:30Z)",
+ "reglas": "Actualidad: la noticia verificada de la semana manda sobre el eje. Fuentes primarias. Prohibido recomendar comprar o vender, precios, promocionar tokens, exchanges o NFT, prometer ganancias. Red Cryptuline solo aquí (nunca en el canal Cryptuline de salud), con el material que entregue el Fundador; no se publican saldos, unidades internas ni redención. Aviso: «Contenido informativo; no es asesoría financiera, tributaria ni legal».",
+ "meses": {
+  "2027-01": [
+   "Balance normativo 2026 y lo que se espera en 2027 (Perú, UE, EE. UU.)",
+   "Tokenización de activos reales: qué es y quién la regula"
+  ],
+  "2027-02": [
+   "Fiscalización tributaria de criptoactivos: reportes e intercambio de información",
+   "Stablecoins: reservas, auditorías y reglas (MiCA, EE. UU.)"
+  ],
+  "2027-03": [
+   "Incidentes atribuidos a IA autónoma (CONFIRMADO / ATRIBUIDO / NO VERIFICADO)",
+   "MiCA tras la transición: autorizaciones y sanciones"
+  ],
+  "2027-04": [
+   "Exchanges e insolvencias: qué pasa con los fondos de los clientes",
+   "Regla de viaje en el Perú (Res. SBS 02648-2024, cap. VIII)"
+  ],
+  "2027-05": [
+   "Monedas digitales de bancos centrales (BIS, FMI)",
+   "IA y finanzas: bots de trading, fraudes y lo que dicen los reguladores"
+  ],
+  "2027-06": [
+   "Tokenización inmobiliaria y de bonos: casos y límites legales",
+   "Balance del semestre: normas, incidentes y fiscalización"
+  ],
+  "2027-07": [
+   "Por qué las blockchains no lograron escalabilidad global"
+  ],
+  "2027-08": [
+   "Las falencias de las blockchains"
+  ],
+  "2027-09": [
+   "Qué prometen las postblockchains"
+  ],
+  "2027-10": [
+   "Lo que prepara la Red Cryptuline (adelanto, sin contarlo todo; sin tokens, ventas ni promesas de ganancia)"
+  ],
+  "2027-11": [
+   "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales)"
+  ],
+  "2027-12": [
+   "Balance 2027 y Red Cryptuline"
+  ]
+ },
+ "semanas": [
+  {
+   "semana_lunes": "2027-01-04",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Balance normativo 2026 y lo que se espera en 2027 (Perú, UE, EE. UU.)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Tokenización de activos reales: qué es y quién la regula"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-01-11",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Balance normativo 2026 y lo que se espera en 2027 (Perú, UE, EE. UU.)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Tokenización de activos reales: qué es y quién la regula"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-01-18",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Balance normativo 2026 y lo que se espera en 2027 (Perú, UE, EE. UU.)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Tokenización de activos reales: qué es y quién la regula"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-01-25",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Balance normativo 2026 y lo que se espera en 2027 (Perú, UE, EE. UU.)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Tokenización de activos reales: qué es y quién la regula"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-02-01",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Fiscalización tributaria de criptoactivos: reportes e intercambio de información"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Stablecoins: reservas, auditorías y reglas (MiCA, EE. UU.)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-02-08",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Fiscalización tributaria de criptoactivos: reportes e intercambio de información"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Stablecoins: reservas, auditorías y reglas (MiCA, EE. UU.)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-02-15",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Fiscalización tributaria de criptoactivos: reportes e intercambio de información"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Stablecoins: reservas, auditorías y reglas (MiCA, EE. UU.)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-02-22",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Fiscalización tributaria de criptoactivos: reportes e intercambio de información"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Stablecoins: reservas, auditorías y reglas (MiCA, EE. UU.)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-01",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Incidentes atribuidos a IA autónoma (CONFIRMADO / ATRIBUIDO / NO VERIFICADO)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "MiCA tras la transición: autorizaciones y sanciones"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-08",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Incidentes atribuidos a IA autónoma (CONFIRMADO / ATRIBUIDO / NO VERIFICADO)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "MiCA tras la transición: autorizaciones y sanciones"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-15",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Incidentes atribuidos a IA autónoma (CONFIRMADO / ATRIBUIDO / NO VERIFICADO)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "MiCA tras la transición: autorizaciones y sanciones"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-22",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Incidentes atribuidos a IA autónoma (CONFIRMADO / ATRIBUIDO / NO VERIFICADO)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "MiCA tras la transición: autorizaciones y sanciones"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-03-29",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Incidentes atribuidos a IA autónoma (CONFIRMADO / ATRIBUIDO / NO VERIFICADO)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "MiCA tras la transición: autorizaciones y sanciones"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-04-05",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Exchanges e insolvencias: qué pasa con los fondos de los clientes"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Regla de viaje en el Perú (Res. SBS 02648-2024, cap. VIII)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-04-12",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Exchanges e insolvencias: qué pasa con los fondos de los clientes"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Regla de viaje en el Perú (Res. SBS 02648-2024, cap. VIII)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-04-19",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Exchanges e insolvencias: qué pasa con los fondos de los clientes"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Regla de viaje en el Perú (Res. SBS 02648-2024, cap. VIII)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-04-26",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Exchanges e insolvencias: qué pasa con los fondos de los clientes"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Regla de viaje en el Perú (Res. SBS 02648-2024, cap. VIII)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-03",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Monedas digitales de bancos centrales (BIS, FMI)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "IA y finanzas: bots de trading, fraudes y lo que dicen los reguladores"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-10",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Monedas digitales de bancos centrales (BIS, FMI)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "IA y finanzas: bots de trading, fraudes y lo que dicen los reguladores"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-17",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Monedas digitales de bancos centrales (BIS, FMI)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "IA y finanzas: bots de trading, fraudes y lo que dicen los reguladores"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-24",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Monedas digitales de bancos centrales (BIS, FMI)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "IA y finanzas: bots de trading, fraudes y lo que dicen los reguladores"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-05-31",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Monedas digitales de bancos centrales (BIS, FMI)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "IA y finanzas: bots de trading, fraudes y lo que dicen los reguladores"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-06-07",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Tokenización inmobiliaria y de bonos: casos y límites legales"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Balance del semestre: normas, incidentes y fiscalización"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-06-14",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Tokenización inmobiliaria y de bonos: casos y límites legales"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Balance del semestre: normas, incidentes y fiscalización"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-06-21",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Tokenización inmobiliaria y de bonos: casos y límites legales"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Balance del semestre: normas, incidentes y fiscalización"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-06-28",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Tokenización inmobiliaria y de bonos: casos y límites legales"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Balance del semestre: normas, incidentes y fiscalización"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-07-05",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Por qué las blockchains no lograron escalabilidad global"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Por qué las blockchains no lograron escalabilidad global (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-07-12",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Por qué las blockchains no lograron escalabilidad global"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Por qué las blockchains no lograron escalabilidad global (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-07-19",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Por qué las blockchains no lograron escalabilidad global"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Por qué las blockchains no lograron escalabilidad global (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-07-26",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Por qué las blockchains no lograron escalabilidad global"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Por qué las blockchains no lograron escalabilidad global (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-02",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Las falencias de las blockchains"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Las falencias de las blockchains (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-09",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Las falencias de las blockchains"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Las falencias de las blockchains (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-16",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Las falencias de las blockchains"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Las falencias de las blockchains (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-23",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Las falencias de las blockchains"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Las falencias de las blockchains (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-08-30",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Las falencias de las blockchains"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Las falencias de las blockchains (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-09-06",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Qué prometen las postblockchains"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Qué prometen las postblockchains (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-09-13",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Qué prometen las postblockchains"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Qué prometen las postblockchains (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-09-20",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Qué prometen las postblockchains"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Qué prometen las postblockchains (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-09-27",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Qué prometen las postblockchains"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Qué prometen las postblockchains (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-10-04",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Lo que prepara la Red Cryptuline (adelanto, sin contarlo todo; sin tokens, ventas ni promesas de ganancia)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Lo que prepara la Red Cryptuline (adelanto, sin contarlo todo; sin tokens, ventas ni promesas de ganancia) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-10-11",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Lo que prepara la Red Cryptuline (adelanto, sin contarlo todo; sin tokens, ventas ni promesas de ganancia)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Lo que prepara la Red Cryptuline (adelanto, sin contarlo todo; sin tokens, ventas ni promesas de ganancia) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-10-18",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Lo que prepara la Red Cryptuline (adelanto, sin contarlo todo; sin tokens, ventas ni promesas de ganancia)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Lo que prepara la Red Cryptuline (adelanto, sin contarlo todo; sin tokens, ventas ni promesas de ganancia) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-10-25",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Lo que prepara la Red Cryptuline (adelanto, sin contarlo todo; sin tokens, ventas ni promesas de ganancia)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Lo que prepara la Red Cryptuline (adelanto, sin contarlo todo; sin tokens, ventas ni promesas de ganancia) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-01",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-08",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-15",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-22",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-11-29",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales)"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Nuestros papers: presentación y lectura (Zenodo/SSRN/arXiv, solo datos reales) (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-12-06",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Balance 2027 y Red Cryptuline"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Balance 2027 y Red Cryptuline (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-12-13",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Balance 2027 y Red Cryptuline"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Balance 2027 y Red Cryptuline (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-12-20",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Balance 2027 y Red Cryptuline"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Balance 2027 y Red Cryptuline (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  },
+  {
+   "semana_lunes": "2027-12-27",
+   "largo_1": {
+    "dia": "miércoles",
+    "tema": "Balance 2027 y Red Cryptuline"
+   },
+   "largo_2": {
+    "dia": "domingo",
+    "tema": "Balance 2027 y Red Cryptuline (2.ª parte)"
+   },
+   "shorts": "lunes a sábado, sacados de los 2 largos"
+  }
+ ]
+}
