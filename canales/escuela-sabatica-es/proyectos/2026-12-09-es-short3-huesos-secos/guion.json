@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-10T01:30:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A valley of dry bones came back to life 🦴 #shorts",
+        "description": "In Ezekiel 37:11–14, the dry bones represent Israel without hope in exile, and God promises to open their graves, give them His Spirit, and bring them back. Ezekiel 37:11–14 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Um vale de ossos secos voltou à vida 🦴 #shorts",
+        "description": "Em Ezequiel 37:11-14, os ossos secos representam Israel sem esperança no exílio, e Deus promete abrir seus sepulcros, dar-lhes Seu Espírito e fazê-los voltar. Ezequiel 37:11-14 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "وادي العظام اليابسة يعود للحياة 🦴 #shorts",
+        "description": "في سفر حزقيال 37: 11-14، تمثل العظام اليابسة شعب إسرائيل اليائس في المنفى، ويعد الله بفتح قبورهم، وإعطائهم روحه وإعادتهم. حزقيال 37: 11-14 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "枯骨之谷重获新生 🦴 #shorts",
+        "description": "在以西结书 37:11-14 中，枯骨代表着在流亡中失去希望的以色列，而神应许要打开他们的坟墓，赐给他们祂的灵，使他们归回。以西结书 37:11-14 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "마른 뼈의 골짜기가 다시 살아났습니다 🦴 #shorts",
+        "description": "에스겔 37:11-14에서 마른 뼈는 포로 생활 중 소망이 없는 이스라엘을 상징하며, 하나님께서는 그들의 무덤을 열고 그들에게 성령을 주시며 그들을 돌아오게 하겠다고 약속하십니다. 에스겔 37:11-14 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "dry desert valley with rocks at sunrise"
-      }
+      },
+      "texto_en": "God showed a prophet a valley full of dry bones and asked him, “Can these bones live?”",
+      "texto_pt": "Deus mostrou a um profeta um vale cheio de ossos secos e perguntou: \"Eles viverão?\"",
+      "texto_ar": "أرَى الله نبيًا واديًا مليئًا بالعظام اليابسة وسأله: هل ستحيا؟",
+      "texto_zh": "上帝向一位先知展示了一个满是枯骨的山谷，并问他：“这些骸骨还能复活吗？”",
+      "texto_ko": "하나님께서 한 선지자에게 마른 뼈로 가득한 골짜기를 보여 주시고 이렇게 물으셨습니다. \"이 뼈들이 살 수 있겠느냐?\""
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "green sprout growing from dry ground"
-      }
+      },
+      "texto_en": "Today's topic in lesson eleven is \"Hope in Exile.\" In Ezekiel 37, the prophet sees a valley of dry bones. God explains to him that these bones are the people of Israel in exile, who said, “Our bones are dried up, and our hope has perished.” But God responds: I will open your graves and bring you up out of your graves, my people, and I will bring you into the land of Israel. I will put my Spirit in you, and you shall live. When hope seems dead, God can still give life. Comment: “I will live.”",
+      "texto_pt": "O tema de hoje na lição onze é \"Esperança no exílio\". Em Ezequiel 37, o profeta vê um vale de ossos secos. Deus lhe explica que esses ossos são o povo de Israel no exílio, que dizia: nossos ossos secaram e nossa esperança pereceu. Mas Deus responde: abrirei os vossos sepulcros, farei com que volteis à terra de Israel, porei o meu Espírito em vós e vivereis. Quando a esperança parece morta, Deus ainda pode dar vida. Comente \"Viverei\".",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"الرجاء في المنفى\". في حزقيال الإصحاح السابع والثلاثين، يرى النبي واديًا من عظام يابسة. ويشرح له الله أن هذه العظام هي شعب إسرائيل في المنفى، الذين قالوا: قد يبست عظامنا وهلك رجاؤنا. لكن الله يجيب: سأفتح قبوركم، وسأعيدكم إلى أرض إسرائيل، وسأضع روحي فيكم، وستحيون. عندما يبدو الرجاء ميتًا، لا يزال بإمكان الله أن يمنح الحياة. علّق بكلمة \"سأعيش\".",
+      "texto_zh": "第十一课的今天主题是“流亡中的希望”。在以西结书第三十七章中，先知看到一个遍满枯骨的山谷。神向他解释说，这些骸骨是被掳的以色列人，他们说：“我们的骨头都枯干了，我们的指望也灭绝了。” 但上帝回答说：我必开你们的坟墓，使你们从坟墓中出来，领你们归回以色列地。我必将我的灵放在你们里面，你们就要活了。 当希望似乎已然破灭时，上帝仍能赐予生命。请评论“我会活下去”。",
+      "texto_ko": "제11과에서 오늘 다룰 주제는 '유배 중의 소망'입니다. 에스겔 37장에서는 선지자가 마른 뼈의 골짜기를 봅니다. 하나님께서는 그 뼈들이 포로로 잡혀간 이스라엘 백성이라고 설명하시며, 그들이 \"우리의 뼈가 말랐고 우리의 소망이 끊어졌도다\"라고 말한다고 하십니다. 그러나 하느님께서는 이렇게 말씀하십니다. 내가 너희 무덤을 열고 너희를 이스라엘 땅으로 돌아오게 하리니, 내가 내 영을 너희 안에 넣어 주리니 너희가 살아날 것이다. 희망이 사라진 것 같을 때에도 하나님께서는 여전히 생명을 주실 수 있습니다. \"나는 살 것이다\"에 대해 의견을 남겨 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
