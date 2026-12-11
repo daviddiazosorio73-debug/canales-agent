@@ -46,9 +46,27 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-08T01:30:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The end of Deborah's song is a promise ☀️ #shorts",
+        "description": "Judges 5:31 concludes Deborah's song: Those who love God will shine like the sun when it rises, and the land was at peace for forty years. Judges 5:31 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "نهاية ترنيمة دَبورة هي وعد ☀️ #shorts",
+        "description": "القضاة 5: 31 يختتم ترنيمة دَبُورَة: الذين يحبون الله سيشرقون كالشمس عند شروقها، وكانت الأرض هادئة أربعين سنة. القضاة 5: 31 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "底波拉之歌的结尾是一句承诺☀️ #shorts",
+        "description": "士师记 5:31 结束了底波拉的颂歌：凡爱耶和华的，都必像日头初升有大能地照耀。于是国中太平四十年。士师记 5:31 订阅，1 分钟内即可观看更多安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "드보라의 노래의 끝은 약속입니다. ☀️ #shorts",
+        "description": "사사기 5장 31절은 드보라의 노래를 이렇게 마무리합니다. 하나님을 사랑하는 자들은 해가 뜰 때처럼 빛날 것이며, 땅은 사십 년 동안 평안했습니다. 사사기 5:31 1분 안에 더 많은 안식일학교를 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "sunrise over mountains powerful light"
-      }
+      },
+      "texto_en": "Deborah's song ends with a powerful image: those who love God, like the sun.",
+      "texto_ar": "تنتهي ترنيمة دَبورة بصورة قوية: أولئك الذين يحبون الله، مثل الشمس.",
+      "texto_zh": "底波拉的颂歌以一个有力的意象结束：爱上帝的人如同太阳。",
+      "texto_ko": "드보라의 노래는 강력한 이미지로 끝납니다. 하나님을 사랑하는 자들은 해와 같습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "peaceful green valley morning"
-      }
+      },
+      "texto_en": "Today's theme in Lesson Eleven is \"A Mother in Israel.\" After the victory, Deborah and Barak sing, and Judges 5 ends like this: \"May all your enemies perish, O Lord! But may those who love you shine like the sun in all its brilliance.\" And the text adds: and the land had peace for forty years. A crisis, a message from God, a people who obey, and a peace that lasts a generation. When God speaks and His people listen, darkness does not have the last word. Comment on \"Like the sun.\"",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"أم في إسرائيل\". بعد الانتصار، تغني دَبُورةُ وبَارَاقُ، وينتهي سفر القضاة الإصحاح الخامس هكذا: هكذا ليهلك جميع أعدائك يا رب. وأما الذين يحبونك فليكونوا كشروق الشمس في قوتها. ويضيف النص: وكانت الأرض مطمئنّة أربعين سنة. أزمة، ورسالة من الله، وشعب يطيع، وسلام يدوم لجيل كامل. عندما يتكلم الله ويسمعه شعبه، لا تكون للظلام الكلمة الأخيرة. علّق على \"مثل الشمس\".",
+      "texto_zh": "第十一课的今日主题是“以色列的一位母亲”。胜利之后，底波拉和巴拉高唱凯歌，《士师记》第五章以这样的话作结：耶和华啊，愿你一切的仇敌都这样灭亡！愿爱你的人如日头出现，光辉烈烈。经文还补充道：于是国中太平了四十年。一场危机、上帝的启示、顺服的子民以及持续一整代的和平。 当上帝说话，祂的子民聆听时，黑暗就无法主宰一切。请评论“如同太阳”。",
+      "texto_ko": "오늘 11과에서 다룰 주제는 '이스라엘의 어머니'입니다. 승리한 후 드보라와 바락이 노래하고, 사사기 5장은 이렇게 끝납니다. 주님, 당신의 모든 원수가 그렇게 망하고, 당신을 사랑하는 이들은 해가 힘차게 떠오르듯 빛나소서. 그리고 본문은 이렇게 덧붙입니다. \"그 땅은 사십 년 동안 평온하였다.\" 위기, 하느님의 메시지, 순종하는 백성, 그리고 한 세대 동안 지속되는 평화. 하나님께서 말씀하시고 그분의 백성이 들을 때, 어둠이 마지막 말을 하지 못합니다. «태양처럼»에 대해 의견을 나눠보십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
