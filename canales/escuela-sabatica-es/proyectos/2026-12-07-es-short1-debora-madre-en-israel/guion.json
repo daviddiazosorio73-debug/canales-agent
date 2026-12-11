@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-07T12:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The woman who was judging Israel under a palm tree #shorts",
+        "description": "Judges 4: 4-5 introduces Debora as a prophet who judged Israel under a palm tree and Judges 5: 7 calls her \"mother in Israel.\"\n\nJudges 4: 4-5; Judges 5: 7\n\nSubscribe for more Sabbatical School in 1 minute. Narration with synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "A mulher que julgava Israel debaixo de uma palmeira #shorts",
+        "description": "Juízes 4: 4-5 apresenta Debora como um profeta que julgou Israel sob uma palmeira e Juízes 5: 7 chama sua \"mãe em Israel\".\n\nJuízes 4: 4-5; Juízes 5: 7\n\nInscreva-se para mais Escola Sabática em 1 minuto. Narração com voz sintética. Calções"
+      },
+      "ar": {
+        "title": "المرأة التي حكمت على إسرائيل تحت شجرة النخيل #shorts",
+        "description": "القاضي 4: 4-5 يقدم ديبورا كنبي حكم على إسرائيل تحت شجرة النخيل والقاضي 5: 7 يدعوها \"الأم في إسرائيل\".\n\nالقضاة 4: 4-5؛ والقضاة 5: 7\n\nSubscribe for more Sabbatical School in 1 minute. الغضب مع الصوت الاصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "在棕榈树下审判以色列的女人 #shorts",
+        "description": "法官4:4-5介绍德波拉是一位在棕榈树下判断以色列的先知,法官5:7称她为\"以色列的母亲\".\n\n法官4:4-5;法官5:7\n\n在1分钟内订阅更多萨巴蒂克学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "야자 나무 아래 이스라엘을 배운 여성 #shorts",
+        "description": "Judges 4 : 4-5는 야자 나무 아래에 이스라엘을 판단 한 선지자로 Debora를 소개합니다 5 : 7은 이스라엘에 \"어머니\"라고 부릅니다.\n\n심사위원 4 : 4-5; 심사위원 5 : 7\n\n1 분에 더 Sabbatical 학교에 가입하십시오. 합성 목소리와 비교. 이름 *"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "palm tree in desert at golden hour"
-      }
+      },
+      "texto_en": "In an age of chaos, God led Israel through a woman sitting under a palm tree.",
+      "texto_pt": "Numa era de caos, Deus guiou Israel através de uma mulher sentada debaixo de uma palmeira.",
+      "texto_ar": "في عصر من الفوضى، قاد الله إسرائيل من خلال امرأة تجلس تحت شجرة النخيل.",
+      "texto_zh": "在混乱的年代,上帝带领以色列穿过一个坐在棕榈树下的女人.",
+      "texto_ko": "오스의 나이에, 하나님은 야자 나무 아래 앉아 여자를 통해 이스라엘을 이끌었다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "woman silhouette on hill at sunrise"
-      }
+      },
+      "texto_en": "Today's theme in lesson 11 is \"A Mother in Israel.\" Judges four put forward Debora, a prophet, who was judging Israel. He sat under a palm tree between Ramah and Bethel, and the people went up to her to receive judgment. Israel was oppressed and God used Debora to transmit his word and guide his people. In his singing, in Judges five and seven, she described herself as: I stood up as a mother in Israel. Not as a queen and a general but as a care mother. That's how God guides them. He comments \"Mother in Israel.\"",
+      "texto_pt": "O tema de hoje na lição 11 é \"Uma Mãe em Israel\". Os juízes quatro apresentaram Debora, um profeta, que julgava Israel. Ele sentou-se debaixo de uma palmeira entre Ramá e Betel, e o povo subiu a ela para receber julgamento. Israel foi oprimido e Deus usou Debora para transmitir sua palavra e guiar seu povo. No seu canto, em Juízes cinco e sete, ela se descreveu como: Levantei-me como mãe em Israel. Não como rainha e como general, mas como mãe preocupada. É assim que Deus os guia. Ele comenta \"Mãe em Israel\".",
+      "texto_ar": "موضوع اليوم في الدرس 11 هو \"الأم في إسرائيل\" وقدم القضاة الأربعة ديبورا، النبي، الذي كان يحكم على إسرائيل. جلس تحت شجرة النخيل بين راما وبيتيل، والناس ذهبوا لها للحصول على الحكم. كانت إسرائيل مضطهدة واستخدم الله ديبورا لإرسال كلمته وتوجيه شعبه. وفي غنائه، في القاضيين 5 و7، وصفت نفسها بأنها: وقفت كأم في إسرائيل. ليس كملكة و جنرال لكن كوالدة رعاية هكذا يرشدهم الله إنه يعلق \"الأم في إسرائيل\"",
+      "texto_zh": "今天第11课的主题是\"以色列的一个母亲\". 四位法官提出了一位先知德波拉,他正在审判以色列。 他坐在拉玛和贝瑟尔之间的棕榈树下,众人上她那里去接受判决. 以色列受到压迫,上帝利用德波拉来传达他的话,引导他的人民. 在他唱歌时,在法官五七中,她把自己描述为:我在以色列作为一个母亲站出来。 不是女王和将军 而是照顾母亲 上帝就是这样引导他们的 他评论\"以色列的母亲\".",
+      "texto_ko": "오늘 수업 11의 주제는 \" 이스라엘 어머니\"입니다. Judges 4 넣어 앞으로 Debora, prophet, 누가 이스라엘을 judging했다. 그는 Ramah와 Bethel 사이의 야자 나무 아래에 앉아, 그리고 사람들은 심판을받을 그녀를 갔다. 이스라엘은 억압 하 고 하나님은 빚을 사용 하 여 그의 말씀을 전달 하 고 그의 사람들을 인도. 그의 노래에서, Judges 5 과 7, 그녀는 설명 : 나는 이스라엘의 어머니로 서. 여왕과 일반이 아니라 배려 어머니로. 하나님이 그들을 인도하는 방법이다. 그는 \"이 이스라엘의 어머니.\""
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
