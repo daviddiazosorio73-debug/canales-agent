@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-13T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The early and late rains 🌧️ #shorts",
+        "description": "Joel 2:23 promises early and late rains; in Israel, one made the grain germinate and the other made it ripen, an image that many Christians apply to the Holy Spirit. Joel 2:23; Joel 2:28 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "الأمطار المبكرة والمتأخرة 🌧️ #shorts",
+        "description": "يوئيل 2: 23 يعد بالمطر المبكر والمتأخر؛ في إسرائيل، كان أحدهما يجعل البذور تنبت والآخر يجعل الحبوب تنضج، وهي صورة يطبقها العديد من المسيحيين على الروح القدس. يوئيل 2: 23؛ يوئيل 2: 28 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "早雨和晚雨🌧️ #shorts",
+        "description": "约珥书 2:23 应许早雨和晚雨；在以色列，早雨使谷物发芽，晚雨使谷物成熟，许多基督徒将这一意象用于圣灵。约珥书 2:23；约珥书 2:28 订阅，1 分钟内即可观看更多安息日学课程。合成语音旁白。#shorts"
+      },
+      "ko": {
+        "title": "초기 강우와 후기 강우 🌧️ #shorts",
+        "description": "요엘 2:23은 초가을비와 늦은 비를 약속합니다. 이스라엘에서는 초가을비가 곡식을 싹트게 하고 늦은 비가 곡식을 익게 했는데, 많은 그리스도인들이 이 비의 이미지를 성령님께 적용합니다. 요엘 2:23; 요엘 2:28 1분 안에 더 많은 안식일학교를 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "rain falling on green wheat field"
-      }
+      },
+      "texto_en": "Joel speaks of two rains. And he wasn't just talking about the weather.",
+      "texto_ar": "يتحدث يوئيل عن مطرتين. ولم يكن يشير فقط إلى المناخ.",
+      "texto_zh": "约珥谈到了两次降雨。他所说的不仅仅是气候。",
+      "texto_ko": "요엘은 두 번의 비에 대해 말합니다. 그리고 그는 기후만을 언급한 것이 아닙니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "golden wheat ready for harvest"
-      }
+      },
+      "texto_en": "Today's theme in Lesson Twelve is \"The Promise of Joel.\" In Joel 2:23, God promises his people: He will give you the early rain in due season, and he will cause the rain to come down, both the early and the latter rain. In Israel, the early rain helped the seed to germinate, and the late rain ripened the grain before the harvest. A few verses later, Joel promises to pour out the Spirit. That is why many Christians see in these two rains an image of the Holy Spirit: one that begins the work and another that completes it. Ask for this rain today. Comment \"Rain.\"",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"وعد يوئيل\". في سفر يوئيل الإصحاح الثاني، الآية الثالثة والعشرون، يعد الله شعبه: \"وسأعطيكم مطرًا في أوله، مطرًا في أوله ومطرًا في آخره\". في إسرائيل، كان المطر المبكر يساعد البذور على الإنبات، وكان المطر المتأخر ينضج الحبوب قبل الحصاد. بعد بضع آيات، يعد يوئيل بصب الروح القدس. لهذا السبب يرى العديد من المسيحيين في هذين المطرين صورة للروح القدس: أحدهما يبدأ العمل والآخر يكملُه. اطلب هذا المطر اليوم. اكتب في التعليقات \"المطر\".",
+      "texto_zh": "第十二课的今日主题是“约珥的应许”。在约珥书第二章二十三节中，神向祂的子民应许说：祂必按时降下秋雨和春雨，并使雨水降下。在以色列，早雨有助于种子发芽，晚雨则使谷物在收获前成熟。几节经文之后，约珥应许要浇灌圣灵。 因此，许多基督徒在这两场雨中看到了圣灵的形象：一场雨开始祂的工作，另一场雨则完成祂的工作。今天就祈求这场雨吧。请留言“雨”。",
+      "texto_ko": "오늘 열두 번째 수업의 주제는 '요엘의 약속'입니다. 요엘서 2장 23절에서 하나님께서는 당신의 백성에게 이렇게 약속하십니다. \"그가 너희에게 비를 내리시되 곧 가을비와 봄비를 전과 같이 내리시리니.\" 이스라엘에서는 초림의 비가 씨앗이 발아하는 데 도움이 되었고, 후림의 비는 수확 전에 곡식이 여물게 했습니다. 몇 구절 뒤에 요엘은 성령을 부어 주시겠다고 약속합니다. 그래서 많은 그리스도인들이 이 두 비에서 성령의 모습을 봅니다. 하나는 일을 시작하고 다른 하나는 일을 완성합니다. 오늘 이 비를 청하십시오. '비'라고 댓글을 다세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
