@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-15T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulina: What does “minus 0.6” mean in a meta-analysis? #shorts",
+        "description": "Spirulina: What does “minus 0.6” mean in a meta-analysis? In summary: In the 2023 Rahnama meta-analysis, spirulina reduced LDL, total cholesterol, and triglycerides with a standardized mean difference of -0.6, a scale in standard deviations that does not equate to milligrams. 📚 Sources (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose–response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802 Educational content for individuals over 18 years of age. This is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthesized voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Espirulina: o que significa \"menos 0,6\" em uma meta-análise? #shorts",
+        "description": "Espirulina: o que significa \"menos 0,6\" em uma metanálise? Resumindo: Na metanálise de Rahnama 2023, a espirulina reduziu o LDL, o colesterol total e os triglicerídeos com uma diferença de médias padronizada de -0,6, uma escala em desvios padrão que não equivale a miligramas. 📚 Fontes (PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintetizada. Cryptuline."
+      },
+      "ar": {
+        "title": "السبيرولينا: ماذا يعني \"ناقص 0.6\" في التحليل التلوي؟ #shorts",
+        "description": "السبيرولينا: ماذا يعني \"ناقص 0.6\" في التحليل التلوي؟ باختصار: في التحليل التلوي الذي أجراه راهنما عام 2023، خفضت سبيرولينا مستوى البروتين الدهني منخفض الكثافة والكوليسترول الكلي والدهون الثلاثية بفرق متوسط معياري قدره -0.6، وهو مقياس بالانحرافات المعيارية لا يعادل الملليغرامات. 📚 المصادر (PubMed):\n• رهنما إي، عربي إس إم، شمباري إم، بهرامي إل إس، هادي في، ميرغازنفاري إس إم، ريتسو إم، هادي إس، صاحبكار أ. تأثير مكملات سبيرولينا على نسبة الدهون: مراجعة منهجية بتقييم GRADE وتحليل تلوي للاستجابة للجرعة للبيانات من التجارب العشوائية المضبوطة. مجلة أبحاث علم الأدوية. 2023؛193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802 محتوى تعليمي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشيري طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "螺旋藻：在荟萃分析中，“-0.6”是什么意思？ #shorts",
+        "description": "螺旋藻：在荟萃分析中，“-0.6”是什么意思？总结：在 Rahnama 2023 年的荟萃分析中，螺旋藻使低密度脂蛋白胆固醇、总胆固醇和甘油三酯降低，标准化均值差异为 -0.6，这是一个以标准差为单位的尺度，并不等同于毫克。📚 来源（PubMed）：\n• Rahnama I、Arabi SM、Chambari M、Bahrami LS、Hadi V、Mirghazanfari SM、Rizzo M、Hadi S、Sahebkar A。 螺旋藻补充剂对血脂谱的影响：对随机对照试验数据的 GRADE 评估系统综述和剂量-反应荟萃分析。《药理学研究》。2023 年；193：106802。https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802 18 岁以上人士的教育内容。 本产品不能替代医疗咨询：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音朗读。Cryptuline。"
+      },
+      "ko": {
+        "title": "스피룰리나: 메타 분석에서 '마이너스 0.6'은 무엇을 의미하나요? #shorts",
+        "description": "스피룰리나: 메타 분석에서 '마이너스 0.6'은 무엇을 의미할까요? 요약: 2023년 Rahnama의 메타 분석에서 스피룰리나는 LDL, 총 콜레스테롤 및 중성지방을 표준화된 평균 차이 -0.6만큼 감소시켰습니다. 이는 밀리그램에 상응하지 않는 표준 편차 단위의 척도입니다. 📚 출처(PubMed):\n• Rahnama I, Arabi SM, Chambari M, Bahrami LS, Hadi V, Mirghazanfari SM, Rizzo M, Hadi S, Sahebkar A. 스피룰리나 보충제가 지질 프로필에 미치는 영향: 무작위배정 대조군 시험 데이터에 대한 GRADE 평가 체계적 문헌고찰 및 용량-반응 메타분석. Pharmacol Res. 2023;193:106802. https://pubmed.ncbi.nlm.nih.gov/37263369/ · https://doi.org/10.1016/j.phrs.2023.106802 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식단, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하십시오. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "calculator and charts on desk close up"
-      }
+      },
+      "texto_en": "A study says that spirulina lowered cholesterol by less than 0.6. Zero point six of what?",
+      "texto_pt": "Um estudo afirma que a espirulina reduziu o colesterol em menos de 0,6. Zero vírgula seis de quê?",
+      "texto_ar": "تشير إحدى الدراسات إلى أن سبيرولينا خفضت الكوليسترول بأقل من صفر فاصلة ستة. صفر فاصلة ستة من ماذا؟",
+      "texto_zh": "一项研究表明，螺旋藻使胆固醇降低了不到零点六。0.6 的什么？",
+      "texto_ko": "한 연구에 따르면 스피룰리나가 콜레스테롤 수치를 0.6 미만으로 낮췄다고 합니다. 0.6이 무엇의 수치인가요?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "teacher explaining graph whiteboard"
-      }
+      },
+      "texto_en": "In Rahnama's meta-analysis from 2023, LDL, total cholesterol, and triglycerides decreased with a standardized mean difference of minus 0.6. That figure is not in milligrams: it is in standard deviations, a scale that allows us to combine studies that used different measurements. That's why it can't be directly translated to your test results. Golden rule: When faced with a striking number, ask what unit it is in, who it was measured on, and how long the study lasted. Today at 6:00 p.m. Lima time, the full video will be available on Cryptuline. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Na metanálise de Rahnama, de 2023, o LDL, o colesterol total e os triglicerídeos diminuíram com uma diferença de médias padronizada de menos 0,6. Esse número não está em miligramas: está em desvios-padrão, uma escala que permite reunir estudos que fizeram medições diferentes. É por isso que não pode ser traduzido diretamente para o seu exame. Regra de ouro: diante de um número chamativo, pergunte em que unidade ele está, em quem foi medido e quanto tempo durou o estudo. Hoje, às seis horas da tarde, horário de Lima, o vídeo completo estará disponível no Cryptuline. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "في التحليل التلوي الذي أجراه راهنما في عام ألفين وثلاثة وعشرين، انخفضت مستويات البروتين الدهني منخفض الكثافة والكوليسترول الكلي والدهون الثلاثية بفرق متوسط معياري قدره سالب صفر فاصلة ستة. هذا الرقم ليس بالملليغرامات: إنه بالانحرافات المعيارية، وهو مقياس يسمح بجمع الدراسات التي أجرت قياسات مختلفة. لهذا السبب لا يمكن ترجمتها مباشرة إلى تحليلك. القاعدة الذهبية: عندما تواجه رقمًا لافتًا للنظر، اسأل عن الوحدة التي يُعبّر عنها بها، وعن من تم قياسه ومدّة الدراسة. اليوم في الساعة السادسة مساءً بتوقيت ليما، الفيديو الكامل على كريبتولين. استشر طبيبك قبل إجراء أي تغييرات. تابعونا على كريبتولين للحصول على المزيد من العلوم الصحية.",
+      "texto_zh": "在 Rahnama 于 2023 年进行的荟萃分析中，低密度脂蛋白胆固醇、总胆固醇和甘油三酯均有所下降，标准化均值差异为负 0.6。这个数字不是以毫克为单位，而是以标准差为单位，这是一个可以将采用不同测量方法的研究整合在一起的尺度。因此，它不能直接转换为您的化验结果。 黄金法则：面对一个引人注目的数字，请询问其单位是什么，是对谁进行的测量，以及研究持续了多长时间。今天下午 6 点（利马时间），完整视频将在 Cryptuline 上发布。在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学资讯。",
+      "texto_ko": "2023년 라나마의 메타 분석에서 LDL, 총 콜레스테롤 및 중성지방은 표준화된 평균 차이가 -0.6으로 감소했습니다. 이 수치는 밀리그램 단위가 아니라 표준편차 단위입니다. 표준편차는 서로 다른 방식으로 측정된 연구들을 통합할 수 있게 해주는 척도입니다. 따라서 귀하의 검사 결과에 직접적으로 적용할 수 없습니다. 황금률: 눈에 띄는 수치를 보면, 그 수치가 어떤 단위를 사용했는지, 누구를 대상으로 측정했는지, 연구 기간이 얼마나 되었는지 물어보세요. 오늘 오후 6시(리마 시간 기준)에 Cryptuline에서 전체 동영상을 시청하실 수 있습니다. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
