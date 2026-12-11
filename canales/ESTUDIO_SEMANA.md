@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-11 17:58 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-11 18:00 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,9 +7,9 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 04 | [Una casa donde Cristo vive: 4 señales de un hogar generoso |](https://youtu.be/TvsqOJ-CDHI) | [fijar](https://studio.youtube.com/video/TvsqOJ-CDHI/comments) | [editar](https://studio.youtube.com/video/TvsqOJ-CDHI/edit) | [revisar](https://studio.youtube.com/video/TvsqOJ-CDHI/translations) | — |
-| lun 07 | [¿Por qué predicar sobre el dinero? Jesús no lo evitó | Mayor](https://youtu.be/KxZE864o93s) | [fijar](https://studio.youtube.com/video/KxZE864o93s/comments) | [editar](https://studio.youtube.com/video/KxZE864o93s/edit) | — | — |
+| lun 07 | [¿Por qué predicar sobre el dinero? Jesús no lo evitó | Mayor](https://youtu.be/KxZE864o93s) | [fijar](https://studio.youtube.com/video/KxZE864o93s/comments) | [editar](https://studio.youtube.com/video/KxZE864o93s/edit) | [revisar](https://studio.youtube.com/video/KxZE864o93s/translations) | — |
 | mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
+| vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | — | — |
 
 **Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Seis áreas donde tu vida predica sin palabras ✨ #shorts](https://youtube.com/shorts/IPDS3Y_yUwo)
 
@@ -41,11 +41,11 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | [revisar](https://studio.youtube.com/video/EyyxQA1jD6g/translations) | sí |
-| dom 06 | [Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) | [fijar](https://studio.youtube.com/video/glvPP8kJPYU/comments) | [editar](https://studio.youtube.com/video/glvPP8kJPYU/edit) | — | sí |
+| dom 06 | [Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) | [fijar](https://studio.youtube.com/video/glvPP8kJPYU/comments) | [editar](https://studio.youtube.com/video/glvPP8kJPYU/edit) | [revisar](https://studio.youtube.com/video/glvPP8kJPYU/translations) | sí |
 | mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | — | sí |
+| vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) · [Short: ¿La espirulina tiene sodio? Lo que dice una revisión #shorts](https://youtube.com/shorts/wH8t_1JmMnA)
+**Escuchar:** [largo: Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) · [Short: ¿La espirulina tiene sodio? Lo que dice una revisión #shorts](https://youtube.com/shorts/wH8t_1JmMnA)
 
 ## Salud por el buen comer
 
