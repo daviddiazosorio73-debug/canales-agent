@@ -98,7 +98,8 @@ def main():
                     continue
                 try:
                     rs = corridas(e["workflow"])
-                    if any(r["status"] in EN_COLA for r in rs):
+                    # una corrida «en cola» de más de 3 h está trabada (pasó con producir del 7 al 11-dic): no bloquea
+                    if any(r["status"] in EN_COLA and ahora - ts(r["created_at"]) < timedelta(hours=3) for r in rs):
                         print(f"{ahora:%H:%M} {e['workflow']} ({expr}): ya hay una en cola.")
                     elif rs and ts(rs[0]["created_at"]) >= s:
                         pass  # ya corrió (cron de GitHub o autoencadenado)
