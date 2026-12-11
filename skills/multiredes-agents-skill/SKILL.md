@@ -31,7 +31,7 @@ Idiomas: América narra en español; el resto en inglés con títulos/descripcio
 ## Libreto (lo único que escribe Claude)
 - En cada proyecto `tipo: "top10"` pendiente («libreto»: «plantilla» con plazo vigente) reescribe SOLO `escenas[].texto` en el idioma de `lang`, con datos de `categorias3.json` (cifras redondeadas hacia abajo, nada inventado).
 - Suspenso: ni nombre ni imagen del podio antes de su puesto; gancho de apertura; transiciones entre categorías; cierre con «siguiente parada» y #Top10RS; conservar anuncios de la plantilla (p. ej. «desde la semana 45 sumamos TikTok»).
-- Reglas: anunciar el corte (sábado a las once y cincuenta y nueve de la noche, hora local de cada continente); conservar «¿premiación real para los ganadores? Comenta #PremiosTop10RS» (en voz: «el hashtag Premios Top 10 RS, todo junto»); en continentes, invitación a suscribirse (ganadores del continente primero; el top 3 de cada lista pasa al mundial).
+- Reglas: anunciar el corte (sábado a las once y cincuenta y nueve de la noche, hora local de cada continente); conservar «¿premiación real para los ganadores? Comenta #PremiosTop10RS» (en voz: «el hashtag Premios Top 10 RS, todo junto») y el anuncio de la meta (orden del Fundador, 11-dic-2026; ambas metas suman, lo que llegue primero): «al llegar a mil suscriptores, o a cincuenta mil votos #PremiosTop10RS, INICIAMOS la premiación en vivo: PROGRAMA ESPECIAL DE PREMIACIÓN»; en continentes, invitación a suscribirse (ganadores del continente primero; el top 3 de cada lista pasa al mundial).
 - Mantener ids, `video_id`, `capitulo`, `emocion`. Poner `"libreto": "claude"`, `python scripts/validate.py <proyecto>`, commit y push a main.
 
 ## Shorts del Top 10 (automáticos, no los escribe Claude)

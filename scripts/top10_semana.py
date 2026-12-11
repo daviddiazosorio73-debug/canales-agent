@@ -76,7 +76,7 @@ T = {
         "cierre_fin": "Así terminó la vuelta al mundo de esta semana.",
         "cierre": "Ahora te toca a ti: ¿qué video debió estar en este conteo? Escríbelo en los comentarios con el hashtag {h}. Todos los enlaces a los videos originales están en la descripción: ve y apoya a los creadores. Suscríbete y activa la campana. Cada domingo, un nuevo Top 10.",
         "mundial_ap": "Recorrimos Oceanía, Asia, África, Europa y América. Ahora, el ranking que lo reúne todo: el Top 10 mundial de la semana.",
-        "premiacion": "Y una pregunta para ti: ¿quieres que hagamos una premiación real para los ganadores del Top 10? Si la quieres, escribe en los comentarios el hashtag Premios Top 10 RS, todo junto.",
+        "premiacion": "Y una pregunta para ti: ¿quieres que hagamos una premiación real para los ganadores del Top 10? Si la quieres, escribe en los comentarios el hashtag Premios Top 10 RS, todo junto. Al llegar a mil suscriptores, o a cincuenta mil votos con ese hashtag, lo que llegue primero, iniciamos la premiación en vivo: un programa especial de premiación.",
         "reglas_mundial": "Las reglas del mundial: aquí compiten los tres primeros de cada lista de cada continente, los mismos videos y las mismas cifras de la vuelta al mundo de este domingo. Un solo video por creador en cada lista. Todas las cifras salen de la API oficial de YouTube. Empecemos.",
         "cta_cont": "Suscríbete y activa la campana: así te enteras primero de los ganadores de {c} cada domingo. Y atento, porque los tres primeros de cada lista pasan al ranking mundial. La próxima semana, ese video podría ser el tuyo.",
     },
@@ -107,7 +107,7 @@ T = {
         "cierre_fin": "And that wraps up this week's world tour.",
         "cierre": "Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag {h}. Links to every original video are in the description: go support the creators. Subscribe and hit the bell. A new Top 10 every Sunday.",
         "mundial_ap": "We toured Oceania, Asia, Africa, Europe and the Americas. Now, the ranking that brings it all together: this week's global Top 10.",
-        "premiacion": "And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word.",
+        "premiacion": "And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
         "reglas_mundial": "The world rules: the top three of every list from every continent compete here, the same videos and the same numbers from this Sunday's world tour. One video per creator on each list. Every number comes from the official YouTube API. Let's go.",
         "cta_cont": "Subscribe and hit the bell, so you're the first to know the winners in {c} every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours.",
     },
@@ -380,8 +380,8 @@ def descripcion(lang, cont, cats, h_canal, h_ed, semana_n):
     if an and an.get("desc", {}).get(lang) and semana_n <= an.get("hasta_semana", "").split("W")[-1]:
         L[0:0] = [an["desc"][lang], ""]
     L += ["", m["metodo"].format(c=cont), "", m["cta"].format(h=h_canal),
-          "🏆 " + {"es": "¿Premiación real para los ganadores? Comenta #PremiosTop10RS", "pt": "Premiação real para os vencedores? Comente #PremiosTop10RS",
-                   "fr": "Une vraie remise de prix pour les gagnants ? Commente #PremiosTop10RS"}.get(lang, "A real award for the winners? Comment #PremiosTop10RS"),
+          "🏆 " + {"es": "¿Premiación real para los ganadores? Comenta #PremiosTop10RS · Al llegar a 1000 suscriptores (o 50 000 votos #PremiosTop10RS) INICIAMOS la premiación en vivo: PROGRAMA ESPECIAL DE PREMIACIÓN", "pt": "Premiação real para os vencedores? Comente #PremiosTop10RS · Ao chegar a 1000 inscritos (ou 50 000 votos #PremiosTop10RS) INICIAMOS a premiação ao vivo: PROGRAMA ESPECIAL DE PREMIAÇÃO",
+                   "fr": "Une vraie remise de prix pour les gagnants ? Commente #PremiosTop10RS · À 1000 abonnés (ou 50 000 votes #PremiosTop10RS) NOUS LANÇONS la remise de prix en direct : ÉMISSION SPÉCIALE"}.get(lang, "A real award for the winners? Comment #PremiosTop10RS · At 1,000 subscribers (or 50,000 #PremiosTop10RS votes) we START the live awards: SPECIAL AWARDS SHOW"),
           "", m["ia"]]
     return "\n".join(L)[:4600]
 

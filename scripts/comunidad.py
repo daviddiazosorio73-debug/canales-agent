@@ -23,25 +23,25 @@ METAS = {"suscriptores": 1_000_000, "likes": 50_000, "comentarios": 500_000, "To
 
 R = {  # variantes para que ninguna respuesta se repita igual (YouTube castiga el texto idéntico)
     "es": {
-        "premios": ["¡Voto registrado, {u}! 🏆 Ya vamos {p} de 50 000 #PremiosTop10RS rumbo a la premiación EN VIVO. Comparte el video: cada voto cuenta.",
-                    "{u}, ¡tu #PremiosTop10RS ya suma! 🏆 Llevamos {p}. Cuando lleguemos a 50 000, la premiación será en vivo… y no querrás perdértela.",
+        "premios": ["¡Voto registrado, {u}! 🏆 Ya vamos {p} de 50 000 #PremiosTop10RS. Al llegar a 1000 suscriptores o a 50 000 votos (lo que llegue primero) INICIAMOS la premiación EN VIVO. Comparte el video: cada voto cuenta.",
+                    "{u}, ¡tu #PremiosTop10RS ya suma! 🏆 Llevamos {p}. Con 1000 suscriptores o 50 000 votos iniciamos el PROGRAMA ESPECIAL DE PREMIACIÓN en vivo… suscríbete y no te lo pierdas.",
                     "¡Eso, {u}! 🙌 Voto número {p} para la premiación en vivo. Activa la campana: los ganadores se anuncian primero aquí."],
         "top10": ["¡Estás dentro, {u}! 🔥 Ya somos {t} con #Top10RS. El domingo sale la nueva vuelta al mundo: activa la campana y entérate primero.",
                   "{u}, ¡gracias por sumar tu #Top10RS! 🌎 Vamos {t}. ¿Quién crees que será el #1 la próxima semana? Te leemos.",
                   "¡Anotado, {u}! 👀 Llevamos {t} #Top10RS. Quien adivine el próximo #1 se gana un saludo en el video."],
         "general": ["¡Gracias por comentar, {u}! 👀 El próximo domingo hay un nuevo #1… ¿lo adivinas? Déjalo aquí con #Top10RS.",
-                    "{u}, ¡qué bueno tenerte aquí! 🔥 ¿Quieres premiación en vivo para los ganadores? Comenta #PremiosTop10RS y suma tu voto.",
+                    "{u}, ¡qué bueno tenerte aquí! 🔥 ¿Quieres premiación en vivo para los ganadores? Comenta #PremiosTop10RS y suscríbete: al llegar a 1000 suscriptores INICIAMOS la premiación en vivo.",
                     "¡Saludos, {u}! 🌎 Activa la campana: cada domingo, la vuelta al mundo en 10 videos. ¿Cuál fue tu favorito?"],
     },
     "en": {
-        "premios": ["Vote counted, {u}! 🏆 We're at {p} of 50,000 #PremiosTop10RS on the road to a LIVE award show. Share the video: every vote counts.",
-                    "{u}, your #PremiosTop10RS is in! 🏆 That's {p} so far. At 50,000 the awards go live… you won't want to miss it.",
+        "premios": ["Vote counted, {u}! 🏆 We're at {p} of 50,000 #PremiosTop10RS At 1,000 subscribers or 50,000 votes (whichever comes first) we START the LIVE awards. Share the video: every vote counts.",
+                    "{u}, your #PremiosTop10RS is in! 🏆 That's {p} so far. At 1,000 subscribers or 50,000 votes we start the SPECIAL AWARDS SHOW live… subscribe so you don't miss it.",
                     "Yes, {u}! 🙌 Vote number {p} for the live awards. Hit the bell: winners are announced here first."],
         "top10": ["You're in, {u}! 🔥 {t} #Top10RS and counting. A new world tour drops Sunday: hit the bell and be the first to know.",
                   "{u}, thanks for adding your #Top10RS! 🌎 We're at {t}. Who do you think takes #1 next week? Tell us.",
                   "Noted, {u}! 👀 {t} #Top10RS so far. Guess next week's #1 and get a shout-out in the video."],
         "general": ["Thanks for commenting, {u}! 👀 There's a new #1 next Sunday… can you guess it? Drop it here with #Top10RS.",
-                    "{u}, great to have you here! 🔥 Want a live award show for the winners? Comment #PremiosTop10RS to vote.",
+                    "{u}, great to have you here! 🔥 Want a live award show for the winners? Comment #PremiosTop10RS and subscribe: at 1,000 subscribers we START the live awards.",
                     "Hi {u}! 🌎 Hit the bell: every Sunday, the world tour in 10 videos. Which one was your favorite?"],
     },
 }
