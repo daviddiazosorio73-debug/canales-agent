@@ -1,16 +1,14 @@
-# Último reporte (2026-12-11 13:44 UTC)
+# Último reporte (2026-12-11 14:06 UTC)
 
 ## Subidos
-- mayordom: 2026-12-11-es-short3-que-haremos: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- mayordom: 2026-12-11-es-short3-que-haremos → https://youtu.be/2WCQGPFGORM
-- escuela-sabatica-es: 2026-12-12-es-short3-testimonio-de-jesus: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-12-es-short3-testimonio-de-jesus → https://youtu.be/wqKGQuNxB4Q
-- escola-sabatina-pt: 2026-12-12-pt-short3-testemunho-de-jesus: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-12-pt-short3-testemunho-de-jesus → https://youtu.be/A81PTkakWOY
-- escuela-sabatica-es: 2026-12-13-es-short1-lluvia-temprana-y-tardia: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escuela-sabatica-es: 2026-12-13-es-short1-lluvia-temprana-y-tardia → https://youtu.be/eLeamvoAt2U
-- escola-sabatina-pt: 2026-12-13-pt-short1-chuva-temporaa-e-serodia: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- escola-sabatina-pt: 2026-12-13-pt-short1-chuva-temporaa-e-serodia → https://youtu.be/ywB1SnVlTr8
+- escuela-sabatica-es: 2026-12-13-es-short2-todo-aquel-que-invocare: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-13-es-short2-todo-aquel-que-invocare → https://youtu.be/4Go-3SH_vzA
+- escola-sabatina-pt: 2026-12-13-pt-short2-todo-aquele-que-invocar: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-13-pt-short2-todo-aquele-que-invocar → https://youtu.be/pHfKYeQUp7A
+- escuela-sabatica-es: 2026-12-13-es-short3-os-restituire-los-anos: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-13-es-short3-os-restituire-los-anos → https://youtu.be/K21eqxNqKwA
+- escola-sabatina-pt: 2026-12-13-pt-short3-vos-restituirei-os-anos: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-13-pt-short3-vos-restituirei-os-anos → https://youtu.be/mzOxvkagKJs
 
 ## Fallos
 
