@@ -1,14 +1,14 @@
-# Último reporte (2026-12-11 15:45 UTC)
+# Último reporte (2026-12-11 18:28 UTC)
 
 ## Subidos
-- cryptuline: 2026-12-15-es-divulgacion-espirulina-colesterol-trigliceridos: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- cryptuline: 2026-12-15-es-divulgacion-espirulina-colesterol-trigliceridos → https://youtu.be/YjGL5F8BwIM
-- cryptuline: 2026-12-15-es-short3-sobrepeso: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- cryptuline: 2026-12-15-es-short3-sobrepeso → https://youtu.be/vESz8-7q-pM
-- cryptuline: 2026-12-16-es-short1-con-ejercicio: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- cryptuline: 2026-12-16-es-short1-con-ejercicio → https://youtu.be/G-3hgalTIMU
-- cryptuline: 2026-12-16-es-short2-revision-paraguas: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
-- cryptuline: 2026-12-16-es-short2-revision-paraguas → https://youtu.be/9YvzIJHoBxw
+- escuela-sabatica-es: 2026-12-14-es-short2-cada-uno-en-su-lengua: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escuela-sabatica-es: 2026-12-14-es-short2-cada-uno-en-su-lengua → https://youtu.be/x4QOdZac0P4
+- escola-sabatina-pt: 2026-12-14-pt-short2-cada-um-em-sua-lingua: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- escola-sabatina-pt: 2026-12-14-pt-short2-cada-um-em-sua-lingua → https://youtu.be/PW_H7iXHOg8
+- mayordom: 2026-12-14-es-short2-mujeres-hilaban: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- mayordom: 2026-12-14-es-short2-mujeres-hilaban → https://youtu.be/mPoHXzx80MQ
+- cryptuline: 2026-12-16-es-short3-no-reemplaza: pistas de idioma listas para Studio → release «audios-extra-2026-S50»
+- cryptuline: 2026-12-16-es-short3-no-reemplaza → https://youtu.be/4PAzkKkfJ7k
 
 ## Fallos
 
