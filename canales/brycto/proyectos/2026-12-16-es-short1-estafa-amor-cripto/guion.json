@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "tipo": "short",
+  "fecha": "2026-12-16",
+  "serie": "Cripto con ley · BRYCTO",
+  "tema": "Estafas de inversión por relación: dos señales",
+  "miniatura": {
+    "linea1": "¿AMOR O ESTAFA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "Te escribe alguien amable y te habla de cripto: 2 señales de estafa #shorts",
+    "descripcion": "En resumen: Según la alerta de SEC, CFTC, FINRA y NASAA, exigir pago en criptoactivos y prometer altos rendimientos con poco riesgo son señales de fraude; la SMV (2025) advierte que no hay regulación específica que respalde ofertas de criptomonedas en el Perú.\n\nEstafas de inversión por relación: dos señales\n\n📚 Fuentes oficiales:\n• SEC, CFTC, FINRA y NASAA, Investor Alert: Relationship Investment Scams: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html\n• SMV, alerta sobre fraudes con criptomonedas (El Peruano, 06-mar-2025): https://www.elperuano.pe/noticia/265609-criptomonedas-en-peru-smv-alerta-sobre-fraudes-y-estafas-en-ofertas-sin-regulacion\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según la alerta de SEC, CFTC, FINRA y NASAA, exigir pago en criptoactivos y prometer altos rendimientos con poco riesgo son señales de fraude; la SMV (2025) advierte que no hay regulación específica que respalde ofertas de criptomonedas en el Perú.",
+    "preguntas": [
+      "¿Cómo reconocer una estafa con criptomonedas?",
+      "¿Qué es una estafa romántica de inversión?",
+      "¿La SMV regula las criptomonedas?"
+    ],
+    "tags": [
+      "estafa cripto",
+      "fraude",
+      "estafa romántica",
+      "SMV",
+      "CFTC",
+      "SEC",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-16T17:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿AMOR O ESTAFA?",
+      "texto": "Alguien muy amable te escribe, se gana tu confianza y un día te habla de una inversión en cripto. Para.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "phone message notification night"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La SEC, la CFTC, FINRA y NASAA, reguladores y autorreguladores de Estados Unidos, publicaron una alerta conjunta sobre estafas de inversión por relación. Primera señal: una inversión podría no ser legítima si te exigen pagarla con criptoactivos. Segunda señal: las promesas de altos rendimientos con poco o ningún riesgo son señales clásicas de fraude. Y en el Perú, la SMV advirtió en marzo de dos mil veinticinco que no existe una regulación específica que respalde la oferta y promoción de criptomonedas. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "SEC-CFTC-FINRA-NASAA, Investor Alert; SMV 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "warning sign red alert"
+      }
+    }
+  ]
+}

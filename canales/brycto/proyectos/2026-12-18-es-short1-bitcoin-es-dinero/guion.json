@@ -1,0 +1,67 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "tipo": "short",
+  "fecha": "2026-12-18",
+  "serie": "Cripto con ley · BRYCTO",
+  "tema": "¿Bitcoin es dinero? Lo que dice el BCRP",
+  "miniatura": {
+    "linea1": "¿ES DINERO?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Bitcoin es dinero? Lo que escribió el Banco Central del Perú #shorts",
+    "descripcion": "En resumen: El BCRP (Reporte de Estabilidad Financiera, mayo 2025) señala que los criptoactivos sin respaldo, como Bitcoin, no cumplen las funciones del dinero y tienen fluctuaciones significativas de valor.\n\n¿Bitcoin es dinero? Lo que dice el BCRP\n\n📚 Fuentes oficiales:\n• BCRP, Reporte de Estabilidad Financiera, mayo 2025, Recuadro 3: https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Estabilidad-Financiera/2025/mayo/ref-mayo-2025-recuadro-3.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "El BCRP (Reporte de Estabilidad Financiera, mayo 2025) señala que los criptoactivos sin respaldo, como Bitcoin, no cumplen las funciones del dinero y tienen fluctuaciones significativas de valor.",
+    "preguntas": [
+      "¿Bitcoin es dinero en el Perú?",
+      "¿Qué dice el BCRP sobre las criptomonedas?",
+      "¿Quién supervisa a los exchanges en Perú?"
+    ],
+    "tags": [
+      "Bitcoin",
+      "BCRP",
+      "dinero",
+      "criptoactivos",
+      "Perú",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-18T17:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿ES DINERO?",
+      "texto": "¿Bitcoin es dinero? El Banco Central de Reserva del Perú lo dejó por escrito.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "coins on wooden table close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En su Reporte de Estabilidad Financiera de mayo de dos mil veinticinco, recuadro tres, el BCRP escribe que los criptoactivos sin respaldo no cumplen las funciones del dinero, y pone como ejemplo a Bitcoin. Agrega que están expuestos a fluctuaciones significativas en su valor, y que los proveedores de estos servicios están bajo supervisión de la UIF-Perú. Esa supervisión es para prevenir el lavado de activos; no garantiza tu dinero. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "BCRP, REF mayo 2025, Recuadro 3",
+      "emocion": "agil",
+      "visual": {
+        "query": "bank vault door"
+      }
+    }
+  ]
+}

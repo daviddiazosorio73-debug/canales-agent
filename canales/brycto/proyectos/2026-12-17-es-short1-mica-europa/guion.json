@@ -1,0 +1,67 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "tipo": "short",
+  "fecha": "2026-12-17",
+  "serie": "Cripto con ley · BRYCTO",
+  "tema": "MiCA: el reglamento cripto de Europa",
+  "miniatura": {
+    "linea1": "¿Y EUROPA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "MiCA: así regula Europa las criptomonedas #shorts",
+    "descripcion": "En resumen: MiCA, el Reglamento (UE) 2023/1114, se aplica por completo desde el 30-dic-2024 (fichas referenciadas y de dinero electrónico desde el 30-jun-2024), con transición máxima hasta el 01-jul-2026.\n\nMiCA: el reglamento cripto de Europa\n\n📚 Fuentes oficiales:\n• Reglamento (UE) 2023/1114 (MiCA), DO L 150 de 9.6.2023: https://eur-lex.europa.eu/eli/reg/2023/1114/oj/spa\n• ESMA, MiCA art. 149 (aplicación): https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-149-entry-force-and-application\n• ESMA, MiCA art. 143 (transición): https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-143-transitional-measures\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "MiCA, el Reglamento (UE) 2023/1114, se aplica por completo desde el 30-dic-2024 (fichas referenciadas y de dinero electrónico desde el 30-jun-2024), con transición máxima hasta el 01-jul-2026.",
+    "preguntas": [
+      "¿Qué es MiCA?",
+      "¿Desde cuándo se aplica MiCA?",
+      "¿Qué diferencia hay entre MiCA y la regulación cripto del Perú?"
+    ],
+    "tags": [
+      "MiCA",
+      "Unión Europea",
+      "regulación cripto",
+      "stablecoins",
+      "criptoactivos",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-17T17:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿Y EUROPA?",
+      "texto": "Europa ya tiene un reglamento entero solo para criptoactivos. Se llama MiCA.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "european union flag waving"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Es el Reglamento de la Unión Europea dos mil veintitrés barra mil ciento catorce, del treinta y uno de mayo de dos mil veintitrés. Sus reglas para fichas referenciadas a activos y fichas de dinero electrónico se aplican desde el treinta de junio de dos mil veinticuatro, y todo el reglamento desde el treinta de diciembre de dos mil veinticuatro. Los proveedores que ya operaban tuvieron transición hasta, como máximo, el primero de julio de dos mil veintiséis. Desde ahí necesitan autorización. En el Perú, en cambio, el marco actual es la prevención del lavado de activos ante la UIF. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Reglamento (UE) 2023/1114, arts. 143 y 149",
+      "emocion": "agil",
+      "visual": {
+        "query": "brussels european parliament building"
+      }
+    }
+  ]
+}

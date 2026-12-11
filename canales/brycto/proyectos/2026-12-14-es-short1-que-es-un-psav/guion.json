@@ -1,0 +1,67 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "tipo": "short",
+  "fecha": "2026-12-14",
+  "serie": "Cripto con ley · BRYCTO",
+  "tema": "¿Qué es un PSAV en el Perú?",
+  "miniatura": {
+    "linea1": "¿PSAV?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Qué es un PSAV? La norma peruana que obliga a reportar #shorts",
+    "descripcion": "En resumen: Desde el DS 006-2023-JUS (27-jul-2023), los proveedores de servicios de activos virtuales (PSAV) son sujetos obligados a informar a la UIF-Perú.\n\n¿Qué es un PSAV en el Perú?\n\n📚 Fuentes oficiales:\n• Decreto Supremo N.° 006-2023-JUS (El Peruano, 27-jul-2023): https://busquedas.elperuano.pe/normaslegales/decreto-supremo-que-amplia-la-lista-de-los-sujetos-obligados-decreto-supremo-n-006-2023-jus-2200155-7/\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Desde el DS 006-2023-JUS (27-jul-2023), los proveedores de servicios de activos virtuales (PSAV) son sujetos obligados a informar a la UIF-Perú.",
+    "preguntas": [
+      "¿Qué es un PSAV?",
+      "¿Los exchanges de cripto reportan a la UIF en Perú?",
+      "¿Qué dice el DS 006-2023-JUS?"
+    ],
+    "tags": [
+      "PSAV",
+      "UIF Perú",
+      "criptoactivos",
+      "DS 006-2023-JUS",
+      "lavado de activos",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-14T17:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PSAV?",
+      "texto": "¿Una plataforma cripto en el Perú tiene que reportar a alguien? Sí. Y tiene nombre: PSAV.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "question mark neon sign dark"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El Decreto Supremo cero cero seis de dos mil veintitrés, publicado el veintisiete de julio de ese año, incorporó como sujetos obligados a informar a la UIF-Perú a los proveedores de servicios de activos virtuales. Son quienes, como negocio y por cuenta de otros, cambian cripto por soles o dólares, cambian una cripto por otra, las transfieren, las custodian o administran, o prestan servicios financieros ligados a su oferta o venta. Por eso te piden tu documento y el origen de tu dinero: es prevención del lavado de activos, no una garantía sobre tu inversión. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "DS 006-2023-JUS, art. 1",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone identity verification"
+      }
+    }
+  ]
+}
