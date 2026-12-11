@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-12T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Paul gave two orders on the prophecies #shorts",
+        "description": "1 Thessalonians 5:20-21: «Do not despise the prophecies; judge all things, hold back what is good».\n\n1 Thessalonians 5:20-21; Amos 3:7\n\nSign up for more Sabatina School in one minute. Narration with a synthetic voice. #shorts"
+      },
+      "ar": {
+        "title": "أعطى بول أمرين على النبوءات #shorts",
+        "description": "(1) Thessalonians 5:20-21: &quot; do not despise the prophecies; judge all things, hold back what is good &quot; .\n\n1 Thessalonians 5:20-21; Amos 3:7\n\nوقّعْ للمزيد من مدرسةِ ساباتينا في دقيقةِ واحدة. الغضب مع صوت اصطناعي #"
+      },
+      "zh-Hans": {
+        "title": "保罗对预言下了两个命令 #shorts",
+        "description": "1 Thessalonians 5:20-21:“不要轻视预言;判断万物,抑制好的东西。”\n\n1 塞萨洛尼亚人 5:20-21;阿莫斯 3:7\n\n一分钟后报名参加更多的萨巴蒂纳学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "폴은 prophecies에 두 개의 명령을 준 #shorts",
+        "description": "1 Thessalonians 5 : 20-21 : «그는 prophecies를 despise하지; 모든 것을 판단, 좋은 것을 잡아.»\n\n1 테살론가 5:20-21; 아모스 3:7\n\n1 분에 Sabatina 학교에 가입하십시오. 합성 음성과 비교. #짧은"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "magnifying glass over old book pages"
-      }
+      },
+      "texto_en": "Do you have to believe everything someone says in God's name? Paul answers with two orders.",
+      "texto_ar": "هل يجب أن تصدق كل ما يقوله شخص باسم الرب؟ (بول) يجيب على أمرين",
+      "texto_zh": "你一定要相信别人以上帝的名义说的话吗? 保罗以两个命令回答.",
+      "texto_ko": "하나님의 이름으로 모든 사람이 말하는 것을 믿는가? Paul은 두 가지 주문과 답변합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "person reading open book by lamp at night"
-      }
+      },
+      "texto_en": "Today's theme in lesson eleven is the prophetic voice. First Thessalonians five, twenty-one, Paul writes: Do not despise the prophecies; judge all things, hold back what is good. It's two orders that balance. The first: do not despise the prophetic voice, for God speaks. The second: examine everything carefully, comparing with what God has already said in his Word. Neither credulity nor contempt. This protects the church from deception and keeps it attentive to what God reveals, as Amos teaches three, seven. Comment ‘Examine’.",
+      "texto_ar": "موضوع اليوم في الدرس 11 هو صوت النبوءة أول ثيسلونز خمسة، واحد وعشرون، بول يكتب: لا تحتقر النبوءات، تحكم على كل شيء، وتمسك ما هو جيد. إنه أمران بهذا التوازن الأول: لا تحتقر صوت النبوءة، لأن الله يتحدث. الثانية: فحص كل شيء بعناية، مقارنة مع ما قاله الله بالفعل في كلمته. لا العقيدة ولا الإحتقار هذا يحمي الكنيسة من الخداع ويبقيها منتبهة لما يكشفه الرب كما يعلم (آموس) ثلاثة أو سبعة Comment ‘Examine’.",
+      "texto_zh": "十一课的今天主题是先知的声音。 保罗写道: 不要轻视预言;判断万物,抑制善事. 是两令平衡. 第一:不要轻视先知的声音,因为上帝说话。 第二:仔细检查一切,比喻真主在言语中已经说过的话. 既不可信,也不蔑视。 这保护了教会免受欺骗,并保持了对上帝所揭示事物的注意,正如阿莫斯教导的三,七. 评论“Examine”。",
+      "texto_ko": "오늘 수업의 주제는 열악한 목소리입니다. First Thessalonians 5, 20-one, 폴 쓰기 : 포기하지 마십시오; 모든 것을 판단, 좋은 것을 잡아. 그것은 균형이 두 주문입니다. 첫 번째 : 하나님이 말하는 전파 음성을 despise하지 마십시오. 두 번째 : 하나님이 이미 그의 말씀에 대해 말씀하신 것을 주의 깊게 살펴보십시오. 부정 행위는 없습니다. 이 기도에서 교회를 보호하고 하나님이 계시하는 것을 지켜라. 아모스는 3, 7을 가르칩니다. 댓글 'Examine'."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
