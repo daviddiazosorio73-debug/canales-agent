@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-11 10:38 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-11 13:11 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -11,19 +11,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | lun 07 | [¿Por qué predicar sobre el dinero? Jesús no lo evitó | Mayor](https://youtu.be/KxZE864o93s) | [fijar](https://studio.youtube.com/video/KxZE864o93s/comments) | [editar](https://studio.youtube.com/video/KxZE864o93s/edit) | — | — |
 | mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Antes de pedir, David hizo esto 👑 #shorts](https://youtube.com/shorts/OzQLTiBf-ig)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Seis áreas donde tu vida predica sin palabras ✨ #shorts](https://youtube.com/shorts/IPDS3Y_yUwo)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Dios habló por profetas… ¿y hoy cómo habla? 📣 #shorts](https://youtube.com/shorts/0SKrXMPQ-hc)
+**Escuchar:** [Short: Una promesa ligada a escuchar a los profetas 🛡️ #shorts](https://youtube.com/shorts/X7SZrArjnVk)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Antes de Jesus, Deus enviou alguém para preparar o caminho 🛤](https://youtube.com/shorts/ZylanB9bEKE)
+**Escuchar:** [Short: Uma promessa ligada a ouvir os profetas 🛡️ #shorts](https://youtube.com/shorts/8BJD46cRCT8)
 
 ## Top 10 Redes Sociales
 
@@ -45,15 +45,16 @@ Sin videos largos publicados esta semana.
 | dom 06 | [Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) | [fijar](https://studio.youtube.com/video/glvPP8kJPYU/comments) | [editar](https://studio.youtube.com/video/glvPP8kJPYU/edit) | — | sí |
 | mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) · [Short: Espirulina entera o extracto: ¿cuál mostró más efecto en la ](https://youtube.com/shorts/nxybhqtivUg)
+**Escuchar:** [largo: Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) · [Short: ¿La espirulina tiene sodio? Lo que dice una revisión #shorts](https://youtube.com/shorts/wH8t_1JmMnA)
 
 ## Salud por el buen comer
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
 | mar 08 | [FRULLATO VERDE alla SPIRULINA in 4 ingredienti: cosa dice la](https://youtu.be/Y0GwMGA6o2g) | [fijar](https://studio.youtube.com/video/Y0GwMGA6o2g/comments) | [editar](https://studio.youtube.com/video/Y0GwMGA6o2g/edit) | [revisar](https://studio.youtube.com/video/Y0GwMGA6o2g/translations) | — |
+| vie 11 | [PESTO VERDE alla CLORELLA in 5 minuti: e il colesterolo? Cos](https://youtu.be/GEMNYvmC8Ho) | [fijar](https://studio.youtube.com/video/GEMNYvmC8Ho/comments) | [editar](https://studio.youtube.com/video/GEMNYvmC8Ho/edit) | — | — |
 
-**Escuchar:** [largo: FRULLATO VERDE alla SPIRULINA in 4 ingredienti: cosa dice la](https://youtu.be/Y0GwMGA6o2g)
+**Escuchar:** [largo: PESTO VERDE alla CLORELLA in 5 minuti: e il colesterolo? Cos](https://youtu.be/GEMNYvmC8Ho)
 
 ## DaDios7 · Radiología e Intervencionismo
 
