@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-16T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulina in overweight adults: What a meta-analysis found #shorts",
+        "description": "Spirulina in overweight adults: What a meta-analysis found. In summary: In overweight or obese adults (23 studies, 1,035 participants), spirulina was associated with improved lipid levels, but with a limited effect on body composition and glucose (Fu 2025). 📚 Sources (PubMed):\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiometabolic health in overweight and obese adults: a systematic review and meta-analysis. Front Nutr. 2025;12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982 Educational content for individuals over 18 years of age. This is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthesized voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Espirulina em adultos com sobrepeso: o que uma meta-análise descobriu #shorts",
+        "description": "Espirulina em adultos com sobrepeso: o que uma metanálise descobriu. Resumindo: Em adultos com sobrepeso ou obesidade (23 estudos, 1.035 participantes), a espirulina foi associada a melhores níveis de lipídios, mas com efeito limitado na composição corporal e na glicose (Fu 2025). 📚 Fontes (PubMed):\n• Fu Z, Zhou S, Gu X. Efeitos da suplementação com spirulina isoladamente ou associada ao exercício na saúde cardiometabólica de adultos com sobrepeso e obesidade: uma revisão sistemática e metanálise. Front Nutr. 2025;12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintetizada. Cryptuline."
+      },
+      "ar": {
+        "title": "السبيرولينا لدى البالغين الذين يعانون من زيادة الوزن: ما توصلت إليه التحليلات التلوية #shorts",
+        "description": "السبيرولينا لدى البالغين الذين يعانون من زيادة الوزن: ما توصلت إليه التحليلات التلوية. باختصار: لدى البالغين الذين يعانون من زيادة الوزن أو السمنة (23 دراسة، 1035 مشاركًا)، ارتبطت الإسبيرولينا بتحسين الدهون، ولكن مع تأثير محدود على تكوين الجسم والجلوكوز (فو 2025). 📚 المصادر (PubMed):\n• فو ز، تشو س، غو ش. تأثيرات مكملات سبيرولينا وحدها أو مع ممارسة الرياضة على الصحة القلبية الأيضية لدى البالغين الذين يعانون من زيادة الوزن والسمنة: مراجعة منهجية وتحليل تلوي. مجلة فرونت نيوتر. 2025؛12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشر طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "超重成年人的螺旋素:发现的元分析 #shorts",
+        "description": "超重成年人的螺旋素:发现了元分析.\n\n总而言之:在体重过重或肥胖的成年人(23项研究,1 035名参与者)中,螺旋素与更好的脂质有关,但对身体组成和葡萄糖的影响有限(Fu 2025年)。\n\n阴茎 :\n^ Fu Z, Zhou S, Gu X. 螺旋素补充单独或与运动对过量和肥胖成年人心肺健康的影响:系统审查和元分析. Front Nutr. 2025, 12: 1624982. https: // pubmed.ncbi.nlm.nih.gov / 40655486 / * https: // doi.org / 10.3389 / fnut.2025. 1624(2005)982\n\n18岁以上教育内容. 不得替代医疗:在改变食物、身体活动或治疗之前与医生联系。 以合成声闻. 密码"
+      },
+      "ko": {
+        "title": "과체중이있는 성인의 Spirulin : meta-analysis를 찾았습니다. #shorts",
+        "description": "과체중이있는 성인의 Spirulin : meta-analysis를 찾았습니다.\n\n정상까지: 과체 중량 또는 비만 성인 (23 연구, 1 035 참가자), spirulin은 더 나은 지질과 관련되었지만 신체 조성 및 포도당 (Fu 2025)의 제한된 효과.\n\npubMed:\n• Fu Z, Zhou S, Gu X. spirulina 보충의 효과 혼자 또는 과다 복용 및 비만 성인의 심장 건강에 운동 : 체계적인 검토 및 메타 분석. 프론트 너트. 2025, 12 : 1624982. https : / pubmed.ncbi.nlm.nih.gov / 40655486 / · https : / doi.org / 10.3389 / fnut.2025.1624982\n\n18 세 이상의 교육 내용. 치료에 대 한 대체 하지 마십시오: 당신의 의사와 함께 당신의 음식, 신체 활동 또는 치료를 변경 하기 전에. 합성 음성과 비교. 암호화."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "measuring tape and healthy food table"
-      }
+      },
+      "texto_en": "Twenty-three studies in overweight or obese adults. What happened to their lipids with spirulina?",
+      "texto_pt": "Vinte e três estudos em adultos com sobrepeso ou obesidade. O que aconteceu com os lipídios deles com a espirulina?",
+      "texto_ar": "ثلاث وعشرون دراسة على البالغين الذين يعانون من زيادة الوزن أو السمنة. ماذا حدث لدهونهم مع سبيرولينا؟",
+      "texto_zh": "23 项针对超重或肥胖成年人的研究。服用螺旋藻后，他们的血脂情况如何？",
+      "texto_ko": "과체중 또는 비만을 가진 성인에 있는 20개의 학문. spirulin과 그의 지질에 대해?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "adults walking park morning"
-      }
+      },
+      "texto_en": "In 2025, Fu et al. published a meta-analysis of twenty-three studies and 1,035 overweight or obese adults in Frontiers in Nutrition. This study found that spirulina alone was associated with lower total cholesterol, triglycerides, and LDL, and higher HDL. However, the same authors say that its effect on body composition and glucose was limited, and that more long-term studies are needed. A possible support, not a solution. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Fu e colaboradores publicaram em 2025, na Frontiers in Nutrition, uma meta-análise de 23 estudos e 1.035 adultos com sobrepeso ou obesidade. Este estudo descobriu que a espirulina por si só estava associada a níveis mais baixos de colesterol total, triglicerídeos e LDL, e níveis mais altos de HDL. Mas os mesmos autores afirmam que seu efeito na composição corporal e na glicose foi limitado e que são necessários mais estudos de longo prazo. Um possível apoio, não uma solução. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "نشر فو وزملاؤه في عام ألفين وخمسة وعشرين، في مجلة فرونتيرز إن نيوتريشن، تحليلاً تلويًا لثلاثة وعشرين دراسة وشمل ألفًا وخمسة وثلاثين شخصًا بالغًا يعانون من زيادة الوزن أو السمنة. وجدت هذه الدراسة أن تناول سبيرولينا وحدها يرتبط بانخفاض الكوليسترول الكلي والدهون الثلاثية والكوليسترول الضار (LDL)، وزيادة الكوليسترول النافع (HDL). لكن المؤلفين أنفسهم يقولون إن تأثيرها على تكوين الجسم والجلوكوز كان محدودًا، وأن هناك حاجة إلى مزيد من الدراسات طويلة الأجل. دعم ممكن، وليس حلاً. استشيري طبيبك قبل إجراء أي تغييرات. تابعنا على كريبتولين للحصول على المزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "2025 年，Fu 及其合作者在《营养学前沿》上发表了一篇荟萃分析，该分析纳入了 23 项研究，涉及 1035 名超重或肥胖的成年人。该研究发现，仅使用螺旋藻与总胆固醇、甘油三酯和低密度脂蛋白（LDL）水平降低以及高密度脂蛋白（HDL）水平升高相关。但同一批作者表示，螺旋藻对身体成分和血糖的影响有限，需要进行更多的长期研究。 这是一种可能的辅助手段，而非解决方案。在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "Fu와 그의 공동 노동자는 영양에 Frontiers에서 출판 25 연구의 메타 분석과 과량 또는 비만과 천 30 대 성인. 이 연구는 spirulin 혼자가 더 적은 총 콜레스테롤, triglycerides 및 LDL 및 HDL과 관련되었는 것을 발견했습니다. 그러나 동일한 저자는 신체 구성과 포도당에 미치는 영향이 제한되고 장기적인 연구가 필요합니다. 가능한 지원, 솔루션이 아닙니다. 변경하기 전에 의사와 확인. 더 많은 건강 과학을위한 Cryptline에서 우리를 따르라."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
