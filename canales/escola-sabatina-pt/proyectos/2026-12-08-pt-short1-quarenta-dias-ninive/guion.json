@@ -46,9 +46,27 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-08T12:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A city had 40 days… and it changed its ending ⏳ #shorts",
+        "description": "In Jonah 3, Nineveh heard the warning of destruction in forty days, repented, and God did not carry out the announced punishment. Jonah 3:4-10 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "كانت أمام مدينة 40 يومًا... وغيرت نهايتها ⏳ #shorts",
+        "description": "في سفر يونان 3، سمعت نينوى التحذير من الدمار في غضون أربعين يومًا، فتابت، ولم ينفذ الله العقاب المعلن. يونان 3: 4-10 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一座城市有40天的时间……并改变了自己的结局⏳ #shorts",
+        "description": "在《约拿书》第3章中，尼尼微听到了四十日内将遭毁灭的警告，于是悔改，神便没有执行所宣告的惩罚。约拿书 3:4-10 订阅，1 分钟内获取更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "한 도시에 40일이 주어졌고... 그 결말을 바꾸었습니다 ⏳ #shorts",
+        "description": "요나 3장에서는 니느웨가 40일 안에 멸망할 것이라는 경고를 듣고 회개하자 하나님께서 예고하신 징벌을 내리지 않으셨습니다. 요나 3:4-10 1분 안식일학교 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient city at sunset with dust"
-      }
+      },
+      "texto_en": "A prophet announced that a city would be destroyed in forty days. But it was not destroyed.",
+      "texto_ar": "أعلن أحد الأنبياء أن مدينة ما ستُدمَّر في غضون أربعين يومًا. لكنها لم تُدمّر.",
+      "texto_zh": "一位先知宣告，一座城市将在四十天内被毁灭。但这座城市并没有被毁灭。",
+      "texto_ko": "한 선지자가 한 도시가 40일 안에 멸망할 것이라고 예고했습니다. 그러나 그 도시는 파괴되지 않았습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "person kneeling in prayer at dawn"
-      }
+      },
+      "texto_en": "Today's theme in Lesson Eleven is \"A Call to Repentance.\" In Jonah 3, the prophet goes through Nineveh and proclaims: \"Forty more days and Nineveh will be overthrown.\" The people of Nineveh believed God; they proclaimed a fast, and all of them, from the greatest to the least, put on sackcloth. And the Bible says that God saw what they did, that they turned from their evil ways, and He did not bring about the disaster He had threatened. The warning was, in fact, an invitation. God prefers to forgive rather than to punish. Say, “I turn back to God.”",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"دعوة إلى التوبة\". في الإصحاح الثالث من سفر يونان، يجوب النبي نينوى ويعلن: \"بعد أربعين يومًا تُقلب نينوى\". فآمن سكان المدينة بالله، وأعلنوا الصوم، ولبسوا المسوح من الكبير إلى الصغير. ويقول الكتاب المقدس إن الله رأى ما فعلوه، وأنهم تابوا عن طريقهم السيئ، ولم ينزل بهم الشر الذي كان قد أعلنه. كان التحذير في الواقع دعوة. الله يفضل الغفران على العقاب. علّق بقولك \"سأعود إلى الله\".",
+      "texto_zh": "第十一课的今日主题是“悔改的呼召”。在《约拿书》第三章中，先知走遍尼尼微，宣告说：“再等四十日，尼尼微就要倾覆了。” 尼尼微人信了神，宣告禁食，从至大到至小都身穿麻衣。圣经说，神看见他们所行的，见他们离开恶道，就不降所说的灾了。这警告实际上是一种邀请。神宁愿宽恕，也不愿惩罚。 请评论“我将归向天主”。",
+      "texto_ko": "제11과에서 오늘의 주제는 '회개의 부르심'입니다. 요나 3장에서는 선지자가 니느웨를 다니며 이렇게 선포합니다. \"사십 일이 지나면 니느웨가 무너질 것이다.\" 니네베 사람들이 하나님을 믿고 금식을 선포하며 가장 큰 자로부터 가장 작은 자까지 굵은 베 옷을 입었습니다. 그리고 성경은 하나님께서 그들이 행한 것, 곧 그들이 악한 길에서 돌이킨 것을 보시고 말씀하신 재앙을 내리지 않으셨다고 말합니다. 경고는 사실 초대였습니다. 하나님께서는 벌하시는 것보다 용서하시는 것을 더 좋아하십니다. \"저는 하느님께 돌아갑니다.\"라고 말씀하십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
