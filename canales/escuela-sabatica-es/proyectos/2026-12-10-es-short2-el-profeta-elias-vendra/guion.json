@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-10T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The Old Testament ends by announcing a prophet 🔥 #shorts",
+        "description": "Malachi 4:5–6 promises the sending of the prophet Elijah, and Luke 1:17 says that John the Baptist would come with the spirit and power of Elijah. Malachi 4:5–6; Luke 1:17 Subscribe for more Sabbath School in 1 Minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "O Antigo Testamento termina anunciando um profeta 🔥 #shorts",
+        "description": "Malaquias 4:5-6 promete o envio do profeta Elias, e Lucas 1:17 diz que João Batista viria com o espírito e o poder de Elias. Malaquias 4:5-6; Lucas 1:17 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "ينتهي العهد القديم بالإعلان عن نبي 🔥 #shorts",
+        "description": "يعد ملاخي 4: 5-6 بإرسال النبي إيليا، ويقول لوقا 1: 17 إن يوحنا المعمدان سيأتي بروح إيليا وقوته. ملاخي 4: 5-6؛ لوقا 1: 17 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "旧约以宣告一位先知而告终 🔥 #shorts",
+        "description": "玛拉基书 4:5-6 应许要差遣先知以利亚，而路加福音 1:17 说，施洗约翰将以以利亚的灵和能力来临。玛拉基书 4:5-6；路加福音 1:17 订阅以获取更多“1 分钟安息日学堂”内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "구약성경은 한 선지자를 예고하며 끝납니다 🔥 #shorts",
+        "description": "말라기 4장 5~6절은 선지자 엘리야의 오심을 약속하고, 누가복음 1장 17절은 세례 요한이 엘리야의 영과 능력으로 올 것이라고 말합니다. 말라기 4:5-6; 누가복음 1:17 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "last page of old book with light"
-      }
+      },
+      "texto_en": "The last page of the Old Testament promises that God would send a prophet. Who?",
+      "texto_pt": "A última página do Antigo Testamento promete que Deus enviaria um profeta. A quem?",
+      "texto_ar": "تعدنا الصفحة الأخيرة من العهد القديم بأن الله سيرسل نبيًا. إلى من؟",
+      "texto_zh": "旧约的最后一页应许说，上帝会派遣一位先知。这位先知是谁？",
+      "texto_ko": "구약성경의 마지막 페이지는 하나님께서 선지자를 보내실 것이라고 약속합니다. 누구를 보내실까요?"
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "river in desert at dawn"
-      }
+      },
+      "texto_en": "Today's topic in lesson eleven is \"A Prophet for the Time of Waiting.\" Malachi 4:5–6 says: “Behold, I will send you Elijah the prophet before the great and awesome day of the Lord comes. He will turn the hearts of the parents to their children, and the hearts of the children to their parents. Then came a long time of waiting. And in Luke 1:17, the angel says that John the Baptist would go before the Lord with the spirit and power of Elijah. God fulfilled. And He will fulfill what is still to come. Comment: \"God fulfills.\"",
+      "texto_pt": "O tema de hoje na lição onze é \"Um profeta para o tempo de espera\". Malaquias 4, 5 e 6 diz: Eis que eu vos envio o profeta Elias, antes que venha o grande e terrível dia do Senhor. Ele fará voltar o coração dos pais para os filhos e o coração dos filhos para os pais. Depois veio um longo período de espera. E em Lucas 1:17, o anjo diz que João Batista iria à frente do Senhor com o espírito e o poder de Elias. Deus cumpriu. E cumprirá o que falta. Comente \"Deus cumpre\".",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"نبيّ زمن الانتظار\". يقول ملاخي الأعداد أربعة وخمسة وستة: \"هَا أَنَا أُرْسِلُ إِلَيْكُمْ إِيلِيَّا النَّبِيَّ قَبْلَ مَجِيءِ يَوْمِ الرَّبِّ الْيَوْمِ الْعَظِيمِ الْمُخِيفِ\". وسيرد قلب الآباء إلى الأبناء وقلب الأبناء إلى آبائهم. ثم جاءت فترة انتظار طويلة. وفي إنجيل لوقا الإصحاح الأول، الآية السابعة عشر، يقول الملاك إن يوحنا المعمدان سيمشي أمام الرب بروح وإليا وقوته. لقد وفى الله بوعده. وسوف يفي بما تبقى. علّق بقولك \"الله يفي بوعده\".",
+      "texto_zh": "今天第十一课的主题是“等待时期的先知”。玛拉基书第四、五、六章说：“看哪，耶和华大而可畏的日子未到以前，我必差遣先知以利亚到你们那里去。他必使父亲的心转向儿女，使儿女的心转向父亲。之后，漫长的等待期开始了。 在《路加福音》第一章第十七节中，天使说施洗约翰将以以利亚的灵和能力行在主的前面。上帝已经实现了。祂也会实现尚未实现的应许。请评论“上帝实现应许”。",
+      "texto_ko": "제11과에서 오늘 다룰 주제는 '기다림의 시대를 위한 선지자'입니다. 말라기 4장 5~6절은 이렇게 말합니다. 보라, 여호와의 크고 두려운 날이 이르기 전에 내가 선지자 엘리야를 너희에게 보내리니, 그가 아버지들의 마음을 자녀들에게로, 자녀들의 마음을 아버지들에게로 돌이키게 할 것입니다. 그 후 긴 기다림의 시간이 이어졌습니다. 그리고 누가복음 1장 17절에서 천사는 세례자 요한이 엘리야의 영과 능력으로 주님 앞에 나아갈 것이라고 말합니다. 하나님께서는 이루셨습니다. 그리고 아직 이루지 않으신 것도 이루실 것입니다. \"하나님께서는 이루십니다\"라고 말씀해 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
