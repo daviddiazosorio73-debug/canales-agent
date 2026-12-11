@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-06T12:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "God warned about a famine seven years earlier #shorts",
+        "description": "In Genesis 41, God reveals Pharaoh through Joseph seven years of abundance and seven years of hunger and the warning allows us to prepare food for many.\n\nGenesis 41: 25-36\n\nSubscribe for more Sabbatical School in 1 minute. Narration with synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "Deus advertiu sobre uma fome sete anos antes #shorts",
+        "description": "Em Gênesis 41, Deus revela Faraó através de José sete anos de abundância e sete anos de fome e o aviso nos permite preparar alimento para muitos.\n\nGênesis 41: 25-36\n\nInscreva-se para mais Escola Sabática em 1 minuto. Narração com voz sintética. Calções"
+      },
+      "ar": {
+        "title": "الله حذر من المجاعة قبل سبع سنوات #shorts",
+        "description": "في (جينسيس 41) يكشف الله عن (فرعون) خلال (جوزيف) سبع سنوات من الوفرة و سبع سنوات من الجوع والتحذير يسمح لنا بإعداد الطعام للكثيرين\n\nGenesis 41: 25-36\n\nSubscribe for more Sabbatical School in 1 minute. الغضب مع الصوت الاصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "神警告七年前的饥荒 #shorts",
+        "description": "在创世纪41中,上帝通过约瑟夫揭示了法老七年的丰盛和七年的饥饿,警告使我们能够为许多人准备食物.\n\n创世纪41:25-36\n\n在1分钟内订阅更多萨巴蒂克学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "하나님은 7 년 전에 famine에 대해 경고 #shorts",
+        "description": "제네시스 41에서, 하나님은 요셉 7 년의 풍요와 7 년의 굶주림과 경고를 통해 우리는 많은 음식을 준비 할 수 있습니다.\n\n창세기 41: 25-36\n\n1 분에 더 Sabbatical 학교에 가입하십시오. 합성 목소리와 비교. 이름 *"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "wheat field golden harvest"
-      }
+      },
+      "texto_en": "God warned of a great famine with seven years in advance. And the warning saved nations.",
+      "texto_pt": "Deus advertiu sobre uma grande fome com sete anos de antecedência. E o aviso salvou as nações.",
+      "texto_ar": "لقد حذر الله من مجاعة عظيمة قبل سبع سنوات والتحذير أنقذ الأمم",
+      "texto_zh": "神提前七年警告了一场大饥荒. 警告拯救了国家。",
+      "texto_ko": "하나님은 7 년 전부터 위대한 플라민을 경고했습니다. 경고는 국가를 저장."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "old granary full of grain sacks"
-      }
+      },
+      "texto_en": "Today's theme in lesson 11 is \"Disaster Warning.\" In Genesis forty and one, Pharaoh dreams of seven fat and seven thin cows. Joseph tells him that God's showing him what he's about to do: seven years of abundance and then seven years of hunger. And it doesn't stay at notice: it propose to keep some of the harvest of good years. That's why, as hunger came, there was bread for Egypt and its neighbours. God warns us not to scare but to get ready. Are you listening to his warnings? He says \"I get ready.\"",
+      "texto_pt": "O tema de hoje na lição 11 é \"Aviso de Desastre\". Em Gênesis quarenta e um, Faraó sonha com sete vacas gordas e sete vacas magras. José lhe diz que Deus está lhe mostrando o que está prestes a fazer: sete anos de abundância e depois sete anos de fome. E não fica no aviso prévio: propõe-se manter algumas das colheitas de bons anos. É por isso que, como a fome veio, havia pão para o Egito e seus vizinhos. Deus nos avisa para não nos assustarmos, mas para nos prepararmos. Estás a ouvir os avisos dele? Ele diz: \"Eu apronto-me.\"",
+      "texto_ar": "موضوع اليوم في الدرس الـ11 هو \"تحذير الـ ديزستر\" في جينسيس أربعون وواحد، الفرعون يحلم بسبعة أبقار سمينة وسبعة رقيقة. (جوزيف) يخبره أن الله يريه ما سيفعله: سبع سنوات من الوفرة ثم سبع سنوات من الجوع وهي لا تبقى في الوقت المناسب إنها تقترح أن تحافظ على حصاد السنوات الجيدة هذا هو السبب، كما جاء الجوع، كان هناك الخبز لمصر وجيرانها. الله يحذرنا ألا نخاف ولكن لنستعد هل تستمع إلى تحذيراته؟ يقول \"أستعد\"",
+      "texto_zh": "今天的课11的主题是\"灾难警告\". 在创世纪四十和一,法老梦见七头肥牛和七头瘦牛. 约瑟夫告诉他,上帝正在向他展示他将要做的事情:七年丰收,然后七年饥饿. 而且它也不留待通知:它提议保留一些好年份的收获. 因此,随着饥饿的来临,埃及及其邻国有了面包. 上帝警告我们不要害怕,而是做好准备。 你在听他的警告吗? 他说\"我准备好了\"",
+      "texto_ko": "오늘 수업 11의 주제는 \"Disaster Warning\"입니다. Genesis forty와 하나에서 Pharaoh는 7 개의 지방과 7 개의 얇은 소를 꿈꿉니다. 요셉은 그가하는 것을 보여주는 하나님이 그에게 말씀하셨습니다 : 7 년의 복종과 칠 년의 굶주림. 그리고 그것은 통보에 체재하지 않습니다: 그것은 좋은 년의 수확의 일부를 지키는 것을 제안합니다. 왜, hunger가 와서, 이집트와 그 이웃을위한 빵이 있었다. 하나님은 우리를 무서워하지만 준비를 할 수 없습니다. 경고를 듣고 있습니까? 그는 \"나는 준비가되었습니다.\""
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
