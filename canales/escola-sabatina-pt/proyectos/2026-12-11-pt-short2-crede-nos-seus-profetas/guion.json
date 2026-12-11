@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-11T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A promise linked to listening to the prophets 🛡️ #shorts",
+        "description": "2 Chronicles 20:20: \"Believe in the Lord your God, and you will be established; believe his prophets, and you will succeed.\" 2 Chronicles 20:15; 2 Chronicles 20:20 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "وعد مرتبط بالاستماع إلى الأنبياء 🛡️ #shorts",
+        "description": "2 أخبار الأيام 20: 20: «آمنوا بالرب إلهكم فتثبتوا. آمنوا بأنبيائه فتنجحوا». 2 أخبار الأيام 20: 15؛ 2 أخبار الأيام 20: 20 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一项与聆听先知有关的应许🛡️ #shorts",
+        "description": "历代志下 20:20：“你们当信耶和华你们的神，就必坚立；也当信祂的先知，就必亨通。” 历代志下 20:15；历代志下 20:20 订阅，即可在 1 分钟内观看更多安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "선지자들의 말씀을 듣는 것과 관련된 약속 🛡️ #shorts",
+        "description": "역대하 20:20: \"너희는 너희 하나님 여호와를 믿으라 그리하면 견고할 것이요 또 그의 선지자들을 믿으라 그리하면 형통하리라 하니라.\" 역대하 20:15; 역대하 20:20 1분 안식일학교를 더 보려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "desert valley with army dust on horizon"
-      }
+      },
+      "texto_en": "A huge army was coming against Judah. The king did not take up arms first: he heard a prophetic voice.",
+      "texto_ar": "كان جيش ضخم قادمًا ضد يهوذا. لم يحمل الملك السلاح أولاً: بل سمع صوتًا نبويًا.",
+      "texto_zh": "一支庞大的军队正向犹大进军。国王没有先拿起武器：他听到了一个先知的声音。",
+      "texto_ko": "거대한 군대가 유다를 향해 다가오고 있었습니다. 왕은 먼저 무기를 들지 않았습니다. 그는 예언자의 음성을 들었습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "sunrise over rocky desert hills"
-      }
+      },
+      "texto_en": "In lesson eleven, today's topic is The prophetic voice. In 2 Chronicles 20, King Jehoshaphat faces an invasion. The people fast and pray, and God answers through a prophet: Do not be afraid, for the battle is not yours, but God's. The next day, Jehoshaphat says to the people, in verse twenty: Believe in the Lord your God, and you will be secure; believe in his prophets, and you will prosper. Trusting in God and believing in His prophetic word went hand in hand. Today too: when God speaks, listening is the first step. Comment “I believe.”",
+      "texto_ar": "في الدرس الحادي عشر، موضوع اليوم هو الصوت النبوي. في سفر أخبار الأيام الثاني، الإصحاح العشرون، يواجه الملك يهوشافاط غزوًا. يصوم الشعب ويصلي، فيجيبهم الله عن طريق نبي: لا تخافوا، لأن الحرب ليست لكم، بل لله. في اليوم التالي، يقول يهوشافاط للشعب، في الآية العشرين: آمنوا بالرب إلهكم فتثبتوا. آمنوا بأنبيائه فتنجحوا. كان الثقة بالله والإيمان بكلمته النبوية يسيران جنبًا إلى جنب. اليوم أيضًا: عندما يتكلم الله، فإن الاستماع هو الخطوة الأولى. علِّق بكلمة \"أؤمن\".",
+      "texto_zh": "在第十一课中，今天的主题是先知的声音。在《历代志下》第二十章中，约沙法王面临着一场入侵。百姓禁食祷告，神通过一位先知回应说：你们不要惧怕，因为胜败不在乎你们，乃在乎神。第二天，约沙法在第20节中对百姓说：你们当倚靠耶和华你们的神，就必坚立；也当倚靠祂的先知，就必昌盛。信靠神和相信祂的预言性话语是相辅相成的。 今天也是如此：当上帝说话时，聆听是第一步。请评论“我信”。",
+      "texto_ko": "제11과에서 오늘 다룰 주제는 선지자의 음성입니다. 역대하 20장에서는 여호사밧 왕이 침략에 직면합니다. 백성들이 금식하고 기도하자 하나님께서 선지자를 통해 응답하십니다. 두려워하지 말라 이 전쟁은 너희의 것이 아니라 하나님의 것이니라. 다음 날 여호사밧은 20절에서 백성에게 이렇게 말합니다. 너희의 하나님 여호와를 의지하라 그리하면 굳게 서고 그의 선지자들을 믿으라 그리하면 형통하리라. 하나님을 신뢰하고 그분의 예언의 말씀을 믿는 것은 함께 가는 것이었습니다. 오늘도 마찬가지입니다. 하느님께서 말씀하실 때, 듣는 것이 첫 번째 단계입니다. \"믿나이다\"라고 말씀하십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
