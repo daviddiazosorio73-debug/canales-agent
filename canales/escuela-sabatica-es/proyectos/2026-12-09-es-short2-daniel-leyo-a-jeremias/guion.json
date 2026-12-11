@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-09T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "One prophet read another prophet… and began to pray 📜 #shorts",
+        "description": "Daniel 9:2–3 tells us that Daniel understood from the book of Jeremiah that the exile would last seventy years, and he began to pray. Daniel 9:2–3; Jeremiah 29:10 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Um profeta leu outro profeta… e começou a orar 📜 #shorts",
+        "description": "Daniel 9:2-3 relata que Daniel entendeu, pelo livro de Jeremias, os setenta anos de exílio e começou a orar. Daniel 9:2-3; Jeremias 29:10 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "قرأ نبي نبيًا آخر... وبدأ في الدعاء 📜 #shorts",
+        "description": "يروي سفر دانيال 9: 2-3 أن دانيال فهم من سفر إرميا فترة السبعين عامًا من المنفى وبدأ في الصلاة. دانيال 9: 2-3؛ إرميا 29: 10 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一位先知读了另一位先知的书……并开始祈祷 📜 #shorts",
+        "description": "但以理书 9:2-3 记载，但以理从耶利米书得知流亡将持续七十年，于是开始祷告。但以理书 9:2-3；耶利米书 29:10 订阅以获取更多 1 分钟安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "한 선지자가 다른 선지자의 글을 읽고... 기도를 시작했습니다 📜 #shorts",
+        "description": "다니엘 9장 2~3절은 다니엘이 예레미야서를 통해 70년 포로 생활을 깨닫고 기도하기 시작했다고 전합니다. 다니엘 9:2-3; 예레미야 29:10 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "old scroll on wooden desk candlelight"
-      }
+      },
+      "texto_en": "In Babylon, Daniel found the date when the exile would end in a book.",
+      "texto_pt": "Na Babilônia, Daniel encontrou em um livro a data em que o exílio terminaria.",
+      "texto_ar": "في بابل، وجد دانيال في كتاب التاريخ الذي سينتهي فيه السبي.",
+      "texto_zh": "在巴比伦，但以理在一本书中找到了流亡结束的日期。",
+      "texto_ko": "바빌론에서 다니엘은 한 책에서 유배 생활이 끝날 날짜를 발견했습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "window with morning light and praying hands"
-      }
+      },
+      "texto_en": "Today's topic in lesson eleven is \"Hope in Exile.\" In Daniel 9:2, Daniel says that he understood from the books the number of the years, according to the word of the Lord to the prophet Jeremiah: seventy years of desolation. Daniel had lived almost his entire life in exile. And when he read the prophecy, he did not remain passive: he turned his face to God in prayer, with fasting, confessing the sins of his people. The prophetic word gave him hope and led him to pray. That's what the Bible does: It gives us direction in exile. Comment on \"I read and pray.\"",
+      "texto_pt": "O tema de hoje na lição onze é \"Esperança no exílio\". Em Daniel 9:2, Daniel diz que entendeu pelos livros o número de anos, segundo a palavra do Senhor ao profeta Jeremias: setenta anos de desolação. Daniel havia vivido quase toda a sua vida no exílio. E, ao ler a profecia, não ficou parado: voltou seu rosto para Deus em oração, com jejum, confessando os pecados do seu povo. A palavra profética lhe deu esperança e o levou a orar. É isso o que a Bíblia faz: nos dá direção no exílio. Comente \"Leio e oro\".",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"الأمل في المنفى\". في سفر دانيال الإصحاح التاسع، الآية الثانية، يقول دانيال إنه فهم من الكتب عدد السنوات، وفقًا لكلام الرب إلى النبي إرميا: سبعون عامًا من الخراب. كان دانيال قد عاش معظم حياته في المنفى. وعندما قرأ النبوة، لم يبق ساكنًا: وجه وجهه إلى الله في الصلاة، مع الصيام، معترفًا بخطايا شعبه. أعطته الكلمة النبوية الأمل ودفعته إلى الصلاة. هذا ما يفعله الكتاب المقدس: يعطينا التوجيه في المنفى. علّق على \"أقرأ وأصلي\".",
+      "texto_zh": "第十一课的今天主题是“流亡中的希望”。在《但以理书》第九章第二节中，但以理说，他从书卷中明白了年数，这是耶和华的话临到先知耶利米，说耶路撒冷荒凉七十年。但以理几乎一生都在流亡中度过。读到这篇预言时，他没有坐视不管：他转向神，禁食祷告，为自己民族的罪孽认罪。 先知的话语给他带来了希望，并促使他祈祷。这就是圣经的作用：它为我们在流亡中指明方向。请评论“我阅读并祈祷”。",
+      "texto_ko": "오늘 11과에서 다룰 주제는 '유배 중의 소망'입니다. 다니엘 9장 2절에서 다니엘은 선지자 예레미야에게 하신 주의 말씀에 따라 책을 통해 70년의 황폐를 의미하는 연수를 깨달았다고 말합니다. 다니엘은 거의 평생을 유배 생활을 했습니다. 그리고 예언을 읽으면서 그는 가만히 있지 않았습니다. 그는 금식하며 기도로 하나님께 얼굴을 돌리고 자기 백성의 죄를 고백했습니다. 예언의 말씀은 그에게 소망을 주었고 그로 하여금 기도하게 했습니다. 그것이 바로 성경이 하는 일입니다. 성경은 우리에게 유배 생활 속에서 나아갈 방향을 제시합니다. \"읽고 기도합니다\"에 대해 이야기해 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
