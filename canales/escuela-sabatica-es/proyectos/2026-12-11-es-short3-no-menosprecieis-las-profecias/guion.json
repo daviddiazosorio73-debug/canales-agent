@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-12T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Paul gave two orders about his prophecies. #shorts",
+        "description": "1 Thessalonians 5: 20-21: \"Do not despise your prophecies. Examine everything and hold back the good.\"\n\n1 Thessalonians 5: 20-21; Amos 3: 7\n\nSubscribe for more Sabbatical School in 1 minute. Narration with a synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "Paulo deu duas ordens sobre suas profecias. #shorts",
+        "description": "1 Tessalonicenses 5: 20-21: \"Não desprezes as tuas profecias. Examine tudo e retenha o bem.\"\n\n1 Tessalonicenses 5: 20-21; Amós 3: 7\n\nInscreva-se para mais Escola Sabática em 1 minuto. Narração com uma voz sintética. Calções"
+      },
+      "ar": {
+        "title": "أعطى (بول) أمرين عن نبوءاته #shorts",
+        "description": "1 Thessalonians 5: 20-21: افحص كل شيء و ارجع للخلف\n\n1 Thessalonians 5: 20-21; Amos 3: 7\n\nتصوّر ثانوي لمدرسة ساباتية في دقيقة واحدة الغضب مع صوت اصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "保罗对他的预言给出了两个命令. #shorts",
+        "description": "1 Thessalonians 5: 20-21:\"不要轻视你的预言. 检查一切 并抑制好。\"\n\n1 塞萨洛尼亚人5:20-21;阿莫斯3:7\n\n在1分钟内订阅更多的萨比塔学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "폴은 그의 prophecies에 대한 두 가지 주문을했다. #shorts",
+        "description": "1 Thessalonians 5 : 20-21 : \"당신의 prophecies를 파괴하지 마십시오. 모든 것을 시험하고 행운을 빕니다.\"\n\n1 Thessalonians 5 : 20-21; 아모스 3 : 7\n\n1 분에 더 Sabbatical 학교에 가입하십시오. 합성 음성과 비교. 이름 *"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "magnifying glass over old book pages"
-      }
+      },
+      "texto_en": "Do we have to believe anything that anyone says in God's name? Pablo responded with two orders.",
+      "texto_pt": "Temos de acreditar em alguma coisa que alguém diga em nome de Deus? Pablo respondeu com duas ordens.",
+      "texto_ar": "هل علينا أن نصدق أي شيء يقوله أحد باسم الرب؟ أجاب (بابلو) بأمرين",
+      "texto_zh": "我们必须相信有人以上帝的名义说的话吗? 巴勃罗以两项命令回应.",
+      "texto_ko": "우리는 누구든지 하나님의 이름으로 말하는 것을 믿는가? 파블로는 2개의 순서로 응답했습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "person reading open book by lamp at night"
-      }
+      },
+      "texto_en": "Today's theme in lesson 11 is The prophetic voice. At First of Thessaloniki five, twenty and twenty-one, Paul writes: \"Do not despise your prophecies. Examine everything and hold back the good. That's two orders that balance. The first: do not despise the prophetic voice, for God does speak. The second: examine everything carefully, comparing it with what God already said in his Word. No credulity or contempt. That protects the church from deceits and keeps her attentive to what God reveals, as Amos 3: 7 teaches. He's an Examiner.",
+      "texto_pt": "O tema de hoje na lição 11 é A voz profética. No primeiro de Salónica cinco, vinte e um e vinte e um, Paulo escreve: \"Não desprezes as tuas profecias. Examine tudo e retenha o bem. São duas ordens que equilibram. A primeira: não desprezeis a voz profética, porque Deus fala. O segundo: examinar tudo cuidadosamente, comparando-o com o que Deus já disse em sua Palavra. Sem credulidade ou desprezo. Isso protege a igreja dos enganos e a mantém atenta ao que Deus revela, como ensina Amós 3: 7. Ele é um Examiner.",
+      "texto_ar": "موضوع اليوم في الدرس 11 هو صوت النبوءة في بداية (ثيسالونيكي) خمسة وعشرون وواحد وعشرون، (بول) يكتب: \"لا تحتقر نبؤتك\" افحص كل شيء و ارجع للخلف هذا أمران بهذا التوازن أولاً: لا تحتقر صوت النبوءة، لأن الله يتحدث. الثانية: فحص كل شيء بعناية، مقارنة مع ما قاله الله بالفعل في كلمته. لا عقيدة أو إحتقار هذا يحمي الكنيسة من الخداع ويبقيها منتبهة لما يكشفه الرب كما يعلمه (آموس) 3: إنه مُحقق",
+      "texto_zh": "今天第11课的主题是先知的声音. 在塞萨洛尼基五,二十和二十一的开头,保罗写道:\"不要轻视你的预言. 检查一切并抑制好。 这是平衡的两个命令。 第一,不要轻视先知的声音,因为上帝会说话。 第二:仔细检查一切事物,将其与上帝在言语中已经说过的话相比较. 不可信或蔑视。 这保护了教会免受欺骗 并保持了对上帝所揭示的注意 正如阿莫斯3:7所教导的 他是一个考官。",
+      "texto_ko": "오늘 수업 11의 테마는 전파 음성입니다. Thessaloniki의 첫 번째 5, 20 및 20-one, 폴 쓰기: \"당신의 prophecies를 despise하지 마십시오. 모든 것을 시험하고 잘 잡아. 즉 균형이 두 주문입니다. 첫 번째: 하나님을 위한 선지적인 목소리를 despise하지 마십시오. 두 번째 : 모든 것을 신중하게 검사하고, 하나님이 이미 그의 말씀에서 말했다 것과 비교. 비강성 또는 오염 없음. 그것은 deceits에서 교회를 보호하고 하나님이 계시하는 것을 유지, Amos 3 : 7 가르치기. 그는 Examiner입니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
