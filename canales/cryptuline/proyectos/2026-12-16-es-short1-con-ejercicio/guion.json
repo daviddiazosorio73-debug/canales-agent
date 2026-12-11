@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-16T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulin + exercise: what happened with good cholesterol? #shorts",
+        "description": "Spirulin + exercise: what happened with good cholesterol?\n\nTo sum up: In a 2025 meta-analysis in adults with overweight or obesity, in the exercise subgroup, the effect of spirulin on HDL and LDL was greater, with no direct comparison with spirulin alone.\n\npubMed:\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiomypabolic health in overdose and obese adults: a systematic review and meta-analysis. Front Nutr. 2025, 12: 1624982. https: / / pubmed.ncbi.nlm.nih.gov / 40655486 / · https: / / doi.org / 10.3389 / fnut.2025.1624982\n\nEducational content for more than 18 years old. Do not substitute for medical care: check with your doctor before changing your food, physical activity or treatment. Narration with a synthetic voice. Cryptline."
+      },
+      "pt": {
+        "title": "Espirulina + exercício: o que aconteceu com o colesterol bom? #shorts",
+        "description": "Espirulina + exercício: o que aconteceu com o colesterol bom?\n\nEm suma: Em uma metanálise de 2025 em adultos com sobrepeso ou obesidade, no subgrupo exercício, o efeito da espirulina sobre HDL e LDL foi maior, sem comparação direta com a espirulina isolada.\n\nPubMed:\n• Fu Z, Zhou S, Gu X. Efeitos da suplementação de espirulina isoladamente ou com exercício na saúde cardiomipabólica em adultos com sobredosagem e obesos: uma revisão sistemática e metanálise. Front Nutr. 2025, 12: 1624982. https: // pubmed. ncbi. nlm. nih.gov / 40655486 / · https: // doi.org / 10. 3389 / fnut. 2025. 1624982\n\nConteúdo educacional para mais de 18 anos. Não substitua os cuidados médicos: consulte o seu médico antes de alterar a sua alimentação, actividade física ou tratamento. Narração com uma voz sintética. Criptalina."
+      },
+      "ar": {
+        "title": "سبيرولين + التمرين: ماذا حدث مع الكولسترول الجيد؟ #shorts",
+        "description": "سبيرولين + التمرين: ماذا حدث مع الكولسترول الجيد؟\n\nلتلخيص: In a 2025 meta-analysis in adults with over weight or obesity, in the exercise subgroup, the effect of spirulin on HDL and LDL was greater, with no direct comparison with spirulin alone.\n\n!\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiomypabolic health in overdose and obese adults: a systematic review and meta-analysis. Front Nutr 2025, 12: 1624982. https: / pubmed.ncbi.nlm.nih.gov 40655486 / · https: / doi.org / 10.3389 / fnut.2025.1624982\n\nالمحتوى التعليمي لأكثر من 18 سنة. لا تستبدلي الرعاية الطبية: تفقدي مع طبيبك قبل تغيير طعامك أو نشاطك الجسدي أو العلاج الغضب مع صوت اصطناعي مشفرة"
+      },
+      "zh-Hans": {
+        "title": "螺旋素+锻炼:好胆固醇怎么了?. #shorts",
+        "description": "螺旋素+锻炼:好胆固醇怎么了?.\n\n总之: 在2025年对超重或肥胖成年人的元分析中,在运动分组中,螺旋素对HDL和LDL的影响更大,仅与螺旋素没有直接比较.\n\n阴茎 :\n^ Fu Z, Zhou S, Gu X. 螺旋素补充单独或与运动对过量和肥胖成年人心肺健康的影响:系统审查和元分析. Front Nutr. 2025, 12: 1624982. https: // pubmed.ncbi.nlm.nih.gov / 40655486 / * https: // doi.org / 10.3389 / fnut.2025. 1624(2005)982\n\n18岁以上教育内容. 不得替代医疗:在改变食物、身体活动或治疗之前与医生联系。 以合成声闻. 密码"
+      },
+      "ko": {
+        "title": "Spirulin + 운동 : 좋은 콜레스테롤로 무슨 일이 있었습니까? #shorts",
+        "description": "Spirulin + 운동 : 좋은 콜레스테롤로 무슨 일이 있었습니까?\n\n정상까지: 과체중 또는 비만을 가진 성인에 있는 2025 메타 분석에서는, 운동 subgroup에서, HDL에 spirulin의 효력 및 LDL는, spirulin 혼자서 직접 비교 없이 더 중대했습니다.\n\npubMed:\n• Fu Z, Zhou S, Gu X. spirulina 보충의 효과 혼자 또는 과다 복용 및 비만 성인의 심장 건강에 운동 : 체계적인 검토 및 메타 분석. 프론트 너트. 2025, 12 : 1624982. https : / pubmed.ncbi.nlm.nih.gov / 40655486 / · https : / doi.org / 10.3389 / fnut.2025.1624982\n\n18 세 이상의 교육 내용. 치료에 대 한 대체 하지 마십시오: 당신의 의사와 함께 당신의 음식, 신체 활동 또는 치료를 변경 하기 전에. 합성 음성과 비교. 암호화."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "people jogging outdoor sunrise"
-      }
+      },
+      "texto_en": "What if you add spiruline and exercise? A meta-analysis measured his good cholesterol.",
+      "texto_pt": "E se você adicionar espirulina e exercício? Uma meta-análise mediu o seu bom colesterol.",
+      "texto_ar": "ماذا لو أضفت السائل والتمارين؟ تحليل ميثا قس الكولسترول الجيد",
+      "texto_zh": "如果你加入螺旋素和运动呢? 一个元分析测定了他的良好的胆固醇。",
+      "texto_ko": "spiruline 및 운동을 추가하는 경우? 메타 분석은 좋은 콜레스테롤을 측정했습니다."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "running shoes and water bottle"
-      }
+      },
+      "texto_en": "In the meta-analysis of Fu and co-workers, of two thousand and twenty-five, in adults with overweight or obesity, and in the exercise subgroup of spirulin, the effect on HDL cholesterol, the call good, and LDL was greater than with spirulin alone but without a direct comparison between both groups. Eye with order: exercise already has its own benefits, and spirulin does not replace move. If you have a heart disease or have been without physical activity for a while, start with your doctor's guide. Check with your doctor before making changes. Follow us at Cryptline for more health science.",
+      "texto_pt": "Na meta-análise de Fu e colegas de trabalho, de dois mil e vinte e cinco, em adultos com sobrepeso ou obesidade, e no subgrupo de exercício da espirulina, o efeito sobre o HDL colesterol, a chamada boa e LDL foi maior do que com a espirulina isolada, mas sem comparação direta entre ambos os grupos. Olho com ordem: exercício já tem seus próprios benefícios, e espirulina não substitui movimento. Se tem uma doença cardíaca ou esteve sem atividade física durante algum tempo, comece pelo guia do seu médico. Consulte o seu médico antes de fazer alterações. Siga-nos na Criptline para mais ciências da saúde.",
+      "texto_ar": "In the meta-analysis of Fu and co-workers, of two thousand and twenty-five, in adults with over weight or obesity, and in the exercise subgroup of spirulin, the effect on HDL cholesterol, the call good, and LDL was greater than with spirulin alone but without a direct comparison between both groups. العين بالترتيب: فالتمارين لها بالفعل فوائدها الخاصة، ولا يحل اللسان محل الحركة. إذا كان لديك مرض القلب أو كان دون نشاط بدني لفترة، بدء مع دليل الطبيب الخاص بك. تحقق مع طبيبك قبل إجراء التغييرات إتبعنا في (كريبتلين) لمزيد من العلوم الصحية",
+      "texto_zh": "在对傅和同工的元分析中,二千两十五人,在超重或肥胖的成年人中,在螺旋素的锻炼分组中,对HDL胆固醇的影响,调用良好,LDL比单与螺旋素的效果更大,但没有直接比较两种组别. 有秩序的眼睛:运动已经有其自身的好处,螺旋素不会取代运动. 如果患有心脏病或暂时没有身体活动,请从医生指导开始. 在修改前先去找医生 跟随我们在密码线 更多的健康科学。",
+      "texto_ko": "Fu와 co-workers의 메타 분석에서, 2 천과 20-five의, 과체 중량 또는 비만 성인, 그리고 스프릴린의 운동 하위 그룹에서, HDL 콜레스테롤에 미치는 영향, 전화 좋은, 그리고 LDL는 혼자 spirulin와 더 중대한 그러나 두 그룹 사이 직접적인 비교 없이. 순서로 눈: 운동은 이미 그것의 자신의 이익이 있고, spirulin는 움직임을 대체하지 않습니다. 심장 질환이 있거나 신체 활동이 없으면 의사의 가이드를 시작합니다. 변경하기 전에 의사와 확인. 더 많은 건강 과학을위한 Cryptline에서 우리를 따르라."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
