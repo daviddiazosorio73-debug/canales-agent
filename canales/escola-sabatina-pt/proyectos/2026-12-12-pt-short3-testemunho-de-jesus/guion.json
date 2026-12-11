@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-13T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Has the gift of prophecy ended? The Bible answers 📜 #shorts",
+        "description": "According to the Bible, God's people of the end times have the testimony of Jesus, which is the spirit of prophecy. Joel 2:28; Revelation 12:17; Revelation 19:10 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "هل انتهت موهبة النبوة؟ الكتاب المقدس يجيب 📜 #shorts",
+        "description": "وفقًا للكتاب المقدس، فإن شعب الله في زمن النهاية لديه شهادة يسوع، وهي روح النبوة. يوئيل 2: 28؛ رؤيا 12: 17؛ رؤيا 19: 10 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "预言的恩赐是否已经消失？圣经的回答 📜 #shorts",
+        "description": "根据圣经，末世的神的子民拥有耶稣的见证，即预言的灵。约珥书 2:28；启示录 12:17；启示录 19:10 订阅，即可在 1 分钟内观看更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "예언의 은사는 끝났습니까? 성경이 답합니다 📜 #shorts",
+        "description": "성경에 따르면, 종말의 때에 하나님의 백성들은 예언의 영이신 예수님의 증거를 가지고 있습니다. 요엘 2:28; 요한계시록 12:17; 요한계시록 19:10 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient scroll on wooden table by candlelight"
-      }
+      },
+      "texto_en": "Many people think that God has stopped speaking through prophets. The Bible says otherwise.",
+      "texto_ar": "يعتقد الكثير من الناس أن الله توقف عن الكلام من خلال الأنبياء. لكن الكتاب المقدس يقول شيئًا آخر.",
+      "texto_zh": "许多人认为上帝不再通过先知说话。但圣经的说法却截然不同。",
+      "texto_ko": "많은 사람들이 하나님께서 선지자들을 통해 말씀하시는 것을 그만두셨다고 생각합니다. 성경은 다른 이야기를 합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "lantern lighting a forest path at night"
-      }
+      },
+      "texto_en": "Lesson twelve deals with prophetic revelations about the end times. Joel 2:28 promises that in the last days there would be dreams and visions. And Revelation describes God's people of the end time. In Revelation 12:17, they are those who keep the commandments of God and have the testimony of Jesus. Then, Revelation 19:10 explains what this testimony is: the testimony of Jesus is the spirit of prophecy. So, according to the Bible, the church at the end is not without the prophetic voice. God continues to guide His people until the end. Comment \"God guides.\"",
+      "texto_ar": "يتناول الدرس الثاني عشر الرؤى النبوية لأيام القيامة. يعدنا سفر يوئيل الإصحاح الثاني الآية الثامنة والعشرون بأنه في الأيام الأخيرة ستكون هناك أحلام ورؤى. ويصف سفر الرؤيا شعب الله في زمن النهاية. في سفر الرؤيا الإصحاح الثاني عشر، الآية السابعة عشر، هم الذين يحفظون وصايا الله ولديهم شهادة يسوع. ثم يشرح سفر الرؤيا الإصحاح التاسع عشر، الآية العاشرة، ما هي هذه الشهادة: شهادة يسوع هي روح النبوة. إذن، وفقًا للكتاب المقدس، لا تخلو الكنيسة في النهاية من الصوت النبوي. يواصل الله قيادة شعبه حتى النهاية. علّق على عبارة \"الله يقود\".",
+      "texto_zh": "第十二课论述了关于末世的预言性启示。约珥书第二章二十八节应许，在末后的日子里，人们会做梦，看见异象。而《启示录》则描述了末世的神的子民。在启示录第十二章第十七节中，他们是那些遵守上帝诫命并有耶稣见证的人。随后，启示录第十九章第十节解释了什么是这种见证：对耶稣的见证就是预言的灵。 因此，根据圣经，末世的教会不会失去先知的声音。神将继续引导祂的子民直到末了。请就“神引导”发表评论。",
+      "texto_ko": "12과에서는 종말에 대한 예언적 계시에 대해 다룹니다. 요엘서 2장 28절은 마지막 때에 꿈과 환상이 있을 것이라고 약속합니다. 그리고 요한계시록은 종말의 때에 하나님의 백성들을 묘사합니다. 요한계시록 12장 17절에는 하나님의 계명을 지키고 예수님의 증언을 가진 자들이 나옵니다. 그런 다음 요한계시록 19장 10절은 이 증거가 무엇인지 설명합니다. 예수님의 증거는 예언의 영입니다. 그러므로 성경에 따르면 종말의 교회는 예언의 음성 없이 존재하지 않습니다. 하나님께서는 끝까지 당신의 백성을 인도하십니다. \"하나님께서 인도하신다\"에 대해 의견을 나눠 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
