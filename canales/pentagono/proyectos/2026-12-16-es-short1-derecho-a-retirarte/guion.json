@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "tipo": "short",
+  "fecha": "2026-12-16",
+  "serie": "Minería segura · Pentágono",
+  "tema": "Tu derecho a retirarte ante un peligro de alto riesgo",
+  "miniatura": {
+    "linea1": "¿ME VOY?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Puedes retirarte si ves un peligro en la mina? Lo que dice la ley #shorts",
+    "descripcion": "En resumen: El DS 024-2016-EM (art. 40) da al trabajador minero el derecho a retirarse de cualquier área al detectar un peligro de alto riesgo, y el art. 38 obliga al supervisor a paralizar labores en esas situaciones.\n\nTu derecho a retirarte ante un peligro de alto riesgo\n\n📚 Fuentes oficiales:\n• Decreto Supremo N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/dispositivo/NL/1409579-1\n• OIT, Convenio 176 sobre seguridad y salud en las minas, 1995 (publicación OIT Lima): https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@americas/@ro-lima/@sro-lima/documents/publication/wcms_672892.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "El DS 024-2016-EM (art. 40) da al trabajador minero el derecho a retirarse de cualquier área al detectar un peligro de alto riesgo, y el art. 38 obliga al supervisor a paralizar labores en esas situaciones.",
+    "preguntas": [
+      "¿Un minero puede negarse a trabajar ante un peligro?",
+      "¿Qué dice el artículo 40 del DS 024-2016-EM?",
+      "¿Qué es el Convenio 176 de la OIT?"
+    ],
+    "tags": [
+      "derechos del trabajador minero",
+      "seguridad minera",
+      "DS 024-2016-EM",
+      "OIT",
+      "Convenio 176",
+      "shorts"
+    ],
+    "hashtags": [
+      "MineríaSegura",
+      "SeguridadMinera",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-16T12:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿ME VOY?",
+      "texto": "Ves un peligro grave en tu labor. ¿Te puedes retirar sin que eso sea una falta? La norma responde.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "miner helmet headlamp dark tunnel"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El Decreto Supremo cero veinticuatro de dos mil dieciséis, en su artículo cuarenta, reconoce al trabajador el derecho a retirarse de cualquier área de trabajo al detectar un peligro de alto riesgo. Y el artículo treinta y ocho manda al supervisor paralizar las operaciones o labores en situaciones de alto riesgo. La OIT lo recoge también en su Convenio ciento setenta y seis, de mil novecientos noventa y cinco: derecho a alejarse cuando hay motivos razonables para creer que existe un peligro grave. Avisa a tu supervisor y sigue el procedimiento de tu empresa.",
+      "referencia": "DS 024-2016-EM, arts. 38 y 40; OIT C176",
+      "emocion": "agil",
+      "visual": {
+        "query": "safety sign stop danger industrial"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "tipo": "short",
+  "fecha": "2026-12-14",
+  "serie": "Minería segura · Pentágono",
+  "tema": "Tormentas eléctricas en la mina: lo que exige la norma",
+  "miniatura": {
+    "linea1": "¿RAYOS?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "Tormenta eléctrica en la mina: lo que exige el reglamento peruano #shorts",
+    "descripcion": "En resumen: El DS 024-2016-EM (art. 382) exige un sistema de protección contra tormentas eléctricas con detección y alerta, pararrayos y refugios adecuados; el art. 287 pide evitar manipular explosivos ante tormentas.\n\nTormentas eléctricas en la mina: lo que exige la norma\n\n📚 Fuentes oficiales:\n• Decreto Supremo N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/dispositivo/NL/1409579-1\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "El DS 024-2016-EM (art. 382) exige un sistema de protección contra tormentas eléctricas con detección y alerta, pararrayos y refugios adecuados; el art. 287 pide evitar manipular explosivos ante tormentas.",
+    "preguntas": [
+      "¿Qué dice la norma minera peruana sobre tormentas eléctricas?",
+      "¿Qué hacer ante una tormenta eléctrica en una mina?",
+      "¿Qué es el DS 024-2016-EM?"
+    ],
+    "tags": [
+      "tormentas eléctricas",
+      "seguridad minera",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "pararrayos",
+      "shorts"
+    ],
+    "hashtags": [
+      "MineríaSegura",
+      "SeguridadMinera",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-14T12:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿RAYOS?",
+      "texto": "Llegan las lluvias a la sierra, y con ellas las tormentas eléctricas. En una mina a cielo abierto, eso no se improvisa.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "lightning storm over mountains"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El Reglamento de Seguridad y Salud Ocupacional en Minería, el Decreto Supremo cero veinticuatro de dos mil dieciséis, en su artículo trescientos ochenta y dos, manda instalar un sistema de protección de personal e instalaciones contra tormentas eléctricas, con equipos de detección y alerta, pararrayos y refugios adecuados. Y para explosivos, pide evitar su manipulación ante la presencia de tormentas. Si suena la alerta, sigue el procedimiento de tu empresa y ve al refugio. Esto no reemplaza tu capacitación obligatoria.",
+      "referencia": "DS 024-2016-EM, arts. 382 y 287",
+      "emocion": "agil",
+      "visual": {
+        "query": "mining truck open pit cloudy sky"
+      }
+    }
+  ]
+}

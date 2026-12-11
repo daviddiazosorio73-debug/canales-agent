@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "tipo": "short",
+  "fecha": "2026-12-18",
+  "serie": "Minería segura · Pentágono",
+  "tema": "Camiones mineros: bermas y cinturón",
+  "miniatura": {
+    "linea1": "¿SALTAR?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "Camión minero: la berma a media rueda y el cinturón que salva vidas #shorts",
+    "descripcion": "En resumen: La MSHA recomienda operar camiones solo en vías con bermas de al menos la altura del eje medio de la rueda, usar siempre el cinturón y no intentar saltar del vehículo.\n\nCamiones mineros: bermas y cinturón\n\n📚 Fuentes oficiales:\n• MSHA, Best Practices BP-42 Truck Haulage: https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA recomienda operar camiones solo en vías con bermas de al menos la altura del eje medio de la rueda, usar siempre el cinturón y no intentar saltar del vehículo.",
+    "preguntas": [
+      "¿Qué altura debe tener una berma en una vía minera?",
+      "¿Por qué no saltar de un camión minero?",
+      "¿Qué recomienda la MSHA sobre camiones de acarreo?"
+    ],
+    "tags": [
+      "camión minero",
+      "bermas",
+      "cinturón de seguridad",
+      "MSHA",
+      "seguridad vial minera",
+      "shorts"
+    ],
+    "hashtags": [
+      "MineríaSegura",
+      "SeguridadMinera",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-18T12:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SALTAR?",
+      "texto": "Si tu camión minero se va hacia el borde, ¿saltas? La respuesta de los expertos es no.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "haul truck open pit mine road"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La MSHA, la agencia de seguridad minera de Estados Unidos, en su tarjeta de buenas prácticas sobre acarreo con camiones, recomienda operar solo en vías con buenas bermas y en zonas estables, con bermas o barandas de al menos la altura del eje medio de la rueda. Y pide usar el cinturón de seguridad y no intentar saltar del vehículo. En su alerta sobre accidentes de acarreo, agrega: mantener los cinturones en buen estado y usarlos siempre. Esto no reemplaza tu capacitación obligatoria.",
+      "referencia": "MSHA, BP-42 Truck Haulage",
+      "emocion": "agil",
+      "visual": {
+        "query": "seat belt driver cabin close up"
+      }
+    }
+  ]
+}
