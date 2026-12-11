@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-12T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Peter said, “This is what was spoken by the prophet Joel.” 🕊️ #shorts",
+        "description": "At Pentecost, Peter explained what was happening by quoting the prophet Joel. Acts 2:16-17; Joel 2:28 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "قال بطرس: \"هذا ما قاله النبي يوئيل\" 🕊️ #shorts",
+        "description": "في يوم الخمسين، شرح بطرس ما كان يحدث من خلال الاستشهاد بالنبي يوئيل. أعمال الرسل 2: 16-17؛ يوئيل 2: 28 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "彼得说：“这正是约珥先知所说的。”🕊️ #shorts",
+        "description": "在五旬节那天，彼得引用先知约珥的话来解释所发生的事情。使徒行传 2:16-17；约珥书 2:28 订阅，即可在 1 分钟内观看更多安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "베드로가 말했습니다. \"이것은 예언자 요엘이 말한 것입니다.\" 🕊️ #shorts",
+        "description": "오순절에 베드로는 선지자 요엘을 인용하여 무슨 일이 일어나고 있는지 설명했습니다. 사도행전 2:16-17; 요엘 2:28 1분 안식일학교를 더 보려면 구독하세요. 인공 음성으로 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "flames of candles in dark room"
-      }
+      },
+      "texto_en": "When Peter spoke at Pentecost, he did not invent anything new: he quoted a prophet.",
+      "texto_ar": "عندما تحدث بطرس في يوم العنصرة، لم يخترع أي شيء جديد: فقد اقتبس من أحد الأنبياء.",
+      "texto_zh": "当彼得在五旬节那天讲话时，他并没有发明任何新东西：他引用了一位先知的话。",
+      "texto_ko": "베드로가 오순절에 말씀하셨을 때, 그는 새로운 것을 발명하지 않았습니다. 그는 한 선지자를 인용했습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "crowd gathered in ancient stone city street at dusk"
-      }
+      },
+      "texto_en": "Lesson twelve discusses prophetic revelations about the end times, with Joel 2:28 as the verse to memorize. In Acts 2, the Holy Spirit descends at Pentecost, and the people ask what is happening. Peter replies that this is what the prophet Joel said, and he quotes him as saying that it would happen in the last days. In other words, Joel's promise began to be fulfilled in the church of the apostles. And if that was already the beginning of the last days, how much more so do we live in that time today. God fulfilled His promises then and continues to do so. Comment \"I believe.\"",
+      "texto_ar": "يتحدث الدرس الثاني عشر عن الرؤى النبوية لأيام القيامة، مع سفر يوئيل الإصحاح الثاني، الآية الثامنة والعشرين، كآية يجب حفظها. في سفر أعمال الرسل الإصحاح الثاني، ينزل الروح القدس في يوم الخمسين ويسأل الناس عما يحدث. يجيب بطرس بأن هذا ما قاله النبي يوئيل، ويقتبس منه قائلًا إنه سيحدث في الأيام الأخيرة. بمعنى آخر، بدأ وعد يوئيل في التحقق في كنيسة الرسل. وإذا كان ذلك بالفعل بداية الأيام الأخيرة، فكم بالأحرى نحن نعيش اليوم في هذا الزمن. لقد حقق الله ذلك في ذلك الوقت ولا يزال يحققه. اكتب في التعليقات \"أنا أؤمن\".",
+      "texto_zh": "第十二课谈到了关于末世的预言性启示，并以约珥书第二章二十八节作为需要背诵的经文。在《使徒行传》第二章中，圣灵在五旬节降临，人们询问发生了什么事。彼得回答说，这就是先知约珥所说的，并引用他的话，说这事将在末世发生。也就是说，约珥的应许开始在使徒的教会中应验。 如果那已经是末世的开端，那么我们今天生活在这个时代就更是如此。神在那个时代实现了祂的旨意，并且仍在继续实现。请评论“我相信”。",
+      "texto_ko": "12과에서는 종말에 대한 예언적 계시에 대해 다루며, 암기할 성구는 요엘서 2장 28절입니다. 사도행전 2장에서는 오순절에 성령이 임하시고 사람들이 무슨 일이 일어나고 있는지 묻습니다. 베드로는 그것이 선지자 요엘이 말한 것이라고 답하고, 요엘이 말한 대로 마지막 때에 일어날 것이라고 인용합니다. 즉, 요엘의 약속이 사도들의 교회에서 성취되기 시작한 것입니다. 그리고 그것이 이미 마지막 때의 시작이었다면, 오늘날 우리는 그 때에 더욱 더 살고 있습니다. 하나님께서는 그 당시에 약속을 이루셨고 지금도 계속 이루고 계십니다. \"저는 믿습니다\"라고 댓글을 달아 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
