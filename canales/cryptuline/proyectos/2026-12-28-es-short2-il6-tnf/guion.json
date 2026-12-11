@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-28",
+  "tema": "IL-6 y TNF alfa: ¿la espirulina los baja?",
+  "miniatura": {
+    "linea1": "¿Y ESTOS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "IL-6 y TNF alfa: ¿la espirulina los baja? #shorts",
+    "descripcion": "IL-6 y TNF alfa: ¿la espirulina los baja?\n\nEn resumen: La IL-6 y el TNF-α no bajaron de forma significativa con espirulina en Hariri 2026; en Mohiti 2021 (11 estudios, 465 personas) la IL-6 bajó de forma marginal y el TNF-α no cambió.\n\n📚 Fuentes (PubMed):\n• Hariri M, Azizi-Soleiman F, Baradaran HR, Heshmati M, Gholami A. Spirulina Supplementation Can Reduce Serum Levels of C-Reactive Protein: A Systematic Review and Meta-Analysis on Randomized Clinical Trials. Int J Vitam Nutr Res. 2026;96(1):44330. https://pubmed.ncbi.nlm.nih.gov/41873104/ · https://doi.org/10.31083/IJVNR44330\n• Mohiti S, Zarezadeh M, Naeini F, Tutunchi H, Ostadrahimi A, Ghoreishi Z, Ebrahimi Mamaghani M. Spirulina supplementation and oxidative stress and pro-inflammatory biomarkers: A systematic review and meta-analysis of controlled clinical trials. Clin Exp Pharmacol Physiol. 2021;48(8):1059-1069. https://pubmed.ncbi.nlm.nih.gov/33908048/ · https://doi.org/10.1111/1440-1681.13510\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La IL-6 y el TNF-α no bajaron de forma significativa con espirulina en Hariri 2026; en Mohiti 2021 (11 estudios, 465 personas) la IL-6 bajó de forma marginal y el TNF-α no cambió.",
+    "preguntas": [
+      "¿La espirulina baja la interleucina 6?",
+      "¿La espirulina baja el TNF alfa?",
+      "¿Qué son las citocinas inflamatorias?"
+    ],
+    "tags": [
+      "IL-6",
+      "TNF alfa",
+      "inflamación",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-28T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿Y ESTOS?",
+      "texto": "La PCR bajó un poco. ¿Y los otros dos marcadores de inflamación, la IL-6 y el TNF alfa?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "immune cells microscope blue light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el metaanálisis de Hariri, de dos mil veintiséis, la IL-6 y el TNF alfa bajaron un poco con espirulina, pero sin significancia estadística. Y en el de Mohiti, de dos mil veintiuno, con once estudios y cuatrocientos sesenta y cinco participantes, la IL-6 tuvo una baja marginal y el TNF alfa no cambió de forma significativa. Un marcador que baja no significa que baje toda la inflamación. Mañana a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hariri M, 2026 · Int J Vitam Nutr Res",
+      "emocion": "agil",
+      "visual": {
+        "query": "scientist pipetting in laboratory"
+      }
+    }
+  ]
+}

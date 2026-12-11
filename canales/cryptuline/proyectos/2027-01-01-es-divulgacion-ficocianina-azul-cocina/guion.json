@@ -1,0 +1,146 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "divulgacion",
+  "fecha": "2027-01-01",
+  "serie": "Salud con ciencia · Cryptuline",
+  "tema": "Ficocianina: el azul natural en la cocina",
+  "titulos_alternativos": [
+    "Ficocianina en la cocina: por qué el azul de la espirulina desaparece",
+    "El pigmento azul de la espirulina: calor, luz y ácido",
+    "Cocinar con espirulina sin perder su color: lo que dice la ciencia"
+  ],
+  "miniatura": {
+    "linea1": "¿DÓNDE",
+    "linea2": "SE FUE?",
+    "etiqueta": "CRYPTULINE · CIENCIA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Ficocianina: el azul de la espirulina que pierde su color en tu cocina",
+    "descripcion": "¿Qué es la ficocianina y cómo usar la espirulina (Arthrospira platensis) en la cocina sin perder su color? Revisamos cuatro revisiones revisadas por pares: Yu 2024 (Food Research International: la ficocianina de espirulina es estable por debajo de 45 °C y a pH 5,5-6,0, y sensible al calor y la luz), Yuan 2022 (Current Research in Food Science: se degrada con calor, luz, ácidos, alta presión y metales pesados), Pez Jaeschke 2021 (Food Research International: polímeros naturales y azúcares como estabilizantes) y Gogna 2023 (pigmentos de la espirulina). Damos ideas prácticas para platos fríos, sin marcas. Consulta a tu médico antes de cambiar tu alimentación.\n\n💬 ¿Qué receta fría con espirulina te gustaría que revisemos? Cuéntanos en los comentarios.\n\n📚 Fuentes (PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. Phycocyanin from microalgae: A comprehensive review covering microalgal culture, phycocyanin sources and stability. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362\n• Yuan B, Li Z, Shan H, Dashnyam B, Xu X, McClements DJ, Zhang B, Tan M, Wang Z, Cao C. A review of recent strategies to improve the physical stability of phycocyanin. Curr Res Food Sci. 2022;5:2329-2337. https://pubmed.ncbi.nlm.nih.gov/36467748/ · https://doi.org/10.1016/j.crfs.2022.11.019\n• Pez Jaeschke D, Rocha Teixeira I, Damasceno Ferreira Marczak L, Domeneghini Mercali G. Phycocyanin from Spirulina: A review of extraction methods and stability. Food Res Int. 2021;143:110314. https://pubmed.ncbi.nlm.nih.gov/33992333/ · https://doi.org/10.1016/j.foodres.2021.110314\n• Gogna S, Kaur J, Sharma K, Prasad R, Singh J, Bhadariya V, Kumar P, Jarial S. Spirulina- An Edible Cyanobacterium with Potential Therapeutic Health Benefits and Toxicological Consequences. J Am Nutr Assoc. 2023;42(6):559-572. https://pubmed.ncbi.nlm.nih.gov/35916491/ · https://doi.org/10.1080/27697061.2022.2103852\n• Hariri M, Azizi-Soleiman F, Baradaran HR, Heshmati M, Gholami A. Spirulina Supplementation Can Reduce Serum Levels of C-Reactive Protein: A Systematic Review and Meta-Analysis on Randomized Clinical Trials. Int J Vitam Nutr Res. 2026;96(1):44330. https://pubmed.ncbi.nlm.nih.gov/41873104/ · https://doi.org/10.31083/IJVNR44330\n• Grosshagauer S, Kraemer K, Somoza V. The True Value of Spirulina. J Agric Food Chem. 2020;68(14):4109-4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La ficocianina, el pigmento azul de la espirulina, es estable por debajo de 45 °C y a pH 5,5-6,0, pero se degrada con el calor, la luz y los ácidos (Yu 2024; Yuan 2022). En la cocina conviene usarla en preparaciones frías o añadirla al final, lejos de la luz.",
+    "preguntas": [
+      "¿Qué es la ficocianina?",
+      "¿La espirulina pierde su color al cocinarla?",
+      "¿A qué temperatura se degrada la ficocianina?",
+      "¿Por qué la espirulina es verde si tiene un pigmento azul?",
+      "¿Cómo usar espirulina en recetas frías?"
+    ],
+    "tags": [
+      "ficocianina",
+      "espirulina",
+      "colorante natural",
+      "azul natural",
+      "recetas con espirulina",
+      "cocina saludable",
+      "pigmentos",
+      "Arthrospira platensis",
+      "año nuevo",
+      "Cryptuline"
+    ],
+    "hashtags": [
+      "SaludConCiencia",
+      "Espirulina",
+      "Cryptuline"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T23:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Introducción",
+      "emocion": "gancho",
+      "visual": {
+        "query": "blue smoothie bowl colorful breakfast"
+      },
+      "texto": "Primer día del año. Imagina un postre de un azul intenso, sin ningún colorante artificial. Ese azul viene de la espirulina. Pero si lo pones al horno, o le exprimes un limón encima, o lo dejas al sol en la ventana, ese azul puede desaparecer. ¿Por qué? ¿Y qué pasa con lo que se pierde junto con el color? Hoy en Cryptuline vamos a conocer la ficocianina, el pigmento azul de la espirulina, con lo que dicen las revisiones científicas de ciencia de los alimentos. Y te voy a dar ideas concretas para usarla en la cocina sin perderla. Al final te digo dónde se fue el azul. Feliz Año Nuevo, y quédate hasta el final."
+    },
+    {
+      "id": "que_es",
+      "capitulo": "Qué es la ficocianina",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "blue pigment powder in glass bowl"
+      },
+      "texto": "La espirulina es una cianobacteria del género Arthrospira. Según la revisión de Gogna y colaboradores, publicada en el Journal of the American Nutrition Association, entre sus pigmentos están la clorofila a y las ficobiliproteínas, como la C-ficocianina, además del betacaroteno. La clorofila es verde y la ficocianina es azul; por eso, en mis palabras, el polvo de espirulina se ve de ese verde azulado tan particular. La ficocianina es una proteína con color. Por eso la industria la extrae y la usa como colorante azul natural, en lugar de colorantes sintéticos. Y la revisión de Yuan, de dos mil veintidós, describe además su actividad captadora de radicales libres.",
+      "referencia": "Gogna S, 2023 · J Am Nutr Assoc"
+    },
+    {
+      "id": "estudio1",
+      "capitulo": "Calor, luz y ácido",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "pot boiling on stove kitchen"
+      },
+      "texto": "Ahora, la parte que importa en tu cocina. La revisión de Yu y colaboradores, de dos mil veinticuatro, en Food Research International, explica que la ficocianina de la espirulina es muy estable por debajo de cuarenta y cinco grados centígrados y con un pH entre cinco coma cinco y seis, es decir, ligeramente ácido. Pero es sensible al calor y a la luz, y por eso su uso es limitado en alimentos que se procesan a altas temperaturas. La revisión de Yuan y colaboradores, de dos mil veintidós, añade que se degrada con el calor, la luz, los ácidos, la alta presión, los iones de metales pesados y otras sustancias que alteran las proteínas.",
+      "referencia": "Yu Z, 2024 · Food Res Int"
+    },
+    {
+      "id": "ensenanza",
+      "capitulo": "Proteína que se desarma",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "egg white cooking in pan close up"
+      },
+      "texto": "Una enseñanza útil: ¿por qué el calor afecta a la ficocianina? Porque es una proteína, y las proteínas tienen una forma precisa que puede desarmarse con el calor o con un medio muy ácido; eso se llama desnaturalización. Piensa en la clara de un huevo: transparente cruda, blanca y firme al cocinarse. Algo parecido, aunque a otra escala, le pasa a la ficocianina: las revisiones describen que, al degradarse, pierde su color azul. Y la revisión de Yuan destaca que entender su estructura es clave para mejorar su estabilidad. Por eso, en un plato horneado, el azul se apaga. Lo que no sabemos bien es cuánto de su efecto en el cuerpo se pierde; eso requiere más estudios."
+    },
+    {
+      "id": "estabilizar",
+      "capitulo": "Cómo la protege la industria",
+      "emocion": "narrativo",
+      "visual": {
+        "query": "food scientist with samples laboratory"
+      },
+      "texto": "¿Cómo intenta la industria proteger ese azul? La revisión de Pez Jaeschke y colaboradores, de dos mil veintiuno, en Food Research International, analizó los métodos de extracción y los factores de estabilidad. Concluyó que los polímeros naturales y los azúcares son compuestos con potencial para evitar la pérdida de color y de actividad antioxidante durante el almacenamiento y el procesamiento. Y Yu, en dos mil veinticuatro, describe sistemas como nanopartículas, hidrogeles, emulsiones y microcápsulas para proteger la ficocianina. Eso explica por qué un colorante azul industrial se comporta distinto que el polvo de espirulina que tienes en casa. En tu cocina no tienes microcápsulas, pero sí puedes elegir cómo y cuándo usarla.",
+      "referencia": "Pez Jaeschke D, 2021 · Food Res Int"
+    },
+    {
+      "id": "recetas",
+      "capitulo": "Ideas para tu cocina",
+      "emocion": "calido",
+      "visual": {
+        "query": "overnight oats jar with fruit"
+      },
+      "texto": "Ideas prácticas, sin marcas. Uno: úsala en preparaciones frías, como una avena remojada durante la noche en bebida vegetal, un pudín de chía o un batido. Dos: si el plato es caliente, añádela al final, fuera del fuego, cuando ya esté tibio. Tres: cuidado con lo muy ácido, como mucho jugo de limón, porque puede apagar el color. Cuatro: guarda el polvo en un frasco opaco, bien cerrado y lejos de la luz y el calor de la cocina. Y cinco: empieza con una porción pequeña, porque su sabor es intenso. Y si cocinas para tu familia, sirve la porción con espirulina aparte, para que cada uno decida si la quiere. Si tienes una enfermedad, estás embarazada o tomas medicamentos, pregúntale primero a tu médico."
+    },
+    {
+      "id": "mitos",
+      "capitulo": "Mitos vs evidencia",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "blue and green powders side by side"
+      },
+      "texto": "Mito uno: «si es azul, es más potente». El color indica la presencia del pigmento, no un efecto en tu salud. Mito dos: «la ficocianina está probada como antiinflamatoria en personas». Lo más estudiado en humanos es la espirulina entera, y los efectos en marcadores como la proteína C reactiva fueron pequeños; en el metaanálisis de Hariri, de dos mil veintiséis, la baja fue de cero coma cero nueve miligramos por litro. Mito tres: «cocinar la espirulina la vuelve tóxica». Las revisiones que vimos hablan de pérdida de color y estabilidad, no de toxicidad por cocción. La calidad del producto, en cambio, sí importa, porque algunos pueden tener contaminantes.",
+      "referencia": "Hariri M, 2026 · Int J Vitam Nutr Res"
+    },
+    {
+      "id": "limites",
+      "capitulo": "Límites",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "kitchen window sunlight on jar"
+      },
+      "texto": "Los límites de hoy. Las revisiones que vimos son de ciencia de los alimentos: estudian la ficocianina extraída, en condiciones de laboratorio, no tu cocina ni tu salud directamente. La temperatura de cuarenta y cinco grados y el pH de cinco coma cinco a seis se refieren a la ficocianina, no necesariamente al polvo completo de espirulina, que tiene más componentes. Y que el color se mantenga no prueba un beneficio para la salud. Por eso, las ideas que te di son de prudencia culinaria, no promesas. Cuando una receta te diga que un ingrediente hace maravillas, recuerda preguntar: ¿en quién se estudió, cuánto y por cuánto tiempo?"
+    },
+    {
+      "id": "respuesta",
+      "capitulo": "La respuesta",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "new year morning table with breakfast"
+      },
+      "texto": "Entonces, ¿dónde se fue el azul? La ficocianina es una proteína: es estable por debajo de cuarenta y cinco grados, pero el calor, la luz y los ácidos la degradan, y al degradarse pierde su color. Por eso, en la cocina, conviene usar la espirulina en platos fríos o añadirla al final, protegida de la luz. Y recuerda que el color es química, no una promesa de salud. Mañana sábado, en Cryptuline, el resumen de la semana de inflamación y antioxidantes. Cuéntame en los comentarios: ¿qué receta fría con espirulina te gustaría que revisemos? Feliz Año Nuevo, y consulta a tu médico antes de hacer cambios en tu alimentación."
+    }
+  ]
+}

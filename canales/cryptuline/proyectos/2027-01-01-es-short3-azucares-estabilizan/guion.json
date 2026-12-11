@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "Ficocianina: ¿por qué la industria le añade azúcares?",
+  "miniatura": {
+    "linea1": "¿AZÚCAR?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Ficocianina: ¿por qué la industria le añade azúcares? #shorts",
+    "descripcion": "Ficocianina: ¿por qué la industria le añade azúcares?\n\nEn resumen: Polímeros naturales y azúcares pueden ayudar a estabilizar la ficocianina durante el almacenamiento y el procesamiento (Pez Jaeschke 2021).\n\n📚 Fuentes (PubMed):\n• Pez Jaeschke D, Rocha Teixeira I, Damasceno Ferreira Marczak L, Domeneghini Mercali G. Phycocyanin from Spirulina: A review of extraction methods and stability. Food Res Int. 2021;143:110314. https://pubmed.ncbi.nlm.nih.gov/33992333/ · https://doi.org/10.1016/j.foodres.2021.110314\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Polímeros naturales y azúcares pueden ayudar a estabilizar la ficocianina durante el almacenamiento y el procesamiento (Pez Jaeschke 2021).",
+    "preguntas": [
+      "¿Por qué los colorantes de espirulina llevan azúcar?",
+      "¿Cómo se estabiliza la ficocianina?",
+      "¿Qué es el azul de espirulina?"
+    ],
+    "tags": [
+      "colorante natural",
+      "etiquetas",
+      "ficocianina",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿AZÚCAR?",
+      "texto": "Los colorantes azules de espirulina de la industria a veces llevan azúcares. ¿Por qué?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "food scientist laboratory samples blue"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La revisión de Pez Jaeschke, de dos mil veintiuno, concluyó que los polímeros naturales y los azúcares son compuestos con potencial para evitar la pérdida de color y de actividad antioxidante de la ficocianina durante el almacenamiento y el procesamiento. Por eso un colorante industrial se comporta distinto que tu polvo de espirulina. Lee siempre la etiqueta de lo que compras. El video completo de la ficocianina en la cocina ya está en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Pez Jaeschke D, 2021 · Food Res Int",
+      "emocion": "agil",
+      "visual": {
+        "query": "person reading food label supermarket"
+      }
+    }
+  ]
+}

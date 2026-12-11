@@ -1,0 +1,145 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "divulgacion",
+  "fecha": "2026-12-29",
+  "serie": "Salud con ciencia · Cryptuline",
+  "tema": "PCR, IL-6 y TNF-α: qué cambió y qué no con la espirulina",
+  "titulos_alternativos": [
+    "Espirulina e inflamación: PCR, IL-6 y TNF-α en 5 revisiones",
+    "¿La espirulina baja la inflamación? Lo que cambió y lo que no",
+    "Espirulina y antioxidantes: cómo leer un resultado «casi significativo»"
+  ],
+  "miniatura": {
+    "linea1": "¿10 VECES",
+    "linea2": "MÁS?",
+    "etiqueta": "CRYPTULINE · CIENCIA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Espirulina e inflamación: ¿por qué un estudio dice casi 10 veces más que otro?",
+    "descripcion": "¿La espirulina (Arthrospira) baja la inflamación? Comparamos cinco revisiones revisadas por pares: Hariri 2026 (8 ensayos; proteína C reactiva), Shiri 2025 (35 ensayos en adultos; PCR, IL-6 y TNF-α), Mohiti 2021 (11 estudios, 465 participantes; IL-6, TNF-α e IL-2), Naeini 2021 (9 artículos, 415 participantes; capacidad antioxidante) y Calella 2022 (18 estudios en distintas enfermedades). Explicamos por qué dos metaanálisis pueden dar cifras tan distintas, qué es un resultado marginal y qué es un análisis de sensibilidad. La espirulina no reemplaza ningún tratamiento antiinflamatorio: consulta a tu médico.\n\n💬 ¿Qué palabra de los estudios científicos te cuesta más entender? Escríbela en los comentarios.\n\n📚 Fuentes (PubMed):\n• Hariri M, Azizi-Soleiman F, Baradaran HR, Heshmati M, Gholami A. Spirulina Supplementation Can Reduce Serum Levels of C-Reactive Protein: A Systematic Review and Meta-Analysis on Randomized Clinical Trials. Int J Vitam Nutr Res. 2026;96(1):44330. https://pubmed.ncbi.nlm.nih.gov/41873104/ · https://doi.org/10.31083/IJVNR44330\n• Shiri H, Soleimani AA, Omidi Sarajar B, Talebi Taheri A, Esmaeili F, Nematollahi MH, Alizadeh Sani M. Spirulina's impacts on cardiovascular health: Insights from a systematic meta-analysis of RCT. Complement Ther Med. 2025;94:103242. https://pubmed.ncbi.nlm.nih.gov/40953712/ · https://doi.org/10.1016/j.ctim.2025.103242\n• Mohiti S, Zarezadeh M, Naeini F, Tutunchi H, Ostadrahimi A, Ghoreishi Z, Ebrahimi Mamaghani M. Spirulina supplementation and oxidative stress and pro-inflammatory biomarkers: A systematic review and meta-analysis of controlled clinical trials. Clin Exp Pharmacol Physiol. 2021;48(8):1059-1069. https://pubmed.ncbi.nlm.nih.gov/33908048/ · https://doi.org/10.1111/1440-1681.13510\n• Naeini F, Zarezadeh M, Mohiti S, Tutunchi H, Ebrahimi Mamaghani M, Ostadrahimi A. Spirulina supplementation as an adjuvant therapy in enhancement of antioxidant capacity: A systematic review and meta-analysis of controlled clinical trials. Int J Clin Pract. 2021;75(10):e14618. https://pubmed.ncbi.nlm.nih.gov/34235823/ · https://doi.org/10.1111/ijcp.14618\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. Antioxidant, immunomodulatory, and anti-inflammatory effects of Spirulina in disease conditions: a systematic review. Int J Food Sci Nutr. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785\n• Grosshagauer S, Kraemer K, Somoza V. The True Value of Spirulina. J Agric Food Chem. 2020;68(14):4109-4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En adultos, la espirulina se asoció con una proteína C reactiva más baja: 0,09 mg/L en 8 ensayos (Hariri 2026) y 0,86 mg/L en otro metaanálisis (Shiri 2025); la IL-6 y el TNF-α no bajaron de forma significativa en Hariri 2026 ni en Mohiti 2021. Los efectos son pequeños y variables entre estudios.",
+    "preguntas": [
+      "¿La espirulina baja la proteína C reactiva?",
+      "¿La espirulina reduce la inflamación?",
+      "¿La espirulina baja la IL-6 y el TNF alfa?",
+      "¿La espirulina aumenta los antioxidantes del cuerpo?",
+      "¿Por qué dos metaanálisis dan resultados distintos?"
+    ],
+    "tags": [
+      "espirulina",
+      "inflamación",
+      "proteína C reactiva",
+      "PCR",
+      "IL-6",
+      "TNF alfa",
+      "antioxidantes",
+      "metaanálisis",
+      "Arthrospira platensis",
+      "Cryptuline"
+    ],
+    "hashtags": [
+      "SaludConCiencia",
+      "Espirulina",
+      "Cryptuline"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T23:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Introducción",
+      "emocion": "gancho",
+      "visual": {
+        "query": "two reports on desk with highlighted numbers"
+      },
+      "texto": "Dos metaanálisis sobre espirulina e inflamación, los dos con ensayos aleatorizados en adultos. Uno encontró que la proteína C reactiva bajó cero coma cero nueve miligramos por litro. El otro, cero coma ochenta y seis. Casi diez veces más. ¿Cuál tiene la razón? ¿Uno de los dos está mal hecho? ¿O hay algo en la forma de juntar estudios que explica la diferencia? Hoy en Cryptuline vamos a revisar cinco revisiones científicas sobre espirulina, inflamación y antioxidantes, con sus cifras exactas: qué cambió y qué no. Y te voy a enseñar a leer dos palabras que aparecen mucho en los estudios: marginal y sensibilidad. Al final, la respuesta a la pregunta de las diez veces."
+    },
+    {
+      "id": "que_es",
+      "capitulo": "Los marcadores",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "doctor reviewing blood test report"
+      },
+      "texto": "Primero, los protagonistas. La proteína C reactiva, o PCR, es una proteína que fabrica el hígado y que sube cuando hay inflamación en el cuerpo. La interleucina seis, o IL-6, y el factor de necrosis tumoral alfa, o TNF alfa, son mensajeros del sistema inmune que participan en la inflamación. Y los antioxidantes del cuerpo se miden, por ejemplo, con la capacidad antioxidante total o con enzimas como la superóxido dismutasa. La espirulina, una cianobacteria del género Arthrospira, se estudia por sus pigmentos, como la ficocianina. La pregunta: en personas, comparada con un placebo, ¿estos marcadores cambian? Y si cambian, ¿cuánto? Son palabras técnicas, pero vale la pena conocerlas para no dejarse engañar por titulares."
+    },
+    {
+      "id": "estudio1",
+      "capitulo": "La PCR: dos cifras",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "scientist analyzing data on monitor"
+      },
+      "texto": "El metaanálisis de Hariri y colaboradores, de dos mil veintiséis, reunió ocho ensayos aleatorizados en adultos, con dosis de uno a ocho gramos diarios, entre tres y dieciséis semanas. La PCR bajó cero coma cero nueve miligramos por litro frente al placebo. La IL-6 y el TNF alfa bajaron un poco, pero sin significancia estadística. Y la heterogeneidad, es decir, cuánto variaban los resultados entre estudios, fue significativa. Por otro lado, el metaanálisis de Shiri, de dos mil veinticinco, con treinta y cinco ensayos en adultos sobre salud cardiovascular, reportó una PCR más baja en cero coma ochenta y seis miligramos por litro, y también bajas en IL-6 y TNF alfa.",
+      "referencia": "Hariri M, 2026 · Int J Vitam Nutr Res"
+    },
+    {
+      "id": "ensenanza",
+      "capitulo": "Por qué difieren",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "teacher explaining chart in classroom"
+      },
+      "texto": "¿Cómo pueden dar cifras tan distintas? No lo sabemos con certeza en este caso, pero hay razones generales que conviene conocer. Primero, cada metaanálisis elige estudios con criterios distintos: fechas de búsqueda, tipo de pacientes, dosis. Segundo, si unos pocos estudios con resultados grandes entran en uno y no en el otro, el promedio cambia mucho. Tercero, cuando la heterogeneidad es alta, el promedio dice poco sobre lo que le pasará a una persona concreta. La lección: no te quedes con una sola cifra. Mira cuántos estudios hay, qué tan parecidos son entre sí y si otros equipos encuentran lo mismo. Cuando dos cifras discrepan tanto, lo honesto es decir que el efecto es incierto."
+    },
+    {
+      "id": "estudio2",
+      "capitulo": "IL-6 y TNF alfa",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "immune cells illustration microscope"
+      },
+      "texto": "Tercera revisión: Mohiti y colaboradores, en dos mil veintiuno, con once estudios y cuatrocientos sesenta y cinco participantes. La IL-6 mostró una baja marginal, es decir, cerca del límite de la significancia, sin alcanzarlo. El TNF alfa no cambió de forma significativa. Y la interleucina dos subió, pero ese resultado dejó de ser significativo en el análisis de sensibilidad. ¿Qué es eso? Es repetir el cálculo quitando estudios, por ejemplo los de menor calidad o los más extremos, para ver si el resultado se sostiene. Si desaparece, el hallazgo es frágil. Un dato curioso: en el subgrupo de personas con índice de masa corporal menor de veinticinco, la IL-6 sí bajó de forma significativa.",
+      "referencia": "Mohiti S, 2021 · Clin Exp Pharmacol Physiol"
+    },
+    {
+      "id": "antioxidantes",
+      "capitulo": "¿Y los antioxidantes?",
+      "emocion": "narrativo",
+      "visual": {
+        "query": "fresh vegetables and fruits colorful"
+      },
+      "texto": "¿Y la capacidad antioxidante? Naeini y colaboradores, también en dos mil veintiuno, reunieron nueve artículos con cuatrocientas quince personas. La capacidad antioxidante total tuvo un aumento marginalmente significativo, con un valor p de cero coma cero cinco, justo en el límite. La superóxido dismutasa, una enzima antioxidante, también mostró un efecto marginal. Y la glutatión peroxidasa no cambió. Finalmente, la revisión sistemática de Calella, de dos mil veintidós, que miró dieciocho estudios en distintas enfermedades, concluyó que los resultados en general apoyan beneficios, pero que el número de ensayos controlados por condición todavía es muy bajo, y algunos de calidad media.",
+      "referencia": "Naeini F, 2021 · Int J Clin Pract"
+    },
+    {
+      "id": "mitos",
+      "capitulo": "Mitos vs evidencia",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "question mark sticky notes on board"
+      },
+      "texto": "Mito uno: «la espirulina es un antiinflamatorio natural que reemplaza a los medicamentos». No hay evidencia de eso; los cambios fueron pequeños y variables. Mito dos: «si un estudio dice que bajó la PCR, entonces baja la inflamación en todo el cuerpo». No necesariamente: en las mismas revisiones, la IL-6 y el TNF alfa no siempre cambiaron. Mito tres: «marginal significa que sí funciona, pero poquito». Tampoco: marginal significa que el resultado no alcanzó el umbral que los investigadores fijaron, y puede deberse al azar. Lo correcto es decir que hay una señal que necesita confirmación con estudios más grandes y mejor diseñados."
+    },
+    {
+      "id": "aplicacion",
+      "capitulo": "Qué hacer con esto",
+      "emocion": "calido",
+      "visual": {
+        "query": "doctor and patient conversation clinic"
+      },
+      "texto": "Entonces, ¿qué hacer? Si tienes una enfermedad inflamatoria, como artritis o colitis, sigue el tratamiento que te indicaron y no lo cambies por un suplemento. Si estás pensando en probar la espirulina, pregúntale a tu médico, sobre todo si tienes una enfermedad autoinmune o tomas medicamentos que actúan sobre el sistema inmune. Y recuerda la calidad del producto: algunas revisiones advierten que ciertos productos de espirulina pueden contener contaminantes. Mientras tanto, hay hábitos que están en tus manos: comer más verduras y frutas, moverte, dormir bien y no fumar. Y si te hacen un análisis de PCR, pregúntale a tu médico qué significa tu resultado en tu caso, porque un número aislado no cuenta toda la historia. Consulta a tu médico antes de hacer cambios."
+    },
+    {
+      "id": "respuesta",
+      "capitulo": "La respuesta",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "calm lake reflection morning"
+      },
+      "texto": "Volvamos a la pregunta: ¿por qué un estudio dice casi diez veces más que otro? Porque cada metaanálisis junta estudios distintos, con dosis, personas y duraciones distintas, y cuando la heterogeneidad es alta, los promedios bailan. Lo que sí podemos decir: la espirulina se asoció con una PCR algo más baja en adultos, la IL-6 y el TNF alfa no bajaron de forma significativa en dos de las revisiones, y los antioxidantes mostraron resultados marginales. Es una señal pequeña e incierta, no un tratamiento. El viernes, primer día del año, en Cryptuline: la ficocianina, el azul natural en la cocina. Cuéntame en los comentarios: ¿qué palabra de los estudios te cuesta más entender?"
+    }
+  ]
+}

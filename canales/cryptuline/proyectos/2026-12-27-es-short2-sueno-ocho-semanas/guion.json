@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-27",
+  "tema": "Espirulina y sueño: lo que encontró un ensayo de 8 semanas",
+  "miniatura": {
+    "linea1": "¿DORMIR?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y sueño: lo que encontró un ensayo de 8 semanas #shorts",
+    "descripcion": "Espirulina y sueño: lo que encontró un ensayo de 8 semanas\n\nEn resumen: En 66 adultos con depresión leve a moderadamente grave, 2 g/día de espirulina por 8 semanas se asociaron con mejor calidad de sueño que el placebo (Phansuea 2025).\n\n📚 Fuentes (PubMed):\n• Phansuea P, Chotchindakun K, Sahasakul Y, Phattaramarut K, Kuntanawat P. Effectiveness of an Arthrospira platensis (Spirulina) Softgel Supplementation on Sleep Quality, Mental Health Status, and Body Mass Index in Mild to Moderately Severe Depression Adults: A Double-Blinded, Randomized, Placebo-Controlled Trial. Food Sci Nutr. 2025;13(3):e70082. https://pubmed.ncbi.nlm.nih.gov/40051605/ · https://doi.org/10.1002/fsn3.70082\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 66 adultos con depresión leve a moderadamente grave, 2 g/día de espirulina por 8 semanas se asociaron con mejor calidad de sueño que el placebo (Phansuea 2025).",
+    "preguntas": [
+      "¿La espirulina mejora el sueño?",
+      "¿La espirulina ayuda con la depresión?",
+      "¿Cuánto tiempo duró el estudio de espirulina y sueño?"
+    ],
+    "tags": [
+      "sueño",
+      "insomnio",
+      "depresión",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿DORMIR?",
+      "texto": "¿La espirulina te ayuda a dormir mejor? Un ensayo lo midió durante ocho semanas.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "person sleeping peacefully bed morning light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el ensayo de Phansuea, de dos mil veinticinco, sesenta y seis adultos con depresión leve a moderadamente grave recibieron dos gramos diarios de espirulina o placebo. A las ocho semanas, el grupo con espirulina tuvo mejor calidad de sueño y tardó menos en quedarse dormido que el placebo. Ojo: grupo pequeño, poco tiempo y una población específica. No reemplaza el tratamiento de la depresión. Si vives con depresión o ansiedad, busca ayuda de un profesional de salud mental. Hoy a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Phansuea P, 2025 · Food Sci Nutr",
+      "emocion": "agil",
+      "visual": {
+        "query": "alarm clock on nightstand dawn"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "Espirulina e inflamación: el resumen de la semana",
+  "miniatura": {
+    "linea1": "¿RESUMEN?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina e inflamación: el resumen de la semana #shorts",
+    "descripcion": "Espirulina e inflamación: el resumen de la semana\n\nEn resumen: Espirulina e inflamación: baja de PCR de 0,09 a 0,86 mg/L según el metaanálisis (Hariri 2026; Shiri 2025), sin cambio significativo en IL-6 y TNF-α en Hariri 2026, y efectos antioxidantes marginales (Naeini 2021).\n\n📚 Fuentes (PubMed):\n• Hariri M, Azizi-Soleiman F, Baradaran HR, Heshmati M, Gholami A. Spirulina Supplementation Can Reduce Serum Levels of C-Reactive Protein: A Systematic Review and Meta-Analysis on Randomized Clinical Trials. Int J Vitam Nutr Res. 2026;96(1):44330. https://pubmed.ncbi.nlm.nih.gov/41873104/ · https://doi.org/10.31083/IJVNR44330\n• Shiri H, Soleimani AA, Omidi Sarajar B, Talebi Taheri A, Esmaeili F, Nematollahi MH, Alizadeh Sani M. Spirulina's impacts on cardiovascular health: Insights from a systematic meta-analysis of RCT. Complement Ther Med. 2025;94:103242. https://pubmed.ncbi.nlm.nih.gov/40953712/ · https://doi.org/10.1016/j.ctim.2025.103242\n• Naeini F, Zarezadeh M, Mohiti S, Tutunchi H, Ebrahimi Mamaghani M, Ostadrahimi A. Spirulina supplementation as an adjuvant therapy in enhancement of antioxidant capacity: A systematic review and meta-analysis of controlled clinical trials. Int J Clin Pract. 2021;75(10):e14618. https://pubmed.ncbi.nlm.nih.gov/34235823/ · https://doi.org/10.1111/ijcp.14618\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Espirulina e inflamación: baja de PCR de 0,09 a 0,86 mg/L según el metaanálisis (Hariri 2026; Shiri 2025), sin cambio significativo en IL-6 y TNF-α en Hariri 2026, y efectos antioxidantes marginales (Naeini 2021).",
+    "preguntas": [
+      "¿Qué dice la ciencia sobre espirulina e inflamación?",
+      "¿La espirulina es antioxidante?",
+      "¿Cuál es el resumen de la evidencia sobre espirulina?"
+    ],
+    "tags": [
+      "resumen",
+      "inflamación",
+      "antioxidantes",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿RESUMEN?",
+      "texto": "Una semana sobre espirulina, inflamación y antioxidantes. ¿Qué nos quedó claro?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "notebook summary with pen desk"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Uno: la PCR bajó con espirulina, pero las cifras van de cero coma cero nueve a cero coma ochenta y seis miligramos por litro según el metaanálisis, de Hariri y de Shiri. Dos: la IL-6 y el TNF alfa no bajaron de forma significativa en dos revisiones. Tres: los antioxidantes mostraron resultados marginales, según Naeini, de dos mil veintiuno. Cuatro: la ficocianina pierde su azul con el calor, la luz y el ácido. Mañana domingo, nueva edición de Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hariri M, 2026 · Int J Vitam Nutr Res",
+      "emocion": "agil",
+      "visual": {
+        "query": "checklist on clipboard close up"
+      }
+    }
+  ]
+}

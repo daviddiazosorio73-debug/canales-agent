@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-28",
+  "tema": "Proteína C reactiva: ¿qué es y qué tiene que ver la espirulina?",
+  "miniatura": {
+    "linea1": "¿PCR?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Proteína C reactiva: ¿qué es y qué tiene que ver la espirulina? #shorts",
+    "descripcion": "Proteína C reactiva: ¿qué es y qué tiene que ver la espirulina?\n\nEn resumen: En 8 ensayos en adultos (Hariri 2026), la espirulina se asoció con una proteína C reactiva 0,09 mg/L más baja que el placebo, con alta heterogeneidad.\n\n📚 Fuentes (PubMed):\n• Hariri M, Azizi-Soleiman F, Baradaran HR, Heshmati M, Gholami A. Spirulina Supplementation Can Reduce Serum Levels of C-Reactive Protein: A Systematic Review and Meta-Analysis on Randomized Clinical Trials. Int J Vitam Nutr Res. 2026;96(1):44330. https://pubmed.ncbi.nlm.nih.gov/41873104/ · https://doi.org/10.31083/IJVNR44330\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 8 ensayos en adultos (Hariri 2026), la espirulina se asoció con una proteína C reactiva 0,09 mg/L más baja que el placebo, con alta heterogeneidad.",
+    "preguntas": [
+      "¿Qué es la proteína C reactiva?",
+      "¿La espirulina baja la PCR?",
+      "¿Qué significa tener la PCR alta?"
+    ],
+    "tags": [
+      "proteína C reactiva",
+      "inflamación",
+      "análisis de sangre",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-28T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PCR?",
+      "texto": "En tu análisis aparece «PCR». No es la prueba de un virus: es un marcador de inflamación.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "blood test results paper close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La proteína C reactiva la fabrica el hígado y sube cuando hay inflamación. En el metaanálisis de Hariri, de dos mil veintiséis, con ocho ensayos en adultos, la espirulina se asoció con una PCR más baja que el placebo, pero la diferencia fue de apenas cero coma cero nueve miligramos por litro, y los resultados variaron mucho entre estudios. Mañana martes a las seis de la tarde, hora de Lima, qué cambió y qué no en la inflamación, en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hariri M, 2026 · Int J Vitam Nutr Res",
+      "emocion": "agil",
+      "visual": {
+        "query": "doctor explaining report to patient"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "tema": "Fin de año: una lección de la ciencia para el año nuevo",
+  "miniatura": {
+    "linea1": "¿LECCIÓN?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Fin de año: una lección de la ciencia para el año nuevo #shorts",
+    "descripcion": "Fin de año: una lección de la ciencia para el año nuevo\n\nEn resumen: Dos metaanálisis dieron cifras distintas para la PCR con espirulina (Hariri 2026: 0,09 mg/L; Shiri 2025: 0,86 mg/L): conviene no quedarse con un solo titular.\n\n📚 Fuentes (PubMed):\n• Hariri M, Azizi-Soleiman F, Baradaran HR, Heshmati M, Gholami A. Spirulina Supplementation Can Reduce Serum Levels of C-Reactive Protein: A Systematic Review and Meta-Analysis on Randomized Clinical Trials. Int J Vitam Nutr Res. 2026;96(1):44330. https://pubmed.ncbi.nlm.nih.gov/41873104/ · https://doi.org/10.31083/IJVNR44330\n• Shiri H, Soleimani AA, Omidi Sarajar B, Talebi Taheri A, Esmaeili F, Nematollahi MH, Alizadeh Sani M. Spirulina's impacts on cardiovascular health: Insights from a systematic meta-analysis of RCT. Complement Ther Med. 2025;94:103242. https://pubmed.ncbi.nlm.nih.gov/40953712/ · https://doi.org/10.1016/j.ctim.2025.103242\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Dos metaanálisis dieron cifras distintas para la PCR con espirulina (Hariri 2026: 0,09 mg/L; Shiri 2025: 0,86 mg/L): conviene no quedarse con un solo titular.",
+    "preguntas": [
+      "¿Cómo leer noticias de salud?",
+      "¿La espirulina baja la inflamación?",
+      "¿Por qué los estudios se contradicen?"
+    ],
+    "tags": [
+      "año nuevo",
+      "pensamiento crítico",
+      "PCR",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿LECCIÓN?",
+      "texto": "Última noche del año. Una lección de esta semana para llevarte al año nuevo.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "new year fireworks night sky"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Esta semana vimos que dos metaanálisis sobre espirulina dieron cifras muy distintas para la proteína C reactiva: cero coma cero nueve y cero coma ochenta y seis miligramos por litro, según Hariri, de dos mil veintiséis, y Shiri, de dos mil veinticinco. La lección: no te quedes con un solo titular. Pregunta en quién, cuántos y por cuánto tiempo. Mañana, primer día del año, nuevo video en Cryptuline. Feliz Año Nuevo. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hariri M, 2026 · Int J Vitam Nutr Res",
+      "emocion": "agil",
+      "visual": {
+        "query": "family celebrating new year at home"
+      }
+    }
+  ]
+}

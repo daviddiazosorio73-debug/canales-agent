@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "Espirulina con limón: ¿por qué desaparece el azul?",
+  "miniatura": {
+    "linea1": "¿Y EL AZUL?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina con limón: ¿por qué desaparece el azul? #shorts",
+    "descripcion": "Espirulina con limón: ¿por qué desaparece el azul?\n\nEn resumen: La ficocianina de la espirulina se degrada con calor, luz, ácidos, alta presión y metales pesados (Yuan 2022).\n\n📚 Fuentes (PubMed):\n• Yuan B, Li Z, Shan H, Dashnyam B, Xu X, McClements DJ, Zhang B, Tan M, Wang Z, Cao C. A review of recent strategies to improve the physical stability of phycocyanin. Curr Res Food Sci. 2022;5:2329-2337. https://pubmed.ncbi.nlm.nih.gov/36467748/ · https://doi.org/10.1016/j.crfs.2022.11.019\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La ficocianina de la espirulina se degrada con calor, luz, ácidos, alta presión y metales pesados (Yuan 2022).",
+    "preguntas": [
+      "¿El limón afecta la espirulina?",
+      "¿Por qué la espirulina cambia de color?",
+      "¿Qué degrada la ficocianina?"
+    ],
+    "tags": [
+      "ficocianina",
+      "ácido",
+      "cocina",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿Y EL AZUL?",
+      "texto": "Le pusiste limón a tu preparación con espirulina y el color cambió. No es tu imaginación.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "lemon squeezed over bowl kitchen"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según la revisión de Yuan, de dos mil veintidós, la ficocianina es muy sensible a la degradación química con el calor, la luz, los ácidos, la alta presión y los iones de metales pesados. Es una proteína, y en un medio muy ácido puede perder su forma y su color. Idea práctica: si usas limón, que sea poco. Hoy a las seis de la tarde, hora de Lima, el video completo de la ficocianina en la cocina, en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Yuan B, 2022 · Curr Res Food Sci",
+      "emocion": "agil",
+      "visual": {
+        "query": "blue smoothie in glass bright kitchen"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "tema": "Ficocianina: 45 grados que cambian tu receta",
+  "miniatura": {
+    "linea1": "¿45 °C?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Ficocianina: 45 grados que cambian tu receta #shorts",
+    "descripcion": "Ficocianina: 45 grados que cambian tu receta\n\nEn resumen: La ficocianina de espirulina es estable por debajo de 45 °C y a pH 5,5-6,0, y sensible al calor y la luz (Yu 2024).\n\n📚 Fuentes (PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. Phycocyanin from microalgae: A comprehensive review covering microalgal culture, phycocyanin sources and stability. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La ficocianina de espirulina es estable por debajo de 45 °C y a pH 5,5-6,0, y sensible al calor y la luz (Yu 2024).",
+    "preguntas": [
+      "¿A qué temperatura se degrada la ficocianina?",
+      "¿Se puede cocinar la espirulina?",
+      "¿Cómo conservar el color de la espirulina?"
+    ],
+    "tags": [
+      "ficocianina",
+      "cocina",
+      "temperatura",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-31T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿45 °C?",
+      "texto": "Cuarenta y cinco grados. Ese número cambia cómo usar la espirulina en tu cocina.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "thermometer in warm soup kitchen"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según la revisión de Yu, de dos mil veinticuatro, la ficocianina de la espirulina es muy estable por debajo de cuarenta y cinco grados centígrados y con un pH entre cinco coma cinco y seis. Por encima, y con la luz, se degrada y pierde su azul. Idea práctica: úsala en platos fríos o añádela al final, fuera del fuego. Mañana a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Yu Z, 2024 · Food Res Int",
+      "emocion": "agil",
+      "visual": {
+        "query": "cold breakfast bowl with fruits"
+      }
+    }
+  ]
+}

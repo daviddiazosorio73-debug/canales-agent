@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-27",
+  "tema": "Estrés de fin de año: ¿la espirulina trae paz?",
+  "miniatura": {
+    "linea1": "¿PAZ?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Estrés de fin de año: ¿la espirulina trae paz? #shorts",
+    "descripcion": "Estrés de fin de año: ¿la espirulina trae paz?\n\nEn resumen: En 80 personas con colitis ulcerosa, 1 g/día de espirulina por 8 semanas se asoció con menos estrés y mejor calidad de vida, sin cambios en ansiedad ni depresión (Moradi 2021).\n\n📚 Fuentes (PubMed):\n• Moradi S, Zobeiri M, Feizi A, Clark CCT, Entezari MH. The effects of spirulina (Arthrospira platensis) supplementation on anthropometric indices, blood pressure, sleep quality, mental health, fatigue status and quality of life in patients with ulcerative colitis: A randomised, double-blinded, placebo-controlled trial. Int J Clin Pract. 2021;75(10):e14472. https://pubmed.ncbi.nlm.nih.gov/34107141/ · https://doi.org/10.1111/ijcp.14472\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 80 personas con colitis ulcerosa, 1 g/día de espirulina por 8 semanas se asoció con menos estrés y mejor calidad de vida, sin cambios en ansiedad ni depresión (Moradi 2021).",
+    "preguntas": [
+      "¿La espirulina reduce el estrés?",
+      "¿La espirulina sirve para la ansiedad?",
+      "¿Qué estudios hay sobre espirulina y salud mental?"
+    ],
+    "tags": [
+      "estrés",
+      "salud mental",
+      "fin de año",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PAZ?",
+      "texto": "Fin de año, cansancio y estrés. ¿Puede la espirulina darte calma?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "tired person sitting on couch evening"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En un ensayo de Moradi, de dos mil veintiuno, ochenta personas con colitis ulcerosa recibieron un gramo diario de espirulina o placebo durante ocho semanas. Con espirulina bajó el puntaje de estrés y mejoró la calidad de vida, pero no cambiaron la ansiedad, la depresión ni la fatiga. Es un estudio pequeño, en personas con una enfermedad específica. Si el estrés te supera, busca ayuda profesional. Hoy a las seis de la tarde, hora de Lima, el video completo sobre paz interior y esperanza. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Moradi S, 2021 · Int J Clin Pract",
+      "emocion": "agil",
+      "visual": {
+        "query": "sunrise over calm sea"
+      }
+    }
+  ]
+}

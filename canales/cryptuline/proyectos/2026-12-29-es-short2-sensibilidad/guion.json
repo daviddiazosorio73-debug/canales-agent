@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-29",
+  "tema": "Análisis de sensibilidad: cuando un hallazgo desaparece",
+  "miniatura": {
+    "linea1": "¿DESAPARECE?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Análisis de sensibilidad: cuando un hallazgo desaparece #shorts",
+    "descripcion": "Análisis de sensibilidad: cuando un hallazgo desaparece\n\nEn resumen: En Mohiti 2021 (11 estudios), el aumento de IL-2 con espirulina dejó de ser significativo en el análisis de sensibilidad: un hallazgo frágil.\n\n📚 Fuentes (PubMed):\n• Mohiti S, Zarezadeh M, Naeini F, Tutunchi H, Ostadrahimi A, Ghoreishi Z, Ebrahimi Mamaghani M. Spirulina supplementation and oxidative stress and pro-inflammatory biomarkers: A systematic review and meta-analysis of controlled clinical trials. Clin Exp Pharmacol Physiol. 2021;48(8):1059-1069. https://pubmed.ncbi.nlm.nih.gov/33908048/ · https://doi.org/10.1111/1440-1681.13510\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En Mohiti 2021 (11 estudios), el aumento de IL-2 con espirulina dejó de ser significativo en el análisis de sensibilidad: un hallazgo frágil.",
+    "preguntas": [
+      "¿Qué es un análisis de sensibilidad?",
+      "¿La espirulina aumenta la interleucina 2?",
+      "¿Cómo saber si un hallazgo es sólido?"
+    ],
+    "tags": [
+      "análisis de sensibilidad",
+      "cómo leer un estudio",
+      "interleucina",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿DESAPARECE?",
+      "texto": "Un hallazgo sobre la espirulina era significativo… y desapareció al repetir el cálculo. ¿Qué pasó?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "magnifying glass over printed data"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el metaanálisis de Mohiti, de dos mil veintiuno, la interleucina dos subió con espirulina, pero en el análisis de sensibilidad dejó de ser significativa. Ese análisis repite el cálculo quitando estudios, por ejemplo los de menor calidad, para ver si el resultado se sostiene. Si desaparece, el hallazgo es frágil. Pregunta clave ante un titular: ¿el resultado resistió el análisis de sensibilidad? Hoy a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Mohiti S, 2021 · Clin Exp Pharmacol Physiol",
+      "emocion": "agil",
+      "visual": {
+        "query": "teacher writing on chalkboard"
+      }
+    }
+  ]
+}

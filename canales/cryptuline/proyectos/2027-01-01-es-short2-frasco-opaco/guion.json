@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "Cómo guardar la espirulina en casa: luz y calor",
+  "miniatura": {
+    "linea1": "¿DÓNDE?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Cómo guardar la espirulina en casa: luz y calor #shorts",
+    "descripcion": "Cómo guardar la espirulina en casa: luz y calor\n\nEn resumen: La ficocianina es sensible al calor y la luz (Yu 2024): conviene guardar la espirulina en un frasco opaco, cerrado y lejos del calor.\n\n📚 Fuentes (PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. Phycocyanin from microalgae: A comprehensive review covering microalgal culture, phycocyanin sources and stability. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362\n• Grosshagauer S, Kraemer K, Somoza V. The True Value of Spirulina. J Agric Food Chem. 2020;68(14):4109-4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La ficocianina es sensible al calor y la luz (Yu 2024): conviene guardar la espirulina en un frasco opaco, cerrado y lejos del calor.",
+    "preguntas": [
+      "¿Cómo guardar la espirulina?",
+      "¿La luz daña la espirulina?",
+      "¿Cuánto dura la espirulina en polvo?"
+    ],
+    "tags": [
+      "conservación",
+      "ficocianina",
+      "cocina",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿DÓNDE?",
+      "texto": "¿Guardas la espirulina en un frasco transparente junto a la cocina? Mala idea.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "glass jars on sunny kitchen shelf"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según la revisión de Yu, de dos mil veinticuatro, la ficocianina, el pigmento azul de la espirulina, es sensible al calor y a la luz. Por eso conviene guardar el polvo en un frasco opaco, bien cerrado, lejos del sol y del calor de la cocina. Y la calidad del producto también importa, porque algunos pueden tener contaminantes. Hoy a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Yu Z, 2024 · Food Res Int",
+      "emocion": "agil",
+      "visual": {
+        "query": "dark pantry shelf with closed jars"
+      }
+    }
+  ]
+}

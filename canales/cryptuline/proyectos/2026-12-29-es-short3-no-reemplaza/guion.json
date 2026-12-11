@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-29",
+  "tema": "Espirulina e inflamación: lo que nunca debes hacer",
+  "miniatura": {
+    "linea1": "¿NUNCA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina e inflamación: lo que nunca debes hacer #shorts",
+    "descripcion": "Espirulina e inflamación: lo que nunca debes hacer\n\nEn resumen: Calella 2022 (18 estudios en distintas enfermedades) señaló que hay muy pocos ensayos controlados por condición; la espirulina no reemplaza tratamientos.\n\n📚 Fuentes (PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. Antioxidant, immunomodulatory, and anti-inflammatory effects of Spirulina in disease conditions: a systematic review. Int J Food Sci Nutr. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Calella 2022 (18 estudios en distintas enfermedades) señaló que hay muy pocos ensayos controlados por condición; la espirulina no reemplaza tratamientos.",
+    "preguntas": [
+      "¿La espirulina reemplaza los antiinflamatorios?",
+      "¿Puedo tomar espirulina si tengo una enfermedad autoinmune?",
+      "¿Qué tan sólida es la evidencia sobre espirulina?"
+    ],
+    "tags": [
+      "enfermedad autoinmune",
+      "tratamiento",
+      "seguridad",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-30T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿NUNCA?",
+      "texto": "Si tienes una enfermedad inflamatoria, hay algo que nunca debes hacer con la espirulina.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "pills and glass of water on table"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Nunca cambies tu tratamiento por un suplemento. La revisión sistemática de Calella, de dos mil veintidós, que miró dieciocho estudios en distintas enfermedades, concluyó que el número de ensayos controlados por condición todavía es muy bajo y algunos son de calidad media. Si tienes artritis, colitis u otra enfermedad autoinmune, pregúntale a tu médico antes de tomar espirulina. El video completo de hoy ya está en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Calella P, 2022 · Int J Food Sci Nutr",
+      "emocion": "agil",
+      "visual": {
+        "query": "doctor consultation desk hands"
+      }
+    }
+  ]
+}

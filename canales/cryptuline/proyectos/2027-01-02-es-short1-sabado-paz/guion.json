@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "Sábado: descanso, paz y salud",
+  "miniatura": {
+    "linea1": "¿DESCANSO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Sábado: descanso, paz y salud #shorts",
+    "descripcion": "Sábado: descanso, paz y salud\n\nEn resumen: En 80 personas con colitis ulcerosa, la espirulina se asoció con menos estrés (Moradi 2021); el descanso y la paz dependen de hábitos y de la fe.\n\n📚 Fuentes (PubMed):\n• Moradi S, Zobeiri M, Feizi A, Clark CCT, Entezari MH. The effects of spirulina (Arthrospira platensis) supplementation on anthropometric indices, blood pressure, sleep quality, mental health, fatigue status and quality of life in patients with ulcerative colitis: A randomised, double-blinded, placebo-controlled trial. Int J Clin Pract. 2021;75(10):e14472. https://pubmed.ncbi.nlm.nih.gov/34107141/ · https://doi.org/10.1111/ijcp.14472\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 80 personas con colitis ulcerosa, la espirulina se asoció con menos estrés (Moradi 2021); el descanso y la paz dependen de hábitos y de la fe.",
+    "preguntas": [
+      "¿El descanso semanal ayuda a la salud?",
+      "¿La espirulina reduce el estrés?",
+      "¿Qué dice la Biblia sobre el descanso?"
+    ],
+    "tags": [
+      "descanso",
+      "sábado",
+      "paz",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿DESCANSO?",
+      "texto": "Primer sábado del año. Un día para descansar el cuerpo y la mente.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "peaceful forest path morning light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Esta semana vimos que, en ensayos pequeños, la espirulina se asoció con menos estrés y mejor sueño, como en el estudio de Moradi, de dos mil veintiuno, con ochenta personas con colitis ulcerosa. Pero la paz y el descanso no vienen de un frasco. Jesús, en Mateo once, versículo veintiocho, invita a los cansados a encontrar descanso en él. Hoy es un buen día para detenerse, caminar y agradecer. Mañana domingo, nueva edición de Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Moradi S, 2021 · Int J Clin Pract",
+      "emocion": "agil",
+      "visual": {
+        "query": "family resting in park sunlight"
+      }
+    }
+  ]
+}

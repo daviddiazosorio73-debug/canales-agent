@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-30",
+  "tema": "Espirulina e IL-6: un subgrupo sorprendente",
+  "miniatura": {
+    "linea1": "¿QUIÉNES?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina e IL-6: un subgrupo sorprendente #shorts",
+    "descripcion": "Espirulina e IL-6: un subgrupo sorprendente\n\nEn resumen: En Mohiti 2021, la IL-6 bajó de forma significativa solo en el subgrupo con IMC menor de 25; en el total, la baja fue marginal.\n\n📚 Fuentes (PubMed):\n• Mohiti S, Zarezadeh M, Naeini F, Tutunchi H, Ostadrahimi A, Ghoreishi Z, Ebrahimi Mamaghani M. Spirulina supplementation and oxidative stress and pro-inflammatory biomarkers: A systematic review and meta-analysis of controlled clinical trials. Clin Exp Pharmacol Physiol. 2021;48(8):1059-1069. https://pubmed.ncbi.nlm.nih.gov/33908048/ · https://doi.org/10.1111/1440-1681.13510\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En Mohiti 2021, la IL-6 bajó de forma significativa solo en el subgrupo con IMC menor de 25; en el total, la baja fue marginal.",
+    "preguntas": [
+      "¿La espirulina funciona distinto según el peso?",
+      "¿Qué es un análisis de subgrupos?",
+      "¿La espirulina baja la IL-6?"
+    ],
+    "tags": [
+      "IMC",
+      "subgrupos",
+      "IL-6",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-30T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉNES?",
+      "texto": "En un metaanálisis, la IL-6 solo bajó de forma significativa en un grupo de personas. ¿Cuál?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bathroom scale and measuring tape"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el metaanálisis de Mohiti, de dos mil veintiuno, en el subgrupo de personas con índice de masa corporal menor de veinticinco al inicio, la IL-6 y un marcador de daño oxidativo bajaron de forma significativa. En el total, la baja de IL-6 fue solo marginal. Pero cuidado: un subgrupo genera preguntas, no conclusiones. Se necesitan estudios diseñados para comprobarlo. El viernes a las seis de la tarde, hora de Lima, la ficocianina en la cocina, en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Mohiti S, 2021 · Clin Exp Pharmacol Physiol",
+      "emocion": "agil",
+      "visual": {
+        "query": "researcher writing notes laboratory"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-30",
+  "tema": "Espirulina: dosis de 1 a 8 gramos en los ensayos",
+  "miniatura": {
+    "linea1": "¿CUÁNTO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina: dosis de 1 a 8 gramos en los ensayos #shorts",
+    "descripcion": "Espirulina: dosis de 1 a 8 gramos en los ensayos\n\nEn resumen: Los ensayos del metaanálisis de Hariri 2026 usaron de 1 a 8 g/día de espirulina por 3 a 16 semanas; no se puede deducir una dosis individual.\n\n📚 Fuentes (PubMed):\n• Hariri M, Azizi-Soleiman F, Baradaran HR, Heshmati M, Gholami A. Spirulina Supplementation Can Reduce Serum Levels of C-Reactive Protein: A Systematic Review and Meta-Analysis on Randomized Clinical Trials. Int J Vitam Nutr Res. 2026;96(1):44330. https://pubmed.ncbi.nlm.nih.gov/41873104/ · https://doi.org/10.31083/IJVNR44330\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Los ensayos del metaanálisis de Hariri 2026 usaron de 1 a 8 g/día de espirulina por 3 a 16 semanas; no se puede deducir una dosis individual.",
+    "preguntas": [
+      "¿Cuánta espirulina se usa en los estudios?",
+      "¿Cuál es la dosis de espirulina?",
+      "¿Cuánto tiempo duran los estudios de espirulina?"
+    ],
+    "tags": [
+      "dosis",
+      "ensayos clínicos",
+      "inflamación",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-30T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CUÁNTO?",
+      "texto": "¿Cuánta espirulina usaron los ensayos sobre inflamación? Más variedad de la que imaginas.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "measuring spoons with green powder"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el metaanálisis de Hariri, de dos mil veintiséis, las dosis fueron de uno a ocho gramos diarios, durante tres a dieciséis semanas. Con tanta variedad, el promedio mezcla situaciones muy distintas, y por eso no se puede deducir una dosis para ti. Además, la PCR bajó apenas cero coma cero nueve miligramos por litro. La dosis y si te conviene o no, solo con tu médico. El viernes a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Hariri M, 2026 · Int J Vitam Nutr Res",
+      "emocion": "agil",
+      "visual": {
+        "query": "doctor writing notes consultation"
+      }
+    }
+  ]
+}

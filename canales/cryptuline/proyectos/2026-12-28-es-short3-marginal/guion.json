@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-28",
+  "tema": "Resultado «marginal»: ¿funciona un poquito o no?",
+  "miniatura": {
+    "linea1": "¿MARGINAL?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Resultado «marginal»: ¿funciona un poquito o no? #shorts",
+    "descripcion": "Resultado «marginal»: ¿funciona un poquito o no?\n\nEn resumen: En 9 artículos con 415 personas (Naeini 2021), la espirulina tuvo un efecto marginal (p = 0,05) en la capacidad antioxidante total y ninguno en la glutatión peroxidasa.\n\n📚 Fuentes (PubMed):\n• Naeini F, Zarezadeh M, Mohiti S, Tutunchi H, Ebrahimi Mamaghani M, Ostadrahimi A. Spirulina supplementation as an adjuvant therapy in enhancement of antioxidant capacity: A systematic review and meta-analysis of controlled clinical trials. Int J Clin Pract. 2021;75(10):e14618. https://pubmed.ncbi.nlm.nih.gov/34235823/ · https://doi.org/10.1111/ijcp.14618\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 9 artículos con 415 personas (Naeini 2021), la espirulina tuvo un efecto marginal (p = 0,05) en la capacidad antioxidante total y ninguno en la glutatión peroxidasa.",
+    "preguntas": [
+      "¿Qué significa marginalmente significativo?",
+      "¿La espirulina aumenta los antioxidantes?",
+      "¿Qué es el valor p?"
+    ],
+    "tags": [
+      "valor p",
+      "antioxidantes",
+      "cómo leer un estudio",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿MARGINAL?",
+      "texto": "Un estudio dice que la espirulina tuvo un efecto «marginalmente significativo». ¿Funcionó o no?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "scale balance close up neutral"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el metaanálisis de Naeini, de dos mil veintiuno, con nueve artículos y cuatrocientas quince personas, la capacidad antioxidante total subió con un valor p de cero coma cero cinco, justo en el límite. Marginal no quiere decir que funciona un poquito: quiere decir que el resultado no alcanzó con claridad el umbral fijado, y puede deberse al azar. Lo honesto: hay una señal que necesita confirmación. Mañana a las seis de la tarde, hora de Lima, el video completo en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Naeini F, 2021 · Int J Clin Pract",
+      "emocion": "agil",
+      "visual": {
+        "query": "student reading statistics textbook"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "tema": "Espirulina: ¿por qué es verde si tiene un pigmento azul?",
+  "miniatura": {
+    "linea1": "¿VERDE O AZUL?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina: ¿por qué es verde si tiene un pigmento azul? #shorts",
+    "descripcion": "Espirulina: ¿por qué es verde si tiene un pigmento azul?\n\nEn resumen: La espirulina tiene clorofila a (verde), C-ficocianina (azul) y betacaroteno (Gogna 2023); juntos dan su color verde azulado.\n\n📚 Fuentes (PubMed):\n• Gogna S, Kaur J, Sharma K, Prasad R, Singh J, Bhadariya V, Kumar P, Jarial S. Spirulina- An Edible Cyanobacterium with Potential Therapeutic Health Benefits and Toxicological Consequences. J Am Nutr Assoc. 2023;42(6):559-572. https://pubmed.ncbi.nlm.nih.gov/35916491/ · https://doi.org/10.1080/27697061.2022.2103852\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La espirulina tiene clorofila a (verde), C-ficocianina (azul) y betacaroteno (Gogna 2023); juntos dan su color verde azulado.",
+    "preguntas": [
+      "¿Por qué la espirulina es verde?",
+      "¿Qué es la C-ficocianina?",
+      "¿Qué pigmentos tiene la espirulina?"
+    ],
+    "tags": [
+      "pigmentos",
+      "ficocianina",
+      "clorofila",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-31T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿VERDE O AZUL?",
+      "texto": "La espirulina tiene un pigmento azul famoso. Entonces, ¿por qué el polvo se ve verde?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "green spirulina powder in bowl"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según la revisión de Gogna, de dos mil veintitrés, entre sus pigmentos están la clorofila a, que es verde, y la C-ficocianina, que es azul, además del betacaroteno. Por eso, en pocas palabras, el polvo se ve verde azulado. La ficocianina es la que la industria extrae como colorante azul natural. Mañana, primer día del año, a las seis de la tarde, hora de Lima: la ficocianina en la cocina, en Cryptuline. Consulta a tu médico antes de hacer cambios. Síguenos en Cryptuline para más ciencia de salud.",
+      "referencia": "Gogna S, 2023 · J Am Nutr Assoc",
+      "emocion": "agil",
+      "visual": {
+        "query": "blue and green colors mixing water"
+      }
+    }
+  ]
+}
