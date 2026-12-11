@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-19",
+  "tema": "Una luz para el lugar más oscuro 🔦",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 13,
+    "dia": "Bendiciones de la palabra profética (versículo para memorizar)"
+  },
+  "miniatura": {
+    "linea1": "¿Qué luz?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Una luz para el lugar más oscuro 🔦 #shorts",
+    "descripcion": "2 Pedro 1:19 compara la palabra profética con una antorcha que alumbra en lugar oscuro.\n\n2 Pedro 1:16-19\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En 2 Pedro 1:19, el apóstol llama a la palabra profética «más segura» y la compara con una antorcha que alumbra en lugar oscuro hasta que el día esclarezca.",
+    "preguntas": [
+      "¿Qué dice 2 Pedro 1:19?",
+      "¿Por qué la palabra profética es más segura?",
+      "¿Qué bendición trae la profecía bíblica?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "2 pedro 1 19",
+      "palabra profética",
+      "lección 13",
+      "luz"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-19T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Pedro vio la gloria de Jesús con sus propios ojos, y aun así dijo que había algo más seguro.",
+      "texto_pantalla": "¿Qué luz?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "single torch flame in dark cave"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La lección trece se llama Bendiciones de la palabra profética. En Segunda de Pedro uno, el apóstol recuerda que estuvo en el monte y vio la majestad de Cristo. Pero en el versículo diecinueve dice: tenemos también la palabra profética más segura, y hacemos bien en estar atentos a ella como a una antorcha que alumbra en lugar oscuro, hasta que el día esclarezca. Esa es una bendición de la profecía: no te deja caminando a ciegas. Cuando todo parece confuso, la Palabra de Dios ilumina el siguiente paso. Comenta «Luz».",
+      "texto_pantalla": "¿Qué luz?",
+      "referencia": "2 Pedro 1:16-19",
+      "emocion": "agil",
+      "visual": {
+        "query": "path lit by lantern at night in forest"
+      }
+    }
+  ]
+}
