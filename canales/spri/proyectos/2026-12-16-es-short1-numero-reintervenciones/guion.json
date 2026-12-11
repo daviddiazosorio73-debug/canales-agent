@@ -1,73 +1,74 @@
 {
- "lang": "es",
- "tipo": "short",
- "fecha": "2026-12-16",
- "serie": "Shorts · SPRI",
- "tema": "El número que importa: reintervenciones tras la embolización de miomas",
- "contenido_sintetico": true,
- "revision_medica": "aprobada",
- "miniatura": {
-  "linea1": "15 A 32",
-  "linea2": "DE 100",
-  "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
- },
- "seo": {
-  "titulo": "Miomas: el número que nadie te dice antes de una embolización #shorts",
-  "descripcion": "El número que importa: reintervenciones tras la embolización de miomas.\n\nEn resumen: Según la revisión Cochrane de Gupta 2014, si 7 de cada 100 mujeres necesitan otra cirugía a 2 años tras histerectomía o miomectomía, entre 15 y 32 de cada 100 la necesitarán a 2 años tras una embolización de las arterias uterinas.\n\n📚 Fuentes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
-  "resumen": "Según la revisión Cochrane de Gupta 2014, si 7 de cada 100 mujeres necesitan otra cirugía a 2 años tras histerectomía o miomectomía, entre 15 y 32 de cada 100 la necesitarán a 2 años tras una embolización de las arterias uterinas.",
-  "preguntas": [
-   "¿Cuántas mujeres necesitan otra cirugía tras embolizar miomas?",
-   "¿Qué desventajas tiene la embolización de miomas?",
-   "¿Qué preguntar antes de una embolización uterina?"
-  ],
-  "tags": [
-   "miomas",
-   "embolización uterina",
-   "reintervención",
-   "Cochrane",
-   "radiología intervencionista",
-   "SPRI",
-   "interventional radiology",
-   "shorts"
-  ],
-  "hashtags": [
-   "RadiologíaIntervencionista",
-   "shorts"
-  ],
-  "categoria_id": "27",
-  "privacidad": "private",
-  "publicar_en": "2026-12-16T17:30:00Z",
-  "lista_id": null,
-  "localizaciones": {
-   "en": {
-    "title": "Fibroids: the number to know before an embolization #shorts",
-    "description": "Per the 2014 Cochrane review, if 7 in 100 women need further surgery within 2 years of hysterectomy or myomectomy, 15 to 32 in 100 will after uterine artery embolization.\n\n📚 Sources (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nEducational content; it does not replace medical advice. Consult your doctor."
-   },
-   "pt": {
-    "title": "Miomas: o número para saber antes de uma embolização #shorts",
-    "description": "Segundo a revisão Cochrane de 2014, se 7 em cada 100 mulheres precisam de outra cirurgia em 2 anos após histerectomia ou miomectomia, 15 a 32 em cada 100 precisarão após a embolização.\n\n📚 Fontes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
-   }
-  }
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Inicio",
-   "texto_pantalla": "15 A 32 DE CADA 100",
-   "texto": "Quince a treinta y dos de cada cien. Ese es el número que toda paciente con miomas debería conocer.",
-   "emocion": "gancho",
-   "visual": {
-    "query": "numbers statistics chart screen"
-   }
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-16",
+  "serie": "Shorts · SPRI",
+  "tema": "El número que importa: reintervenciones tras la embolización de miomas",
+  "contenido_sintetico": true,
+  "revision_medica": "aprobada",
+  "miniatura": {
+    "linea1": "15 A 32",
+    "linea2": "DE 100",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
   },
-  {
-   "id": "mensaje",
-   "texto": "Viene de la revisión Cochrane de Gupta y colaboradores, de 2014. Los autores lo explican así: si siete de cada cien mujeres necesitan otra cirugía en los dos años siguientes a una histerectomía o una miomectomía, entre quince y treinta y dos de cada cien la necesitarán en los dos años siguientes a una embolización de las arterias uterinas. A cambio, la embolización ofrece menos transfusiones y una recuperación más rápida. ¿Qué significa? Que antes de decidir debes preguntar a tu médico tu probabilidad de un segundo procedimiento.",
-   "referencia": "Gupta JK, Cochrane Database Syst Rev, 2014",
-   "emocion": "agil",
-   "visual": {
-    "query": "patient asking doctor questions consultation"
-   }
-  }
- ]
+  "seo": {
+    "titulo": "Miomas: el número que nadie te dice antes de una embolización #shorts",
+    "descripcion": "El número que importa: reintervenciones tras la embolización de miomas.\n\nEn resumen: Según la revisión Cochrane de Gupta 2014, si 7 de cada 100 mujeres necesitan otra cirugía a 2 años tras histerectomía o miomectomía, entre 15 y 32 de cada 100 la necesitarán a 2 años tras una embolización de las arterias uterinas.\n\n📚 Fuentes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "Según la revisión Cochrane de Gupta 2014, si 7 de cada 100 mujeres necesitan otra cirugía a 2 años tras histerectomía o miomectomía, entre 15 y 32 de cada 100 la necesitarán a 2 años tras una embolización de las arterias uterinas.",
+    "preguntas": [
+      "¿Cuántas mujeres necesitan otra cirugía tras embolizar miomas?",
+      "¿Qué desventajas tiene la embolización de miomas?",
+      "¿Qué preguntar antes de una embolización uterina?"
+    ],
+    "tags": [
+      "miomas",
+      "embolización uterina",
+      "reintervención",
+      "Cochrane",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-16T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Fibroids: the number to know before an embolization #shorts",
+        "description": "Per the 2014 Cochrane review, if 7 in 100 women need further surgery within 2 years of hysterectomy or myomectomy, 15 to 32 in 100 will after uterine artery embolization.\n\n📚 Sources (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Miomas: o número para saber antes de uma embolização #shorts",
+        "description": "Segundo a revisão Cochrane de 2014, se 7 em cada 100 mulheres precisam de outra cirurgia em 2 anos após histerectomia ou miomectomia, 15 a 32 em cada 100 precisarão após a embolização.\n\n📚 Fontes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "15 A 32 DE CADA 100",
+      "texto": "Quince a treinta y dos de cada cien. Ese es el número que toda paciente con miomas debería conocer.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "numbers statistics chart screen"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Viene de la revisión Cochrane de Gupta y colaboradores, de 2014. Los autores lo explican así: si siete de cada cien mujeres necesitan otra cirugía en los dos años siguientes a una histerectomía o una miomectomía, entre quince y treinta y dos de cada cien la necesitarán en los dos años siguientes a una embolización de las arterias uterinas. A cambio, la embolización ofrece menos transfusiones y una recuperación más rápida. ¿Qué significa? Que antes de decidir debes preguntar a tu médico tu probabilidad de un segundo procedimiento.",
+      "referencia": "Gupta JK, Cochrane Database Syst Rev, 2014",
+      "emocion": "agil",
+      "visual": {
+        "query": "patient asking doctor questions consultation"
+      }
+    }
+  ],
+  "res_4k": true
 }

@@ -250,7 +250,7 @@ def main():
             env["VERTICAL"] = "1"
         else:
             env.pop("VERTICAL", None)
-        if g.get("tipo") != "short" and (g.get("tipo") == "top10" or g.get("voz_fundador") or g.get("res_4k")):
+        if g.get("res_4k") or (g.get("tipo") != "short" and (g.get("tipo") == "top10" or g.get("voz_fundador"))):
             env["RES_4K"] = "1"
         else:
             env.pop("RES_4K", None)

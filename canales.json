@@ -46,7 +46,8 @@
       ],
       "pagina": "1330374070168916"
     },
-    "prioridad": 3
+    "prioridad": 3,
+    "ventana_horas": 72
   },
   "escuela-sabatica-es": {
     "nombre": "Maestro DD Escuela Sabática (ES)",
@@ -92,7 +93,8 @@
     "listas_desc": {
       "Escuela Sabática en 1 minuto": "Ideas cortas de la lección de Escuela Sabática de cada día."
     },
-    "prioridad": 1
+    "prioridad": 1,
+    "ventana_horas": 72
   },
   "escola-sabatina-pt": {
     "nombre": "A Escola Sabatina (PT)",
@@ -125,7 +127,8 @@
     "listas_desc": {
       "Escola Sabatina em 1 minuto": "Ideias curtas da lição da Escola Sabatina de cada dia."
     },
-    "prioridad": 1
+    "prioridad": 1,
+    "ventana_horas": 72
   },
   "top10-redes": {
     "nombre": "Top 10 Redes Sociales",
@@ -447,7 +450,7 @@
       "radiología",
       "SPRI"
     ],
-    "calendario": "Largos: martes y jueves 20:00 Lima (01:00Z del día siguiente). Shorts: 1 diario de lunes a sábado 12:30 Lima (17:30Z). Se escribe con 1 semana de adelanto; revisión médica del Fundador antes de la hora.",
+    "calendario": "Largos: martes y jueves 20:00 Lima (01:00Z del día siguiente), 4K. Shorts (orden del Fundador 11-dic-2026, desde la semana del 21-dic): 2 diarios de lunes a sábado, 12:30 y 19:30 Lima (17:30Z y 00:30Z del día siguiente), en 4K vertical (\"res_4k\": true). Se escribe con 1 semana de adelanto; revisión médica del Fundador antes de la hora.",
     "listas": {
       "divulgacion": "Radiología intervencionista con evidencia · SPRI",
       "analisis": "Casos y procedimientos · SPRI",
@@ -558,7 +561,7 @@
     "voz": "es-PE-AlexNeural",
     "res_4k": true,
     "clips_largos": true,
-    "calendario": "Comercio exterior (orden del Fundador, 25-nov-2026). Inicial: 1 largo semanal (miércoles 19:00 Lima = 00:00Z jueves) + 1 Short diario de lunes a sábado (08:00 Lima = 13:00Z). Fuentes oficiales: SUNAT, MINCETUR, PROMPERÚ, acuerdoscomerciales.gob.pe, OMC/WTO, ITC Trade Map, Banco Mundial. Sin asesoría de inversión ni promesas de ganancia.",
+    "calendario": "ESPEJO de Tecno Log IA (orden del Fundador, 11-dic-2026): canal oficial de todo lo producido para Tecno Log IA; lo sube scripts/tecnologia.py (youtube_imex) a la misma hora, y el historial ya publicado poco a poco, público. Sin guiones propios. (Antes: comercio exterior, orden del 25-nov-2026.)",
     "prioridad": 9,
     "listas": {
       "divulgacion": "Comercio exterior paso a paso",

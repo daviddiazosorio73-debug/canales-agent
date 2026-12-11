@@ -1,73 +1,74 @@
 {
- "lang": "es",
- "tipo": "short",
- "fecha": "2026-12-19",
- "serie": "Shorts · SPRI",
- "tema": "La pregunta del paciente: ¿podré embarazarme tras embolizar mis miomas?",
- "contenido_sintetico": true,
- "revision_medica": "aprobada",
- "miniatura": {
-  "linea1": "¿Y SI QUIERO",
-  "linea2": "UN HIJO?",
-  "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
- },
- "seo": {
-  "titulo": "¿Podré embarazarme después de embolizar mis miomas? #shorts",
-  "descripcion": "La pregunta del paciente: ¿podré embarazarme tras embolizar mis miomas?.\n\nEn resumen: La evidencia es débil: en la revisión Cochrane de Gupta 2014, un subgrupo de un solo ensayo (66 mujeres) sugirió mejores resultados de embarazo con miomectomía que con embolización, con evidencia de muy baja calidad; la guía canadiense de 2015 pide advertir que la fertilidad podría verse afectada.\n\n📚 Fuentes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
-  "resumen": "La evidencia es débil: en la revisión Cochrane de Gupta 2014, un subgrupo de un solo ensayo (66 mujeres) sugirió mejores resultados de embarazo con miomectomía que con embolización, con evidencia de muy baja calidad; la guía canadiense de 2015 pide advertir que la fertilidad podría verse afectada.",
-  "preguntas": [
-   "¿Puedo quedar embarazada después de una embolización de miomas?",
-   "¿La embolización uterina afecta la fertilidad?",
-   "¿Qué es mejor para la fertilidad, embolización o miomectomía?"
-  ],
-  "tags": [
-   "miomas",
-   "fertilidad",
-   "embolización uterina",
-   "embarazo",
-   "radiología intervencionista",
-   "SPRI",
-   "interventional radiology",
-   "shorts"
-  ],
-  "hashtags": [
-   "RadiologíaIntervencionista",
-   "shorts"
-  ],
-  "categoria_id": "27",
-  "privacidad": "private",
-  "publicar_en": "2026-12-19T17:30:00Z",
-  "lista_id": null,
-  "localizaciones": {
-   "en": {
-    "title": "Can I get pregnant after fibroid embolization? #shorts",
-    "description": "The evidence is weak: in the 2014 Cochrane review, a subgroup of one trial (66 women) suggested better pregnancy outcomes with myomectomy, rated very low quality evidence.\n\n📚 Sources (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nEducational content; it does not replace medical advice. Consult your doctor."
-   },
-   "pt": {
-    "title": "Posso engravidar depois de embolizar os miomas? #shorts",
-    "description": "A evidência é fraca: na revisão Cochrane de 2014, um subgrupo de um só ensaio (66 mulheres) sugeriu melhores resultados de gravidez com miomectomia, evidência de qualidade muito baixa.\n\n📚 Fontes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
-   }
-  }
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Inicio",
-   "texto_pantalla": "¿PODRÉ EMBARAZARME?",
-   "texto": "«Doctor, si me embolizan los miomas, ¿podré tener hijos?» Es la pregunta que más escuchamos.",
-   "emocion": "gancho",
-   "visual": {
-    "query": "pregnant woman silhouette window"
-   }
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-19",
+  "serie": "Shorts · SPRI",
+  "tema": "La pregunta del paciente: ¿podré embarazarme tras embolizar mis miomas?",
+  "contenido_sintetico": true,
+  "revision_medica": "aprobada",
+  "miniatura": {
+    "linea1": "¿Y SI QUIERO",
+    "linea2": "UN HIJO?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
   },
-  {
-   "id": "mensaje",
-   "texto": "La respuesta honesta: la evidencia es débil. En la revisión Cochrane de Gupta y colaboradores, de 2014, la única señal vino de un subgrupo de un solo ensayo, con sesenta y seis mujeres, y sugirió mejores resultados de embarazo con la miomectomía; los autores la calificaron como evidencia de muy baja calidad. La guía canadiense de 2015 recomienda informar a quien elige la embolización que la fertilidad y el embarazo podrían verse afectados. Si deseas tener hijos, dilo desde la primera consulta y decide con tu médico.",
-   "referencia": "Gupta JK, 2014 · Vilos GA, 2015",
-   "emocion": "agil",
-   "visual": {
-    "query": "woman doctor conversation hopeful"
-   }
-  }
- ]
+  "seo": {
+    "titulo": "¿Podré embarazarme después de embolizar mis miomas? #shorts",
+    "descripcion": "La pregunta del paciente: ¿podré embarazarme tras embolizar mis miomas?.\n\nEn resumen: La evidencia es débil: en la revisión Cochrane de Gupta 2014, un subgrupo de un solo ensayo (66 mujeres) sugirió mejores resultados de embarazo con miomectomía que con embolización, con evidencia de muy baja calidad; la guía canadiense de 2015 pide advertir que la fertilidad podría verse afectada.\n\n📚 Fuentes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "La evidencia es débil: en la revisión Cochrane de Gupta 2014, un subgrupo de un solo ensayo (66 mujeres) sugirió mejores resultados de embarazo con miomectomía que con embolización, con evidencia de muy baja calidad; la guía canadiense de 2015 pide advertir que la fertilidad podría verse afectada.",
+    "preguntas": [
+      "¿Puedo quedar embarazada después de una embolización de miomas?",
+      "¿La embolización uterina afecta la fertilidad?",
+      "¿Qué es mejor para la fertilidad, embolización o miomectomía?"
+    ],
+    "tags": [
+      "miomas",
+      "fertilidad",
+      "embolización uterina",
+      "embarazo",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-19T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Can I get pregnant after fibroid embolization? #shorts",
+        "description": "The evidence is weak: in the 2014 Cochrane review, a subgroup of one trial (66 women) suggested better pregnancy outcomes with myomectomy, rated very low quality evidence.\n\n📚 Sources (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Posso engravidar depois de embolizar os miomas? #shorts",
+        "description": "A evidência é fraca: na revisão Cochrane de 2014, um subgrupo de um só ensaio (66 mulheres) sugeriu melhores resultados de gravidez com miomectomia, evidência de qualidade muito baixa.\n\n📚 Fontes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PODRÉ EMBARAZARME?",
+      "texto": "«Doctor, si me embolizan los miomas, ¿podré tener hijos?» Es la pregunta que más escuchamos.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "pregnant woman silhouette window"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La respuesta honesta: la evidencia es débil. En la revisión Cochrane de Gupta y colaboradores, de 2014, la única señal vino de un subgrupo de un solo ensayo, con sesenta y seis mujeres, y sugirió mejores resultados de embarazo con la miomectomía; los autores la calificaron como evidencia de muy baja calidad. La guía canadiense de 2015 recomienda informar a quien elige la embolización que la fertilidad y el embarazo podrían verse afectados. Si deseas tener hijos, dilo desde la primera consulta y decide con tu médico.",
+      "referencia": "Gupta JK, 2014 · Vilos GA, 2015",
+      "emocion": "agil",
+      "visual": {
+        "query": "woman doctor conversation hopeful"
+      }
+    }
+  ],
+  "res_4k": true
 }

@@ -36,6 +36,9 @@ jobs:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           REFRESH_TOKEN_TECNOLOGIA: ${{ secrets.REFRESH_TOKEN_TECNOLOGIA }}
+          GOOGLE_CLIENT_ID_B: ${{ secrets.GOOGLE_CLIENT_ID_B }}
+          GOOGLE_CLIENT_SECRET_B: ${{ secrets.GOOGLE_CLIENT_SECRET_B }}
+          REFRESH_TOKEN_IMEX: ${{ secrets.REFRESH_TOKEN_IMEX }}
           META_PAGE_TOKEN_TECNOLOGIA: ${{ secrets.META_PAGE_TOKEN_TECNOLOGIA }}
           META_PAGINA_TECNOLOGIA: "Tecno Log"
         run: python scripts/tecnologia.py
@@ -45,6 +48,6 @@ jobs:
         run: |
           git config user.name "canales-bot"
           git config user.email "canales-bot@users.noreply.github.com"
-          git add canales/tecnologia/cola.json
+          git add canales/tecnologia/cola.json; if [ -e canales/cuota_B.json ]; then git add canales/cuota_B.json; fi
           git diff --cached --quiet || git commit -m "Tecno Log IA: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase --autostash -q && git push -q && break; sleep 5; done || true

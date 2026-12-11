@@ -1,73 +1,74 @@
 {
- "lang": "es",
- "tipo": "short",
- "fecha": "2026-12-18",
- "serie": "Shorts · SPRI",
- "tema": "El procedimiento en 60 segundos: la técnica en sándwich",
- "contenido_sintetico": true,
- "revision_medica": "aprobada",
- "miniatura": {
-  "linea1": "2 PUERTAS",
-  "linea2": "?",
-  "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
- },
- "seo": {
-  "titulo": "Técnica en sándwich: así se cierra una arteria que sangra sin cirugía #shorts",
-  "descripcion": "El procedimiento en 60 segundos: la técnica en sándwich.\n\nEn resumen: En la ligadura endovascular o técnica en sándwich se colocan microespirales después y antes del pseudoaneurisma para que las colaterales no lo vuelvan a llenar; así se trató un pseudoaneurisma esplénico roto en un caso publicado (Ierardi, J Med Case Rep 2015).\n\n📚 Fuentes (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
-  "resumen": "En la ligadura endovascular o técnica en sándwich se colocan microespirales después y antes del pseudoaneurisma para que las colaterales no lo vuelvan a llenar; así se trató un pseudoaneurisma esplénico roto en un caso publicado (Ierardi, J Med Case Rep 2015).",
-  "preguntas": [
-   "¿Qué es la técnica en sándwich en embolización?",
-   "¿Cómo se trata un pseudoaneurisma sin cirugía?",
-   "¿Para qué sirven las espirales en una embolización?"
-  ],
-  "tags": [
-   "técnica en sándwich",
-   "embolización",
-   "pseudoaneurisma",
-   "espirales",
-   "radiología intervencionista",
-   "SPRI",
-   "interventional radiology",
-   "shorts"
-  ],
-  "hashtags": [
-   "RadiologíaIntervencionista",
-   "shorts"
-  ],
-  "categoria_id": "27",
-  "privacidad": "private",
-  "publicar_en": "2026-12-18T17:30:00Z",
-  "lista_id": null,
-  "localizaciones": {
-   "en": {
-    "title": "Sandwich technique: how a bleeding artery is closed without surgery #shorts",
-    "description": "In endovascular ligation (sandwich technique), microcoils are placed beyond and before the pseudoaneurysm so collaterals cannot refill it, as in a published case (Ierardi, J Med Case Rep 2015).\n\n📚 Sources (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nEducational content; it does not replace medical advice. Consult your doctor."
-   },
-   "pt": {
-    "title": "Técnica em sanduíche: como fechar uma artéria que sangra sem cirurgia #shorts",
-    "description": "Na ligadura endovascular (técnica em sanduíche), micromolas são colocadas depois e antes do pseudoaneurisma para que as colaterais não o voltem a encher, como num caso publicado (Ierardi 2015).\n\n📚 Fontes (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
-   }
-  }
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Inicio",
-   "texto_pantalla": "TÉCNICA EN SÁNDWICH",
-   "texto": "¿Cómo se cierra una arteria que sangra sin abrir el abdomen? Con dos puertas.",
-   "emocion": "gancho",
-   "visual": {
-    "query": "catheter angiography suite hospital"
-   }
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-18",
+  "serie": "Shorts · SPRI",
+  "tema": "El procedimiento en 60 segundos: la técnica en sándwich",
+  "contenido_sintetico": true,
+  "revision_medica": "aprobada",
+  "miniatura": {
+    "linea1": "2 PUERTAS",
+    "linea2": "?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
   },
-  {
-   "id": "mensaje",
-   "texto": "Se llama ligadura endovascular o técnica en sándwich. Por un catéter delgado, guiado con rayos X, el radiólogo intervencionista llega a la arteria que sangra. Primero coloca pequeñas espirales metálicas más allá del pseudoaneurisma, la puerta de atrás. Luego, otras antes del saco, la puerta de adelante. ¿Por qué las dos? Porque si solo cierras la entrada, las arterias colaterales pueden volver a llenarlo por detrás. Así lo hicieron Ierardi y colaboradores en un caso publicado en 2015, en un paciente que no podía operarse. Consulta a tu médico.",
-   "referencia": "Ierardi AM, J Med Case Rep, 2015",
-   "emocion": "agil",
-   "visual": {
-    "query": "interventional radiologist fluoroscopy screen"
-   }
-  }
- ]
+  "seo": {
+    "titulo": "Técnica en sándwich: así se cierra una arteria que sangra sin cirugía #shorts",
+    "descripcion": "El procedimiento en 60 segundos: la técnica en sándwich.\n\nEn resumen: En la ligadura endovascular o técnica en sándwich se colocan microespirales después y antes del pseudoaneurisma para que las colaterales no lo vuelvan a llenar; así se trató un pseudoaneurisma esplénico roto en un caso publicado (Ierardi, J Med Case Rep 2015).\n\n📚 Fuentes (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "En la ligadura endovascular o técnica en sándwich se colocan microespirales después y antes del pseudoaneurisma para que las colaterales no lo vuelvan a llenar; así se trató un pseudoaneurisma esplénico roto en un caso publicado (Ierardi, J Med Case Rep 2015).",
+    "preguntas": [
+      "¿Qué es la técnica en sándwich en embolización?",
+      "¿Cómo se trata un pseudoaneurisma sin cirugía?",
+      "¿Para qué sirven las espirales en una embolización?"
+    ],
+    "tags": [
+      "técnica en sándwich",
+      "embolización",
+      "pseudoaneurisma",
+      "espirales",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-18T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Sandwich technique: how a bleeding artery is closed without surgery #shorts",
+        "description": "In endovascular ligation (sandwich technique), microcoils are placed beyond and before the pseudoaneurysm so collaterals cannot refill it, as in a published case (Ierardi, J Med Case Rep 2015).\n\n📚 Sources (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Técnica em sanduíche: como fechar uma artéria que sangra sem cirurgia #shorts",
+        "description": "Na ligadura endovascular (técnica em sanduíche), micromolas são colocadas depois e antes do pseudoaneurisma para que as colaterais não o voltem a encher, como num caso publicado (Ierardi 2015).\n\n📚 Fontes (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "TÉCNICA EN SÁNDWICH",
+      "texto": "¿Cómo se cierra una arteria que sangra sin abrir el abdomen? Con dos puertas.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "catheter angiography suite hospital"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Se llama ligadura endovascular o técnica en sándwich. Por un catéter delgado, guiado con rayos X, el radiólogo intervencionista llega a la arteria que sangra. Primero coloca pequeñas espirales metálicas más allá del pseudoaneurisma, la puerta de atrás. Luego, otras antes del saco, la puerta de adelante. ¿Por qué las dos? Porque si solo cierras la entrada, las arterias colaterales pueden volver a llenarlo por detrás. Así lo hicieron Ierardi y colaboradores en un caso publicado en 2015, en un paciente que no podía operarse. Consulta a tu médico.",
+      "referencia": "Ierardi AM, J Med Case Rep, 2015",
+      "emocion": "agil",
+      "visual": {
+        "query": "interventional radiologist fluoroscopy screen"
+      }
+    }
+  ],
+  "res_4k": true
 }

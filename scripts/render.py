@@ -317,8 +317,10 @@ def main():
     fdir = str(Path(font_path(True, SKILL_DIR)).parent)
     # 4K (3840x2160) en videos insignia y Top 10: YouTube les da mayor tasa de bits y calidad. Los subtítulos se
     # dibujan después del escalado, nítidos a 4K. Shorts: siempre 1080x1920.
-    es4k = bool(os.environ.get("RES_4K")) and not VERTICAL
-    esc = "scale=3840:2160:flags=lanczos,unsharp=5:5:0.5," if es4k else ""
+    # Shorts en 4K vertical (2160x3840) solo con "res_4k": true en el guion (orden del Fundador 11-dic-2026: DaDios7/SPRI).
+    es4k = bool(os.environ.get("RES_4K"))
+    esc = ((f"scale=2160:3840:flags=lanczos,unsharp=5:5:0.5," if VERTICAL else "scale=3840:2160:flags=lanczos,unsharp=5:5:0.5,")
+           if es4k else "")
     if es4k and preset == "medium":
         preset = "fast"
     if musica:
@@ -329,7 +331,7 @@ def main():
     else:
         af = "[0:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
     # Botón de suscripción en todos los videos y Shorts (orden del Fundador, 1-dic-2026); el Top 10 ya lo pide en su pantalla final
-    FW, FH = (3840, 2160) if es4k else (W, H)
+    FW, FH = ((2160, 3840) if VERTICAL else (3840, 2160)) if es4k else (W, H)
     from boton_suscribir import filtro, pngs
     b_rojo, b_gris = pngs(FW, FH, g.get("lang", "es"), tmp)
     ib = inputs.count("-i")

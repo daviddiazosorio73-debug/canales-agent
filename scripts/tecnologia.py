@@ -170,10 +170,92 @@ def meta_reels(cola):
             return  # un Reel por corrida y por red: evita ráfagas
 
 
+# IMEX (@ImexDaDOs, cuenta ddiazimexpomundo): canal oficial y ESPEJO de todo lo producido para Tecno Log IA
+# (orden del Fundador, 11-dic-2026: «sube todo»). Proyecto B (GOOGLE_CLIENT_ID_B + REFRESH_TOKEN_IMEX).
+# Lo próximo sale a la misma hora (programado); lo ya publicado en Tecno Log IA se sube público, poco a poco.
+IMEX_ID = "UC4VyaFn7lNExQZhFQn4Q1HQ"
+IMEX_MAX = 6          # subidas por corrida (corre cada hora)
+IMEX_ATRASO_MAX = 1   # de ellas, cuántas del historial ya publicado (~24/día; la cuota B la comparten Sankys y otros)
+CUOTA_B = ROOT / "canales" / "cuota_B.json"
+
+
+def imex_pendiente(it):
+    return it.get("youtube_id") and not it.get("imex_id") and it.get("imex_intentos", 0) < 3
+
+
+def youtube_imex(cola):
+    rt, cid = os.environ.get("REFRESH_TOKEN_IMEX"), os.environ.get("GOOGLE_CLIENT_ID_B")
+    if not (rt and cid):
+        print("IMEX: falta REFRESH_TOKEN_IMEX o GOOGLE_CLIENT_ID_B; no se espeja."); return
+    if CUOTA_B.exists():
+        hasta = fecha(json.loads(CUOTA_B.read_text())["hasta"])
+        if ahora() < hasta:
+            print("IMEX: cuota B en pausa hasta", hasta.isoformat()); return
+    d = Path.home() / ".yt-agent"; d.mkdir(exist_ok=True)
+    (d / "token_imex.json").write_text(json.dumps({
+        "client_id": cid, "client_secret": os.environ["GOOGLE_CLIENT_SECRET_B"], "refresh_token": rt,
+        "token_uri": "https://oauth2.googleapis.com/token",
+        "scopes": ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]}))
+    import upload
+    import tecnologia_gen
+    import musica_marca
+    from googleapiclient.errors import HttpError
+    from googleapiclient.http import MediaFileUpload
+    try:
+        yt = upload.service("imex")
+        mio = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+    except Exception as e:
+        print("IMEX: no pude abrir el canal:", str(e)[:200]); return
+    if mio != IMEX_ID:
+        print("IMEX: la llave no es del canal IMEX; no se sube nada."); return
+    subidas = atrasados = 0
+    # primero lo próximo (por hora), luego el historial del más nuevo al más viejo
+    futuros = sorted([i for i in cola if imex_pendiente(i) and fecha(i["publicar_en"]) > ahora() + timedelta(minutes=5)],
+                     key=lambda x: x["publicar_en"])
+    pasados = sorted([i for i in cola if imex_pendiente(i) and fecha(i["publicar_en"]) <= ahora() + timedelta(minutes=5)],
+                     key=lambda x: x["publicar_en"], reverse=True)
+    for it in futuros + pasados:
+        if subidas >= IMEX_MAX:
+            break
+        futuro = fecha(it["publicar_en"]) > ahora() + timedelta(minutes=5)
+        if not futuro and atrasados >= IMEX_ATRASO_MAX:
+            continue
+        status = {"selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}
+        status.update(privacyStatus="private", publishAt=it["publicar_en"]) if futuro else status.update(privacyStatus="public")
+        desc = f"🔔 Suscríbete: https://www.youtube.com/channel/{IMEX_ID}?sub_confirmation=1\n\n" + it["descripcion"]
+        if it.get("gen") and "Música original" not in desc:
+            desc += "\n\n" + musica_marca.credito("tecnologia")
+        body = {"snippet": {"title": it["titulo"][:100], "description": desc[:4900], "tags": it.get("tags", []),
+                            "categoryId": "26", "defaultLanguage": "es", "defaultAudioLanguage": "es"}, "status": status}
+        try:
+            archivo = tecnologia_gen.asegurar_video(it)
+            req = yt.videos().insert(part="snippet,status", body=body, media_body=MediaFileUpload(
+                str(archivo), chunksize=8 * 1024 * 1024, resumable=True))
+            resp = None
+            while resp is None:
+                _, resp = req.next_chunk()
+        except HttpError as e:
+            print("IMEX: error", it["clave"], str(e)[:200])
+            if any(k in str(e) for k in upload.CUOTA):
+                h = ahora().replace(hour=7, minute=5, second=0, microsecond=0)
+                if h <= ahora():
+                    h += timedelta(days=1)
+                CUOTA_B.write_text(json.dumps({"hasta": h.strftime("%Y-%m-%dT%H:%M:%SZ"), "motivo": "IMEX: cuota agotada"}))
+                return
+            it["imex_intentos"] = it.get("imex_intentos", 0) + 1; guardar(cola); continue
+        except Exception as e:
+            print("IMEX: render/subida", it["clave"], str(e)[:200])
+            it["imex_intentos"] = it.get("imex_intentos", 0) + 1; guardar(cola); continue
+        it["imex_id"] = resp["id"]; it["imex_url"] = "https://youtube.com/shorts/" + resp["id"]
+        subidas += 1; atrasados += 0 if futuro else 1
+        guardar(cola)
+        print("IMEX OK", it["clave"], it["imex_url"], status["privacyStatus"], status.get("publishAt", ""))
+
+
 def necesita_render(cola):
     """¿Hay Shorts generados por subir en la ventana sin su MP4? (para instalar el navegador solo si hace falta)"""
     lim = ahora() + timedelta(hours=VENTANA_H)
-    return any(it.get("gen") and not it.get("youtube_id") and fecha(it["publicar_en"]) <= lim
+    return any(it.get("gen") and (not it.get("youtube_id") and fecha(it["publicar_en"]) <= lim or imex_pendiente(it))
                and not (DIR / "videos" / it["archivo"]).exists() for it in cola)
 
 
@@ -196,5 +278,6 @@ if __name__ == "__main__":
     except Exception as e:
         print("Plan: no pude leer el catálogo:", str(e)[:200])
     youtube(cola)
+    youtube_imex(cola)
     meta_reels(cola)
     guardar(cola)
