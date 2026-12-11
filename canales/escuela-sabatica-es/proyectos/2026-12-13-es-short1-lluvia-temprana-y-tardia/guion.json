@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-13",
+  "tema": "La lluvia temprana y la tardía 🌧️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 12,
+    "dia": "La promesa de Joel"
+  },
+  "miniatura": {
+    "linea1": "¿Dos lluvias?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La lluvia temprana y la tardía 🌧️ #shorts",
+    "descripcion": "Joel 2:23 promete lluvia temprana y tardía; en Israel una hacía germinar y la otra maduraba el grano, imagen que muchos cristianos aplican al Espíritu Santo.\n\nJoel 2:23; Joel 2:28\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Joel 2:23 promete lluvia temprana y tardía; en Israel una hacía germinar y la otra maduraba el grano, imagen que muchos cristianos aplican al Espíritu Santo.",
+    "preguntas": [
+      "¿Qué es la lluvia temprana y la tardía?",
+      "¿Qué dice Joel 2:23?",
+      "¿Qué significa la lluvia tardía en la Biblia?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "lección 12",
+      "joel 2 23",
+      "lluvia tardía",
+      "espíritu santo"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-13T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Joel habla de dos lluvias. Y no se refería solo al clima.",
+      "texto_pantalla": "¿Dos lluvias?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "rain falling on green wheat field"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El tema de hoy en la lección doce es «La promesa de Joel». En Joel dos, veintitrés, Dios promete a su pueblo: os ha dado la primera lluvia a su tiempo, y hará descender sobre vosotros lluvia temprana y tardía. En Israel, la lluvia temprana ayudaba a germinar la semilla, y la tardía maduraba el grano antes de la cosecha. Pocos versículos después, Joel promete derramar el Espíritu. Por eso muchos cristianos ven en esas dos lluvias una imagen del Espíritu Santo: uno que comienza la obra y otro que la completa. Pide hoy esa lluvia. Comenta «Lluvia».",
+      "texto_pantalla": "¿Dos lluvias?",
+      "referencia": "Joel 2:23; Joel 2:28",
+      "emocion": "agil",
+      "visual": {
+        "query": "golden wheat ready for harvest"
+      }
+    }
+  ]
+}

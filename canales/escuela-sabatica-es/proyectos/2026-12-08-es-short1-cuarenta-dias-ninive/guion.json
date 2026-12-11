@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-08",
+  "tema": "Una ciudad tenía 40 días… y cambió su final ⏳",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 11,
+    "dia": "Un llamado al arrepentimiento"
+  },
+  "miniatura": {
+    "linea1": "¿40 días?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Una ciudad tenía 40 días… y cambió su final ⏳ #shorts",
+    "descripcion": "En Jonás 3, Nínive escuchó el aviso de destrucción en cuarenta días, se arrepintió, y Dios no ejecutó el castigo anunciado.\n\nJonás 3:4-10\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En Jonás 3, Nínive escuchó el aviso de destrucción en cuarenta días, se arrepintió, y Dios no ejecutó el castigo anunciado.",
+    "preguntas": [
+      "¿Qué pasó con Nínive en Jonás 3?",
+      "¿Por qué Dios perdonó a Nínive?",
+      "¿Qué es el arrepentimiento según la Biblia?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "lección 11",
+      "jonás",
+      "nínive",
+      "arrepentimiento"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-08T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Un profeta anunció que una ciudad sería destruida en cuarenta días. Pero no fue destruida.",
+      "texto_pantalla": "¿40 días?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ancient city at sunset with dust"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El tema de hoy en la lección once es «Un llamado al arrepentimiento». En Jonás tres, el profeta recorre Nínive y proclama: de aquí a cuarenta días Nínive será destruida. Los habitantes creyeron a Dios, proclamaron ayuno y se vistieron de cilicio, desde el mayor hasta el menor. Y la Biblia dice que Dios vio lo que hicieron, que se convirtieron de su mal camino, y no hizo el mal que había anunciado. El aviso era, en realidad, una invitación. Dios prefiere perdonar antes que castigar. Comenta «Me vuelvo a Dios».",
+      "texto_pantalla": "¿40 días?",
+      "referencia": "Jonás 3:4-10",
+      "emocion": "agil",
+      "visual": {
+        "query": "person kneeling in prayer at dawn"
+      }
+    }
+  ]
+}

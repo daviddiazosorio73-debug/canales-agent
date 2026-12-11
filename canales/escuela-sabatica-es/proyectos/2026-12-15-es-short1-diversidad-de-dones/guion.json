@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-15",
+  "tema": "Todos tienen un don, según la Biblia 🎁",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 12,
+    "dia": "Los dones del Espíritu"
+  },
+  "miniatura": {
+    "linea1": "¿Tienes uno?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Todos tienen un don, según la Biblia 🎁 #shorts",
+    "descripcion": "1 Corintios 12:4-7 enseña que hay diversidad de dones pero un mismo Espíritu, y que a cada creyente se le da una manifestación del Espíritu para provecho.\n\n1 Corintios 12:4-7\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "1 Corintios 12:4-7 enseña que hay diversidad de dones pero un mismo Espíritu, y que a cada creyente se le da una manifestación del Espíritu para provecho.",
+    "preguntas": [
+      "¿Qué son los dones espirituales?",
+      "¿Todos los cristianos tienen un don?",
+      "¿Qué dice 1 Corintios 12:7?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "lección 12",
+      "dones espirituales",
+      "1 corintios 12",
+      "espíritu santo"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-15T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Según la Biblia, ningún creyente se queda sin don. Ni siquiera tú.",
+      "texto_pantalla": "¿Tienes uno?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "gift box with light glowing"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El tema de hoy en la lección doce es «Los dones del Espíritu». En Primera de Corintios doce, Pablo explica: hay diversidad de dones, pero el Espíritu es el mismo; hay diversidad de ministerios, pero el Señor es el mismo. Y en el versículo siete añade: a cada uno le es dada la manifestación del Espíritu para provecho. A cada uno. Los dones no son trofeos para lucirse, sino herramientas para servir. Lo que Dios te dio no es solo para ti: es para bendecir a otros. ¿Ya sabes cuál es el tuyo? Comenta «Mi don».",
+      "texto_pantalla": "¿Tienes uno?",
+      "referencia": "1 Corintios 12:4-7",
+      "emocion": "agil",
+      "visual": {
+        "query": "hands working together on project"
+      }
+    }
+  ]
+}

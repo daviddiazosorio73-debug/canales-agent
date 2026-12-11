@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-08",
+  "tema": "¿Por qué Jesús aún no ha vuelto? 🕰️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 11,
+    "dia": "Un llamado al arrepentimiento"
+  },
+  "miniatura": {
+    "linea1": "¿Por qué tarda?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Por qué Jesús aún no ha vuelto? 🕰️ #shorts",
+    "descripcion": "2 Pedro 3:9 explica que el Señor no retarda su promesa, sino que es paciente porque no quiere que nadie perezca, sino que todos se arrepientan.\n\n2 Pedro 3:3-9\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "2 Pedro 3:9 explica que el Señor no retarda su promesa, sino que es paciente porque no quiere que nadie perezca, sino que todos se arrepientan.",
+    "preguntas": [
+      "¿Por qué Jesús no ha vuelto todavía?",
+      "¿Qué dice 2 Pedro 3:9?",
+      "¿Dios retarda su promesa?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "lección 11",
+      "2 pedro 3 9",
+      "segunda venida",
+      "arrepentimiento"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-09T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Mucha gente pregunta por qué Jesús todavía no ha vuelto. La Biblia da una respuesta directa.",
+      "texto_pantalla": "¿Por qué tarda?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "old clock on wall soft light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El tema de hoy en la lección once es «Un llamado al arrepentimiento». En Segunda de Pedro tres, algunos se burlaban: ¿dónde está la promesa de su venida? Y Pedro responde en el versículo nueve: el Señor no retarda su promesa, según algunos la tienen por tardanza, sino que es paciente para con nosotros, no queriendo que ninguno perezca, sino que todos procedan al arrepentimiento. La aparente demora es paciencia. Cada día extra es una oportunidad más para volver a Dios. No la dejes pasar. Comenta «Hoy vuelvo».",
+      "texto_pantalla": "¿Por qué tarda?",
+      "referencia": "2 Pedro 3:3-9",
+      "emocion": "agil",
+      "visual": {
+        "query": "open door with sunlight streaming in"
+      }
+    }
+  ]
+}
