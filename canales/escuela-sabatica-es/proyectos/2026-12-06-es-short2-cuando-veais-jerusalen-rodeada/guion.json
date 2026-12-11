@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-06T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Jesus gave a sign to flee Jerusalem #shorts",
+        "description": "In Luke 21: 20-21, Jesus announced that after seeing Jerusalem surrounded by armies his followers had to flee to the mountains. Rome destroyed the city in the year 70.\n\nLuke 21: 20-21\n\nSubscribe for more Sabbatical School in 1 minute. Narration with synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "Jesus deu um sinal para fugir de Jerusalém #shorts",
+        "description": "Em Lucas 21: 20-21, Jesus anunciou que, depois de ver Jerusalém cercada de exércitos, seus seguidores tiveram de fugir para as montanhas. Roma destruiu a cidade no ano 70.\n\nLucas 21: 20-21\n\nInscreva-se para mais Escola Sabática em 1 minuto. Narração com voz sintética. Calções"
+      },
+      "ar": {
+        "title": "يسوع أعطى إشارة للهروب من القدس #shorts",
+        "description": "في لوك 21: 20-21، أعلن المسيح أنه بعد رؤية القدس محاطة بجيش كان على أتباعه الفرار إلى الجبال. روما دمرت المدينة في عام 70\n\nلوك 21: 20-21\n\nSubscribe for more Sabbatical School in 1 minute. الغضب مع الصوت الاصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "耶稣给了一个逃离耶路撒冷的信号 #shorts",
+        "description": "在\"路加21:20-21\"中,耶稣宣布在看到耶路撒冷被军队包围后,他的追随者不得不逃往山区. 罗马在70年摧毁了这座城市.\n\n卢克21: 20-21\n\n在1分钟内订阅更多萨巴蒂克学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "예수님은 예루살렘을 피하기 위해 서명을 준 #shorts",
+        "description": "누가복음 21: 20-21, 예수는 그의 추종자가 산에 흩어져 예루살렘을보고 한 후 발표했다. 로마는 70 년의 도시를 파괴했다.\n\n누가 복음 21 : 20-21\n\n1 분에 더 Sabbatical 학교에 가입하십시오. 합성 목소리와 비교. 이름 *"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient stone city walls at sunset"
-      }
+      },
+      "texto_en": "Jesus gave an exact sign to know when to run from an entire town.",
+      "texto_pt": "Jesus deu um sinal exato para saber quando fugir de uma cidade inteira.",
+      "texto_ar": "المسيح أعطى إشارة دقيقة لمعرفة متى للهرب من بلدة كاملة.",
+      "texto_zh": "耶稣给了一个确切的征兆,以知道什么时候从整个城镇逃跑.",
+      "texto_ko": "예수는 전체 도시에서 실행할 때 정확한 서명을 받았다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "mountain path at dawn"
-      }
+      },
+      "texto_en": "Today's theme in lesson 11 is \"Disaster Warning.\" At Luke twenty-one, Jesus warns that Jerusalem will be destroyed and give a sign: when they see Jerusalem surrounded by armies, they know that their destruction has come, and that they that are at Judea flee to the mountains. Jerusalem was destroyed by Rome in the 1970s. And the historian Eusebius of Cesarea indicates that the Christians of Jerusalem first went out to the town of Peel. To listen to Jesus saved lives. His word remains the best alert. He comments \"I listen to Jesus.\"",
+      "texto_pt": "O tema de hoje na lição 11 é \"Aviso de Desastre\". Em Lucas vinte e um, Jesus adverte que Jerusalém será destruída e dará um sinal: quando virem Jerusalém cercada de exércitos, sabem que chegou a sua destruição, e que os que estão na Judéia fogem para os montes. Jerusalém foi destruída por Roma na década de 1970. E o historiador Eusébio de Cesaréia indica que os cristãos de Jerusalém saíram pela primeira vez para a cidade de Peel. Ouvir Jesus salvou vidas. A sua palavra continua a ser o melhor alerta. Ele comenta \"Eu escuto Jesus\".",
+      "texto_ar": "موضوع اليوم في الدرس الـ11 هو \"تحذير الـ ديزستر\" ويحذر السيد المسيح من أن القدس ستدمر وتعطي علامة: فعندما يرون القدس محاطة بالجيش، يعرفون أن تدميرها قد جاء، وأنهم في يهودا يهربون إلى الجبال. وقد دمرت روما القدس في السبعينات. وتاريخ (إيوسيبيوس) في (سيساريا) يشير إلى أن مسيحيين القدس خرجوا أولاً إلى مدينة (بيل). للإستماع للمسيح أنقذ الأرواح كلمته تبقى أفضل إنذار إنه يعلق \"أستمع للمسيح\"",
+      "texto_zh": "今天的课11的主题是\"灾难警告\". 在路加二十一号,耶稣警告说,耶路撒冷将被摧毁,并给出一个迹象:当他们看到耶路撒冷被军队包围时,他们知道他们的毁灭已经来临,在朱迪亚的人逃到山上. 1970年代耶路撒冷被罗马摧毁. 而历史学家切萨雷亚的尤塞比乌斯(Eusebius)则表示,耶路撒冷的基督教徒首先前往皮尔镇. 倾听耶稣的救赎 他的话仍然是最好的警告。 他评论\"我听耶稣的话\".",
+      "texto_ko": "오늘 수업 11의 주제는 \"Disaster Warning\"입니다. 누가복음 20일, 예수는 예루살렘이 파괴되고 서명을 주게 될 것이라고 경고합니다. 그들은 예루살렘이 군대로 둘러싸인 것을 볼 때, 그들은 그들의 파괴가왔다는 것을 알고 있으며, 그들은 유데라가 산에 흩어져 있습니다. 예루살렘은 1970 년대 로마에 의해 파괴되었다. 그리고 Cesarea의 교리 Eusebius는 예루살렘의 기독교인이 먼저 껍질의 마을에 갔다는 것을 나타냅니다. 예수님은 생명을 구합니다. 그의 말은 최고의 경고입니다. 그는 \"나는 예수님을 듣고.\""
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
