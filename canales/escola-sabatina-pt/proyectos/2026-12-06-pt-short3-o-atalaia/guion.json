@@ -46,9 +46,27 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-07T01:30:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The watchman who doesn't blow the trumpet #shorts",
+        "description": "Ezekiel 33:6-7 compares the prophet to a watchman who must blow the trumpet when he sees danger coming.\n\nEzekiel 33:6-7\n\nSign up for more Sabatina School in one minute. Narration with a synthetic voice. #shorts"
+      },
+      "ar": {
+        "title": "المراقب الذي لا يفجر الترامبيت #shorts",
+        "description": "إيزيكيل 33:6-7 يقارن النبي برجل المراقبة الذي يجب أن يفجر النمر عندما يرى خطر قادم\n\nEzekiel 33:6-7\n\nوقّعْ للمزيد من مدرسةِ ساباتينا في دقيقةِ واحدة. الغضب مع صوت اصطناعي #"
+      },
+      "zh-Hans": {
+        "title": "不吹小号的守望者 #shorts",
+        "description": "以西结33:6-7将先知比作一个守望者,当他看到危险来临时,他必须吹小号.\n\n以西结 33: 6-7\n\n一分钟后报名参加更多的萨巴蒂纳学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "trumpet을 타격하지 않는 watchman #shorts",
+        "description": "Ezekiel 33:6-7 그가 위험을 볼 때 트럼펫을 타격해야하는 워커맨에 선구를 비교합니다.\n\n에제키엘 33:6-7\n\n1 분에 Sabatina 학교에 가입하십시오. 합성 음성과 비교. #짧은"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "watchtower on ancient city wall at dusk"
-      }
+      },
+      "texto_en": "What happens if someone sees danger coming and doesn't warn? God explains it in Ezekiel.",
+      "texto_ar": "ماذا يحدث إذا رأى شخص ما الخطر قادماً ولا يحذر؟ الله يفسر ذلك في ايزيكيل",
+      "texto_zh": "如果有人看到危险来而不警告怎么办? 上天以西结解释.",
+      "texto_ko": "누군가가 위험이 오고 경고하지 않는 경우 어떻게됩니까? 하나님은 Ezekiel에서 설명합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "brass trumpet on stone"
-      }
+      },
+      "texto_en": "Today's theme in lesson eleven is 'Aviso for disaster'. In Ezekiel thirty-three, God likens his prophet to a watchman, the watchman on the wall of the city. If the watchman sees the sword coming and blows the trumpet, he who hears and does not prepare is responsible for what happens to him. But if the watchman sees the sword and does not blow the trumpet, he will also have to answer. And God saith unto Ezekiel, I have made thee a watchman over the house of Israel. God's warning is an act of love. Comment ‘Atalaia’.",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"أفيسو\" للكارثة في (إيزيكيل) ثلاثة وثلاثون الرب يحب نبيه لرجل مراقبة إن رأى الحارس السيف قادماً ويفجر الرمل، فهو الذي يسمع ولا يستعد هو المسؤول عما يحدث له. ولكن إذا رأى الحارس السيف ولا يفجر النمر، سيكون عليه أيضا الإجابة. والله (سايث) من (إيزيكيل) لقد جعلتك مراقباً على منزل إسرائيل تحذير الله هو فعل من الحب Comment ‘Atalaia’.",
+      "texto_zh": "今天11课的主题是\"灾难的阿维索\". 在\"以西结三十三\"中,上帝把他的先知比作守望者,守望者在城墙上. 如果守望者看到剑的到来,吹响号角,听而不准备的人,要为他的遭遇负责. 但如果守望者看到剑,不吹小号,他也必须回答. 神对 以西 基 尔说 、 我 使 你 看守 以色列 家 上帝的警告是一种爱的行为. 评论 \" Atalaia \" 。",
+      "texto_ko": "오늘 수업의 주제는 ‘재난을 위한 아비스오’입니다. Ezekiel thirty-three에서, 하나님은 watchman에 자신의 prophet를 좋아, 도시의 벽에 시계. 워커맨이 오는 칼을보고 trumpet을 불어 넣을 경우, 그는 듣고 준비하지 않는 것은 그에게 무슨 일이 일어날 책임입니다. 그러나 watchman이 칼을보고 trumpet을 타격하지 않는 경우, 그는 또한 대답해야합니다. 하나님은 에제키엘에게 이르시니 이스라엘의 집 위에 있는 워커맨이 되리라 하나님의 경고는 사랑의 행위입니다. 댓글 ‘Atalaia’."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
