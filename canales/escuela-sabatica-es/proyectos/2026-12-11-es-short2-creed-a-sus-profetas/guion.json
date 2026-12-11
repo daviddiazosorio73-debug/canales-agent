@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-11T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A promise linked to listening to the prophets 🛡️ #shorts",
+        "description": "2 Chronicles 20:20: \"Believe in the LORD your God, and you will be established; believe his prophets, and you will succeed.\" 2 Chronicles 20:15; 2 Chronicles 20:20 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Uma promessa ligada a ouvir os profetas 🛡️ #shorts",
+        "description": "2 Crônicas 20:20: \"Crede no Senhor, vosso Deus, e estareis seguros; crede nos seus profetas, e sereis bem-sucedidos.\" 2 Crônicas 20:15; 2 Crônicas 20:20 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "وعد مرتبط بالاستماع إلى الأنبياء 🛡️ #shorts",
+        "description": "2 أخبار الأيام 20: 20: \"آمنوا بالرب إلهكم فتثبتوا. آمنوا بأنبيائه فتنجحوا\". 2 أخبار الأيام 20: 15؛ 2 أخبار الأيام 20: 20 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "与聆听先知有关的应许 🛡️ #shorts",
+        "description": "《历代志下》20:20：“你们当信靠耶和华你们的神，就必坚立；也当信靠他的先知，就必亨通。” 历代志下 20:15；历代志下 20:20 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "선지자들의 말씀을 듣는 것과 관련된 약속 🛡️ #shorts",
+        "description": "역대하 20:20: \"너희는 너희 하나님 여호와를 믿으라 그리하면 견고하리라 그의 선지자들을 믿으라 그리하면 형통하리라.\" 역대하 20:15; 역대하 20:20 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "desert valley with army dust on horizon"
-      }
+      },
+      "texto_en": "A huge army was coming against Judah. The king did not take up arms first: he listened to a prophetic voice.",
+      "texto_pt": "Um enorme exército vinha contra Judá. O rei não pegou as armas primeiro: ele ouviu uma voz profética.",
+      "texto_ar": "كان جيش هائل قادمًا ضد يهوذا. لم يسحب الملك الأسلحة أولًا: بل سمع صوتًا نبويًا.",
+      "texto_zh": "一支庞大的军队正向犹大进军。国王没有首先拿起武器：他听到了一个先知的声音。",
+      "texto_ko": "유다를 향해 거대한 군대가 다가오고 있었습니다. 왕은 먼저 무기를 꺼내지 않고 예언자의 음성을 들었습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "sunrise over rocky desert hills"
-      }
+      },
+      "texto_en": "In lesson eleven, today's topic is The prophetic voice. In 2 Chronicles 20, King Jehoshaphat faces an invasion. The people fast and pray, and God answers through a prophet: Do not be afraid, for the battle is not yours, but God's. The next day, Jehoshaphat says to the people, in verse twenty: Believe in the LORD your God, and you will be established; believe his prophets, and you will succeed. Trusting in God and believing His prophetic word went hand in hand. The same is true today: when God speaks, listening is the first step. Comment “I believe.”",
+      "texto_pt": "Na lição onze, o tema de hoje é A voz profética. Em Segundo Crônicas 20, o rei Josafá enfrenta uma invasão. O povo jejua e ora, e Deus responde por meio de um profeta: não temais, porque a batalha não é vossa, mas de Deus. No dia seguinte, Josafá diz ao povo, no versículo vinte: Crede no Senhor, vosso Deus, e estareis seguros; crede nos seus profetas, e sereis prósperos. Confiar em Deus e crer em Sua palavra profética andavam de mãos dadas. Hoje também: quando Deus fala, ouvir é o primeiro passo. Comente \"Eu creio\".",
+      "texto_ar": "في الدرس الحادي عشر، موضوع اليوم هو الصوت النبوي. في سفر أخبار الأيام الثاني، الإصحاح العشرون، يواجه الملك يهوشافاط غزوًا. يصوم الشعب ويصلي، ويرد الله عليهم بواسطة نبي: لا تخافوا، لأن الحرب ليست لكم، بل لله. في اليوم التالي، يقول يهوشافاط للشعب، في الآية العشرين: \"تَوَكَّلُوا عَلَى الرَّبِّ إِلَهِكُمْ فَتَثْبُتُوا. تَوَكَّلُوا عَلَى أَنْبِيَائِهِ فَتَنْجَحُوا\". كان الثقة بالله والإيمان بكلمته النبوية أمران متلازمان. اليوم أيضًا: عندما يتكلم الله، يكون الاستماع هو الخطوة الأولى. علّق بكلمة \"أؤمن\".",
+      "texto_zh": "在第十一课中，今天的主题是先知的声音。在《历代志下》第二十章中，约沙法王面临入侵。百姓禁食祷告，神通过一位先知回应他们：你们不要惧怕，因为胜战不在乎你们，乃在乎神。第二天，约沙法在第 20 节中对百姓说：你们当信靠耶和华你们的神，就必稳固；也当信靠祂的先知，就必亨通。 信靠上帝和相信祂的预言性话语是相辅相成的。今天也是如此：当神说话时，聆听是第一步。请评论“我相信”。",
+      "texto_ko": "제11과에서 오늘 다룰 주제는 선지자의 음성입니다. 역대기하 20장에서는 여호사밧 왕이 침략에 직면합니다. 백성들이 금식하고 기도하자 하나님께서 선지자를 통해 응답하십니다. 두려워하지 말라 이 전쟁은 너희의 것이 아니라 하나님의 것이니라. 다음 날 여호사밧은 20절에서 백성에게 이렇게 말합니다. 너희는 너희 하나님 여호와를 의지하라 그리하면 견고히 서고 그의 선지자들을 믿으라 그리하면 형통하리라. 하나님을 신뢰하고 그분의 예언의 말씀을 믿는 것은 함께 가는 것이었습니다. 오늘도 마찬가지입니다. 하나님께서 말씀하실 때, 듣는 것이 첫 번째 단계입니다. \"믿습니다\"라고 말씀하십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
