@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-07 13:39 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-11 04:05 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,13 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| lun 30 | [¿Cristo vive en ti? La señal que no miente | Mayordomía cris](https://youtu.be/71_hsBLmDzU) | [fijar](https://studio.youtube.com/video/71_hsBLmDzU/comments) | [editar](https://studio.youtube.com/video/71_hsBLmDzU/edit) | [revisar](https://studio.youtube.com/video/71_hsBLmDzU/translations) | — |
-| mar 01 | [«Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) | [fijar](https://studio.youtube.com/video/6OGpVDQIwKs/comments) | [editar](https://studio.youtube.com/video/6OGpVDQIwKs/edit) | — | sí |
-| mié 02 | [La iglesia donde nadie decía «es mío»: cuando Cristo la llen](https://youtu.be/MqW8ZpqDu7w) | [fijar](https://studio.youtube.com/video/MqW8ZpqDu7w/comments) | [editar](https://studio.youtube.com/video/MqW8ZpqDu7w/edit) | — | — |
-| jue 03 | [«La caridad empieza por casa»: ¿enseñanza bíblica o excusa? ](https://youtu.be/o8niHh_IQPQ) | [fijar](https://studio.youtube.com/video/o8niHh_IQPQ/comments) | [editar](https://studio.youtube.com/video/o8niHh_IQPQ/edit) | — | — |
-| vie 04 | [Una casa donde Cristo vive: 4 señales de un hogar generoso |](https://youtu.be/TvsqOJ-CDHI) | [fijar](https://studio.youtube.com/video/TvsqOJ-CDHI/comments) | [editar](https://studio.youtube.com/video/TvsqOJ-CDHI/edit) | — | — |
+| vie 04 | [Una casa donde Cristo vive: 4 señales de un hogar generoso |](https://youtu.be/TvsqOJ-CDHI) | [fijar](https://studio.youtube.com/video/TvsqOJ-CDHI/comments) | [editar](https://studio.youtube.com/video/TvsqOJ-CDHI/edit) | [revisar](https://studio.youtube.com/video/TvsqOJ-CDHI/translations) | — |
+| lun 07 | [¿Por qué predicar sobre el dinero? Jesús no lo evitó | Mayor](https://youtu.be/KxZE864o93s) | [fijar](https://studio.youtube.com/video/KxZE864o93s/comments) | [editar](https://studio.youtube.com/video/KxZE864o93s/edit) | — | — |
+| mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
 
-**Escuchar:** [largo: «Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo q](https://youtu.be/6OGpVDQIwKs) · [Short: Le pidieron a Jesús que repartiera una herencia. Su respuest](https://youtube.com/shorts/TiAa8JKhblE)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Hace 2700 años un profeta ya denunció esto 😮 #shorts](https://youtube.com/shorts/05Vh8_8EMG8)
 
 ## Maestro DD Escuela Sabática (ES)
 
@@ -43,17 +41,19 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 01 | [¿Qué es de verdad la espirulina? Tres nombres, 18 estudios y](https://youtu.be/cRDB4W25Wfg) | [fijar](https://studio.youtube.com/video/cRDB4W25Wfg/comments) | [editar](https://studio.youtube.com/video/cRDB4W25Wfg/edit) | [revisar](https://studio.youtube.com/video/cRDB4W25Wfg/translations) | sí |
-| vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | — | sí |
+| vie 04 | [Espirulina por dentro: proteína, hierro, ficocianina y la ve](https://youtu.be/EyyxQA1jD6g) | [fijar](https://studio.youtube.com/video/EyyxQA1jD6g/comments) | [editar](https://studio.youtube.com/video/EyyxQA1jD6g/edit) | [revisar](https://studio.youtube.com/video/EyyxQA1jD6g/translations) | sí |
 | dom 06 | [Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) | [fijar](https://studio.youtube.com/video/glvPP8kJPYU/comments) | [editar](https://studio.youtube.com/video/glvPP8kJPYU/edit) | — | sí |
+| mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) · [Short: ¿Puedo dejar mis pastillas de la presión por la espirulina? ](https://youtube.com/shorts/HDHTfcRxSTE)
+**Escuchar:** [largo: Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) · [Short: Pusieron espirulina en un postre para la presión: ¿qué pasó?](https://youtube.com/shorts/d7XTNaD5uqE)
 
 ## Salud por el buen comer
 
-Sin videos largos publicados esta semana.
+| Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
+|---|---|---|---|---|---|
+| mar 08 | [FRULLATO VERDE alla SPIRULINA in 4 ingredienti: cosa dice la](https://youtu.be/Y0GwMGA6o2g) | [fijar](https://studio.youtube.com/video/Y0GwMGA6o2g/comments) | [editar](https://studio.youtube.com/video/Y0GwMGA6o2g/edit) | [revisar](https://studio.youtube.com/video/Y0GwMGA6o2g/translations) | — |
 
-**Escuchar:** —
+**Escuchar:** [largo: FRULLATO VERDE alla SPIRULINA in 4 ingredienti: cosa dice la](https://youtu.be/Y0GwMGA6o2g)
 
 ## DaDios7 · Radiología e Intervencionismo
 
