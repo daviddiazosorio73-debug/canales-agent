@@ -179,6 +179,24 @@ IMEX_ATRASO_MAX = 1   # de ellas, cuántas del historial ya publicado (~24/día;
 CUOTA_B = ROOT / "canales" / "cuota_B.json"
 
 
+def imex_desc(it, musica_marca):
+    """Descripción para IMEX (canal oficial): marca IMEX, enlaces con d=imex, crédito musical antes de los hashtags."""
+    d = it["descripcion"].replace("d=yt", "d=imex")
+    d = d.replace("Tecno Log IA · Venta multimarca para distribuidores y mayoristas de todo el Perú.",
+                  "IMEX · Imexpomundo — venta multimarca para distribuidores y mayoristas de todo el Perú (canal oficial de Tecno Log IA).")
+    d = d.replace("📲 WhatsApp distribuidores: 928 146 619", "📲 WhatsApp distribuidores: +51 928 146 619")
+    partes = d.rsplit("\n\n", 1)
+    tags = partes[1] if len(partes) == 2 and partes[1].lstrip().startswith("#") else ""
+    cuerpo = partes[0] if tags else d
+    if tags and "#IMEX" not in tags:
+        tags = "#IMEX " + tags
+    if it.get("gen") and "Música original" not in cuerpo:
+        cuerpo += "\n\n" + musica_marca.credito("tecnologia")
+    d = cuerpo + ("\n\n" + tags if tags else "")
+    d = d.replace("<", "‹").replace(">", "›")  # YouTube rechaza < y > en la descripción
+    return (f"🔔 Suscríbete: https://www.youtube.com/channel/{IMEX_ID}?sub_confirmation=1\n\n" + d)[:4900]
+
+
 def imex_pendiente(it):
     return it.get("youtube_id") and not it.get("imex_id") and it.get("imex_intentos", 0) < 3
 
@@ -208,6 +226,19 @@ def youtube_imex(cola):
         print("IMEX: no pude abrir el canal:", str(e)[:200]); return
     if mio != IMEX_ID:
         print("IMEX: la llave no es del canal IMEX; no se sube nada."); return
+    arreglos = 0
+    for it in cola:
+        if it.get("imex_id") and not it.get("imex_desc_v2") and arreglos < 10:
+            try:
+                v = yt.videos().list(part="snippet", id=it["imex_id"]).execute()["items"]
+                if v:
+                    sn = v[0]["snippet"]; sn["description"] = imex_desc(it, musica_marca)
+                    sn.setdefault("categoryId", "26")
+                    yt.videos().update(part="snippet", body={"id": it["imex_id"], "snippet": sn}).execute()
+                it["imex_desc_v2"] = True; arreglos += 1; guardar(cola)
+                print("IMEX descripción corregida", it["clave"])
+            except Exception as e:
+                print("IMEX: no pude corregir la descripción", it["clave"], str(e)[:150]); break
     subidas = atrasados = 0
     # primero lo próximo (por hora), luego el historial del más nuevo al más viejo
     futuros = sorted([i for i in cola if imex_pendiente(i) and fecha(i["publicar_en"]) > ahora() + timedelta(minutes=5)],
@@ -222,10 +253,8 @@ def youtube_imex(cola):
             continue
         status = {"selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}
         status.update(privacyStatus="private", publishAt=it["publicar_en"]) if futuro else status.update(privacyStatus="public")
-        desc = f"🔔 Suscríbete: https://www.youtube.com/channel/{IMEX_ID}?sub_confirmation=1\n\n" + it["descripcion"]
-        if it.get("gen") and "Música original" not in desc:
-            desc += "\n\n" + musica_marca.credito("tecnologia")
-        body = {"snippet": {"title": it["titulo"][:100], "description": desc[:4900], "tags": it.get("tags", []),
+        desc = imex_desc(it, musica_marca)
+        body = {"snippet": {"title": it["titulo"][:100], "description": desc, "tags": it.get("tags", []),
                             "categoryId": "26", "defaultLanguage": "es", "defaultAudioLanguage": "es"}, "status": status}
         try:
             archivo = tecnologia_gen.asegurar_video(it)
@@ -246,7 +275,7 @@ def youtube_imex(cola):
         except Exception as e:
             print("IMEX: render/subida", it["clave"], str(e)[:200])
             it["imex_intentos"] = it.get("imex_intentos", 0) + 1; guardar(cola); continue
-        it["imex_id"] = resp["id"]; it["imex_url"] = "https://youtube.com/shorts/" + resp["id"]
+        it["imex_id"] = resp["id"]; it["imex_desc_v2"] = True; it["imex_url"] = "https://youtube.com/shorts/" + resp["id"]
         subidas += 1; atrasados += 0 if futuro else 1
         guardar(cola)
         print("IMEX OK", it["clave"], it["imex_url"], status["privacyStatus"], status.get("publishAt", ""))
