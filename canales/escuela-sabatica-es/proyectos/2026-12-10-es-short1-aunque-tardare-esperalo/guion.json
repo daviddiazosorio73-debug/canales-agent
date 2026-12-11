@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-10T12:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "If God's answer is taking a long time, read this ⏳ #shorts",
+        "description": "Habakkuk 2:3 teaches that God's vision has its time and, although it may seem to be delayed, it will surely come. Habakkuk 1:2; Habakkuk 2:3 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Se a resposta de Deus demorar, leia isto ⏳ #shorts",
+        "description": "Habacuque 2:3 ensina que a visão de Deus tem seu tempo e, embora pareça demorar, ela certamente se cumprirá. Habacuque 1:2; Habacuque 2:3 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "إذا تأخرت إجابة الله، فاقرأ هذا ⏳ #shorts",
+        "description": "يعلمنا سفر حَبَقُّوق 2: 3 أن لرؤية الله وقتها، وعلى الرغم من أنها قد تبدو متأخرة، إلا أنها ستتحقق بلا شك. حبقوق 1: 2؛ حبقوق 2: 3 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "如果神的回答迟迟未到，请阅读此文 ⏳ #shorts",
+        "description": "哈巴谷书 2:3 告诉我们，神的异象有其时机，即使看似迟延，也必会实现。哈巴谷书 1:2；哈巴谷书 2:3 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님의 응답이 늦는다면, 이것을 읽어보세요 ⏳ #shorts",
+        "description": "하박국 2장 3절은 하나님의 비전에는 때가 있으며, 비록 늦어지는 것처럼 보여도 틀림없이 이루어질 것이라고 가르칩니다. 하박국 1:2; 하박국 2:3 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "hourglass sand falling close up"
-      }
+      },
+      "texto_en": "A prophet grew tired of waiting and complained to God. The answer still holds true today.",
+      "texto_pt": "Um profeta se cansou de esperar e reclamou com Deus. A resposta ainda é válida hoje.",
+      "texto_ar": "سئم نبي من الانتظار واشتكى إلى الله. لا تزال الإجابة صالحة حتى اليوم.",
+      "texto_zh": "一位先知厌倦了等待，向神抱怨。他的回答在今天仍然适用。",
+      "texto_ko": "한 선지자가 기다리는 데 지쳐 하나님께 불평했습니다. 그 답은 오늘날에도 여전히 유효합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "person on hilltop watching sunrise"
-      }
+      },
+      "texto_en": "Today's topic in lesson eleven is \"A Prophet for the Time of Waiting.\" Habakkuk asks: How long, O Lord, must I call for help, but you do not listen? And God answers him in chapter two, verse three: For the vision is yet for the appointed time; it hastens toward the end, and will not lie. Though it tarries, wait for it; because it will surely come, it will not delay. What God promises has its time, even if it seems slow to us. Waiting is not wasting time; it is trusting. Say, “I trust in God.”",
+      "texto_pt": "O tema de hoje na lição onze é \"Um profeta para o tempo de espera\". Habacuque pergunta: Até quando, ó Senhor, clamarei e não ouvirás? E Deus lhe responde no capítulo dois, versículo três: Embora a visão demore ainda um pouco, ela se apressa para o fim e não falhará; ainda que tarde, espera-a, porque certamente virá e não tardará. O que Deus promete tem sua hora, mesmo que nos pareça lento. Esperar não é perder tempo, é confiar. Comente \"Eu espero em Deus\".",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"نبيّ زمن الانتظار\". يسأل حبقوق: يا رب، إلى متى أصرخ وأنت لا تسمع؟ ويجيبه الله في الإصحاح الثاني، الآية الثالثة: \"لأن الرؤيا بعد إلى الميعاد، وفي النهاية تتكلم ولا تكذب. إن أبطأت فانتظرها، لأنها ما تلبث أن تأتي ولا تتأخر\". ما يعد به الله له وقته، حتى لو بدا لنا بطيئًا. الانتظار ليس مضيعة للوقت، بل هو ثقة. قل \"أنا أتوكل على الله\".",
+      "texto_zh": "第十一课的今天主题是“等待时期的先知”。哈巴谷问道：“耶和华啊，我呼求你，你总不听；我因人强暴哀求你，你总不拯救。神在第二章第三节中回答他说：因为异象还有定期，并且渐渐成就，绝不落空。虽然迟延，还要等候；因为必然临到，不再耽延。神所应许的都有其时机，即使在我们看来进展缓慢。 等待不是浪费时间，而是信任。说出“我仰望上帝”。",
+      "texto_ko": "오늘 11과에서 다룰 주제는 '기다림의 시간을 위한 선지자'입니다. 하박국이 묻습니다. 여호와여, 내가 부르짖어도 주께서 듣지 아니하시니까지 몇 때니이까? 그리고 하나님께서는 2장 3절에서 이렇게 대답하십니다. 비록 그 환상이 때가 이르기까지 늦어질지라도 끝까지 달려가며 거짓이 없을 것이라. 비록 지체할지라도 기다릴지니 이는 반드시 이루며 더디지 아니할 것임이라. 하나님께서 약속하신 것에는 때가 있습니다. 비록 우리에게는 느리게 느껴질지라도 말입니다. 기다리는 것은 시간을 낭비하는 것이 아니라 신뢰하는 것입니다. \"저는 하느님을 신뢰합니다\"라고 말씀하십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
