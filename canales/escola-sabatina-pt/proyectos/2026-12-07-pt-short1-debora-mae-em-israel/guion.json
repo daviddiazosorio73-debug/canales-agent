@@ -46,9 +46,27 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-07T12:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The woman who judged Israel under a palm tree #shorts",
+        "description": "Judges 4:4-5 presents Deborah as a prophetess who judged Israel under a palm tree, and Judges 5:7 calls her \"mother in Israel.\"\n\nJudges 4:4-5; Judges 5:7\n\nSign up for more Sabatina School in one minute. Narration with a synthetic voice. #shorts"
+      },
+      "ar": {
+        "title": "المرأة التي حكمت على إسرائيل تحت شجرة النخيل #shorts",
+        "description": "القاضي 4: 4: 4 - 5 يقدم ديبرا كنبوء حكم على إسرائيل تحت شجرة النخيل، والقضاة 5: 7 يدعونها \"الأم في إسرائيل\".\n\nالقضاة 4:4-5؛ القضاة 5:7\n\nوقّعْ للمزيد من مدرسةِ ساباتينا في دقيقةِ واحدة. الغضب مع صوت اصطناعي #"
+      },
+      "zh-Hans": {
+        "title": "在棕榈树下判断以色列的女人 #shorts",
+        "description": "4:4-5法官将德博拉作为一位在棕榈树下判断以色列的先知夫人,5:7法官称她为\"以色列的母亲\".\n\n法官4:4-5;法官5:7\n\n一分钟后报名参加更多的萨巴蒂纳学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "야자 나무 아래 이스라엘을 판단 한 여성 #shorts",
+        "description": "예언자 4:4-5는 야자 나무에서 이스라엘을 판단 한 예언자로 Deborah를 선물하고 5:7은 이스라엘에서 \"어머니\"라고 부릅니다.\n\n심사위원 4:4-5; 심사위원 5:7\n\n1 분에 Sabatina 학교에 가입하십시오. 합성 음성과 비교. #짧은"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "palm tree in desert at golden hour"
-      }
+      },
+      "texto_en": "In a time of chaos, God led Israel through a woman sitting under a palm tree.",
+      "texto_ar": "في وقت من الفوضى، قاد الله إسرائيل من خلال امرأة تجلس تحت شجرة النخيل.",
+      "texto_zh": "在混乱的时代,上帝带领以色列穿过一个坐在棕榈树下的女人.",
+      "texto_ko": "오스의 시간에서, 하나님은 야자 나무 아래 앉아 여자를 통해 이스라엘을 이끌었다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "woman silhouette on hill at sunrise"
-      }
+      },
+      "texto_en": "Today's theme in lesson eleven is \"A mother in Israel\". Judges four presents Deborah, a prophetess, who judged Israel. She sat under a palm tree between Ramah and Bethel, and the people came up to her for judgment. Israel was oppressed, and God used Deborah to convey his word and guide his people. In her song, in Judges five, seven, she describes herself: I rose up as a mother in Israel. Not as a queen or a general, but as a caring mother. So God guides. Comment “Mother in Israel”.",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"الأم في إسرائيل\" ويقدم القضاة الأربعة ديبورا، النبلاء، الذين حكموا على إسرائيل. لقد جلست تحت شجرة النخيل بين (راما) و(بيثيل) والناس أتوا لحكمها كانت إسرائيل مضطهدة، والله استعمل ديبرا لنقل كلمته وتوجيه شعبه. في أغنيتها، في القضاة 5، 7، تصف نفسها: رفعت كوالدة في إسرائيل. ليس كملكة أو جنرال، ولكن كوالدة رعاية. حتى يرشد الله. التعليق &quot; الأم في إسرائيل &quot; .",
+      "texto_zh": "今天11课的主题是\"以色列的母亲\". 四位法官向德博拉介绍一位女先知,她审判了以色列。 她坐在拉玛和贝瑟尔之间的棕榈树下,众人纷纷上前来对她进行评判. 以色列被压迫,上帝利用黛博拉传达他的话,引导他的人民. 在她的歌词中,在\"法官五七\"中,她描述了自己:我在以色列以母亲的身份崛起. 不是作为女王或将军,而是作为关心的母亲. 故真主引导。 “以色列的母亲”。",
+      "texto_ko": "오늘 수업의 주제는 eleven은 이스라엘의 어머니입니다. Judges 4 선물 Deborah, 이스라엘 판결. 그녀는 Ramah와 Bethel 사이의 야자 나무 아래에 앉아, 사람들은 그녀의 판단에왔다. 이스라엘은 억압하고 하나님은 그의 말씀을 전달하고 그의 사람들을 인도하기 위해 데보라를 사용했다. 그녀의 노래에서, 심사위원 5, 7, 그녀는 자신을 설명합니다 : 나는 이스라엘의 어머니로 상승. 여왕 또는 일반으로는, 그러나 caring 어머니. 그래서 하나님 가이드. 댓글 “ 이스라엘에서 다른”."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
