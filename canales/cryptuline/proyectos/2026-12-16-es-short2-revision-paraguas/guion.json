@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-16T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What's an umbrella check? The case of spirulin #shorts",
+        "description": "What's an umbrella check? The espirulin case.\n\nTo sum up: A 2021 umbrella review (Hoang and Kim) associated spirulin with beneficial effects on lipids and glucose but called for caution about high heterogeneity between studies.\n\npubMed:\n• Hoang T, Kim J. Phytonutrient supplements and metabolic biomarkers of cardiovascular disease: An umbrella review of meta-analyzes of clinical trials. Phytoher Res. 2021, 35 (8): 4171- 4182. https: / / pubmed.ncbi.nlm.nih.gov / 33724587 / · https: / / doi.org / 10.1002 / ptr.7079\n\nEducational content for more than 18 years old. Do not substitute for medical care: check with your doctor before changing your food, physical activity or treatment. Narration with a synthetic voice. Cryptline."
+      },
+      "pt": {
+        "title": "O que é um cheque de guarda-chuva? O caso da espirulina #shorts",
+        "description": "O que é um cheque de guarda-chuva? O caso da Espirulina.\n\nResumindo: Uma revisão de 2021 (Hoang e Kim) associada espirulina com efeitos benéficos sobre lipídios e glicose, mas pediu cautela sobre alta heterogeneidade entre os estudos.\n\nPubMed:\n• Hoang T, Kim J. Phytonutrient suplementos e biomarcadores metabólicos de doenças cardiovasculares: Uma revisão guarda-chuva de meta-análises de ensaios clínicos. Phytoher Res. 2021, 35 (8): 4171- 4182. https: // pubmed.ncbi. nlm. nih.gov / 33724587 / · https: // doi.org / 10.1002 / ptr.7079\n\nConteúdo educacional para mais de 18 anos. Não substitua os cuidados médicos: consulte o seu médico antes de alterar a sua alimentação, actividade física ou tratamento. Narração com uma voz sintética. Criptalina."
+      },
+      "ar": {
+        "title": "ما هو الشيك المظل؟ حالة سبيرولين #shorts",
+        "description": "ما هو الشيك المظل؟ قضية (إسبيرولين)\n\nTo sum up: A 2021 umbrella review (Hoang and Kim) associated spirulin with useful effects on lipids and glucose but called for caution about high heterogeneity between studies.\n\n!\n• Hoang T, Kim J. Phytonutrient supplements and metabolic biomarkers of cardiovascular disease: An umbrella review of meta-analyzes of clinical trials. Phytoher Res. 2021, 35 (8): 4171-4182. https: / pubmed.ncbi.nlm.nih.gov 33724587 / · https: / doi.org / 10.1002 / ptr.7079\n\nالمحتوى التعليمي لأكثر من 18 سنة. لا تستبدلي الرعاية الطبية: تفقدي مع طبيبك قبل تغيير طعامك أو نشاطك الجسدي أو العلاج الغضب مع صوت اصطناعي مشفرة"
+      },
+      "zh-Hans": {
+        "title": "什么是雨伞检查? 螺旋素的案例 #shorts",
+        "description": "什么是雨伞检查? 麻风素案.\n\n总结:2021年的伞状审查(Hoang and Kim)将螺旋素与对脂质和葡萄糖的有益影响联系起来,但要求注意研究之间的高度异性.\n\n阴茎 :\n• Hoang T, Kim J. Phytonutrient补充剂和心血管疾病代谢生物标记:临床试验元分析的总括审查。 Phytoher Res. 2021, 35 (8): 4171-4182. https: // pubmed.ncbi.nlm.nih.gov / 33724587 / - https: // doi.org / 10.1002 / ptr.7079\n\n18岁以上教育内容. 不得替代医疗:在改变食物、身体活动或治疗之前与医生联系。 以合成声闻. 密码"
+      },
+      "ko": {
+        "title": "우산은 무엇입니까? spirulin의 경우 #shorts",
+        "description": "우산은 무엇입니까? espirulin 케이스.\n\n정상까지: A 2021년 우산 검토 (Hoang와 Kim)는 지질과 포도당에 유리한 효력을 가진 spirulin를 관련했습니다 그러나 학문 사이 높은 이질에 관하여 주의를 위해 불립니다.\n\npubMed:\n• Hoang T, Kim J. Phytonutrient 보충제와 심혈관 질환의 대사 생식기 : 임상 시험의 메타 -analyzes의 우산 검토. 의사소통. 2021, 35 (8) : 4171- 4182. https : / / pubmed.ncbi.nlm.nih.gov / 33724587 / · https : / doi.org / 10.1002 / ptr.7079\n\n18 세 이상의 교육 내용. 치료에 대 한 대체 하지 마십시오: 당신의 의사와 함께 당신의 음식, 신체 활동 또는 치료를 변경 하기 전에. 합성 음성과 비교. 암호화."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "umbrella rain close up"
-      }
+      },
+      "texto_en": "There's a study above meta-analysis. It's called an umbrella check. What did she say about espirulin?",
+      "texto_pt": "Há um estudo acima da meta-análise. Chama-se cheque de guarda-chuva. O que é que ela disse sobre espirulina?",
+      "texto_ar": "هناك دراسة فوق التحليل يُدعى شيك مظلة ماذا قالت عن (إسبيرولين)؟",
+      "texto_zh": "以上元分析有研究. 名为雨伞检查. 她说什么 关于兴奋剂?",
+      "texto_ko": "meta-analysis 위의 연구가 있습니다. 우산 체크라고합니다. 그녀는 espirulin에 대해 뭐라고 말 했습니까?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "library shelves research books"
-      }
+      },
+      "texto_en": "An umbrella review brings together several meta-analyses about an issue. Hoang and Kim published one at two thousand and twenty-one at Phytotherapy Research: fifty revisions and meta-analysis about plant supplements and heart markers. They concluded that spirulin was associated with beneficial effects on lipids and glucose monitoring. But they did have something key: the results have to be interpreted with care by great heterogeneity, that is, because the studies were quite different from each other. Check with your doctor before making changes. Follow us at Cryptline for more health science.",
+      "texto_pt": "Uma revisão guarda-chuva reúne várias meta-análises sobre uma questão. Hoang e Kim publicaram um em dois mil e vinte e um na Phytotherapy Research: cinquenta revisões e meta-análise sobre suplementos vegetais e marcadores cardíacos. Concluíram que a espirulina estava associada a efeitos benéficos na monitorização de lipídios e glicose. Mas eles tinham algo fundamental: os resultados têm que ser interpretados com cuidado pela grande heterogeneidade, ou seja, porque os estudos eram bastante diferentes uns dos outros. Consulte o seu médico antes de fazer alterações. Siga-nos na Criptline para mais ciências da saúde.",
+      "texto_ar": "ويجمع استعراض شامل بين عدة تحليلات عن قضية ما. وقام هوانغ وكيم بنشر واحد في ألفين وواحد وعشرين في بحوث العلاج الطبيعي: خمسون تنقيحاً وتحليلاً دقيقاً بشأن مكملات النبات وعلامات القلب. وخلصوا إلى أن السورولين يرتبط بآثار مفيدة على الشحوم ورصد الجلوكوز. ولكنهما كانا يملكان شيئاً رئيسياً: فالنتائج يجب أن تُفسَّر بعناية عن طريق التغاير الكبير، أي لأن الدراسات كانت مختلفة تماماً عن بعضها البعض. تحقق مع طبيبك قبل إجراء التغييرات إتبعنا في (كريبتلين) لمزيد من العلوم الصحية",
+      "texto_zh": "总括审查汇集了对一个问题的若干元分析。 黄和金在\"物理疗法研究\"上发表1篇2千零21集:五十篇关于植物补充品和心脏标记的修改和元分析. 他们的结论是,螺旋素与对脂质和葡萄糖监测的有益影响有关。 但他们确实有些关键: 结果是必须谨慎地解释的, 也就是,因为研究是截然不同的。 在修改前先去找医生 跟随我们在密码线 更多的健康科学。",
+      "texto_ko": "우산 검토는 문제에 대한 몇 가지 메타 analyses를 제공합니다. Hoang과 Kim은 물리 치료 연구에서 2 천과 20 대 중 하나를 발표 : 식물 보충 및 심장 마커에 대한 fifty 개정 및 메타 분석. 그들은 spirulin이 지질과 포도당 감시에 유리한 효력과 관련되었는 것을 결론냈습니다. 그러나 그들은 뭔가 키가 있었다 : 결과는 훌륭한 이질성에 의해 배려로 해석되어야한다, 즉, 연구가 서로 매우 다르기 때문에. 변경하기 전에 의사와 확인. 더 많은 건강 과학을위한 Cryptline에서 우리를 따르라."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
