@@ -46,9 +46,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-07T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The general who didn't want to go without the prophetess ⚔️ #shorts",
+        "description": "In Judges 4:6–9, Deborah conveys God's command to Barak, and he agrees to go into battle only if she accompanies him. Judges 4:6–9 Subscribe for more 1-Minute Sabbath School. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "O general que não quis partir sem a profetisa ⚔️ #shorts",
+        "description": "Em Juízes 4:6-9, Débora transmite a Baraque o mandamento de Deus, e ele concorda em ir para a batalha apenas se ela o acompanhar. Juízes 4:6-9 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الجنرال الذي لم يرغب في المغادرة بدون النبية ⚔️ #shorts",
+        "description": "في سفر القضاة 4: 6-9، تنقل دَبُورَةُ إلى باراق وصية الله، وهو يقبل الذهاب إلى المعركة فقط إذا رافقته. القضاة 4: 6-9 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "不愿在没有女先知陪同的情况下出征的将军 ⚔️ #shorts",
+        "description": "在《士师记》4:6-9中，底波拉向巴拉传达了神的旨意，而巴拉只同意在底波拉陪同下出征。士师记 4:6-9 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "여선자 없이 가려 하지 않았던 장군 ⚔️ #shorts",
+        "description": "사사기 4장 6~9절에서 드보라는 바락에게 하나님의 명령을 전하고, 바락은 드보라가 동행하는 경우에만 전투에 나가겠다고 합니다. 사사기 4:6-9 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "mountain at sunrise with mist"
-      }
+      },
+      "texto_en": "A general received an order from God and replied, \"I won't go if you don't come with me.\"",
+      "texto_pt": "Um general recebeu uma ordem de Deus e respondeu: \"Não vou se o Senhor não vier comigo\".",
+      "texto_ar": "تلقى أحد الجنرالات أمرًا من الله وأجاب: لن أذهب إن لم تأتِ معي.",
+      "texto_zh": "一位将军接到上帝的命令，回答说：“如果您不与我同去，我就不去。”",
+      "texto_ko": "한 장군이 하나님으로부터 명령을 받고 이렇게 대답했습니다. \"당신이 나와 함께 가지 않으시면 나도 가지 않겠습니다.\""
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "ancient army tents in valley"
-      }
+      },
+      "texto_en": "Today's topic in lesson eleven is \"A Mother in Israel.\" In Judges 4, Deborah summons Barak and conveys God's command to him: to gather ten thousand men on Mount Tabor, because the Lord would deliver Sisera into his hands. Barak replies: If you go with me, I will go; but if you don't go, I won't go. Deborah agrees to go, although she warns him that the honor of the victory will not be his. Barak trusted in the prophetic word, and God gave him the victory. Following God's word brings victory. Comment “I will.”",
+      "texto_pt": "O tema de hoje na lição onze é \"Uma mãe em Israel\". Em Juízes 4, Débora chama Baraque e lhe transmite o mandamento de Deus: reunir dez mil homens no monte Tabor, porque o Senhor entregaria Sísera em suas mãos. Baraque responde: se você for comigo, eu irei; mas se você não for, eu não irei. Débora concorda em ir, embora o avise de que a honra da vitória não seria dele. Baraque confiou na palavra profética, e Deus lhe concedeu a vitória. Seguir a palavra de Deus traz vitória. Comente \"Vou\".",
+      "texto_ar": "موضوع اليوم في الدرس الحادي عشر هو \"أم في إسرائيل\". في سفر القضاة الأصحاح الرابع، تستدعي دبورة باراق وتبلغه بأمر الله: أن يجمع عشرة آلاف رجل على جبل تابور، لأن الرب سيسلم سيسرا في يده. أجاب باراق: \"إن ذهبتِ معي، فسأذهب؛ ولكن إن لم تذهبي، فلن أذهب\". توافق دبورة على الذهاب، على الرغم من أنها تحذره من أن شرف النصر لن يكون له. وثق باراق بالكلمة النبوية، ومنحه الله النصر. اتباع كلمة الله يجلب النصر. علق بكلمة \"سأذهب\".",
+      "texto_zh": "今天第十一课的主题是“以色列的母亲”。在《士师记》第四章中，底波拉召见巴拉，向他传达了神的旨意：在他泊山聚集一万名勇士，因为耶和华要把西西拉交在他手中。巴拉回答说：“你若同我去，我就去；你若不\n同我去，我就不去。” 底波拉同意同行，但警告他说，胜利的荣耀不会归于他。巴拉克相信了先知的话，于是神赐予了他胜利。 遵行神的话语会带来胜利。请评论“我去”。",
+      "texto_ko": "제11과에서 오늘 다룰 주제는 \"이스라엘의 어머니\"입니다. 사사기 4장에서는 드보라가 바락을 불러 하나님께서 주신 명령을 전합니다. 여호와께서 시스라를 그의 손에 넘겨주실 것이므로 다볼 산에 만 명을 모으라는 것이었습니다. 바락은 이렇게 대답합니다. 당신이 나와 함께 가면 나도 가겠지만, 당신이 가지 않으면 나도 가지 않겠습니다. 드보라는 승리의 영광이 그에게 돌아가지 않을 것이라고 경고하면서도 함께 가기로 동의합니다. 바락은 예언의 말씀을 믿었고, 하나님께서는 승리를 주셨습니다. 하나님의 말씀을 따르는 것은 승리를 가져옵니다. \"가겠습니다\"라고 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
