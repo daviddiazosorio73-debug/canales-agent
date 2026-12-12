@@ -174,5 +174,9 @@
         "query": "family sharing healthy snacks green dip vegetables table"
       }
     }
-  ]
+  ],
+  "audios_extra": {
+    "es": "es-MX-DaliaNeural",
+    "pt": "pt-BR-FranciscaNeural"
+  }
 }
