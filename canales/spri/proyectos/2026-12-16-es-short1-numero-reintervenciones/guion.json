@@ -46,6 +46,18 @@
       "pt": {
         "title": "Miomas: o número para saber antes de uma embolização #shorts",
         "description": "Segundo a revisão Cochrane de 2014, se 7 em cada 100 mulheres precisam de outra cirurgia em 2 anos após histerectomia ou miomectomia, 15 a 32 em cada 100 precisarão após a embolização.\n\n📚 Fontes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "الأورام الليفية: الرقم الذي لا يخبرك به أحد قبل الانصمام #shorts",
+        "description": "الرقم المهم: التدخلات الجراحية المتكررة بعد انصمام الأورام الليفية. باختصار: وفقًا لمراجعة كوكرين التي أجراها غوبتا في عام 2014، إذا احتاجت 7 من كل 100 امرأة إلى عملية جراحية أخرى بعد عامين من استئصال الرحم أو استئصال الورم العضلي، فستحتاج ما بين 15 و32 من كل 100 امرأة إلى عملية جراحية أخرى بعد عامين من انصمام الشرايين الرحمية. 📚 المصادر (PubMed):\n• جوبتا جيه كيه، سينها أيه، لومسدن إم إيه، هيكي إم. انصمام الشريان الرحمي للأورام الليفية الرحمية المصحوبة بأعراض. قاعدة بيانات كوكرين للمراجعات المنهجية. 2014؛2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "子宫肌瘤：在进行栓塞术之前没有人告诉您的数字 #shorts",
+        "description": "关键数字：子宫肌瘤栓塞术后的再次干预。总结：根据 Gupta 2014 年的 Cochrane 系统综述，如果每 100 名女性中，有 7 人在子宫切除术或肌瘤切除术后 2 年内需要再次手术，那么在子宫动脉栓塞术后 2 年内，每 100 名女性中将有 15 至 32 人需要再次手术。📚 资料来源（PubMed）：\n• Gupta JK、Sinha A、Lumsden MA、Hickey M。《子宫动脉栓塞术治疗有症状性子宫肌瘤》。 Cochrane数据库系统综述。2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4 教育性内容；不能替代医疗咨询。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "자궁근종: 색전술 전에 아무도 알려주지 않는 수치 #shorts",
+        "description": "중요한 수치: 자궁근종 색전술 후 재수술. 요약: 2014년 Gupta의 코크레인 리뷰에 따르면, 자궁적출술이나 자궁근종절제술 후 2년이 지나면 100명 중 7명이 추가 수술을 필요로 하는 반면, 자궁동맥색전술 후 2년이 지나면 100명 중 15~32명이 추가 수술을 필요로 합니다. 📚 출처(PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. 증상이 있는 자궁근종에 대한 자궁동맥색전술. 코크레인 데이터베이스 체계적 문헌고찰. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성으로 된 내레이션."
       }
     }
   },
@@ -58,7 +70,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "numbers statistics chart screen"
-      }
+      },
+      "texto_en": "Fifteen to thirty-two out of every hundred. That's the number every patient with fibroids should know.",
+      "texto_pt": "De quinze a trinta e dois em cada cem. Esse é o número que toda paciente com miomas deveria saber.",
+      "texto_ar": "خمسة عشر إلى اثنين وثلاثين من كل مائة. هذا هو الرقم الذي يجب أن تعرفه كل مريضة تعاني من الأورام الليفية.",
+      "texto_zh": "每百人中有十五至三十二人。这是每个子宫肌瘤患者都应该知道的数字。",
+      "texto_ko": "100명 중 15명에서 32명. 이것은 자궁근종을 가진 모든 환자가 알아야 할 수치입니다."
     },
     {
       "id": "mensaje",
@@ -67,8 +84,20 @@
       "emocion": "agil",
       "visual": {
         "query": "patient asking doctor questions consultation"
-      }
+      },
+      "texto_en": "This comes from the 2014 Cochrane review by Gupta et al. The authors explain it as follows: if seven out of every hundred women need another surgery within two years of a hysterectomy or myomectomy, between fifteen and thirty-two out of every hundred will need it within two years of uterine artery embolization. In return, embolization results in fewer transfusions and a faster recovery. What does this mean? That before making a decision, you should ask your doctor about your likelihood of needing a second procedure.",
+      "texto_pt": "Ela vem da revisão Cochrane de Gupta e colaboradores, de 2014. Os autores explicam da seguinte forma: se sete em cada cem mulheres precisam de outra cirurgia nos dois anos após uma histerectomia ou miomectomia, entre quinze e trinta e duas em cada cem precisarão dela nos dois anos após uma embolização das artérias uterinas. Por outro lado, a embolização oferece menos transfusões e uma recuperação mais rápida. O que isso significa? Que, antes de tomar uma decisão, você deve perguntar ao seu médico sobre a probabilidade de um segundo procedimento.",
+      "texto_ar": "مأخوذ من مراجعة كوكرين التي أجراها غوبتا وزملاؤه، عام 2014. يشرح المؤلفون الأمر على النحو التالي: إذا احتاجت سبع نساء من كل مائة إلى عملية جراحية أخرى في غضون العامين التاليين لاستئصال الرحم أو استئصال الورم العضلي، فستحتاج ما بين خمس عشرة و اثنتين وثلاثين امرأة من كل مائة إلى عملية جراحية أخرى في غضون العامين التاليين لانصمام الشرايين الرحمية. في المقابل، يؤدي الانصمام إلى عدد أقل من عمليات نقل الدم وتعافي أسرع. ماذا يعني ذلك؟ أنه قبل اتخاذ القرار، يجب أن تسأل طبيبك عن احتمالية إجراء عملية ثانية.",
+      "texto_zh": "该数据来自 Gupta 及其合作者在 2014 年进行的 Cochrane 系统综述。作者的解释是：如果每百名女性中，有七人在子宫切除术或子宫肌瘤切除术后的两年内需要再次接受手术，那么在子宫动脉栓塞术后的两年内，每百名女性中将有十五至三十二人需要再次接受手术。另一方面，栓塞术的输血次数更少，恢复也更快。这意味着什么？ 在做出决定之前，您应咨询医生，了解您需要进行第二次手术的可能性。",
+      "texto_ko": "이 수치는 2014년 구프타(Gupta)와 공동 연구자들이 실시한 코크레인(Cochrane) 리뷰에서 나온 것입니다. 저자들은 다음과 같이 설명합니다. 자궁적출술이나 자궁근종절제술 후 2년 이내에 100명 중 7명의 여성이 추가 수술을 받아야 하는 반면, 자궁동맥색전술 후 2년 이내에는 100명 중 15~32명이 추가 수술을 받아야 합니다. 대신, 자궁동맥색전술은 수혈이 더 적고 회복이 더 빠릅니다. 이것은 무엇을 의미할까요? 결정하기 전에 의사에게 두 번째 시술 가능성에 대해 문의해야 합니다."
     }
   ],
-  "res_4k": true
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
