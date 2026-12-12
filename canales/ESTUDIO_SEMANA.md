@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-12 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-12 13:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -11,19 +11,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
 | vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | — | — |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Leyeron la Biblia «claramente»… y terminaron compartiendo co](https://youtube.com/shorts/Q4wY-onxomw)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: El capítulo 6 de Consejos sobre mayordomía cristiana en 60 s](https://youtube.com/shorts/OZ7OL7plmXs)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Una promesa de Dios para hijos, ancianos y jóvenes 🔥 #shorts](https://youtube.com/shorts/J-vdi3TU99U)
+**Escuchar:** [Short: Pedro dijo: «Esto es lo dicho por el profeta Joel» 🕊️ #short](https://youtube.com/shorts/AZbOP0wzM80)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Uma promessa de Deus para filhos, idosos e jovens 🔥 #shorts](https://youtube.com/shorts/ESicIhQVPMU)
+**Escuchar:** [Short: Pedro disse: «Isto é o que foi dito pelo profeta Joel» 🕊️ #s](https://youtube.com/shorts/ar_C7cVL3nM)
 
 ## Top 10 Redes Sociales
 
@@ -45,7 +45,7 @@ Sin videos largos publicados esta semana.
 | mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | — | sí |
 | vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) · [Short: Un día para detener la presión de la semana #shorts](https://youtube.com/shorts/R4DVnFCsgnc)
+**Escuchar:** [largo: Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) · [Short: Espirulina y presión arterial: la semana en 1 minuto #shorts](https://youtube.com/shorts/8O-KZNzb_lo)
 
 ## Salud por el buen comer
 
