@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-11 20:29 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-11 20:31 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -11,19 +11,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
 | vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | — | — |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Seis áreas donde tu vida predica sin palabras ✨ #shorts](https://youtube.com/shorts/IPDS3Y_yUwo)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Le preguntaron «¿qué haremos?» y su respuesta fue sobre dine](https://youtube.com/shorts/2WCQGPFGORM)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Una promesa ligada a escuchar a los profetas 🛡️ #shorts](https://youtube.com/shorts/X7SZrArjnVk)
+**Escuchar:** [Short: Pablo dio dos órdenes sobre las profecías 🔍 #shorts](https://youtube.com/shorts/F1tn7Q9nctI)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Uma promessa ligada a ouvir os profetas 🛡️ #shorts](https://youtube.com/shorts/8BJD46cRCT8)
+**Escuchar:** [Short: Paulo deu duas ordens sobre as profecias 🔍 #shorts](https://youtube.com/shorts/Zn7kgDsYTqQ)
 
 ## Top 10 Redes Sociales
 
@@ -45,7 +45,7 @@ Sin videos largos publicados esta semana.
 | mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | — | sí |
 | vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) · [Short: ¿La espirulina tiene sodio? Lo que dice una revisión #shorts](https://youtube.com/shorts/wH8t_1JmMnA)
+**Escuchar:** [largo: Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) · [Short: Espirulina en un postre: el resultado del ensayo de 2026 #sh](https://youtube.com/shorts/8CCZ0ruPfeM)
 
 ## Salud por el buen comer
 
