@@ -1,34 +1,34 @@
-# Investigación Cryptuline · Salud con ciencia — 2026-12-05
+# Investigación Cryptuline · Salud con ciencia — 2026-12-12
 
 ## Tus 10 mejores videos (28 días)
 | Video | Vistas | Dur. media (s) | % visto | Subs |
 |---|---|---|---|---|
-| Espirulina: «pocos ensayos y calidad media». ¿Qué significa? #shorts | 171 | 34 | 83% | 1 |
-| Espirulina: ¿70 % de proteína? Mira la porción antes de emocionarte #s | 166 | 21 | 52% | 0 |
+| Pan al vapor con espirulina: ¿cuánta aguanta la masa? #shorts | 379 | 11 | 27% | 0 |
+| Espirulina: ¿70 % de proteína? Mira la porción antes de emocionarte #s | 231 | 19 | 47% | 0 |
+| Espirulina: «pocos ensayos y calidad media». ¿Qué significa? #shorts | 172 | 33 | 82% | 1 |
+| ¿La espirulina es fuente de vitamina B12? Lo que concluyó la ciencia # | 129 | 15 | 37% | 1 |
+| Espirulina en una crema de verduras: ¿qué cambió en la proteína? #shor | 95 | 25 | 66% | 0 |
+| Los dos números de tu presión, explicados en 1 minuto #shorts | 87 | 17 | 45% | 0 |
+| Espirulina y B12: dos métodos de laboratorio, dos resultados distintos | 74 | 10 | 25% | 0 |
+| ¿Vegetariano o vegano? Tu vitamina B12 no viene de la espirulina #shor | 57 | 16 | 54% | 0 |
+| Un promedio no es tu resultado (espirulina y presión) #shorts | 42 | 43 | 128% | 0 |
 | Espirulina y templanza: si algo es bueno, ¿más es mejor? | 37 | 98 | 22% | 0 |
-| Espirulina: ¿de dónde sale lo de 3 a 10 gramos al día? #shorts | 30 | 18 | 36% | 0 |
-| Espirulina: ¿alga, planta o bacteria? Lo que dicen las revisiones #sho | 26 | 28 | 62% | 1 |
-| Espirulina y B12: dos métodos de laboratorio, dos resultados distintos | 26 | 8 | 22% | 0 |
-| ¿Qué frutas y verduras destacaron en 95 estudios? #shorts | 14 | 20 | 51% | 0 |
-| Daniel y la prueba de los 10 días: lo que nos enseña sobre la espiruli | 12 | 512 | 1140% | 0 |
-| Espirulina y seguridad: dos revisiones que no dicen lo mismo #shorts | 9 | 26 | 63% | 0 |
-| Frutas, verduras y pulmones: el dato del estudio de Circulation #short | 8 | 19 | 43% | 0 |
 
 ## Lo más visto del nicho (7 días)
 | Video | Canal | Vistas | Vistas/hora |
 |---|---|---|---|
-| La comida saludable no puede contra los tacos #shorts | CLIC DORADO | 1210152 | 48803 |
-| 💊 ¿Sabes para qué sirven los antibióticos más comunes? #salud | Vive Mejor | 1140000 | 34724 |
-| Chocolates buenos y malos para la salud | Salvatfit | 3229059 | 25675 |
-| 5 raíces poderosas que pueden mejorar tu salud 🌱 ¡La número 1 te sorpr | Alimentos Nutritivos | 1550577 | 9453 |
-| ✅⚠️ ¡Atencion ¡Escucha las señales de tu cuerpo! 🧠💚 #salud | Vive Mejor | 228224 | 7693 |
-| ¿Qué Pasa si Comes 2 Huevos Cocidos al Día? 10 Beneficios Nutricionale | health diet | 163454 | 5106 |
-| Best Foods for 10 Essential Vitamins | Are You Getting Enough Vitamins | WELLNESS WONDERS1024 | 359329 | 4696 |
-| Las 10 carnes más nutritivas del mundo, ¿te atreves con la 5? | Health Essence Spanish | 302088 | 4300 |
-| MALOS ALIMENTOS VS BUENOS ALIMENTOS #nutricion | AleEnForma | 104334 | 3535 |
-| Tu sobrepeso puede ser por eso!#cortisol#suplemento#saludable#receta#n | Denis Blanco | 403394 | 2659 |
-| ❇️🌱 ¡Descubre el poder de las hierbas medicinales! 🍃 #salud | Vive Mejor | 300743 | 2369 |
-| 10 alimentos esenciales para recuperar tus músculos. #vidasaludable #a | Alimentos Saludables | 368221 | 2255 |
-| 8 Alimentos que Debes Evitar si Tienes Problemas de Salud | Consejos d | FamoStory | 114131 | 1552 |
-| 🥗🥑🥦 ¡La buena alimentación una gran aliada de tu salud! #salud | Vive Mejor | 198233 | 1345 |
-| 10 Secretos Sencillos Para Mantenerte Sano En La Vejez | Consejos De E | Salud Para Siempre | 64857 | 1323 |
+| Comida NO saludable | BeluHistorias | 2378361 | 40298 |
+| pov: 🇺🇸 educates 🇵🇹 on healthy eating... | Danielle Grobman | 1801232 | 11791 |
+| ¿Qué Comida Te Da Súper Energía y Cuál Te Cansa? 🥦🍔 #CancionesInfantil | Baby Berry Mundo Infantil | 1018777 | 9544 |
+| ‼️ 10 alimentos que pueden ayudarte a combatir la anemia y la falta de | GhostFuelHQ | 428993 | 6431 |
+| 🚶‍♀️ Лёгкая разминка после еды вместо пробежки! | Порция ЖИЗНИ🌿 | 313441 | 5311 |
+| 15 Síntomas Extraños que Pueden Revelar Problemas de Salud y Deficienc | health diet | 555594 | 3619 |
+| لكل مشكلة في جسمك غذاء طبيعي يعالجها من مطبخك! 🥑✨ | صحتي أولاً | 198436 | 3363 |
+| طريقة ممتعة لمعرفة الطعام الصحي للاطفال// #mila #funny #comedy #shorts | Mila Ismail | 145750 | 2435 |
+| 🍌👶வளரும் குழந்தைக்கான வாழை பழம் எது?#healthtips#tamilshorts  #babyfood | Happy cooking and beautytips | 302443 | 2210 |
+| Things That Make Living a Healthy Lifestyle Easier | LeanBeefPatty | 282002 | 1918 |
+| Jugo Verde de Nopal: Descubre sus Beneficios para tu Cuerpo | La Guarida | 91964 | 1870 |
+| 🥑🥚🍅¡Cuida tu cuerpo a través de la alimentación!  #salud | Vive Mejor | 272837 | 1841 |
+| 80g of Vegetarian Protein in Whole Foods! | Dr. Pal’s Grocery Shopping | Dr Pal | 259591 | 1689 |
+| ¿Por qué los árabes comen tanta carne y siguen estando saludables? | TrendoraX | 94405 | 1656 |
+| UM COMPRIMIDO POR DIA PRA AUMENTAR A TESTO | O Médico dos Homens - Urologis | 224568 | 1477 |
