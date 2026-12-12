@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-13T00:30:00Z",
   "siguiente_parada": "Africa",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-12T20:48:47Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -79,7 +79,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Asia, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over seven hundred and fifty million views. But only one took number one. Welcome to Top 10 Social Media, Asia edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Good morning, Asia. This is Top 10 Social Media, and this week your screens were on fire. Thirty videos, three countdowns, and together they add up to more than seven hundred and fifty million views. One trailer, a few tiny channels punching way above their weight, and a number one that grew faster than anything else on the continent. But who takes the top spot? Not yet. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week in Asia. Stay with me until the very end, because number one is closer than you think.",
       "tarjeta": {
         "titulo": "TOP 10 · ASIA",
         "sub": "Week 50"
@@ -89,7 +89,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Asia. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, the rules, quick and clear. Only videos posted in the last seven days that trended in Asia. One video per creator on each list. Music and news have their own space. Every number comes straight from the official YouTube API. And remember the weekly cut: Saturday at eleven fifty-nine at night, local time on each continent. Ready? Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -101,7 +101,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. Number ten, from India, Abhiyaan, with a video posted five days ago. Over seventeen million views. It has the best engagement rate on this list: two out of every hundred viewers liked or commented. It also has three hundred and sixteen comments.",
+      "texto": "We open with the ten most viewed videos of the week. At number ten, from India, Abhiyaan, with a video posted five days ago. More than seventeen million views, and the best engagement rate on this list: two out of every hundred viewers liked or commented. Remember that name.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -110,7 +110,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number nine, from India, Baccha Mat Bolna, with a video posted five days ago. Over seventeen million views. It also has over two thousand comments."
+      "texto": "Number nine, also from India, Baccha Mat Bolna, with a ninety's nostalgia Short about winter. More than seventeen million views and over two thousand comments. Another name to remember: it returns in the likes countdown."
     },
     {
       "id": "v08",
@@ -118,7 +118,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number eight, from India, Maddock Films, with a video posted five days ago. Over twenty-one million views. It also has over eighteen thousand comments."
+      "texto": "At number eight, from India, Maddock Films, with an official teaser posted five days ago. More than twenty-one million views, and look at this: over eighteen thousand comments. That conversation will matter in a few minutes."
     },
     {
       "id": "v07",
@@ -126,7 +126,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number seven, from India, Nikku Art & Craft, with a video posted two days ago. Over twenty-four million views. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. A Short of just fifty-five seconds."
+      "texto": "Number seven, from India, Nikku Art and Craft. A DIY craft Short of just fifty-five seconds, posted two days ago, with more than twenty-four million views. And this is a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week."
     },
     {
       "id": "v06",
@@ -134,7 +134,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number six, from India, Dream Toon Tales , with “It was a hot summer night... Until the power cut”. Over twenty-six million views. And get this: it's a channel with about eleven thousand subscribers, playing in the big leagues this week. A Short of just twenty-one seconds."
+      "texto": "Number six, and the small channels keep coming. From India, Dream Toon Tales, with “It was a hot summer night... Until the power cut”. A Short of just twenty-one seconds, and more than twenty-six million views, from a channel with about eleven thousand subscribers. Remember that title, because you're about to hear something very similar."
     },
     {
       "id": "v05",
@@ -142,7 +142,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number five, from India, Inaya creates, with a video posted two days ago. Over thirty-three million views. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. A Short of just thirty-five seconds."
+      "texto": "Number five, from India, Inaya creates, with a chocolate birthday surprise posted two days ago. More than thirty-three million views in a Short of thirty-five seconds, from a channel with about one hundred and twenty thousand subscribers."
     },
     {
       "id": "v04",
@@ -150,7 +150,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number four, BullyJuice, with a video posted two days ago. Over thirty-three million views. A Short of just forty-one seconds. It got there in just two days."
+      "texto": "Number four, and it's a photo finish. BullyJuice, with a Short of forty-one seconds posted two days ago. More than thirty-three million views, just a breath above number five. And now, the podium."
     },
     {
       "id": "v03",
@@ -158,7 +158,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Beautiful Animation, with “It was a hot summer night.. until the power cut..”. Over thirty-nine million views. And get this: it's a channel with about twenty-three thousand subscribers, playing in the big leagues this week. A Short of just thirty-six seconds.",
+      "texto": "The bronze medal goes to Beautiful Animation, with “It was a hot summer night.. until the power cut..”. Yes, the same idea as number six, and even more views: more than thirty-nine million, in a Short of thirty-six seconds, from a channel with about twenty-three thousand subscribers.",
       "capitulo": "The podium"
     },
     {
@@ -167,7 +167,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, Google, with “2026 Year in Search”. Over one hundred and four million views. It also has over four thousand comments."
+      "texto": "The silver medal: Google, with “2026 — Year in Search”. More than one hundred and four million views and over four thousand comments. A giant number. And still, it wasn't enough for gold."
     },
     {
       "id": "v01",
@@ -175,7 +175,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most viewed, from India, Bhansali Music, with a video posted two days ago. Over one hundred and sixteen million views. It was the fastest-growing video on this list: about one million, nine hundred thousand views per hour. It got there in just two days."
+      "texto": "So who beat Google? Drum roll, please. Number one most viewed in Asia: from India, Bhansali Music, with an official trailer posted just two days ago. More than one hundred and sixteen million views. It was the fastest-growing video on this list: about one million, nine hundred thousand views per hour. Two days, and Asia's top spot."
     },
     {
       "id": "c10",
@@ -183,7 +183,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. At number ten, from Saudi Arabia, ABUAL3OS / أبو العص, with a video posted two days ago. Over six thousand comments. It has the best engagement rate on this list: twelve out of every hundred viewers liked or commented. A video over thirty-five minutes long, and people still stayed to watch.",
+      "texto": "Now we change the scoreboard. Views tell you who was watched; comments tell you who got people talking. Here are the ten most commented. At number ten, from Saudi Arabia, ABUAL3OS, with a Roblox video posted two days ago. More than six thousand comments, and the best engagement rate on this list: twelve out of every hundred viewers liked or commented. A video over thirty-five minutes long, and people still stayed.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -192,7 +192,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number nine, Zack D. Films, with “How To Make Chalk From Eggshells”. Over seven thousand comments. A Short of just thirty-one seconds. It also has over six point two million views."
+      "texto": "Number nine, Zack D. Films, with “How To Make Chalk From Eggshells”. A Short of thirty-one seconds, more than six million views and over seven thousand comments."
     },
     {
       "id": "c08",
@@ -200,7 +200,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number eight, GTA Tomik, with a video posted one day ago. Over seven thousand comments. And get this: it's a channel with about seven thousand, four hundred subscribers, playing in the big leagues this week. A video over twenty-two minutes long, and people still stayed to watch."
+      "texto": "Number eight, GTA Tomik, with a gameplay video posted one day ago. More than seven thousand comments, from a channel with about seven thousand, four hundred subscribers. A video over twenty-two minutes long, and the comments section exploded."
     },
     {
       "id": "c07",
@@ -208,7 +208,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number seven, from India, Shivang Mini, with a video posted one day ago. Over nine thousand comments. It got there in just one day. It also has over seven hundred and forty-six thousand views."
+      "texto": "Number seven, from India, Shivang Mini, with a Roblox video posted just one day ago. More than nine thousand comments in one day, on more than seven hundred and forty thousand views."
     },
     {
       "id": "c06",
@@ -216,7 +216,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number six, لانا و رورو, with a video posted two days ago. Over eleven thousand comments. It got there in just two days. It also has over one point three million views."
+      "texto": "Number six, Lana and Roro, with a Roblox challenge posted two days ago. More than eleven thousand comments and more than one point three million views."
     },
     {
       "id": "c05",
@@ -224,7 +224,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number five, Injustice, with “Injustice 3 Official Reveal Trailer”. Over eleven thousand comments. It got there in just one day. It also has over three point eight million views."
+      "texto": "Number five, Injustice, with “Injustice 3 | Official Reveal Trailer”. More than eleven thousand comments in just one day, and more than three point eight million views."
     },
     {
       "id": "c04",
@@ -232,7 +232,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number four, from Indonesia, Dhot Design, with a video posted three days ago. Over thirteen thousand comments. It also has over ten million views."
+      "texto": "Number four, from Indonesia, Dhot Design, with a video posted three days ago. More than thirteen thousand comments and more than ten million views. The podium is next."
     },
     {
       "id": "c03",
@@ -240,7 +240,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, from India, Techno Gamerz, with “We bought our first house gta 6 gameplay”. Over fifteen thousand comments. A video over sixty-three minutes long, and people still stayed to watch. It got there in just two days."
+      "texto": "Bronze medal for conversation: from India, Techno Gamerz, with “WE BOUGHT OUR FIRST HOUSE | GTA 6 GAMEPLAY #10”. More than fifteen thousand comments, on a video over sixty-three minutes long, in just two days."
     },
     {
       "id": "c02",
@@ -248,7 +248,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, from India, Maddock Films, with a video posted five days ago. Over eighteen thousand comments. It also has over twenty-one million views."
+      "texto": "Silver medal: a name you already heard. From India, Maddock Films, with their teaser. More than eighteen thousand comments. Number eight in views, number two in conversation."
     },
     {
       "id": "c01",
@@ -256,7 +256,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And finally, number one most commented, from India, Bhansali Music, with a video posted two days ago. Over thirty thousand comments. It was the fastest-growing video on this list: about one million, nine hundred thousand views per hour. It got there in just two days."
+      "texto": "And number one most commented in Asia: from India, once again, Bhansali Music, with the official trailer. More than thirty thousand comments, well ahead of the silver medal. Most viewed and most commented: a double crown this week. Can it make it three?"
     },
     {
       "id": "l10",
@@ -264,7 +264,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. Number ten, from India, Inaya creates, with a video posted two days ago. Over two hundred and thirty-nine thousand likes. It was the fastest-growing video on this list: about six hundred and ten thousand views per hour. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week.",
+      "texto": "Last list: the ten most liked videos, pure love from the audience. At number ten, a familiar face: from India, Inaya creates, with the chocolate birthday surprise. More than two hundred and thirty-nine thousand likes. It was the fastest-growing video on this list: about six hundred and ten thousand views per hour.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -273,7 +273,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number nine, from India, Ghibli Style Mitti Chulha, with a video posted five days ago. Over two hundred and forty-four thousand likes. And get this: it's a channel with about twenty-seven thousand subscribers, playing in the big leagues this week. It also has over ten million views."
+      "texto": "Number nine, from India, Ghibli Style Mitti Chulha, with a village life ASMR Short posted five days ago. More than two hundred and forty-four thousand likes and more than ten million views, from a channel with about twenty-seven thousand subscribers."
     },
     {
       "id": "l08",
@@ -281,7 +281,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number eight, Zack D. Films, with “How A Man In The Middle Attack Works”. Over two hundred and sixty thousand likes. It has the best engagement rate on this list: four out of every hundred viewers liked or commented. A Short of just fifty-nine seconds."
+      "texto": "Number eight, Zack D. Films returns, now with “How A Man In The Middle Attack Works”. More than two hundred and sixty thousand likes in a Short of fifty-nine seconds, and the best engagement rate on this list: four out of every hundred viewers liked or commented."
     },
     {
       "id": "l07",
@@ -289,7 +289,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number seven, Tiny Tims Adventures, with “This is the WORST joke ever”. Over two hundred and ninety-seven thousand likes. It also has over nine point one million views."
+      "texto": "Number seven, Tiny Tims Adventures, with “This is the WORST joke ever”. Worst joke, maybe, but more than two hundred and ninety-seven thousand likes and more than nine million views."
     },
     {
       "id": "l06",
@@ -297,7 +297,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number six, from India, Abhiyaan, with a video posted five days ago. Over three hundred and thirty-one thousand likes. It also has over seventeen million views."
+      "texto": "Number six, Abhiyaan is back. From India, with the video that opened today's countdown: more than three hundred and thirty-one thousand likes."
     },
     {
       "id": "l05",
@@ -305,7 +305,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number five, from India, Baccha Mat Bolna, with a video posted five days ago. Over three hundred and thirty-one thousand likes. It also has over seventeen million views."
+      "texto": "Number five, and another neck-and-neck finish. From India, Baccha Mat Bolna, also with more than three hundred and thirty-one thousand likes. Just a couple of hundred likes separate five and six."
     },
     {
       "id": "l04",
@@ -313,7 +313,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number four, from India, Aman Sharma , with a video posted three days ago. Over three hundred and fifty-one thousand likes. It also has over fourteen million views."
+      "texto": "Number four, from India, Aman Sharma, with “The Future of Military Technology!”. More than three hundred and fifty-one thousand likes and more than fourteen million views. And now, the last podium of the day."
     },
     {
       "id": "l03",
@@ -321,7 +321,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, ai stories , with a video posted three days ago. Over three hundred and sixty-three thousand likes. It also has over ten million views."
+      "texto": "Bronze medal: ai stories, with a story video posted three days ago. More than three hundred and sixty-three thousand likes and more than ten million views."
     },
     {
       "id": "l02",
@@ -329,7 +329,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, from India, Babban AI 👨‍🍳, with a video posted three days ago. Over four hundred and forty-seven thousand likes. And get this: it's a channel with about one hundred and seventy thousand subscribers, playing in the big leagues this week. It also has over ten million views."
+      "texto": "Silver medal: from India, Babban AI, with a strawberry cake video posted three days ago. More than four hundred and forty-seven thousand likes, from a channel with about one hundred and seventy thousand subscribers. Only one video got more love this week."
     },
     {
       "id": "l01",
@@ -337,13 +337,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most liked, from India, FACT RADAR, with a video posted five days ago. Over four hundred and sixty-three thousand likes. It also has over sixteen million views."
+      "texto": "No triple crown for the trailer. Drum roll, please. Number one most liked in Asia: from India, FACT RADAR, with a Short posted five days ago. More than four hundred and sixty-three thousand likes and more than sixteen million views. Asia's favorite this week."
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And the world tour isn't over. Next stop: Africa. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Asia every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "And that's Asia. Bhansali Music with the double crown in views and comments, FACT RADAR on top of the likes, and tiny channels with millions of views. But the world tour isn't over. Next stop: Africa. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Asia every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show. See you next Sunday, with hashtag Top10RS.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ Africa"
