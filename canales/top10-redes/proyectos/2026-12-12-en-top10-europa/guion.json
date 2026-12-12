@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-13T05:00:00Z",
   "siguiente_parada": "the Americas",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-13T00:48:44Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -80,7 +80,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Europe, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over four hundred and ninety-seven million views. But only one took number one. Welcome to Top 10 Social Media, Europe edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Good morning, Europe. This is Top 10 Social Media, and this week the continent did not sit still. Thirty spots, three lists, and together these videos pile up more than four hundred and ninety-seven million views. Today we count down the ten most viewed, the ten most commented and the ten most liked videos of the week in Europe. There are tiny channels beating giants, a trailer that set the comments on fire, and a number one that nobody saw coming. Stay with us until the very end.",
       "tarjeta": {
         "titulo": "TOP 10 · EUROPE",
         "sub": "Week 50"
@@ -90,7 +90,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Europe. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, the rules, quick and clear. Only videos posted in the last seven days that trended in Europe. One video per creator on each list. Music and news have their own space. Every single number comes straight from the official YouTube API. And remember: the weekly cut is every Saturday at eleven fifty-nine at night, local time on each continent. Here we go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -102,7 +102,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. Number ten, from France, SQUEEZIE, with a video posted six days ago. Over eleven million views. A video over fifty-eight minutes long, and people still stayed to watch. It also has over three thousand comments.",
+      "texto": "We open with the ten most viewed. At number ten, from France, SQUEEZIE, with a French-language video that runs almost an hour, over fifty-eight minutes, and still pulled in more than eleven million views. Add over three thousand comments. A strong start.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -111,7 +111,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number nine, lucy, with “Art Exam”. Over eleven million views. And get this: it's a channel with about eighteen thousand subscribers, playing in the big leagues this week. A Short of just forty-two seconds."
+      "texto": "Number nine, lucy, trending in Germany with “Art Exam”. More than eleven million views, from a channel with fewer than nineteen thousand subscribers. A forty-two second Short punching far above its weight."
     },
     {
       "id": "v08",
@@ -119,7 +119,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number eight, from Netherlands, Big Tony, with “Dirty paws, clean sofa.”. Over twelve million views. And get this: it's a channel with about twelve thousand subscribers, playing in the big leagues this week. A Short of just twenty seconds."
+      "texto": "At number eight, from the Netherlands, Big Tony, with “Dirty paws, clean sofa.” Over twelve million views on a twenty-second Short, and this channel has just over twelve thousand subscribers. That is roughly a thousand views for every subscriber."
     },
     {
       "id": "v07",
@@ -127,7 +127,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number seven, from Finland, Brawl Stars, with “Ruby and Rey Love Story! Brawl Stars Animation”. Over thirteen million views. It was the fastest-growing video on this list: about eight hundred and eighty thousand views per hour. It has the best engagement rate on this list: three out of every hundred viewers liked or commented."
+      "texto": "Number seven, from Finland, Brawl Stars, with “Ruby and Rey Love Story!”, an animation posted on Saturday. Over thirteen million views in about fifteen hours. That is close to eight hundred and eighty thousand views every hour, the fastest climb on this list."
     },
     {
       "id": "v06",
@@ -135,7 +135,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number six, superterr, with “Actor Mistakes That Made The Final Cut”. Over fourteen million views. And get this: it's a channel with about seventy-five thousand subscribers, playing in the big leagues this week. It also has five hundred and ten comments."
+      "texto": "Number six, superterr, trending in France with “Actor Mistakes That Made The Final Cut”. Over fourteen million views for a channel of about seventy-five thousand subscribers. Remember that name. We may hear it again today."
     },
     {
       "id": "v05",
@@ -143,7 +143,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number five, from United Kingdom, Amazon MGM Studios, with “Spaceballs: The New One Teaser Trailer”. Over seventeen million views. It also has over five thousand comments."
+      "texto": "At number five, from the United Kingdom, Amazon MGM Studios, with the teaser trailer for “Spaceballs: The New One”. Over seventeen million views, trending in thirteen European countries, and over five thousand comments."
     },
     {
       "id": "v04",
@@ -151,7 +151,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number four, from Germany, SERGEANT, with “What Abt The Granpa”. Over eighteen million views. And get this: it's a channel with about ninety-one thousand subscribers, playing in the big leagues this week. A Short of just twenty seconds."
+      "texto": "Number four, from Germany, SERGEANT, with “What Abt The Granpa”. A twenty-second Short with over eighteen million views, from a channel with about ninety-one thousand subscribers. And now, the podium. The numbers are about to jump."
     },
     {
       "id": "v03",
@@ -159,7 +159,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, BullyJuice, with a video posted three days ago. Over thirty-three million views. A Short of just forty-one seconds. It also has three hundred and thirty-four comments.",
+      "texto": "Bronze medal. BullyJuice, trending in Germany and the United Kingdom, with a forty-one second Short about a three-year-old who wanted to kick field goals. Over thirty-three million views. That is almost double the number four.",
       "capitulo": "The podium"
     },
     {
@@ -168,7 +168,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, SEEDPIT Official, with “Kevin stole the blanket”. Over fifty-seven million views. A Short of just thirty-nine seconds. It also has over one thousand comments."
+      "texto": "Silver medal. SEEDPIT Official, with “Kevin stole the blanket”. A thirty-nine second Short, trending in France, with over fifty-seven million views and over one thousand comments. So what could possibly beat that?"
     },
     {
       "id": "v01",
@@ -176,7 +176,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "And finally, number one most viewed, TêteàClaques , with a video posted four days ago. Over seventy million views. And get this: it's a channel with about seventy-one thousand subscribers, playing in the big leagues this week. A Short of just fourteen seconds."
+      "texto": "Here it is. Number one most viewed in Europe this week: TêteàClaques, trending in France, with a French-language Short of just fourteen seconds. Over seventy million views. And the channel? About seventy-one thousand subscribers. Fourteen seconds, seventy million views. The king of the week."
     },
     {
       "id": "c10",
@@ -184,7 +184,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. In position number ten, from United Kingdom, Mat Armstrong MK2, with a video posted six days ago. Over seven thousand comments. A video over seventy-seven minutes long, and people still stayed to watch. It also has over nine million views.",
+      "texto": "Now, the conversation. The ten most commented videos. At number ten, from the United Kingdom, Mat Armstrong MK2, with a build video over seventy-seven minutes long. Over seven thousand six hundred comments and more than nine million views.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -193,7 +193,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number nine, from France, LEGEND, with a video posted six days ago. Over eight thousand comments. A video over one hundred and thirteen minutes long, and people still stayed to watch. It also has over three point eight million views."
+      "texto": "Number nine, from France, LEGEND, with a French-language interview that runs close to two hours. Over eight thousand eight hundred comments and more than three point eight million views."
     },
     {
       "id": "c08",
@@ -201,7 +201,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number eight, Snugbarn, with “Wants A Ride”. Over nine thousand comments. It also has over eight point four million views."
+      "texto": "At number eight, Snugbarn, trending in Germany with “Wants A Ride”. Over nine thousand two hundred comments and more than eight point four million views, on a video just over one minute long. Keep an eye on this one."
     },
     {
       "id": "c07",
@@ -209,7 +209,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number seven, from United Kingdom, TinyDude, with “How to unlock every skin for free in rivals biggest update!”. Over eleven thousand comments. It got there in just one day. It also has over five hundred and seventy-four thousand views."
+      "texto": "Number seven, from the United Kingdom, TinyDude, with “How to unlock every skin for free in Rivals biggest update!”. Over eleven thousand three hundred comments in less than a day, from about five hundred and seventy-four thousand views. One comment for roughly every fifty viewers."
     },
     {
       "id": "c06",
@@ -217,7 +217,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number six, Injustice, with “Injustice 3 Official Reveal Trailer”. Over eleven thousand comments. It got there in just one day. It also has over three point nine million views."
+      "texto": "Number six, Injustice, with the official reveal trailer for “Injustice 3”. Over eleven thousand five hundred comments in less than two days, trending in eighteen European countries, with more than three point nine million views."
     },
     {
       "id": "c05",
@@ -225,7 +225,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number five, Aphmau Diaries, with “Who Are You?... MyStreet: Faded Memories Ep.1”. Over eleven thousand comments. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. A video over fifty-seven minutes long, and people still stayed to watch."
+      "texto": "At number five, Aphmau Diaries, trending in Ireland with “Who Are You?” from MyStreet: Faded Memories, episode one. Fifty-seven minutes long and over eleven thousand six hundred comments. Close to six of every hundred viewers liked or commented, the best engagement on this list."
     },
     {
       "id": "c04",
@@ -233,7 +233,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number four, from Finland, Brawl Stars, with “Ruby and Rey Love Story! Brawl Stars Animation”. Over twelve thousand comments. It was the fastest-growing video on this list: about eight hundred and eighty thousand views per hour. It got there in just one day."
+      "texto": "Number four, Brawl Stars from Finland again, with “Ruby and Rey Love Story!”. Over twelve thousand comments, all in roughly fifteen hours, and trending in thirty-two European countries. And now, the top three. The gap gets serious."
     },
     {
       "id": "c03",
@@ -241,7 +241,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, from United Kingdom, Could You Survive History?, with “GTA 6 is DYING already? Rockstar is Panicking”. Over sixteen thousand comments. And get this: it's a channel with about sixteen thousand subscribers, playing in the big leagues this week. It also has over two point six million views."
+      "texto": "Bronze medal. From the United Kingdom, Could You Survive History?, with “GTA 6 is DYING already?”. Over sixteen thousand two hundred comments, from a channel with about sixteen thousand subscribers. More comments than subscribers."
     },
     {
       "id": "c02",
@@ -249,7 +249,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Claws London, with “How to handle your picky client with kindness”. Over sixteen thousand comments. And get this: it's a channel with about ten thousand subscribers, playing in the big leagues this week. It also has over nine point eight million views."
+      "texto": "Silver medal. Claws London, trending in the United Kingdom with “How to handle your picky client with kindness”. Over sixteen thousand eight hundred comments and more than nine point eight million views, from a channel with about ten thousand subscribers."
     },
     {
       "id": "c01",
@@ -257,7 +257,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most commented, from Switzerland, Emma Boujee, with “Pink bathroom makeover”. Over nineteen thousand comments. A Short of just thirty-four seconds. It also has over seven point eight million views."
+      "texto": "And the number one most commented video in Europe: from Switzerland, Emma Boujee, with “Pink bathroom makeover”. A thirty-four second Short with over nineteen thousand six hundred comments and more than seven point eight million views. Thirty-four seconds that got everybody talking."
     },
     {
       "id": "l10",
@@ -265,7 +265,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. In position number ten, BullyJuice, with a video posted three days ago. Over one hundred and ninety-two thousand likes. A Short of just forty-one seconds. It also has over thirty-three million views.",
+      "texto": "And the final list: the ten most liked videos. At number ten, a familiar face: BullyJuice, our bronze in views, with over one hundred and ninety-two thousand likes on that forty-one second Short.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -274,7 +274,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number nine, Jesse Moncur, with “POV: you’re a young dad helping your daughter get ready for the day”. Over two hundred and twelve thousand likes. It also has over eight point eight million views."
+      "texto": "Number nine, Jesse Moncur, with “POV: you’re a young dad helping your daughter get ready for the day”. Over two hundred and twelve thousand likes and more than eight point eight million views."
     },
     {
       "id": "l08",
@@ -282,7 +282,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number eight, from Austria, Red Bull, with “Swapping bikes mid-backflip”. Over two hundred and twenty-three thousand likes. A Short of just forty-six seconds. It also has over eight point two million views."
+      "texto": "At number eight, from Austria, Red Bull, with “Swapping bikes mid-backflip”. A forty-six second Short with over two hundred and twenty-three thousand likes and more than eight point two million views."
     },
     {
       "id": "l07",
@@ -290,7 +290,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number seven, Tiny Tims Adventures, with “This is the WORST joke ever”. Over two hundred and ninety-nine thousand likes. It also has over nine point one million views."
+      "texto": "Number seven, Tiny Tims Adventures, with “This is the WORST joke ever”. Over two hundred and ninety-nine thousand likes and more than nine point one million views. And hold that number, because the next spot is incredibly close."
     },
     {
       "id": "l06",
@@ -298,7 +298,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number six, from France, SQUEEZIE, with a video posted six days ago. Over two hundred and ninety-nine thousand likes. A video over fifty-eight minutes long, and people still stayed to watch. It also has over eleven million views."
+      "texto": "Number six, from France, SQUEEZIE again, with that almost one-hour video. Over two hundred and ninety-nine thousand likes as well. Fewer than six hundred likes separate number six from number seven."
     },
     {
       "id": "l05",
@@ -306,7 +306,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number five, SEEDPIT Official, with “Kevin stole the blanket”. Over three hundred and thirty-two thousand likes. A Short of just thirty-nine seconds. It also has over fifty-seven million views."
+      "texto": "At number five, SEEDPIT Official, our silver in views, with “Kevin stole the blanket”. Over three hundred and thirty-two thousand likes."
     },
     {
       "id": "l04",
@@ -314,7 +314,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number four, Claws London, with “How to handle your picky client with kindness”. Over three hundred and seventy-eight thousand likes. And get this: it's a channel with about ten thousand subscribers, playing in the big leagues this week. It also has over nine point eight million views."
+      "texto": "Number four, Claws London, silver in comments, now with over three hundred and seventy-eight thousand likes. A channel of about ten thousand subscribers on two lists in the same week. The podium is next."
     },
     {
       "id": "l03",
@@ -322,7 +322,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, from Finland, Brawl Stars, with “Ruby and Rey Love Story! Brawl Stars Animation”. Over three hundred and ninety-five thousand likes. It was the fastest-growing video on this list: about eight hundred and eighty thousand views per hour. It got there in just one day."
+      "texto": "Bronze medal. Brawl Stars, from Finland, with “Ruby and Rey Love Story!”. Over three hundred and ninety-five thousand likes, and its third list this week, all in about fifteen hours online."
     },
     {
       "id": "l02",
@@ -330,7 +330,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, superterr, with “Actor Mistakes That Made The Final Cut”. Over four hundred and twenty-three thousand likes. And get this: it's a channel with about seventy-five thousand subscribers, playing in the big leagues this week. It also has over fourteen million views."
+      "texto": "Silver medal. superterr, yes, the name we told you to remember, with “Actor Mistakes That Made The Final Cut”. Over four hundred and twenty-three thousand likes. Just one video stands above it."
     },
     {
       "id": "l01",
@@ -338,13 +338,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most liked, Snugbarn, with “Wants A Ride”. Over four hundred and eighty thousand likes. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. It also has over eight point four million views."
+      "texto": "Drum roll, please. Number one most liked in Europe: Snugbarn, with “Wants A Ride”. Over four hundred and eighty thousand likes on a video just over one minute long, with more than eight point four million views. Number eight in comments, number one in likes. Europe loved this one."
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And the world tour isn't over. Next stop: the Americas. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Europe every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "And the world tour is not over. Next stop: the Americas. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description, so go support the creators. Subscribe and hit the bell, so you're the first to meet the winners in Europe every Sunday. And remember: the top three of each list move on to the global ranking. Next week, that video could be yours. One more question for you: do you want a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we START the live awards: a SPECIAL AWARDS SHOW. See you next Sunday.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ the Americas"
