@@ -1,73 +1,102 @@
 {
- "lang": "es",
- "tipo": "short",
- "fecha": "2026-12-12",
- "serie": "Shorts · SPRI",
- "tema": "El procedimiento en 60 segundos: embolización de las arterias uterinas",
- "contenido_sintetico": true,
- "revision_medica": "aprobada",
- "miniatura": {
-  "linea1": "¿MIOMAS SIN",
-  "linea2": "CORTE?",
-  "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
- },
- "seo": {
-  "titulo": "Miomas sin abrir el abdomen: la embolización uterina en 60 segundos #shorts",
-  "descripcion": "El procedimiento en 60 segundos: embolización de las arterias uterinas.\n\nEn resumen: La embolización de las arterias uterinas trata los miomas por un catéter, sin abrir el abdomen, reduciendo el flujo de sangre que los alimenta; en la revisión Cochrane de Gupta 2014 (7 ensayos, 793 mujeres) se asoció con menos días de hospitalización y una vuelta más rápida a las actividades que la cirugía.\n\n📚 Fuentes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
-  "resumen": "La embolización de las arterias uterinas trata los miomas por un catéter, sin abrir el abdomen, reduciendo el flujo de sangre que los alimenta; en la revisión Cochrane de Gupta 2014 (7 ensayos, 793 mujeres) se asoció con menos días de hospitalización y una vuelta más rápida a las actividades que la cirugía.",
-  "preguntas": [
-   "¿Cómo se hace una embolización de miomas?",
-   "¿La embolización de miomas necesita cirugía?",
-   "¿Cuánto tarda la recuperación de una embolización uterina?"
-  ],
-  "tags": [
-   "embolización de arterias uterinas",
-   "miomas",
-   "fibromas uterinos",
-   "procedimiento",
-   "radiología intervencionista",
-   "SPRI",
-   "interventional radiology",
-   "shorts"
-  ],
-  "hashtags": [
-   "RadiologíaIntervencionista",
-   "shorts"
-  ],
-  "categoria_id": "27",
-  "privacidad": "private",
-  "publicar_en": "2026-12-12T17:30:00Z",
-  "lista_id": null,
-  "localizaciones": {
-   "en": {
-    "title": "Fibroids without open surgery: uterine embolization in 60 seconds #shorts",
-    "description": "Uterine artery embolization treats fibroids through a catheter, without opening the abdomen; in the 2014 Cochrane review (7 trials, 793 women) it was linked to shorter hospital stays and faster recovery than surgery.\n\n📚 Sources (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nEducational content; it does not replace medical advice. Consult your doctor."
-   },
-   "pt": {
-    "title": "Miomas sem abrir o abdome: a embolização uterina em 60 segundos #shorts",
-    "description": "A embolização das artérias uterinas trata os miomas por um cateter, sem abrir o abdome; na revisão Cochrane de 2014 (7 ensaios, 793 mulheres) associou-se a menos dias de internação e recuperação mais rápida que a cirurgia.\n\n📚 Fontes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
-   }
-  }
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Inicio",
-   "texto_pantalla": "¿MIOMAS SIN CORTE?",
-   "emocion": "gancho",
-   "visual": {
-    "query": "catheter angiography suite hospital"
-   },
-   "texto": "¿Se pueden tratar los miomas sin abrir el abdomen? Te explico el procedimiento en sesenta segundos."
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-12",
+  "serie": "Shorts · SPRI",
+  "tema": "El procedimiento en 60 segundos: embolización de las arterias uterinas",
+  "contenido_sintetico": true,
+  "revision_medica": "aprobada",
+  "miniatura": {
+    "linea1": "¿MIOMAS SIN",
+    "linea2": "CORTE?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
   },
-  {
-   "id": "mensaje",
-   "referencia": "Gupta JK, Cochrane Database Syst Rev, 2014 · Vilos GA, 2015",
-   "emocion": "agil",
-   "visual": {
-    "query": "female reproductive anatomy 3D illustration"
-   },
-   "texto": "Se llama embolización de las arterias uterinas. El radiólogo intervencionista entra con un catéter delgado por una arteria de la ingle o de la muñeca, guiado por rayos X, y libera pequeñas partículas que reducen el flujo de sangre a los miomas. En la revisión Cochrane de Gupta y colaboradores, de 2014, con siete ensayos y setecientas noventa y tres mujeres, se asoció con menos días de hospitalización y una vuelta más rápida a las actividades que la cirugía, pero con más reintervenciones. ¿Es para ti? Lo vemos con evidencia el martes. Consulta a tu médico."
+  "seo": {
+    "titulo": "Miomas sin abrir el abdomen: la embolización uterina en 60 segundos #shorts",
+    "descripcion": "El procedimiento en 60 segundos: embolización de las arterias uterinas.\n\nEn resumen: La embolización de las arterias uterinas trata los miomas por un catéter, sin abrir el abdomen, reduciendo el flujo de sangre que los alimenta; en la revisión Cochrane de Gupta 2014 (7 ensayos, 793 mujeres) se asoció con menos días de hospitalización y una vuelta más rápida a las actividades que la cirugía.\n\n📚 Fuentes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "La embolización de las arterias uterinas trata los miomas por un catéter, sin abrir el abdomen, reduciendo el flujo de sangre que los alimenta; en la revisión Cochrane de Gupta 2014 (7 ensayos, 793 mujeres) se asoció con menos días de hospitalización y una vuelta más rápida a las actividades que la cirugía.",
+    "preguntas": [
+      "¿Cómo se hace una embolización de miomas?",
+      "¿La embolización de miomas necesita cirugía?",
+      "¿Cuánto tarda la recuperación de una embolización uterina?"
+    ],
+    "tags": [
+      "embolización de arterias uterinas",
+      "miomas",
+      "fibromas uterinos",
+      "procedimiento",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-12T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Fibroids without open surgery: uterine embolization in 60 seconds #shorts",
+        "description": "Uterine artery embolization treats fibroids through a catheter, without opening the abdomen; in the 2014 Cochrane review (7 trials, 793 women) it was linked to shorter hospital stays and faster recovery than surgery.\n\n📚 Sources (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Miomas sem abrir o abdome: a embolização uterina em 60 segundos #shorts",
+        "description": "A embolização das artérias uterinas trata os miomas por um cateter, sem abrir o abdome; na revisão Cochrane de 2014 (7 ensaios, 793 mulheres) associou-se a menos dias de internação e recuperação mais rápida que a cirurgia.\n\n📚 Fontes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. The management of uterine leiomyomas. J Obstet Gynaecol Can. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "الأورام الليفية دون فتح البطن: انصمام الرحم في 60 ثانية #shorts",
+        "description": "الإجراء في 60 ثانية: انصمام الشرايين الرحمية. باختصار: يعالج انصمام الشرايين الرحمية الأورام الليفية عن طريق قسطرة، دون فتح البطن، مما يقلل من تدفق الدم الذي يغذيها؛ في مراجعة كوكرين التي أجراها غوبتا عام 2014 (7 تجارب، 793 امرأة)، ارتبط هذا الإجراء بعدد أقل من أيام الإقامة في المستشفى وعودة أسرع إلى ممارسة الأنشطة مقارنة بالجراحة. 📚 المصادر (PubMed):\n• غوبتا جيه كيه، سينها أ، لومسدن إم إيه، هيكي إم. انصمام الشريان الرحمي للأورام الليفية الرحمية المصحوبة بأعراض. قاعدة بيانات كوكرين للمراجعات المنهجية. 2014؛2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• فيلوس ج أ، ألير سي، لابيرج بي واي، ليلاند إن. علاج الأورام العضلية الملساء الرحمية. مجلة التوليد وأمراض النساء الكندية. 2015؛37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشيري طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "不开腹治疗子宫肌瘤：60 秒内完成子宫动脉栓塞术 #shorts",
+        "description": "60 秒了解该手术：子宫动脉栓塞术。简而言之：子宫动脉栓塞术通过导管治疗子宫肌瘤，无需切开腹部，从而减少供应子宫肌瘤的血流；在 Gupta 2014 年的 Cochrane 系统综述（7 项试验，793 名女性）中，与手术相比，该术式的住院天数更少，恢复正常活动的时间更快。 📚 参考资料（PubMed）：\n• Gupta JK、Sinha A、Lumsden MA、Hickey M。《子宫动脉栓塞术治疗有症状的子宫肌瘤》。《Cochrane数据库系统综述》。2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA、Allaire C、Laberge PY、Leyland N。《子宫平滑肌瘤的治疗》。《加拿大妇产科杂志》。2015年；37(2)：157-178。 https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8 教育性内容；不能替代医疗咨询。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "복부를 절개하지 않는 자궁근종 치료: 60초 만에 자궁동맥색전술 #shorts",
+        "description": "60초에 걸친 시술: 자궁동맥색전술. 요약: 자궁동맥색전술은 복부를 절개하지 않고 카테터를 사용하여 근종에 영양을 공급하는 혈류를 감소시킴으로써 근종을 치료합니다. 2014년 Gupta의 코크레인 리뷰(7건의 임상시험, 793명의 여성)에서 자궁동맥색전술은 수술에 비해 입원 기간이 짧고 일상 활동으로 더 빨리 복귀할 수 있는 것으로 나타났습니다. 📚 출처(PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. 증상이 있는 자궁근종에 대한 자궁동맥색전술. 코크레인 데이터베이스 체계적 검토. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n• Vilos GA, Allaire C, Laberge PY, Leyland N. 자궁 평활근종의 관리. 캐나다 산부인과학회지. 2015;37(2):157-178. https://pubmed.ncbi.nlm.nih.gov/25767949/ · https://doi.org/10.1016/S1701-2163(15)30338-8 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성 내레이션."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿MIOMAS SIN CORTE?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "catheter angiography suite hospital"
+      },
+      "texto": "¿Se pueden tratar los miomas sin abrir el abdomen? Te explico el procedimiento en sesenta segundos.",
+      "texto_en": "Can fibroids be treated without opening the abdomen? I'll explain the procedure to you in sixty seconds.",
+      "texto_pt": "É possível tratar os miomas sem abrir o abdômen? Vou explicar o procedimento em sessenta segundos.",
+      "texto_ar": "هل يمكن علاج الأورام الليفية دون فتح البطن؟ سأشرح لك الإجراء في ستين ثانية.",
+      "texto_zh": "是否可以在不开腹的情况下治疗子宫肌瘤？我将在六十秒内向您解释该手术。",
+      "texto_ko": "복부를 절개하지 않고 자궁근종을 치료할 수 있나요? 60초 안에 시술 과정을 설명해 드리겠습니다."
+    },
+    {
+      "id": "mensaje",
+      "referencia": "Gupta JK, Cochrane Database Syst Rev, 2014 · Vilos GA, 2015",
+      "emocion": "agil",
+      "visual": {
+        "query": "female reproductive anatomy 3D illustration"
+      },
+      "texto": "Se llama embolización de las arterias uterinas. El radiólogo intervencionista entra con un catéter delgado por una arteria de la ingle o de la muñeca, guiado por rayos X, y libera pequeñas partículas que reducen el flujo de sangre a los miomas. En la revisión Cochrane de Gupta y colaboradores, de 2014, con siete ensayos y setecientas noventa y tres mujeres, se asoció con menos días de hospitalización y una vuelta más rápida a las actividades que la cirugía, pero con más reintervenciones. ¿Es para ti? Lo vemos con evidencia el martes. Consulta a tu médico.",
+      "texto_en": "It is called uterine artery embolization. The interventional radiologist inserts a thin catheter through an artery in the groin or wrist, guided by X-rays, and releases small particles that reduce blood flow to the fibroids. In the 2014 Cochrane review by Gupta et al., involving seven trials and seven hundred and ninety-three women, it was associated with fewer days of hospitalization and a faster return to activities than surgery, but with more reinterventions. Is it for you? We'll see the evidence on Tuesday. Consult your doctor.",
+      "texto_pt": "Chama-se embolização das artérias uterinas. O radiologista intervencionista insere um cateter fino por uma artéria da virilha ou do punho, guiado por raios-X, e libera pequenas partículas que reduzem o fluxo sanguíneo para os miomas. Na revisão Cochrane de Gupta e colaboradores, de 2014, com sete ensaios e setecentas e noventa e três mulheres, ela foi associada a menos dias de internação e a um retorno mais rápido às atividades do que a cirurgia, mas com mais reintervenções. É para você? Vamos ver as evidências na terça-feira. Consulte o seu médico.",
+      "texto_ar": "يُطلق عليه اسم انصمام الشرايين الرحمية. يدخل أخصائي الأشعة التدخلي بقسطرة رفيعة عبر شريان في الفخذ أو المعصم، بتوجيه من الأشعة السينية، ويطلق جزيئات صغيرة تقلل من تدفق الدم إلى الأورام الليفية. في مراجعة كوكرين التي أجراها غوبتا وزملاؤه في عام 2014، والتي شملت سبع تجارب سريرية وسبعمائة وثلاث وتسعين امرأة، ارتبطت هذه الطريقة بعدد أقل من أيام الإقامة في المستشفى وعودة أسرع إلى ممارسة الأنشطة مقارنة بالجراحة، ولكن مع عدد أكبر من التدخلات الجراحية المتكررة. هل هذا يناسبك؟ سنرى ذلك بالأدلة يوم الثلاثاء. استشيري طبيبك.",
+      "texto_zh": "这被称为子宫动脉栓塞术。介入放射科医生在X光的引导下，通过腹股沟或腕部的动脉插入一根细导管，并释放出小颗粒，从而减少流向子宫肌瘤的血流量。 在 Gupta 及其同事于 2014 年进行的 Cochrane 系统综述中，纳入了七项试验和七百九十三名女性受试者。与手术相比，该方法与住院天数减少和更快恢复日常活动相关，但需要进行更多次再次干预。这适合您吗？周二我们将通过证据来了解这一点。请咨询您的医生。",
+      "texto_ko": "이를 자궁동맥색전술이라고 합니다. 중재 시술 전문 영상의학의는 X선을 이용해 사타구니나 손목의 동맥을 통해 가는 카테터를 삽입하고, 자궁근종으로 가는 혈류를 감소시키는 작은 입자를 방출합니다. 7건의 임상시험과 793명의 여성을 대상으로 한 2014년 Gupta와 공동 연구자들의 코크레인 리뷰에서, 수술보다 입원 기간이 짧고 활동으로 더 빨리 복귀할 수 있었지만 재수술이 더 많이 이루어졌습니다. 이 방법이 당신에게 적합할까요? 화요일에 증거를 통해 알아보겠습니다. 의사와 상의하세요."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
- ]
 }
