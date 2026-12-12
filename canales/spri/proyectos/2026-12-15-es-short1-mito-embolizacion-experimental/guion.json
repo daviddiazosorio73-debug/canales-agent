@@ -46,6 +46,18 @@
       "pt": {
         "title": "Mito: “a embolização de miomas é experimental”. O que diz a Cochrane #shorts",
         "description": "Falso: a revisão Cochrane de Gupta 2014 (7 ensaios randomizados, 793 mulheres) não achou diferença clara de satisfação entre embolização das artérias uterinas e cirurgia até 2 anos.\n\n📚 Fontes (PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. Cochrane Database Syst Rev. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "الخرافة: \"انسداد الأوعية الدموية للورم العضلي الأملس إجراء تجريبي\". ما تقوله كوكرين #shorts",
+        "description": "الخرافة مقابل الأدلة: هل انصمام الورم العضلي الرحمي إجراء تجريبي؟ باختصار: غير صحيح: لم تكتشف مراجعة كوكرين التي أجراها غوبتا عام 2014 (7 تجارب عشوائية، 793 امرأة) فرقًا واضحًا في مستوى الرضا بين انصمام الشرايين الرحمية والجراحة حتى عامين؛ وكان الانصمام مصحوبًا بتعافي أسرع وبعدد أكبر من التدخلات الجراحية المتكررة. 📚 المصادر (PubMed):\n• جوبتا جيه كيه، سينها أيه، لومسدن إم إيه، هيكي إم. انصمام الشريان الرحمي للأورام الليفية الرحمية المصحوبة بأعراض. قاعدة بيانات كوكرين للمراجعات المنهجية. 2014؛2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشيري طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "误区：“子宫肌瘤栓塞术是一种试验性疗法。” Cochrane 的说法 #shorts",
+        "description": "谬论与证据：子宫肌瘤栓塞术是试验性疗法吗？综上所述：错误：Gupta 2014 年的 Cochrane 系统综述（7 项随机对照试验，793 名女性）未发现子宫动脉栓塞术与手术在 2 年内的满意度有明显差异；子宫动脉栓塞术的恢复更快，但需要更多次再次干预。📚 来源（PubMed）：\n• Gupta JK、Sinha A、Lumsden MA、Hickey M。 子宫动脉栓塞术治疗有症状的子宫肌瘤。《Cochrane数据库系统综述》。2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4 教育性内容；不能替代就医。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "오해: «자궁근종 색전술은 실험적인 치료법이다.» 코크레인(Cochrane)의 의견 #shorts",
+        "description": "신화 vs 증거: 자궁근종 색전술은 실험적인 것인가? 요약: 사실이 아님: 2014년 Gupta의 코크레인 리뷰(무작위배정 시험 7건, 여성 793명)에서는 자궁동맥색전술과 수술 간에 2년까지의 만족도에서 명확한 차이를 발견하지 못했습니다. 색전술은 회복이 더 빠르고 재시술이 더 많았습니다. 📚 출처(PubMed):\n• Gupta JK, Sinha A, Lumsden MA, Hickey M. 증상이 있는 자궁근종에 대한 자궁동맥색전술. 코크레인 데이터베이스 체계적 문헌고찰. 2014;2014(12):CD005073. https://pubmed.ncbi.nlm.nih.gov/25541260/ · https://doi.org/10.1002/14651858.CD005073.pub4 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성으로 내레이션."
       }
     }
   },
@@ -58,7 +70,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "question mark sign concept"
-      }
+      },
+      "texto_en": "Myth: Uterine fibroid embolization is an experimental treatment. True or false?",
+      "texto_pt": "Mito: a embolização de miomas é um tratamento experimental. Verdade ou mentira?",
+      "texto_ar": "خرافة: استئصال الورم العضلي بالصمة هو علاج تجريبي. هل هذا صحيح أم خطأ؟",
+      "texto_zh": "误区：子宫肌瘤栓塞术是一种试验性治疗方法。这是真的还是假的？",
+      "texto_ko": "오해: 자궁근종 색전술은 실험적인 치료법이다. 사실일까요, 아닐까요?"
     },
     {
       "id": "mensaje",
@@ -67,8 +84,20 @@
       "emocion": "agil",
       "visual": {
         "query": "medical research documents desk"
-      }
+      },
+      "texto_en": "False. A 2014 Cochrane review by Gupta et al. pooled seven randomized trials involving seven hundred and ninety-three women. Up to two years, satisfaction was similar with embolization and with surgery, and there was no clear difference in major complications. Embolization resulted in fewer transfusions and a faster return to activities, but more minor complications and more subsequent surgeries. It is not experimental: it is an option with evidence, for carefully selected patients. Consult your doctor.",
+      "texto_pt": "Falso. Uma revisão Cochrane de Gupta e colaboradores, de 2014, reuniu sete ensaios randomizados com setecentas e noventa e três mulheres. Até os dois anos, a satisfação foi semelhante com a embolização e com a cirurgia, e não houve diferença clara nas complicações graves. A embolização apresentou menos transfusões e um retorno mais rápido às atividades, mas mais complicações menores e mais cirurgias subsequentes. Não é experimental: é uma opção com evidências, para pacientes bem selecionadas. Consulte o seu médico.",
+      "texto_ar": "خطأ. جمعت مراجعة كوكرين التي أجراها غوبتا وزملاؤه في عام 2014 سبع تجارب عشوائية شملت سبعمائة وثلاثة وتسعين امرأة. حتى سن العامين، كان مستوى الرضا مشابهًا بين الانصمام والجراحة، ولم يكن هناك فرق واضح في المضاعفات الكبرى. كان للانصمام عدد أقل من عمليات نقل الدم وعودة أسرع إلى الأنشطة، ولكن المزيد من المضاعفات الطفيفة والمزيد من العمليات الجراحية اللاحقة. إنه ليس علاجًا تجريبيًا: إنه خيار مدعوم بالأدلة، للمريضات اللواتي تم اختيارهن بعناية. استشيري طبيبك.",
+      "texto_zh": "错误。Gupta 及其合作者在 2014 年进行的一项 Cochrane 系统综述汇总了七项随机对照试验，涉及 793 名女性受试者。在两年内，栓塞术和手术的满意度相似，在重大并发症方面没有明显的差异。栓塞术的输血次数更少，恢复正常活动的时间更快，但轻度并发症和后续手术的发生率更高。 这不是一项试验性治疗：对于经过精心筛选的患者而言，这是一项有循证支持的治疗方案。请咨询您的医生。",
+      "texto_ko": "거짓입니다. 2014년 Gupta와 공동 연구자들의 코크레인 리뷰는 793명의 여성을 대상으로 한 7건의 무작위배정 시험을 종합했습니다. 2년까지는 색전술과 수술에서 만족도가 비슷했고, 주요 합병증에서도 뚜렷한 차이가 없었습니다. 색전술의 경우 수혈 횟수가 더 적었고 일상 활동으로 더 빨리 복귀했지만, 경미한 합병증이 더 많았고 후속 수술도 더 많았습니다. 이는 실험적인 것이 아닙니다. 엄선된 환자들을 위한, 근거가 있는 선택안입니다. 의사와 상의하세요."
     }
   ],
-  "res_4k": true
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
