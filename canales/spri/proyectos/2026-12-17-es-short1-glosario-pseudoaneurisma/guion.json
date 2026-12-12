@@ -46,6 +46,18 @@
       "pt": {
         "title": "O que é um pseudoaneurisma? Glossário de radiologia intervencionista #shorts",
         "description": "Um pseudoaneurisma é um saco de sangue comunicado com uma artéria mas sem sua parede completa, por isso pode romper; na pancreatite crônica a artéria mais afetada é a esplênica.\n\n📚 Fontes (PubMed):\n• Ierardi AM, et al. Urgent endovascular ligature of a ruptured splenic artery pseudoaneurysm in a patient with acute pancreatitis: a case report. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "ما هو الأوعية الدموية المزيفة؟ مسرد مصطلحات الأشعة التداخلية #shorts",
+        "description": "مسرد مصطلحات IR: ما هو التمدد الدموي الكاذب؟ باختصار: تمدد الأوعية الدموية الكاذب هو كيس دم متصل بشريان ولكن بدون جدار كامل، مما قد يؤدي إلى تمزقه؛ في التهاب البنكرياس المزمن، يكون الشريان الأكثر تأثرًا هو الشريان الطحالي (تمت مراجعة الأدبيات في إيراردي، مجلة تقارير الحالات الطبية 2015). 📚 المصادر (PubMed):\n• إيراردي أ. م. وآخرون. الربط الوعائي الداخلي العاجل لتمزق كاذب في الشريان الطحالي لدى مريض يعاني من التهاب البنكرياس الحاد: تقرير حالة. مجلة تقارير الحالات الطبية. 2015؛9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "什么是假性动脉瘤？介入放射学词汇表 #shorts",
+        "description": "IR术语表：什么是假性动脉瘤？简而言之：假性动脉瘤是一种与动脉相通但没有完整动脉壁的血囊，因此可能会破裂；在慢性胰腺炎中，受影响最严重的动脉是脾动脉（文献综述见 Ierardi，J Med Case Rep 2015）。📚 来源（PubMed）：\n• Ierardi AM，et al. 急性胰腺炎患者脾动脉假性动脉瘤破裂的紧急血管内结扎术：病例报告。《医学病例报告杂志》。2015;9:6 (CC BY 4.0)。https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6 教育性内容；不能替代医疗咨询。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "가성동맥류란 무엇인가요? 중재적 영상의학 용어집 #shorts",
+        "description": "IR 용어 해설: 가성동맥류란 무엇인가요? 요약: 가성동맥류는 동맥과 연결되어 있지만 동맥벽이 온전하지 않아 파열될 수 있는 혈액 주머니입니다. 만성 췌장염에서 가장 많이 영향을 받는 동맥은 비장동맥입니다(Ierardi, J Med Case Rep 2015에서 문헌 검토). 📚 출처(PubMed):\n• Ierardi AM, 외. 급성 췌장염 환자에서 파열된 비장 동맥 가성동맥류의 긴급 혈관내 결찰: 증례 보고. J Med Case Rep. 2015;9:6 (CC BY 4.0). https://pubmed.ncbi.nlm.nih.gov/25575735/ · https://doi.org/10.1186/1752-1947-9-6 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성 내레이션."
       }
     }
   },
@@ -58,7 +70,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "blood vessel artery 3D render"
-      }
+      },
+      "texto_en": "Glossary of Interventional Radiology. Today: Pseudoaneurysm. How is it different from an aneurysm?",
+      "texto_pt": "Glossário de radiologia intervencionista. Hoje: pseudoaneurisma. Qual é a diferença entre ele e um aneurisma?",
+      "texto_ar": "مسرد مصطلحات الأشعة التداخلية. اليوم: تمدد الأوعية الدموية الكاذب. ما الفرق بينه وبين تمدد الأوعية الدموية؟",
+      "texto_zh": "介入放射学词汇表。今日词条：假性动脉瘤。它与动脉瘤有何区别？",
+      "texto_ko": "중재적 방사선학 용어집. 오늘의 용어: 가성동맥류. 동맥류와 어떻게 다릅니까?"
     },
     {
       "id": "mensaje",
@@ -67,8 +84,20 @@
       "emocion": "agil",
       "visual": {
         "query": "human pancreas anatomy illustration"
-      }
+      },
+      "texto_en": "A true aneurysm is a dilated artery that retains all three of its layers. A pseudoaneurysm is a sac of blood connected to the artery, but without a complete wall: it is contained by the surrounding tissues, which is why it is fragile and can rupture. In pancreatitis, enzymes can erode nearby arteries. According to the literature reviewed by Ierardi et al. in 2015, in chronic pancreatitis, the most affected artery is the splenic artery. Tonight, at 8:00 p.m., we'll show you a published case, step by step. Consult your doctor.",
+      "texto_pt": "Um aneurisma verdadeiro é uma artéria dilatada que mantém suas três camadas. Um pseudoaneurisma é um saco de sangue conectado à artéria, mas sem uma parede completa: ele é contido pelos tecidos vizinhos, por isso é frágil e pode se romper. Na pancreatite, as enzimas podem corroer as artérias próximas. De acordo com a literatura revisada por Ierardi e colaboradores em 2015, na pancreatite crônica, a artéria mais afetada é a esplênica. Esta noite, às oito horas, mostraremos um caso publicado, passo a passo. Consulte o seu médico.",
+      "texto_ar": "تمدد الأوعية الدموية الحقيقي هو شريان متوسع يحتفظ بطبقاته الثلاث. التمور الكاذب هو كيس دم متصل بالشريان، ولكن بدون جدار كامل: ويحتويه الأنسجة المجاورة، ولذلك فهو هش ويمكن أن يتمزق. في التهاب البنكرياس، يمكن للإنزيمات أن تتسبب في تآكل الشرايين القريبة. وفقًا للأبحاث التي استعرضها إيراردي وزملاؤه في عام 2015، فإن الشريان الأكثر تأثرًا في التهاب البنكرياس المزمن هو الشريان الطحالي. الليلة، في الساعة الثامنة، سنعرض لك حالة منشورة، خطوة بخطوة. استشر طبيبك.",
+      "texto_zh": "真性动脉瘤是指动脉扩张但仍保留其三层结构。假性动脉瘤是一个与动脉相通但没有完整壁的血囊：它被邻近的组织包围，因此很脆弱，容易破裂。在胰腺炎中，酶会侵蚀附近的动脉。根据Ierardi及其同事在2015年综述的文献，在慢性胰腺炎中，受影响最严重的动脉是脾动脉。 今晚八点，我们将向您逐步展示一个已发布的案例。请咨询您的医生。",
+      "texto_ko": "진성 동맥류는 세 층을 모두 유지하고 있는 확장된 동맥입니다. 가성동맥류는 동맥과 연결되어 있지만 완전한 벽이 없는 혈액 주머니입니다. 주변 조직에 의해 둘러싸여 있기 때문에 약하고 파열될 수 있습니다. 췌장염에서는 효소가 인접한 동맥을 부식시킬 수 있습니다. 2015년 Ierardi와 공동 연구자들이 검토한 문헌에 따르면, 만성 췌장염에서 가장 많이 영향을 받는 동맥은 비장동맥입니다. 오늘 밤 8시에 게시된 사례를 단계별로 보여드리겠습니다. 의사와 상의하십시오."
     }
   ],
-  "res_4k": true
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
