@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-15T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The question that changed 3,000 people ❓ #shorts",
+        "description": "In Acts 2:37-41, Peter calls for repentance and baptism, and on that day nearly three thousand people were added. Acts 2:37-41 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "السؤال الذي غيّر حياة 3000 شخص ❓ #shorts",
+        "description": "في سفر أعمال الرسل 2: 37-41، يدعو بطرس إلى التوبة والمعمودية، وفي ذلك اليوم انضم إليه ما يقرب من ثلاثة آلاف شخص. أعمال الرسل 2: 37-41 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "改变了 3000 人的人生轨迹的问题 ❓ #shorts",
+        "description": "在《使徒行传》2:37-41中，彼得呼吁人们悔改并受洗，那天有将近三千人归信。使徒行传 2:37-41 订阅，1 分钟内即可获得更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "3,000명의 삶을 바꾼 질문 ❓ #shorts",
+        "description": "사도행전 2장 37~41절에서 베드로는 회개와 세례를 촉구하고, 그날 거의 3,000명이 모였습니다. 사도행전 2:37-41 1분 안식일학교 더 보기를 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "river baptism at sunrise"
-      }
+      },
+      "texto_en": "After Peter's sermon, the crowd asked just one question. And the answer remains the same.",
+      "texto_ar": "بعد خطبة بطرس، طرح الحشد سؤالًا واحدًا فقط. والإجابة لا تزال كما هي.",
+      "texto_zh": "彼得的布道结束后，人群只提出了一个问题。而答案仍然是相同的。",
+      "texto_ko": "베드로의 설교가 끝나자 군중은 단 한 가지 질문을 했습니다. 그리고 그 대답은 여전히 같습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "crowd of people silhouette at dawn"
-      }
+      },
+      "texto_en": "Today's topic in Lesson 12 is \"Pentecost.\" In Acts 2, after listening to Peter, the people were cut to the heart and asked, \"Brothers, what shall we do?\" Peter replied in verse thirty-eight: Repent, and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit. And verse forty-one says that on that day, nearly three thousand people were added. The Spirit not only empowers: He also transforms lives. Comment on \"What shall I do?\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"عيد العنصرة\". في سفر أعمال الرسل الإصحاح الثاني، بعد أن سمع الناس بطرس، انقبض قلبهم وسألوا: ماذا نفعل يا إخوة؟ أجاب بطرس في الآية الثامنة والثلاثين: توبوا وليعتمد كل واحد منكم باسم يسوع المسيح لمغفرة خطاياكم، فتنالوا موهبة الروح القدس. وتقول الآية الحادية والأربعون إنه في ذلك اليوم انضم إليهم ما يقرب من ثلاثة آلاف شخص. الروح القدس لا يمنح القوة فحسب، بل يغير الحياة أيضًا. علّق على \"ماذا سأفعل؟\".",
+      "texto_zh": "第十二课的今日主题是“五旬节”。在《使徒行传》第二章中，人们在听了彼得的话后，心里感到扎刺，便问道：“弟兄们，我们当怎样行？” 彼得在第38节中回答说：你们各人要悔改，奉耶稣基督的名受洗，使你们的罪得赦，就必领受所赐的圣灵。第41节说，那天有将近三千人归信。 圣灵不仅赋予力量，还能改变生命。请就“我该怎么做？”发表评论。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '오순절'입니다. 사도행전 2장에서는 베드로의 말씀을 듣고 사람들이 마음에 찔려 \"형제들아, 우리가 어떻게 하여야 하겠습니까?\"라고 물었습니다. 베드로가 38절에서 대답했습니다. \"너희가 회개하고 예수 그리스도의 이름으로 침례를 받으라 그리하면 죄 사함을 받고 성령의 선물을 받으리니.\" 그리고 41절은 그날 거의 3천 명이 모였다고 말합니다. 성령께서는 능력을 주실 뿐만 아니라 삶을 변화시키기도 하십니다. \"어떻게 해야 할까요?\"에 대해 의견을 나눠보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
