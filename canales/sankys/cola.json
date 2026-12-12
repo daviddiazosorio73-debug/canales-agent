@@ -1398,7 +1398,11 @@
       "ids": []
     },
     "youtube_id": "vPR3qGKaG-Q",
-    "youtube_url": "https://youtube.com/shorts/vPR3qGKaG-Q"
+    "youtube_url": "https://youtube.com/shorts/vPR3qGKaG-Q",
+    "extra_fb": {
+      "iasd": "https://www.facebook.com/reel/1157888253835387",
+      "club": "https://www.facebook.com/reel/1198650649394157"
+    }
   },
   {
     "clave": "sk-20261212T1300-producto",
@@ -1997,5 +2001,34 @@
     },
     "youtube_id": "AOTpBJhQLZ8",
     "youtube_url": "https://youtube.com/shorts/AOTpBJhQLZ8"
+  },
+  {
+    "clave": "sk-20261213T1800-producto",
+    "archivo": "gen/sk-20261213T1800-producto.mp4",
+    "titulo": "Rallador de queso y coco · S/ 2,975.00 | Sankys Perú #Shorts",
+    "descripcion": "En resumen: Rallador de queso y coco de Ventus cuesta S/ 2,975.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Procesamiento de alimentos. Ideal para: Restaurantes, carnicerías y concesionarios que cortan, muelen y procesan en volumen.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta rallador de queso y coco en Perú?\n• ¿Dónde comprar procesamiento de alimentos con envío a todo el Perú?\n• ¿Qué procesamiento de alimentos me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=RQC&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #ProcesamientoDeAlimentos #Sankys #Peru #Shorts",
+    "tags": [
+      "procesamiento de alimentos",
+      "procesamiento de alimentos perú",
+      "procesamiento de alimentos precio",
+      "ventus",
+      "RQC",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-13T18:00:00Z",
+    "texto_reel": "En resumen: Rallador de queso y coco de Ventus cuesta S/ 2,975.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Procesamiento de alimentos. Ideal para: Restaurantes, carnicerías y concesionarios que cortan, muelen y procesan en volumen.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta rallador de queso y coco en Perú?\n• ¿Dónde comprar procesamiento de alimentos con envío a todo el Perú?\n• ¿Qué procesamiento de alimentos me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=RQC&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #ProcesamientoDeAlimentos #Sankys #Peru",
+    "gen": {
+      "tipo": "producto",
+      "ids": [
+        "RQC"
+      ],
+      "col": null
+    },
+    "youtube_id": "DVU9qJ7izuY",
+    "youtube_url": "https://youtube.com/shorts/DVU9qJ7izuY"
   }
 ]
