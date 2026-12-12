@@ -3452,7 +3452,10 @@
     "youtube_id": "DjZapZgz67s",
     "youtube_url": "https://youtube.com/shorts/DjZapZgz67s",
     "facebook_url": "https://www.facebook.com/reel/1168269985809194",
-    "instagram_url": "https://www.instagram.com/reel/Dgs7HWuBZSa/"
+    "instagram_url": "https://www.instagram.com/reel/Dgs7HWuBZSa/",
+    "imex_id": "hLsRzwshaow",
+    "imex_desc_v2": true,
+    "imex_url": "https://youtube.com/shorts/hLsRzwshaow"
   },
   {
     "clave": "gen-2026-12-08-1800-marca",
@@ -3488,7 +3491,8 @@
       ]
     },
     "youtube_id": "EKoP9_X0mAQ",
-    "youtube_url": "https://youtube.com/shorts/EKoP9_X0mAQ"
+    "youtube_url": "https://youtube.com/shorts/EKoP9_X0mAQ",
+    "imex_intentos": 1
   },
   {
     "clave": "gen-2026-12-08-2000-linea",
@@ -3520,7 +3524,8 @@
       ]
     },
     "youtube_id": "-_WQEyI8eG0",
-    "youtube_url": "https://youtube.com/shorts/-_WQEyI8eG0"
+    "youtube_url": "https://youtube.com/shorts/-_WQEyI8eG0",
+    "imex_intentos": 1
   },
   {
     "clave": "gen-2026-12-08-2130-marca",
@@ -4206,7 +4211,12 @@
       "tipo": "proveedores",
       "tema": "minutos",
       "ids": []
-    }
+    },
+    "youtube_id": "32ZqkT4Tt3g",
+    "youtube_url": "https://youtube.com/shorts/32ZqkT4Tt3g",
+    "imex_id": "YtDbFgei00Y",
+    "imex_desc_v2": true,
+    "imex_url": "https://youtube.com/shorts/YtDbFgei00Y"
   },
   {
     "clave": "gen-2026-12-13-1230-propia",
