@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-12T19:00:00Z",
   "siguiente_parada": "Asia",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-12T14:48:29Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -80,7 +80,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Oceania, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over three hundred and forty-one million views. But only one took number one. Welcome to Top 10 Social Media, Oceania edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Good morning, Oceania, and welcome to Top 10 Social Media. This week, from Sydney to Auckland to Port Moresby, thirty videos took over your screens, and together they pulled in more than three hundred and forty-one million views. One of them was watched over thirty-two million times. Another sparked more than eleven thousand comments. And one creator with barely three thousand subscribers crashed the party. Who are they? Today we count down the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay with us to the very end, because number one is not who you think.",
       "tarjeta": {
         "titulo": "TOP 10 · OCEANIA",
         "sub": "Week 50"
@@ -90,7 +90,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Oceania. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, the rules, quick and clear. Only videos posted in the last seven days that trended in Oceania. One video per creator on each list. Music and news have their own space. Every single number comes straight from the official YouTube API. And the weekly cut is every Saturday at eleven fifty-nine at night, local time on each continent. Ready? Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -102,7 +102,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. Next up, number ten, Jadi Gini Ya, with a video posted six days ago. Over ten million views. And get this: it's a channel with about fifty-six thousand subscribers, playing in the big leagues this week. It also has three hundred and forty-two comments.",
+      "texto": "We open with the ten most viewed. At number ten, Jadi Gini Ya, with a video posted six days ago. More than ten million views. And here's the twist: this channel has only about fifty-six thousand subscribers, and it's playing in the big leagues this week.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -111,7 +111,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number nine, lucy, with “Art Exam”. Over ten million views. And get this: it's a channel with about seventeen thousand subscribers, playing in the big leagues this week. A Short of just forty-two seconds."
+      "texto": "Number nine, lucy, with “Art Exam”. More than ten million views for a Short of just forty-two seconds, from a channel with about seventeen thousand subscribers. Small channel, huge week."
     },
     {
       "id": "v08",
@@ -119,7 +119,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number eight, butter blox, with “The Birthday”. Over eleven million views. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. It also has over three thousand comments."
+      "texto": "At number eight, butter blox, with “The Birthday”. More than eleven million views and over three thousand comments. Its engagement is the best on this list: three out of every hundred viewers liked or commented. Remember this name. We may see it again."
     },
     {
       "id": "v07",
@@ -127,7 +127,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number seven, Rabah FPV, with “Chimney Dive..”. Over twelve million views. And get this: it's a channel with about three thousand subscribers, playing in the big leagues this week. A Short of just ten seconds."
+      "texto": "Number seven, and here's the underdog of the week. Rabah FPV, with “Chimney Dive”. More than twelve million views. A Short of just ten seconds, from a channel with about three thousand subscribers. Three thousand subscribers, twelve million views."
     },
     {
       "id": "v06",
@@ -135,7 +135,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number six, CR Carpentry & Remodeling , with “How to replace a slab door.”. Over fourteen million views. It also has over three thousand comments."
+      "texto": "At number six, CR Carpentry and Remodeling, with “How to replace a slab door.” More than fourteen million views and over three thousand comments. Proof that a good tutorial can beat almost anything."
     },
     {
       "id": "v05",
@@ -143,7 +143,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number five, Merrilux, with “This is the perfect kids golf gift for Christmas”. Over fourteen million views. And get this: it's a channel with about sixty-seven thousand subscribers, playing in the big leagues this week. A Short of just fifteen seconds."
+      "texto": "Number five, Merrilux, with “This is the perfect kids golf gift for Christmas”. More than fourteen million views. A fifteen-second Short from a channel with about sixty-seven thousand subscribers. Christmas is clearly in the air."
     },
     {
       "id": "v04",
@@ -151,7 +151,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number four, Knootie, with “Comment GTA if you want one!”. Over sixteen million views. And get this: it's a channel with about fifty-one thousand subscribers, playing in the big leagues this week. A Short of just ten seconds."
+      "texto": "And at number four, just outside the podium, Knootie, with “Comment GTA if you want one!”. More than sixteen million views in a Short of only ten seconds, from a channel with about fifty-one thousand subscribers. Now the podium. The numbers jump from here."
     },
     {
       "id": "v03",
@@ -159,7 +159,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, 1RBLXray, with “The Loud Friend”. Over twenty-two million views. It also has over seven thousand comments.",
+      "texto": "Bronze medal. 1RBLXray, with “The Loud Friend”. More than twenty-two million views and over seven thousand comments. Keep an eye on this one, because it's not done for today.",
       "capitulo": "The podium"
     },
     {
@@ -168,7 +168,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, from Australia, Double Trouble Squad, with “Christmas is coming”. Over twenty-eight million views. It was the fastest-growing video on this list: about six hundred and ten thousand views per hour. A Short of just seven seconds."
+      "texto": "Silver medal, and it comes from Australia. Double Trouble Squad, with “Christmas is coming”. More than twenty-eight million views for a Short of just seven seconds. The fastest climber on the list: about six hundred and ten thousand views every hour. Only one video got more."
     },
     {
       "id": "v01",
@@ -176,7 +176,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most viewed, BullyJuice, with a video posted two days ago. Over thirty-two million views. A Short of just forty-one seconds. It got there in just two days."
+      "texto": "Drum roll, please. The number one most viewed video in Oceania this week. BullyJuice, with a forty-one-second Short posted just two days before the cut. More than thirty-two million views. Two days, thirty-two million. BullyJuice takes the crown."
     },
     {
       "id": "c10",
@@ -184,7 +184,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. At number ten, Path of Exile, with “Path of Exile 2 Full Release Trailer”. Over three thousand comments. It got there in just one day. It also has over one point two million views.",
+      "texto": "From watching to talking. Now, the ten most commented videos. At number ten, Path of Exile, with “Path of Exile Two Full Release Trailer”. More than three thousand comments in just one day, and over one point two million views.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -193,7 +193,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number nine, from Australia, Evan Bodycomb, with “one day you’ll learn this too”. Over three thousand comments. A Short of just twenty-five seconds. It also has over six point four million views."
+      "texto": "Number nine, from Australia, Evan Bodycomb, with “one day you'll learn this too”. More than three thousand comments on a twenty-five-second Short, and over six point four million views."
     },
     {
       "id": "c08",
@@ -201,7 +201,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number eight, CR Carpentry & Remodeling , with “How to replace a slab door.”. Over three thousand comments. It also has over fourteen million views."
+      "texto": "At number eight, a familiar face. CR Carpentry and Remodeling, with “How to replace a slab door.” More than three thousand comments. That door opened a real conversation."
     },
     {
       "id": "c07",
@@ -209,7 +209,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number seven, from New Zealand, Dolan Darkest, with “This Is Just Sad”. Over three thousand comments. It got there in just two days. It also has over two million views."
+      "texto": "Number seven, from New Zealand, Dolan Darkest, with “This Is Just Sad”. More than three thousand comments in just two days, and over two million views."
     },
     {
       "id": "c06",
@@ -217,7 +217,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number six, penguinz0, with “New 80 Million Game Already Shutting Down”. Over four thousand comments. It also has over one point seven million views."
+      "texto": "At number six, penguinz0, with “New 80 Million Game Already Shutting Down”. More than four thousand comments and over one point seven million views."
     },
     {
       "id": "c05",
@@ -225,7 +225,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number five, BlushCrunch Studio, with “Dandy's World Christmas 2026 Devlog”. Over four thousand comments. It has the best engagement rate on this list: eight out of every hundred viewers liked or commented. It got there in just one day."
+      "texto": "Number five, BlushCrunch Studio, with “Dandy's World Christmas twenty twenty-six Devlog”. More than four thousand comments in just one day. Its engagement is the best on this list: almost eight out of every hundred viewers liked or commented."
     },
     {
       "id": "c04",
@@ -233,7 +233,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number four, Street Fighter, with “Street Fighter 6 - Tifa Gameplay Trailer”. Over four thousand comments. It got there in just one day. It also has over one million views."
+      "texto": "And at number four, Street Fighter, with “Street Fighter Six, Tifa Gameplay Trailer”. More than four thousand comments in just one day, and over one million views. The podium of the conversation is next."
     },
     {
       "id": "c03",
@@ -241,7 +241,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Tiny Tims Adventures, with “This is the WORST joke ever”. Over five thousand comments. It also has over nine million views."
+      "texto": "Bronze medal. Tiny Tims Adventures, with “This is the WORST joke ever”. More than five thousand comments and over nine million views. A bad joke, a great week."
     },
     {
       "id": "c02",
@@ -249,7 +249,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, 1RBLXray, with “The Loud Friend”. Over seven thousand comments. It was the fastest-growing video on this list: about one hundred and fifty thousand views per hour. It also has over twenty-two million views."
+      "texto": "Silver medal, and yes, here it is again. 1RBLXray, with “The Loud Friend”. More than seven thousand comments. Bronze in views, silver in comments. But someone talked even louder."
     },
     {
       "id": "c01",
@@ -257,7 +257,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most commented, Aphmau Diaries, with “Who Are You?... MyStreet: Faded Memories Ep.1”. Over eleven thousand comments. A video over fifty-seven minutes long, and people still stayed to watch. It also has over one point four million views."
+      "texto": "And here it is. The number one most commented video in Oceania. Aphmau Diaries, with “Who Are You? MyStreet: Faded Memories, Episode One”. More than eleven thousand comments. And this is not a Short: it runs over fifty-seven minutes, and people stayed to the end to talk about it."
     },
     {
       "id": "l10",
@@ -265,7 +265,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. Coming in at number ten, Jadi Gini Ya, with a video posted six days ago. Over one hundred and eighty-nine thousand likes. And get this: it's a channel with about fifty-six thousand subscribers, playing in the big leagues this week. It also has over ten million views.",
+      "texto": "And now the final list, the one that measures love: the ten most liked videos. At number ten, Jadi Gini Ya, back again. More than one hundred and eighty-nine thousand likes, from a channel with about fifty-six thousand subscribers.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -274,7 +274,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number nine, BullyJuice, with “Surprising my wife with dinner in bed..”. Over two hundred and five thousand likes. It also has over ten million views."
+      "texto": "Number nine, BullyJuice, the king of views, with another video: “Surprising my wife with dinner in bed”. More than two hundred and five thousand likes and over ten million views."
     },
     {
       "id": "l08",
@@ -282,7 +282,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number eight, Jesse Moncur, with “POV: you’re a young dad helping your daughter get ready for the day”. Over two hundred and six thousand likes. It also has over eight point five million views."
+      "texto": "At number eight, Jesse Moncur, with “POV: you're a young dad helping your daughter get ready for the day”. More than two hundred and six thousand likes and over eight point five million views."
     },
     {
       "id": "l07",
@@ -290,7 +290,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number seven, CR Carpentry & Remodeling , with “How to replace a slab door.”. Over two hundred and twenty-six thousand likes. It also has over fourteen million views."
+      "texto": "Number seven, CR Carpentry and Remodeling, on all three lists this week. More than two hundred and twenty-six thousand likes for “How to replace a slab door.”"
     },
     {
       "id": "l06",
@@ -298,7 +298,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number six, Bloxy Productions, with “Soul Twin.”. Over two hundred and sixty thousand likes. It also has over seven point one million views."
+      "texto": "At number six, Bloxy Productions, with “Soul Twin.” More than two hundred and sixty thousand likes and over seven point one million views."
     },
     {
       "id": "l05",
@@ -306,7 +306,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number five, from Australia, Evan Bodycomb, with “one day you’ll learn this too”. Over two hundred and sixty-five thousand likes. It has the best engagement rate on this list: four out of every hundred viewers liked or commented. A Short of just twenty-five seconds."
+      "texto": "Number five, from Australia, Evan Bodycomb, with “one day you'll learn this too”. More than two hundred and sixty-five thousand likes. Its engagement is the best on this list: four out of every hundred viewers liked or commented."
     },
     {
       "id": "l04",
@@ -314,7 +314,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number four, from Australia, DarkViperAU, with “Lucia's Reactions To Different Cars”. Over two hundred and sixty-seven thousand likes. A Short of just fifty-three seconds. It also has over six point four million views."
+      "texto": "And at number four, from Australia, DarkViperAU, with “Lucia's Reactions To Different Cars”. More than two hundred and sixty-seven thousand likes in a fifty-three-second Short. Only three left."
     },
     {
       "id": "l03",
@@ -322,7 +322,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Tiny Tims Adventures, with “This is the WORST joke ever”. Over two hundred and ninety-four thousand likes. It also has over nine million views."
+      "texto": "Bronze medal. Tiny Tims Adventures, with “This is the WORST joke ever”. More than two hundred and ninety-four thousand likes. Bronze in comments, bronze in likes."
     },
     {
       "id": "l02",
@@ -330,7 +330,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, 1RBLXray, with “The Loud Friend”. Over three hundred and twenty-seven thousand likes. It was the fastest-growing video on this list: about one hundred and fifty thousand views per hour. It also has over twenty-two million views."
+      "texto": "Silver medal. 1RBLXray, with “The Loud Friend”. More than three hundred and twenty-seven thousand likes. Three lists, three podiums. Incredible. But it's not number one."
     },
     {
       "id": "l01",
@@ -338,13 +338,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most liked, butter blox, with “The Birthday”. Over three hundred and sixty thousand likes. It also has over eleven million views."
+      "texto": "And the number one most liked video in Oceania this week. Remember that engagement champion at number eight in views? Here it is. butter blox, with “The Birthday”. More than three hundred and sixty thousand likes. Fewer views than many on this list, but the most love of all."
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And the world tour isn't over. Next stop: Asia. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Oceania every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "That's Oceania. But the world tour isn't over. Next stop: Asia. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description, so go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Oceania every Sunday. And remember: the top three of each list move on to the global ranking. Next week, that video could be yours. One more question for you: do you want a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show. See you next Sunday.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ Asia"
