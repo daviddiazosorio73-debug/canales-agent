@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-13T04:00:00Z",
   "siguiente_parada": "Europe",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-12T23:48:33Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -80,7 +80,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Africa, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over three hundred and three million views. But only one took number one. Welcome to Top 10 Social Media, Africa edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Good morning, Africa. Three hundred and three million views. That is what the thirty videos in this week's countdown add up to. Behind those numbers: tiny channels beating giants, trailers that set the comments on fire, and one video that left everyone else far behind. Welcome to Top 10 Social Media, Africa edition. Today we bring you the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay with us until the very end, because number one is not who you think.",
       "tarjeta": {
         "titulo": "TOP 10 · AFRICA",
         "sub": "Week 50"
@@ -90,7 +90,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Africa. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, the rules, quick and clear. Only videos posted in the last seven days that trended in Africa. One video per creator on each list. Music and news have their own space. Every number comes straight from the official YouTube API. And remember: the weekly cut is every Saturday at eleven fifty-nine at night, local time on each continent. Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -102,7 +102,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. Coming in at number ten, Tiny Tims Adventures, with “This is the WORST joke ever”. Over nine point one million views. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. It also has over six thousand comments.",
+      "texto": "We open with the ten most viewed videos of the week. At number ten, Tiny Tims Adventures, with “This is the WORST joke ever”. Over nine point one million views and over six thousand comments. And it has the best engagement rate on this list: three out of every hundred viewers liked or commented.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -111,7 +111,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number nine, omi.film_, with “POV: you just unlocked the power to move mountains”. Over nine point four million views. And get this: it's a channel with about seven thousand, two hundred subscribers, playing in the big leagues this week. A Short of just eight seconds."
+      "texto": "At number nine, a channel of barely seven thousand two hundred subscribers: omi.film_, with “POV: you just unlocked the power to move mountains”. A Short of just eight seconds, and over nine point four million views. Small channel, giant reach."
     },
     {
       "id": "v08",
@@ -119,7 +119,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number eight, AGOY360, with a video posted six days ago. Over nine point five million views. And get this: it's a channel with about twenty-six thousand subscribers, playing in the big leagues this week. It also has over two thousand comments."
+      "texto": "Number eight, AGOY360, with a video posted six days ago. Over nine point five million views and over two thousand eight hundred comments, from a channel of about twenty-six thousand subscribers."
     },
     {
       "id": "v07",
@@ -127,7 +127,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number seven, youywhab, with “Por favor comparte con tus amigos”. Over ten million views. And get this: it's a channel with about two thousand, three hundred subscribers, playing in the big leagues this week. A Short of just sixteen seconds."
+      "texto": "At number seven, youywhab, with a Short of just sixteen seconds. Over ten point two million views, and get this: the channel has about two thousand three hundred subscribers. One of the biggest surprises of the week."
     },
     {
       "id": "v06",
@@ -135,7 +135,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number six, Jadi Gini Ya, with a video posted six days ago. Over ten million views. And get this: it's a channel with about fifty-six thousand subscribers, playing in the big leagues this week. It also has three hundred and forty-five comments."
+      "texto": "Number six, Jadi Gini Ya, with a video posted six days ago. Over ten point six million views and over one hundred and ninety-one thousand likes, from a channel of about fifty-six thousand subscribers."
     },
     {
       "id": "v05",
@@ -143,7 +143,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number five, lucy, with “Art Exam”. Over eleven million views. And get this: it's a channel with about eighteen thousand subscribers, playing in the big leagues this week. A Short of just forty-two seconds."
+      "texto": "At number five, lucy, with “Art Exam”. A forty-two second Short with over eleven point four million views and over nine hundred comments. The channel: about eighteen thousand subscribers."
     },
     {
       "id": "v04",
@@ -151,7 +151,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number four, GOD JIWAN 🇳🇵, with “Football Training Hits Different! Football Skills”. Over twelve million views. And get this: it's a channel with about six thousand, six hundred subscribers, playing in the big leagues this week. A Short of just forty-five seconds."
+      "texto": "And at number four, the last spot before the podium, GOD JIWAN, with “Football Training Hits Different!”. Over twelve point one million views in forty-five seconds, from a channel of about six thousand six hundred subscribers. The podium is next."
     },
     {
       "id": "v03",
@@ -159,7 +159,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Bloxy Productions, with “They Become Your MOM.”. Over twelve million views. It also has over one thousand comments.",
+      "texto": "Bronze medal for most viewed: Bloxy Productions, with “They Become Your MOM.”. Over twelve point four million views and over one thousand four hundred comments.",
       "capitulo": "The podium"
     },
     {
@@ -168,7 +168,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, Molly, with a video posted four days ago. Over fifteen million views. A Short of just twenty-six seconds. It also has one hundred and fifty-one comments."
+      "texto": "Silver medal: Molly, with a video posted just four days ago. A twenty-six second Short with over fifteen point six million views. A big number. But the gold is on another level."
     },
     {
       "id": "v01",
@@ -176,7 +176,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most viewed, BullyJuice, with a video posted three days ago. Over thirty-three million views. It was the fastest-growing video on this list: about four hundred and fifty thousand views per hour. A Short of just forty-one seconds."
+      "texto": "And here it is. Number one most viewed in Africa this week: BullyJuice, with a video posted three days ago. Over thirty-three point seven million views, more than double second place. It was the fastest-growing video on the list: about four hundred and fifty thousand views per hour. All in a Short of forty-one seconds."
     },
     {
       "id": "c10",
@@ -184,7 +184,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. Coming in at number ten, from Egypt, R6Rants, with “Transfer Student”. Over two thousand comments. It also has over seven point nine million views.",
+      "texto": "Now let's turn to the conversation: the ten most commented videos. At number ten, from Egypt, R6Rants, with “Transfer Student”. Over two thousand five hundred comments and over seven point nine million views.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -193,7 +193,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number nine, AGOY360, with a video posted six days ago. Over two thousand comments. And get this: it's a channel with about twenty-six thousand subscribers, playing in the big leagues this week. It also has over nine point five million views."
+      "texto": "At number nine, a familiar name: AGOY360, already on the most viewed list, now with over two thousand eight hundred comments."
     },
     {
       "id": "c08",
@@ -201,7 +201,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number eight, pivvye, with “Like father, Like son”. Over three thousand comments. And get this: it's a channel with about seven thousand, seven hundred subscribers, playing in the big leagues this week. A Short of just twenty-seven seconds."
+      "texto": "Number eight, pivvye, with “Like father, Like son”. Over three thousand two hundred comments and over nine point one million views, from a channel of about seven thousand seven hundred subscribers."
     },
     {
       "id": "c07",
@@ -209,7 +209,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number seven, Resident Evil, with “Resident Evil Veronica - 2nd Trailer”. Over four thousand comments. It got there in just one day. It also has over two point five million views."
+      "texto": "At number seven, Resident Evil, with “Resident Evil Veronica - 2nd Trailer”. Over four thousand one hundred comments, and it got there in just one day."
     },
     {
       "id": "c06",
@@ -217,7 +217,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number six, Tiny Tims Adventures, with “This is the WORST joke ever”. Over six thousand comments. It also has over nine point one million views."
+      "texto": "Number six, Tiny Tims Adventures again, with “This is the WORST joke ever”. Over six thousand comments. This joke keeps people talking."
     },
     {
       "id": "c05",
@@ -225,7 +225,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number five, Zack D. Films, with “How To Make Chalk From Eggshells”. Over seven thousand comments. A Short of just thirty-one seconds. It also has over six point three million views."
+      "texto": "At number five, Zack D. Films, with “How To Make Chalk From Eggshells”. A thirty-one second Short with over seven thousand one hundred comments and over six point three million views."
     },
     {
       "id": "c04",
@@ -233,7 +233,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number four, GTA Tomik, with a video posted one day ago. Over seven thousand comments. It has the best engagement rate on this list: seven out of every hundred viewers liked or commented. And get this: it's a channel with about seven thousand, four hundred subscribers, playing in the big leagues this week."
+      "texto": "Number four, GTA Tomik, with a video posted just one day ago. Over seven thousand nine hundred comments, and the best engagement rate on this list: seven out of every hundred viewers liked or commented. The channel: about seven thousand four hundred subscribers. Now, the podium."
     },
     {
       "id": "c03",
@@ -241,7 +241,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Snugbarn, with “Wants A Ride”. Over nine thousand comments. It also has over eight point four million views."
+      "texto": "Bronze medal for most commented: Snugbarn, with “Wants A Ride”. Over nine thousand two hundred comments and over eight point four million views."
     },
     {
       "id": "c02",
@@ -249,7 +249,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, لانا و رورو, with a video posted two days ago. Over eleven thousand comments. It got there in just two days. It also has over one point three million views."
+      "texto": "Silver medal: لانا و رورو, with a video posted two days ago. Over eleven thousand two hundred comments in just two days. Hold on to that number, because the fight for gold was decided by a whisker."
     },
     {
       "id": "c01",
@@ -257,7 +257,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most commented, Injustice, with “Injustice 3 Official Reveal Trailer”. Over eleven thousand comments. It was the fastest-growing video on this list: about ninety-three thousand views per hour. It got there in just one day."
+      "texto": "And here it is. Number one most commented: Injustice, with “Injustice 3 Official Reveal Trailer”. Over eleven thousand five hundred comments in just one day. Fewer than two hundred and fifty comments separated it from second place. It was also the fastest-growing video on this list: about ninety-three thousand views per hour."
     },
     {
       "id": "l10",
@@ -265,7 +265,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. Number ten, BullyJuice, with a video posted three days ago. Over one hundred and ninety-two thousand likes. It was the fastest-growing video on this list: about four hundred and fifty thousand views per hour. A Short of just forty-one seconds.",
+      "texto": "And now, the final list: the ten most liked videos. At number ten, a name we already know: BullyJuice, with over one hundred and ninety-two thousand likes.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -274,7 +274,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number nine, AZHI-MV, with “He made murder look like an accident”. Over one hundred and ninety-seven thousand likes. And get this: it's a channel with about thirty thousand subscribers, playing in the big leagues this week. It also has over five point eight million views."
+      "texto": "Number nine, AZHI-MV, with “He made murder look like an accident”. Over one hundred and ninety-seven thousand likes and over five point eight million views, from a channel of about thirty thousand subscribers."
     },
     {
       "id": "l08",
@@ -282,7 +282,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number eight, pivvye, with “Like father, Like son”. Over two hundred and seven thousand likes. And get this: it's a channel with about seven thousand, seven hundred subscribers, playing in the big leagues this week. A Short of just twenty-seven seconds."
+      "texto": "At number eight, pivvye, back again with “Like father, Like son”. Over two hundred and seven thousand likes."
     },
     {
       "id": "l07",
@@ -290,7 +290,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number seven, Jesse Moncur, with “POV: you’re a young dad helping your daughter get ready for the day”. Over two hundred and eleven thousand likes. It also has over eight point eight million views."
+      "texto": "Number seven, Jesse Moncur, with “POV: you’re a young dad helping your daughter get ready for the day”. Over two hundred and eleven thousand likes and over eight point eight million views."
     },
     {
       "id": "l06",
@@ -298,7 +298,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number six, AGOY360, with a video posted six days ago. Over two hundred and nineteen thousand likes. And get this: it's a channel with about twenty-six thousand subscribers, playing in the big leagues this week. It also has over nine point five million views."
+      "texto": "At number six, AGOY360, on all three lists this week. Over two hundred and nineteen thousand likes."
     },
     {
       "id": "l05",
@@ -306,7 +306,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number five, Zack D. Films, with “How A Man In The Middle Attack Works”. Over two hundred and sixty-three thousand likes. A Short of just fifty-nine seconds. It got there in just one day."
+      "texto": "Number five, Zack D. Films, now with “How A Man In The Middle Attack Works”. A fifty-nine second Short with over two hundred and sixty-three thousand likes, in just one day."
     },
     {
       "id": "l04",
@@ -314,7 +314,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number four, Brandon Yoon, with “So grateful for this year”. Over two hundred and ninety-five thousand likes. And get this: it's a channel with about ninety-five thousand subscribers, playing in the big leagues this week. A Short of just twenty-eight seconds."
+      "texto": "At number four, Brandon Yoon, with “So grateful for this year”. Over two hundred and ninety-five thousand likes, from a channel of about ninety-five thousand subscribers. Only the podium is left."
     },
     {
       "id": "l03",
@@ -322,7 +322,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Tiny Tims Adventures, with “This is the WORST joke ever”. Over two hundred and ninety-eight thousand likes. It also has over nine point one million views."
+      "texto": "Bronze medal for most liked: Tiny Tims Adventures, with “This is the WORST joke ever”. Over two hundred and ninety-eight thousand likes, and, like AGOY360, on all three lists this week."
     },
     {
       "id": "l02",
@@ -330,7 +330,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Bloxy Productions, with “They Become Your MOM.”. Over three hundred and four thousand likes. It also has over twelve million views."
+      "texto": "Silver medal: Bloxy Productions, with “They Become Your MOM.”. Over three hundred and four thousand likes. A podium finish on two lists. But one video was loved even more."
     },
     {
       "id": "l01",
@@ -338,7 +338,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most liked, Snugbarn, with “Wants A Ride”. Over four hundred and seventy-eight thousand likes. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. It also has over eight point four million views."
+      "texto": "And here it is. Number one most liked in Africa: Snugbarn, with “Wants A Ride”. Over four hundred and seventy-eight thousand likes, more than one hundred and seventy-four thousand ahead of second place. It has the best engagement rate on this list: six out of every hundred viewers liked or commented."
     },
     {
       "id": "cierre",
