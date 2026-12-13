@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-13T11:00:00Z",
   "siguiente_parada": "el mundo",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-13T06:48:39Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -79,7 +79,7 @@
       "id": "apertura",
       "capitulo": "Apertura",
       "emocion": "gancho",
-      "texto": "Esta semana, en América, millones de personas vieron, comentaron y compartieron sin parar. Entre los treinta videos de este conteo suman más de cuatrocientos ochenta y dos millones de vistas. Pero solo uno se quedó con el número uno. Bienvenidos a Top 10 Redes Sociales, edición América. Hoy, los diez videos más vistos, los diez más comentados y los diez con más likes de la semana. Quédate hasta el final, porque el número uno no lo vas a adivinar.",
+      "texto": "Treinta videos, tres listas y una sola pregunta: ¿quién mandó en América esta semana? Entre los treinta videos de este conteo suman más de cuatrocientos ochenta y dos millones de vistas. Hay estudios gigantes de Hollywood, sí, pero también canales pequeños que se colaron entre los grandes, y varios videos que aparecen en las tres listas. Bienvenidos a Top 10 Redes Sociales, edición América, semana cincuenta. Hoy les traemos los diez videos más vistos, los diez más comentados y los diez con más likes. Quédate hasta el final, porque los números uno no son los que imaginas.",
       "tarjeta": {
         "titulo": "TOP 10 · AMÉRICA",
         "sub": "Semana 50"
@@ -89,7 +89,7 @@
       "id": "reglas",
       "capitulo": "Cómo contamos",
       "emocion": "agil",
-      "texto": "Las reglas, rápido y claro. Solo entran videos publicados en los últimos siete días que fueron tendencia en América. Un solo video por creador en cada lista. La música y las noticias tienen su propio espacio. Todas las cifras salen de la API oficial de YouTube, con corte cada sábado a las once y cincuenta y nueve de la noche, hora local de cada continente. Empecemos.",
+      "texto": "Las reglas, rápido y claro. Solo entran videos publicados en los últimos siete días que fueron tendencia en América. Un solo video por creador en cada lista. La música y las noticias tienen su propio espacio. Todas las cifras salen de la API oficial de YouTube, y el corte es cada sábado a las once y cincuenta y nueve de la noche, hora local de cada continente. Arrancamos.",
       "tarjeta": {
         "titulo": "LAS REGLAS",
         "sub": "YouTube API · 7 días"
@@ -101,7 +101,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Empezamos con los diez videos más vistos. En la posición número diez, desde México, SonyPicturesMéxico, con «Spider-Man: Más Allá del Spider-Verso Tráiler Oficial». Más de doce millones de vistas. Además suma más de mil comentarios.",
+      "texto": "Abrimos con los diez videos más vistos. En el puesto número diez, desde México, SonyPicturesMéxico, con «Spider-Man: Más Allá del Spider-Verso, Tráiler Oficial». Más de doce millones cuatrocientas mil vistas, y fue tendencia en once países de la región.",
       "capitulo": "Top 10 más vistos"
     },
     {
@@ -110,7 +110,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Puesto nueve, desde Estados Unidos, Universal Pictures, con un video publicado hace dos días. Más de trece millones de vistas. Lo logró en apenas dos días. Además suma más de ocho mil comentarios."
+      "texto": "Puesto nueve, desde Estados Unidos, Universal Pictures. Más de trece millones de vistas en apenas dos días, con más de ocho mil comentarios."
     },
     {
       "id": "v08",
@@ -118,7 +118,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Puesto ocho, desde Estados Unidos, Marvel Entertainment, con un video publicado hace cuatro días. Más de quince millones de vistas. Un Short de apenas cuarenta y nueve segundos. Además suma más de once mil comentarios."
+      "texto": "Puesto ocho, desde Estados Unidos, Marvel Entertainment, con un Short de apenas cuarenta y nueve segundos. Más de quince millones doscientas mil vistas, y fue tendencia en doce países."
     },
     {
       "id": "v07",
@@ -126,7 +126,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Llegamos al puesto siete, desde Estados Unidos, Tiny Kitchen Drama, con un video publicado hace dos días. Más de quince millones de vistas. Y ojo: es un canal de unos nueve mil trescientos suscriptores que esta semana jugó en las grandes ligas. Un Short de apenas veinte segundos."
+      "texto": "Y atención a este puesto siete. Desde Estados Unidos, Tiny Kitchen Drama, un canal de apenas unos nueve mil trescientos suscriptores. Con un Short de veinte segundos superó los quince millones ochocientas mil vistas. Un canal pequeño jugando en las grandes ligas."
     },
     {
       "id": "v06",
@@ -134,7 +134,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "En el puesto seis, desde México, PARAMOUNT PICTURES MÉXICO, con «Sonic 4 La Película Tráiler Oficial DUB Marzo 2027». Más de dieciséis millones de vistas. Además suma más de nueve mil comentarios."
+      "texto": "En el puesto seis, desde México, PARAMOUNT PICTURES MÉXICO, con «Sonic 4 La Película, Tráiler Oficial, doblado, Marzo 2027». Más de dieciséis millones ochocientas mil vistas, y fue tendencia en dieciséis países de América. Ningún otro video de esta lista llegó a tantos."
     },
     {
       "id": "v05",
@@ -142,7 +142,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "En el puesto cinco, desde Estados Unidos, Paramount Pictures, con un video publicado hace tres días. Más de diecisiete millones de vistas. Tiene la mejor tasa de interacción de esta lista: tres de cada cien personas dieron like o comentaron. Además suma más de cincuenta y cinco mil comentarios."
+      "texto": "Puesto cinco, desde Estados Unidos, Paramount Pictures. Más de diecisiete millones quinientas mil vistas. Pero guarden este nombre: tiene la mejor tasa de interacción de la lista, con más de cincuenta y cinco mil comentarios. Lo volveremos a ver."
     },
     {
       "id": "v04",
@@ -150,7 +150,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Llegamos al puesto cuatro, desde Estados Unidos, Sony Pictures Entertainment, con un video publicado hace cinco días. Más de veinte millones de vistas. Además suma más de once mil comentarios."
+      "texto": "Puesto cuatro, desde Estados Unidos, Sony Pictures Entertainment. Más de veinte millones setecientas mil vistas, y más de once mil comentarios. Y ahora entramos a la zona de medallas."
     },
     {
       "id": "v03",
@@ -158,7 +158,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Medalla de bronce, Cairo Machado, con un video publicado hace dos días. Más de veintidós millones de vistas. Y ojo: es un canal de unos sesenta y tres mil suscriptores que esta semana jugó en las grandes ligas. Un Short de apenas cincuenta y seis segundos.",
+      "texto": "Medalla de bronce para Cairo Machado, un canal de unos sesenta y tres mil quinientos suscriptores. Con un Short de cincuenta y seis segundos superó los veintidós millones trescientas mil vistas en solo dos días. Un creador pequeño en el podio de América.",
       "capitulo": "El podio"
     },
     {
@@ -167,7 +167,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Medalla de plata, desde Estados Unidos, Warner Bros., con un video publicado hace cuatro días. Más de treinta millones de vistas. Además suma más de veintidós mil comentarios."
+      "texto": "Medalla de plata, desde Estados Unidos, Warner Bros. Más de treinta millones setecientas mil vistas y más de veintidós mil comentarios. Solo uno lo superó esta semana."
     },
     {
       "id": "v01",
@@ -175,7 +175,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "Y ahora sí, el número uno de los más vistos, BullyJuice, con un video publicado hace tres días. Más de treinta y cuatro millones de vistas. Fue el que más rápido creció de esta lista: cerca de cuatrocientos veinte mil vistas por hora. Un Short de apenas cuarenta y un segundos."
+      "texto": "Y el número uno de los más vistos en América es... BullyJuice. Con un Short de apenas cuarenta y un segundos, sumó más de treinta y cuatro millones doscientas mil vistas en tres días. Fue el que más rápido creció de la lista: cerca de cuatrocientas veinte mil vistas por hora. ¡Felicidades, BullyJuice!"
     },
     {
       "id": "c10",
@@ -183,7 +183,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Pasamos a la conversación: los diez videos más comentados. En el puesto diez, desde Estados Unidos, Universal Pictures, con un video publicado hace dos días. Más de ocho mil comentarios. Lo logró en apenas dos días. Además suma más de trece millones de vistas.",
+      "texto": "Cambiamos de tablero: ahora, la conversación. Los diez videos más comentados. En el puesto diez, desde Estados Unidos, Universal Pictures, que repite. Más de ocho mil comentarios en apenas dos días.",
       "capitulo": "Top 10 más comentados"
     },
     {
@@ -192,7 +192,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Llegamos al puesto nueve, desde Estados Unidos, GothamChess, con un video publicado hace un día. Más de nueve mil comentarios. Un video de más de veintinueve minutos, y aun así la gente se quedó a verlo. Lo logró en apenas un día."
+      "texto": "Puesto nueve, desde Estados Unidos, GothamChess. Más de nueve mil cuatrocientos comentarios en un solo día, con un video de más de veintinueve minutos. La gente no solo lo vio: se quedó a opinar."
     },
     {
       "id": "c08",
@@ -200,7 +200,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Llegamos al puesto ocho, desde México, PARAMOUNT PICTURES MÉXICO, con «Sonic 4 La Película Tráiler Oficial DUB Marzo 2027». Más de nueve mil comentarios. Además suma más de dieciséis millones de vistas."
+      "texto": "Puesto ocho, desde México, PARAMOUNT PICTURES MÉXICO, otra vez con «Sonic 4 La Película». Más de nueve mil seiscientos comentarios, el más comentado en español de esta lista."
     },
     {
       "id": "c07",
@@ -208,7 +208,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En la posición número siete, desde Estados Unidos, Sony Pictures Entertainment, con un video publicado hace cinco días. Más de once mil comentarios. Además suma más de veinte millones de vistas."
+      "texto": "Puesto siete, desde Estados Unidos, Sony Pictures Entertainment. Más de once mil cincuenta comentarios."
     },
     {
       "id": "c06",
@@ -216,7 +216,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En el puesto seis, desde Estados Unidos, Marvel Entertainment, con un video publicado hace cuatro días. Más de once mil comentarios. Un Short de apenas cuarenta y nueve segundos. Además suma más de quince millones de vistas."
+      "texto": "Puesto seis, desde Estados Unidos, Marvel Entertainment. Más de once mil cien comentarios. Y fíjense qué apretada está esta zona: los próximos dos puestos también rondan los once mil."
     },
     {
       "id": "c05",
@@ -224,7 +224,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En el puesto cinco, Injustice, con un video publicado hace dos días. Más de once mil comentarios. Lo logró en apenas dos días. Además suma más de cuatro millones de vistas."
+      "texto": "Puesto cinco, Injustice, un canal de unos doscientos cuarenta y ocho mil suscriptores. Más de once mil seiscientos comentarios en apenas dos días."
     },
     {
       "id": "c04",
@@ -232,7 +232,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En la posición número cuatro, desde Estados Unidos, Alan Becker, con un video publicado hace un día. Más de once mil comentarios. Tiene la mejor tasa de interacción de esta lista: seis de cada cien personas dieron like o comentaron. Lo logró en apenas un día."
+      "texto": "Puesto cuatro, desde Estados Unidos, Alan Becker. Más de once mil setecientos comentarios en un solo día, y fue tendencia en veinte países de América. Tiene la mejor tasa de interacción de la lista: seis de cada cien personas dieron like o comentaron."
     },
     {
       "id": "c03",
@@ -240,7 +240,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Medalla de bronce, desde Estados Unidos, IGN, con un video publicado hace dos días. Más de doce mil comentarios. Lo logró en apenas dos días. Además suma más de siete coma cuatro millones de vistas."
+      "texto": "Medalla de bronce, desde Estados Unidos, IGN. Más de doce mil comentarios en apenas dos días, y más de siete millones cuatrocientas mil vistas."
     },
     {
       "id": "c02",
@@ -248,7 +248,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Medalla de plata, desde Estados Unidos, Warner Bros., con un video publicado hace cuatro días. Más de veintidós mil comentarios. Fue el que más rápido creció de esta lista: cerca de doscientos ochenta mil vistas por hora. Además suma más de treinta millones de vistas."
+      "texto": "Medalla de plata, desde Estados Unidos, Warner Bros., que ya fue plata en vistas. Más de veintidós mil quinientos comentarios. Pero el primero le saca más del doble."
     },
     {
       "id": "c01",
@@ -256,7 +256,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Y llegó el momento. El número uno de los más comentados, desde Estados Unidos, Paramount Pictures, con un video publicado hace tres días. Más de cincuenta y cinco mil comentarios. Además suma más de diecisiete millones de vistas."
+      "texto": "Y el número uno de los más comentados es... Paramount Pictures, desde Estados Unidos. Sí, el que les pedimos recordar en el puesto cinco de vistas. Más de cincuenta y cinco mil trescientos comentarios. Nadie en América generó tanta conversación esta semana."
     },
     {
       "id": "l10",
@@ -264,7 +264,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Y la última lista: los diez videos con más likes. Ahora, el número diez, desde Estados Unidos, Marvel Entertainment, con un video publicado hace cuatro días. Más de doscientos veintiocho mil likes. Un Short de apenas cuarenta y nueve segundos. Además suma más de quince millones de vistas.",
+      "texto": "Y llegamos a la última lista: los diez videos con más likes. En el puesto diez, desde Estados Unidos, Marvel Entertainment, con su Short de cuarenta y nueve segundos. Más de doscientos veintiocho mil likes.",
       "capitulo": "Top 10 con más likes"
     },
     {
@@ -273,7 +273,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En el puesto nueve, desde México, OMAR PARRA 🧢, con «Día 39». Más de doscientos cuarenta y dos mil likes. Además suma más de once millones de vistas."
+      "texto": "Puesto nueve, desde México, OMAR PARRA, con «Día 39». Más de doscientos cuarenta y dos mil likes y más de once millones seiscientas mil vistas."
     },
     {
       "id": "l08",
@@ -281,7 +281,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Llegamos al puesto ocho, desde Estados Unidos, Sony Pictures Entertainment, con un video publicado hace cinco días. Más de doscientos cincuenta mil likes. Además suma más de veinte millones de vistas."
+      "texto": "Puesto ocho, desde Estados Unidos, Sony Pictures Entertainment, presente en las tres listas. Más de doscientos cincuenta mil likes."
     },
     {
       "id": "l07",
@@ -289,7 +289,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En la posición número siete, Zack D. Films, con un video publicado hace dos días. Más de doscientos sesenta y nueve mil likes. Un Short de apenas cincuenta y nueve segundos. Lo logró en apenas dos días."
+      "texto": "Puesto siete, Zack D. Films, con un Short de cincuenta y nueve segundos. Más de doscientos sesenta y nueve mil likes en apenas dos días."
     },
     {
       "id": "l06",
@@ -297,7 +297,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Ahora, el número seis, desde Estados Unidos, Warner Bros., con un video publicado hace cuatro días. Más de doscientos setenta y cinco mil likes. Además suma más de treinta millones de vistas."
+      "texto": "Puesto seis, desde Estados Unidos, Warner Bros., también en las tres listas. Más de doscientos setenta y cinco mil likes."
     },
     {
       "id": "l05",
@@ -305,7 +305,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Puesto cinco, desde Estados Unidos, Matthew Ables, con un video publicado hace cinco días. Más de doscientos ochenta mil likes. Además suma más de nueve coma cuatro millones de vistas."
+      "texto": "Puesto cinco, desde Estados Unidos, Matthew Ables. Más de doscientos ochenta mil likes y más de nueve millones cuatrocientas mil vistas."
     },
     {
       "id": "l04",
@@ -313,7 +313,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Llegamos al puesto cuatro, desde Estados Unidos, Crowd Control, con un video publicado hace cuatro días. Más de doscientos ochenta y seis mil likes. Tiene la mejor tasa de interacción de esta lista: cinco de cada cien personas dieron like o comentaron. Y ojo: es un canal de unos ciento cuarenta mil suscriptores que esta semana jugó en las grandes ligas."
+      "texto": "Puesto cuatro, desde Estados Unidos, Crowd Control, un canal de unos ciento cuarenta mil suscriptores. Más de doscientos ochenta y seis mil likes. Tiene la mejor tasa de interacción de la lista: cinco de cada cien personas dieron like o comentaron."
     },
     {
       "id": "l03",
@@ -321,7 +321,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Medalla de bronce, Tiny Tims Adventures, con un video publicado hace cinco días. Más de trescientos dos mil likes. Además suma más de nueve coma dos millones de vistas."
+      "texto": "Medalla de bronce, Tiny Tims Adventures. Más de trescientos dos mil likes y más de nueve millones doscientas mil vistas."
     },
     {
       "id": "l02",
@@ -329,7 +329,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Medalla de plata, Cairo Machado, con un video publicado hace dos días. Más de trescientos catorce mil likes. Fue el que más rápido creció de esta lista: cerca de cuatrocientos mil vistas por hora. Y ojo: es un canal de unos sesenta y tres mil suscriptores que esta semana jugó en las grandes ligas."
+      "texto": "Medalla de plata para Cairo Machado, que ya fue bronce en vistas. Más de trescientos catorce mil likes. El canal pequeño de esta semana vuelve al podio. Y el número uno... está muy por encima."
     },
     {
       "id": "l01",
@@ -337,7 +337,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Y ahora sí, el número uno en likes, desde Estados Unidos, Paramount Pictures, con un video publicado hace tres días. Más de cuatrocientos noventa y tres mil likes. Además suma más de diecisiete millones de vistas."
+      "texto": "El número uno en likes de América es... otra vez Paramount Pictures, desde Estados Unidos. Más de cuatrocientos noventa y tres mil likes, más de ciento setenta mil por encima de su perseguidor más cercano. Número uno en comentarios, número uno en likes: el gran ganador de la semana cincuenta en América."
     },
     {
       "id": "cierre",
