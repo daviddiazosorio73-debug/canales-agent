@@ -41,7 +41,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-14T17:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What is a PSAV? The Peruvian regulation that requires reporting #shorts",
+        "description": "In summary: Since Supreme Decree 006-2023-JUS (Jul. 27, 2023), virtual asset service providers (VASPs) have been reporting entities required to report to the FIU-Peru. What is a VASP in Peru? 📚 Official sources:\n• Supreme Decree No. 006-2023-JUS (El Peruano, July 27, 2023): https://busquedas.elperuano.pe/normaslegales/decreto-supremo-que-amplia-la-lista-de-los-sujetos-obligados-decreto-supremo-n-006-2023-jus-2200155-7/ Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "O que é um PSAV? A norma peruana que obriga a fazer denúncias #shorts",
+        "description": "Em resumo: Desde o DS 006-2023-JUS (27/07/2023), os prestadores de serviços de ativos virtuais (PSAV) são entidades obrigadas a prestar informações à UIF-Peru. O que é um PSAV no Peru? 📚 Fontes oficiais:\n• Decreto Supremo Nº 006-2023-JUS (El Peruano, 27 de julho de 2023): https://busquedas.elperuano.pe/normaslegales/decreto-supremo-que-amplia-la-lista-de-los-sujetos-obligados-decreto-supremo-n-006-2023-jus-2200155-7/ Conteúdo educativo. Não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem subterfúgios."
+      },
+      "ar": {
+        "title": "ما هو PSAV؟ القانون البيروفي الذي يفرض الإبلاغ #shorts",
+        "description": "باختصار: منذ صدور المرسوم الأعلى رقم 006-2023-JUS (27 يوليو 2023)، أصبح مقدمو خدمات الأصول الافتراضية (PSAV) من الجهات الخاضعة للالتزام بالإبلاغ إلى وحدة الاستخبارات المالية في بيرو. ما المقصود بمزود خدمات الأصول الافتراضية في بيرو؟ 📚 المصادر الرسمية:\n• المرسوم الأعلى رقم 006-2023-JUS (الجريدة الرسمية \"إل بيروانو\"، 27 يوليو 2023): https://busquedas.elperuano.pe/normaslegales/decreto-supremo-que-amplia-la-lista-de-los-sujetos-obligados-decreto-supremo-n-006-2023-jus-2200155-7/ محتوى تعليمي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · العملات المشفرة بموجب القانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "什么是 PSAV？要求进行报告的秘鲁法规 #shorts",
+        "description": "综上所述：自第 006-2023-JUS 号最高法令（2023 年 7 月 27 日）起，虚拟资产服务提供商（PSAV）有义务向秘鲁金融情报机构（UIF-Perú）报告。秘鲁的虚拟资产服务提供商（PSAV）是什么？📚 官方来源：\n• 第 006-2023-JUS 号最高法令（《秘鲁人报》，2023 年 7 月 27 日）： https://busquedas.elperuano.pe/normaslegales/decreto-supremo-que-amplia-la-lista-de-los-sujetos-obligados-decreto-supremo-n-006-2023-jus-2200155-7/ 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "PSAV란 무엇인가요? 신고 의무를 규정하는 페루 규정 #shorts",
+        "description": "요약: DS 006-2023-JUS(2023년 7월 27일) 이후로 가상자산 서비스 제공자(PSAV)는 페루 FIU에 보고할 의무가 있습니다. 페루에서 PSAV란 무엇인가요? 📚 공식 출처:\n• 최고령 제006-2023-JUS호(El Peruano, 2023년 7월 27일): https://busquedas.elperuano.pe/normaslegales/decreto-supremo-que-amplia-la-lista-de-los-sujetos-obligados-decreto-supremo-n-006-2023-jus-2200155-7/ 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률에 따라 투명하게 운영되는 가상화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -52,7 +74,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "question mark neon sign dark"
-      }
+      },
+      "texto_en": "Does a crypto platform in Peru have to report to anyone? Yes. And it has a name: PSAV.",
+      "texto_pt": "Uma plataforma de criptomoedas no Peru precisa se reportar a alguém? Sim. E ela tem nome: PSAV.",
+      "texto_ar": "هل يجب على منصة العملات المشفرة في بيرو تقديم تقارير إلى أي جهة؟ نعم. ولها اسم: PSAV.",
+      "texto_zh": "秘鲁的加密货币平台是否需要向某机构报告？是的。而且它有一个名字：PSAV。",
+      "texto_ko": "페루의 가상자산 플랫폼은 누군가에게 보고해야 하나요? 네. 그리고 그 기관의 이름은 PSAV입니다."
     },
     {
       "id": "mensaje",
@@ -61,7 +88,19 @@
       "emocion": "agil",
       "visual": {
         "query": "smartphone identity verification"
-      }
+      },
+      "texto_en": "Supreme Decree 006 of 2023, published on July 27 of that year, included providers of virtual asset services as reporting entities required to report to the FIU-Peru. These are entities that, as a business and on behalf of others, exchange crypto for soles or dollars, exchange one crypto for another, transfer them, hold them in custody or manage them, or provide financial services related to their offering or sale. That's why they ask for your ID and the source of your money: it's to prevent money laundering, not to guarantee your investment. Educational content; not financial or legal advice.",
+      "texto_pt": "O Decreto Supremo nº 006 de 2023, publicado em 27 de julho daquele ano, incluiu os prestadores de serviços de ativos virtuais como entidades obrigadas a prestar informações à UIF-Peru. São aqueles que, como empresa e por conta de terceiros, trocam criptomoedas por soles ou dólares, trocam uma criptomoeda por outra, transferem-nas, custodiam-nas ou administram-nas, ou prestam serviços financeiros relacionados à sua oferta ou venda. É por isso que pedem o seu documento e a origem do seu dinheiro: trata-se de prevenção à lavagem de dinheiro, não de uma garantia para o seu investimento. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "أدرج المرسوم الأعلى رقم صفر صفر ستة لعام ألفين وثلاثة وعشرين، المنشور في السابع والعشرين من يوليو من ذلك العام، مزودي خدمات الأصول الافتراضية كأشخاص ملزمين بتقديم التقارير إلى وحدة الاستخبارات المالية في بيرو. إنهم الأشخاص الذين، كنشاط تجاري وبالنيابة عن الآخرين، يغيرون العملات المشفرة إلى سول أو دولارات، أو يغيرون عملة مشفرة بأخرى، أو يحولونها، أو يحتفظون بها أو يديرونها، أو يقدمون خدمات مالية مرتبطة بعرضها أو بيعها. لهذا السبب يطلبون منك وثيقتك ومصدر أموالك: إنه إجراء للوقاية من غسل الأموال، وليس ضمانًا لاستثمارك. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "2023年7月27日发布的第006号最高法令将虚拟资产服务提供商纳入了有义务向秘鲁金融情报室（UIF-Perú）报告的主体。他们是以经营方式并代表他人将加密货币兑换成索尔或美元，将一种加密货币兑换成另一种加密货币，转移、托管或管理加密货币，或提供与加密货币的发行或销售相关的金融服务。 这就是为什么他们会要求您提供身份证件和资金来源：这是为了防止洗钱，而不是对您投资的担保。本文为科普内容；不构成财务或法律建议。",
+      "texto_ko": "2023년 7월 27일에 공포된 대법령 제006호는 가상자산 서비스 제공업체를 페루 금융정보분석원(UIF-Peru)에 보고할 의무가 있는 주체로 포함시켰습니다. 이들은 사업체로서 타인을 대신하여 암호화폐를 페루 솔이나 미국 달러로 교환하거나, 한 암호화폐를 다른 암호화폐로 교환하거나, 암호화폐를 이전하거나, 보관하거나 관리하거나, 암호화폐의 제공 또는 판매와 관련된 금융 서비스를 제공하는 자들입니다. 이러한 이유로 신분증과 자금 출처를 요청하는 것입니다. 이는 투자에 대한 보증이 아니라 자금 세탁 방지를 위한 것입니다. 교육 콘텐츠이며, 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
