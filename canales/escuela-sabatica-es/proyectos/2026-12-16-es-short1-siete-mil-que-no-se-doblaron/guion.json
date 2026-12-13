@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-16T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Elijah thought I was alone. I wasn't. #shorts",
+        "description": "In 1 Kings 19: 18 God tells Elijah that He retains seven thousand faithful, and Romans 11: 5 states that today also there is a remains chosen by grace.\n\n1 Kings 19: 14-18; Romans 11: 4-5\n\nSubscribe for more Sabbatical School in 1 minute. Narration with synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "O Elijah pensou que eu estava sozinho. Não estava. #shorts",
+        "description": "Em 1 Reis 19: 18 Deus diz a Elias que Ele mantém sete mil fiéis, e Romanos 11: 5 afirma que hoje também há um remanescente escolhido pela graça.\n\n1 Reis 19: 14-18; Romanos 11: 4-5\n\nInscreva-se para mais Escola Sabática em 1 minuto. Narração com voz sintética. Calções"
+      },
+      "ar": {
+        "title": "(إيلايجا) ظنني وحيداً لم أكن #shorts",
+        "description": "في 1 كينغ 19: 18 الله يقول لـ(إيلايجا) أنه يحتفظ بـ 7 آلاف مؤمن، والرومان 11: 5 يقول أن هناك رفاتاً مختاراً بالنعمة.\n\n1 Kings 19: 14-18; Romans 11: 4-5\n\nSubscribe for more Sabbatical School in 1 minute. الغضب مع الصوت الاصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "以利亚以为我孤独一人 我没有。 #shorts",
+        "description": "在1 Kings 19:18 上帝告诉以利亚他保留了7000名信徒,而罗马人11:5则表示今天还有一具由恩典选择的遗体.\n\n1 王 19: 14–18; 罗曼人 11: 4–5\n\n在1分钟内订阅更多萨巴蒂克学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "Elijah 나는 혼자서 생각했다. 아니. #shorts",
+        "description": "1 킹스 19 : 18 하나님은 7 천의 충실함을 유지하고 로마인 11 : 5는 오늘도 은혜에 의해 선택되어 있음을 알려줍니다.\n\n1 킹스 19 : 14-18; 로마인 11 : 4-5\n\n1 분에 더 Sabbatical 학교에 가입하십시오. 합성 목소리와 비교. 이름 *"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "lone man on mountain at dusk"
-      }
+      },
+      "texto_en": "A prophet said to God, \"I alone have remained. God responded with a number.",
+      "texto_pt": "Um profeta disse a Deus: \"Só eu fiquei. Deus respondeu com um número.",
+      "texto_ar": "النبي قال للرب \"لقد بقيت وحدي\" استجاب الله برقم",
+      "texto_zh": "一位先知对上帝说:\"我一个人留下来了. 上帝以数字回应.",
+      "texto_ko": "선지자는 하나님께 말했다, \"나는 혼자 남아있다. 하나님은 숫자로 응답했습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "many lights in valley at night"
-      }
+      },
+      "texto_en": "Today's theme in lesson 12 is \"The Rest of the End's Time.\" At First Kings 19, Elijah flees and tells God that only he remains faithful. But God answered him in verse 18: I will have seven thousand remained in Israel, whose knees did not bend before Baal. And Paul uses this story in Romans 11, 5: so also at this time has been a receptacle chosen by grace. God has always had a faithful people, even if we don't see them. You're not alone. He says \"Faithful.\"",
+      "texto_pt": "O tema de hoje na lição 12 é \"O resto do tempo do fim\". No Primeiro Reis 19, Elias foge e diz a Deus que só ele permanece fiel. Mas Deus respondeu-lhe no versículo 18: Terei sete mil em Israel, cujos joelhos não se dobraram diante de Baal. E Paulo usa esta história em Romanos 11, 5: assim também neste tempo tem sido um receptáculo escolhido pela graça. Deus sempre teve um povo fiel, mesmo que não os vejamos. Não estás sozinha. Ele diz \"fiel\".",
+      "texto_ar": "موضوع اليوم في الدرس 12 هو \"بقية وقت النهاية\" في أول ملوك 19، يهرب (إيلايجا) ويخبر الله أنه لا يزال مخلصاً ولكن الله أجاب عليه في الشارع 18: سأبقي سبعة آلاف في إسرائيل، التي لم تنحني ركبتيها قبل باال. ويستخدم (بول) هذه القصّة في (رومان) 11، 5: لذا أيضاً في هذا الوقت كان وعاء مختار بالنعمة. الله دائماً كان لديه شعب مخلص حتى لو لم نراهم لست وحدك يقول \"مخلص\"",
+      "texto_zh": "12课的今天的主题是\"末日的剩余时间\". 在最初的国王十九世,以利亚逃离,告诉上帝,只有他保持忠诚. 但上帝在18节中回答他:我会在以色列留下七千人,他们的膝盖没有在巴力之前弯曲. 保罗用这个故事在罗马11,5: 所以此时也是恩典选择的贮器. 上帝一直有一个忠实的民族,即使我们看不到他们. 你不是一个人。 他说\"忠诚\"",
+      "texto_ko": "오늘 수업 12의 주제는 \"끝의 나머지\"입니다. 첫 번째 킹스 19에서 엘리야는 그가 믿음으로 남아있는 하나님을 말한다. 그러나 하나님은 가로에서 그를 대답 18 : 나는 7 천은 이스라엘에 남아있을 것이다, 그 무릎은 배의 앞에 구부리지 않았다. 그리고 폴은 로마서 11, 5에서이 이야기를 사용합니다 : 그래서 이번에는 은혜로 선택 한 저장소가되었습니다. 하나님은 항상 믿음을 가지고, 우리가 그들을 볼 수없는 경우에도. 당신은 혼자 있지 않습니다. 그는 \"Faithful\"라고 말합니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
