@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-12 23:59 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-13 00:01 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -29,8 +29,7 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| dom 06 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/dHih30FQl5M) | [fijar](https://studio.youtube.com/video/dHih30FQl5M/comments) | [editar](https://studio.youtube.com/video/dHih30FQl5M/edit) | [revisar](https://studio.youtube.com/video/dHih30FQl5M/translations) | sí |
-| dom 06 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) | [fijar](https://studio.youtube.com/video/crMv1sEikuo/comments) | [editar](https://studio.youtube.com/video/crMv1sEikuo/edit) | — | sí |
+| dom 06 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) | [fijar](https://studio.youtube.com/video/crMv1sEikuo/comments) | [editar](https://studio.youtube.com/video/crMv1sEikuo/edit) | [revisar](https://studio.youtube.com/video/crMv1sEikuo/translations) | sí |
 
 **Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) · [Short: El #1 con más likes de América esta semana 🏆 #shorts](https://youtube.com/shorts/pTDEu9H5ATM)
 
