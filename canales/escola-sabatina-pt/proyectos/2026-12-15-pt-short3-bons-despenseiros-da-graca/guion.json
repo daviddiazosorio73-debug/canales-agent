@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-16T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Your gift is something that you manage, not that you own. #shorts",
+        "description": "1 Peter 4:10 teaches that each believer must use his gift to serve others as a good steward of God's multiform grace.\n\n1 Peter 4:10\n\nSign up for more Sabatina School in one minute. Narration with a synthetic voice. #shorts"
+      },
+      "ar": {
+        "title": "هديتك هي شيء تديره، ليس أنك تملكه. #shorts",
+        "description": "(بيتر 4: 10) يعلم أن كل مؤمن يجب أن يستخدم هديته ليخدم الآخرين كمدير جيد لنعمة الرب المتعددة\n\n1 Peter 4:10\n\nوقّعْ للمزيد من مدرسةِ ساباتينا في دقيقةِ واحدة. الغضب مع صوت اصطناعي #"
+      },
+      "zh-Hans": {
+        "title": "你的天赋是你办得到的 而不是你拥有的 #shorts",
+        "description": "1,彼得4:10教导每个信徒必须利用自己的天赋为他人服务,作为上帝多形式恩典的好管理者.\n\n1 彼得4:10 (英语).\n\n一分钟后报名参加更多的萨巴蒂纳学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "당신의 선물은 당신이 소유하지 않는 것을 관리하는 무언가입니다. #shorts",
+        "description": "1 Peter 4:10 각 신 은 각 신 은 하 나 님 의 다 룩 은 우 리 의 좋은 스튜어드로 다른 사람을 봉사 하기 위해 자신의 선물을 사용 해야 합니다.\n\n1 베드로 4:10\n\n1 분에 Sabatina 학교에 가입하십시오. 합성 음성과 비교. #짧은"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "old keys on wooden table"
-      }
+      },
+      "texto_en": "Peter says your gifts are not yours. You are administrator of something that belongs to God.",
+      "texto_ar": "بيتر يقول أن هداياك ليست لك أنت مدير شيء ينتمي إلى الله.",
+      "texto_zh": "彼得说你的礼物不是你的 你是属于上帝的东西的管理者",
+      "texto_ko": "피터는 당신의 선물이 아닙니다. 당신은 하나님에 속한 무언가의 관리자입니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "hands offering help to another"
-      }
+      },
+      "texto_en": "Today’s theme in lesson twelve is “the gifts of the Spirit”. First Peter four, ten, we read: serve one another, each one according to the gift he received, as good stewards of the multiform grace of God. Look at three ideas. First, each received a gift. Second, it's to serve others. And third, we're stewards, butlers, not owners. The grace of God has many forms, and it was for you to administer one of them. Use it well, because it's from God. Comment ‘Administer’.",
+      "texto_ar": "وموضوع اليوم في الدرس الثاني عشر هو &quot; هدايا الروح &quot; . أول بيتر أربعة، عشرة، نقرأ: نخدم بعضنا البعض، كل واحد وفقا للهدية التي تلقاها، أنظر إلى ثلاثة أفكار أولاً، كل واحد منهم حصل على هدية ثانيا، هو لخدمة الآخرين. وثالثاً، نحن مرشدين، خدم، وليس مالكين. رحمة الله لها أشكال كثيرة، وكان لك لإدارة واحدة منهم. استخدمه جيداً لأنه من الرب Comment ‘Administer’.",
+      "texto_zh": "今天的课程12的主题是 \" 精神的礼物 \" 。 第一彼得四世,第十世,我们读到:按照他得到的礼物,互相服务,作为上帝的多形式恩典的好管理者. 观三观. 首先,每个人都收到礼物。 其次,是为他人服务. 第三 我们是管家 管家 不是主人 神的恩典有很多种形式,你管理其中一种。 善用因缘从神. 评论 \" 部长 \" 。",
+      "texto_ko": "오늘 수업 12의 주제는 \"영의 선물\"입니다. 첫 번째 피터 4, 10, 우리는 읽기 : 그가받은 선물에 따라 서로를 봉사, 하나님의 멀티 형 은혜의 좋은 stewards. 세 가지 아이디어에서 봐. 첫째, 각 선물을 받았습니다. 둘째, 다른 사람을 봉사하는 것입니다. 그리고 셋째, 우리는 stewards, butlers, 소유자가 아닙니다. 하나님의 은혜는 많은 형태를 가지고 있으며, 그들 중 하나를 관리 할 수있었습니다. 그것을 잘 사용, 때문에 그것은 하나님에서. 댓글 ‘관리자’."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
