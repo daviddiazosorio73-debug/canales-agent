@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-16T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Your gift's something you manage, but you have #shorts",
+        "description": "1 Peter 4: 10 teaches that every believer should use his gift to serve others as good stewards of God's multiform grace.\n\n1 Peter 4: 10\n\nSubscribe for more Sabbatical School in 1 minute. Narration with a synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "O teu dom é algo que geres, mas tens #shorts",
+        "description": "1 Pedro 4: 10 ensina que todo crente deve usar seu dom para servir aos outros como bons mordomos da graça multiforme de Deus.\n\n1 Pedro 4: 10\n\nInscreva-se para mais Escola Sabática em 1 minuto. Narração com uma voz sintética. Calções"
+      },
+      "ar": {
+        "title": "هديتك شيء تديره لكن لديك #shorts",
+        "description": "\"بيتر 4: 10\" يعلم أن كل مؤمن يجب أن يستخدم هديته ليخدم الآخرين\n\n1 Peter 4: 10\n\nتصوّر ثانوي لمدرسة ساباتية في دقيقة واحدة الغضب مع صوت اصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "你的天赋是你办得到的 但你有 #shorts",
+        "description": "1 Peter 4:10 教导每个信徒都应该利用自己的天赋为他人服务,作为上帝的多形式恩典的好管理者.\n\n1 彼得4:10 (英语).\n\n在1分钟内订阅更多的萨比塔学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "당신의 선물의 뭔가를 관리, 하지만 당신은 가지고 #shorts",
+        "description": "1 Peter 4 : 10은 모든 믿음이 하나님의 다형 우아함으로 다른 사람들을 봉사하기 위해 자신의 선물을 사용해야한다고 가르칩니다.\n\n1 피터 4 : 10\n\n1 분에 더 Sabbatical 학교에 가입하십시오. 합성 음성과 비교. 이름 *"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "old keys on wooden table"
-      }
+      },
+      "texto_en": "Peter says your gifts aren't yours. You're an administrator of something that belongs to God.",
+      "texto_pt": "O Peter diz que os teus dons não são teus. És um administrador de algo que pertence a Deus.",
+      "texto_ar": "بيتر يقول أن هداياك ليست لك أنت مدير شيء ينتمي إلى الله.",
+      "texto_zh": "彼得说你的礼物不是你的 你是属于上帝的东西的管理者",
+      "texto_ko": "피터는 당신의 선물을 말하지 않습니다. 당신은 하나님에 속한 무언가의 관리자입니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "hands offering help to another"
-      }
+      },
+      "texto_en": "Today's theme in lesson 12 is \"The gifts of the Spirit.\" First of Peter four, ten, we read: every man according to his gift, minish him to others as good administrators of God's multiform grace. Check out three ideas. First, we have each received a gift. Second, it's to serve others. And third, we're administrators, butlers, and they don't own them. The grace of God has many forms, and you have been put to manage one of them. Use it well, because it's from God. He comments \"administro.\"",
+      "texto_pt": "O tema de hoje na lição 12 é \"Os dons do Espírito\". Primeiro de Pedro quatro, dez, lemos: cada um segundo o seu dom, ministrá-lo aos outros como bons administradores da graça multiforme de Deus. Olha para três ideias. Primeiro, recebemos um presente. Segundo, é para servir os outros. E em terceiro lugar, somos administradores, mordomos, e eles não são donos deles. A graça de Deus tem muitas formas, e você foi colocado para gerenciar uma delas. Usa-o bem, porque é de Deus. Ele comenta \"administrador\".",
+      "texto_ar": "موضوع اليوم في الدرس 12 هو هدايا الروح أولاً من (بيتر 4)، 10، نقرأ: كلّ رجل وفقاً لهديته، يُقلّده إلى الآخرين كمديرين جيدين لنعمة الله المتعددة. تحقق من ثلاثة أفكار أولاً، حصلنا على هدية ثانيا، هو لخدمة الآخرين. وثالثاً، نحن مديرون، خدم، وهم لا يملكونهم. رحمة الله لها أشكال عديدة، وقد وضعت لإدارة واحدة منهم. استخدمه جيداً لأنه من الرب \"يعلق \"إدامينسترو",
+      "texto_zh": "12课的今天的主题是\"精神的礼物\". 在彼得四世,十世中,我们读到: 每个人根据他的天赋, 迷惑他作为上帝的多形式恩典的优秀管理者。 检查出三个想法。 首先,我们每个人都收到礼物。 其次,是为他人服务. 第三,我们是管理者,管家, 他们不拥有他们。 神的恩典有很多形式,你被安排管理其中之一. 善用因缘从神. 他评论\"administro\".",
+      "texto_ko": "오늘 수업 12의 주제는 \"영의 선물\"입니다. 피터 4의 첫 번째, 10, 우리는 읽습니다 : 그의 선물에 따라 모든 사람, 하나님의 다형 은혜의 좋은 관리자로 다른 사람에게 분노. 세 가지 아이디어를 확인하십시오. 첫째, 우리는 각 선물을 받았습니다. 둘째, 다른 사람을 봉사하는 것입니다. 그리고 세 번째, 우리는 관리자, 버틀러, 그들은 그들을 소유하지 않습니다. 하나님의 은혜는 많은 형태를 가지고, 당신은 그들 중 하나를 관리하기 위해 넣어. 그것을 잘 사용, 때문에 그것은 하나님에서. 그는 \"administro.\"라고 덧붙였다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
