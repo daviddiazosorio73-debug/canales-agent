@@ -40,7 +40,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-14T12:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Thunderstorms at the mine: What Peruvian regulations require #shorts",
+        "description": "In summary: Supreme Decree 024-2016-EM (Art. 382) requires a thunderstorm protection system with detection and warning, lightning rods and adequate shelters; Art. 287 calls for avoiding the handling of explosives during thunderstorms. Thunderstorms at the mine: What the standard requires 📚 Official sources:\n• Supreme Decree No. 024-2016-EM, Occupational Health and Safety Regulations in Mining (El Peruano, July 28, 2016): https://busquedas.elperuano.pe/dispositivo/NL/1409579-1 Educational content: this does not replace your company's mandatory training or procedures. Narration with synthesized voice. D.E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "Tempestade elétrica na mina: o que exige a regulamentação peruana #shorts",
+        "description": "Em resumo: o DS 024-2016-EM (art. 382) exige um sistema de proteção contra tempestades elétricas com detecção e alerta, para-raios e abrigos adequados; o art. 287 determina que se evite manusear explosivos durante tempestades. Tempestades elétricas na mina: o que a norma exige 📚 Fontes oficiais:\n• Decreto Supremo Nº 024-2016-EM, Regulamento de Segurança e Saúde Ocupacional na Mineração (El Peruano, 28 de julho de 2016): https://busquedas.elperuano.pe/dispositivo/NL/1409579-1 Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintetizada. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "عاصفة رعدية في المنجم: ما تنص عليه اللوائح البيروفية #shorts",
+        "description": "باختصار: ينص المرسوم التشريعي رقم 024-2016-EM (المادة 382) على ضرورة وجود نظام للحماية من العواصف الرعدية مع خاصية الكشف والإنذار، ومانعات صواعق وملاجئ مناسبة؛ وتنص المادة 287 على ضرورة تجنب التعامل مع المتفجرات في حالة حدوث عواصف. العواصف الرعدية في المنجم: ما تتطلبه اللائحة 📚 المصادر الرسمية:\n• المرسوم الأعلى رقم 024-2016-EM، لائحة السلامة والصحة المهنية في مجال التعدين (صحيفة إل بيروانو، 28 يوليو 2016): https://busquedas.elperuano.pe/dispositivo/NL/1409579-1 المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة د. إ. بنتاغونو المساهمة"
+      },
+      "zh-Hans": {
+        "title": "矿区雷暴：秘鲁法规的要求 #shorts",
+        "description": "总之：DS 024-2016-EM（第382条）要求建立雷暴防护系统，包括探测和警报、避雷针以及适当的避难所；第287条要求在雷暴天气下避免操作爆炸物。矿山雷暴：标准要求 📚 官方来源：\n• 第 024-2016-EM 号最高法令，《采矿业职业安全与健康条例》（《秘鲁人报》，2016 年 7 月 28 日）： https://busquedas.elperuano.pe/dispositivo/NL/1409579-1 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A."
+      },
+      "ko": {
+        "title": "광산 내 뇌우: 페루 규정에서 요구하는 사항 #shorts",
+        "description": "요약: DS 024-2016-EM(제382조)은 감지 및 경보, 피뢰침 및 적절한 대피소를 갖춘 낙뢰 보호 시스템을 요구하며, 제287조는 폭풍우 시 폭발물을 취급하지 말 것을 요구합니다. 광산 내 뇌우: 규정에서 요구하는 사항 📚 공식 출처:\n• 최고령 제024-2016-EM호, 광업 부문 산업안전보건 규정(El Peruano, 2016년 7월 28일): https://busquedas.elperuano.pe/dispositivo/NL/1409579-1 교육 콘텐츠: 본 콘텐츠는 필수 교육이나 귀사의 절차를 대체하지 않습니다. 합성 음성 내레이션. D. E. 펜타고노 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -51,7 +73,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "lightning storm over mountains"
-      }
+      },
+      "texto_en": "The rains are coming to the highlands, and with them, thunderstorms. In an open-pit mine, that can't be improvised.",
+      "texto_pt": "As chuvas chegam à serra e, com elas, as tempestades elétricas. Em uma mina a céu aberto, isso não se improvisa.",
+      "texto_ar": "تهطل الأمطار على الجبال، ويصاحبها العواصف الرعدية. في منجم مكشوف، لا يمكن الارتجال في مثل هذه الأمور.",
+      "texto_zh": "雨水降临山区，雷暴也随之而来。在露天矿场，这种情况无法临时应对。",
+      "texto_ko": "산간 지역에 비가 내리고, 그와 함께 천둥번개가 칩니다. 노천 광산에서는 즉흥적으로 대처할 수 없습니다."
     },
     {
       "id": "mensaje",
@@ -60,7 +87,19 @@
       "emocion": "agil",
       "visual": {
         "query": "mining truck open pit cloudy sky"
-      }
+      },
+      "texto_en": "The Occupational Health and Safety Regulations for Mining, Supreme Decree 024 of 2016, in Article 382, require the installation of a system to protect personnel and facilities against thunderstorms, with detection and warning equipment, lightning rods and suitable shelters. And for explosives, it calls for avoiding handling them in the presence of thunderstorms. If the alert sounds, follow your company's procedure and go to the shelter. This does not replace your mandatory training.",
+      "texto_pt": "O Regulamento de Segurança e Saúde Ocupacional na Mineração, Decreto Supremo nº 024 de 2016, em seu artigo 382, determina a instalação de um sistema de proteção de pessoal e instalações contra tempestades elétricas, com equipamentos de detecção e alerta, para-raios e abrigos adequados. E, no caso de explosivos, recomenda-se evitar seu manuseio na presença de tempestades. Se o alarme soar, siga o procedimento da sua empresa e vá para o abrigo. Isso não substitui seu treinamento obrigatório.",
+      "texto_ar": "تنص اللائحة التنظيمية للسلامة والصحة المهنية في مجال التعدين، المرسوم الأعلى رقم صفر وأربعة وعشرين لعام ألفين وستة عشر، في مادتها الثالثة والثمانين بعد المائتين، على تركيب نظام لحماية الأفراد والمرافق من العواصف الرعدية، مع معدات للكشف والإنذار، وعواصم صواعق وملاجئ مناسبة. وفيما يتعلق بالمتفجرات، يطلب تجنب التعامل معها في حالة وجود عواصف رعدية. إذا انطلق الإنذار، فاتبع إجراءات شركتك وانتقل إلى الملجأ. هذا لا يحل محل تدريبك الإلزامي.",
+      "texto_zh": "《矿山职业安全与健康条例》，即 2016 年第 024 号最高法令，其第三百八十二条规定，必须安装一套保护人员和设施免受雷暴侵害的系统，该系统应配备探测和警报设备、避雷针以及适当的避难所。对于爆炸物，该条例要求在雷暴天气下避免对其进行操作。 如果警报响起，请遵循您所在公司的程序，前往避难所。这不能替代您的必修培训。",
+      "texto_ko": "광업 분야의 산업안전보건 규정인 2016년 1월 24일자 최고령 제382조는 번개 발생 시 인력과 시설을 보호하기 위한 시스템을 설치하도록 규정하고 있으며, 여기에는 감지 및 경보 장비, 피뢰침 및 적절한 대피소가 포함됩니다. 그리고 폭발물에 대해서는 폭풍우가 있을 때 취급을 피하라고 규정하고 있습니다. 경보가 울리면 회사 절차에 따라 대피소로 이동하세요. 이 내용은 필수 교육을 대체하지 않습니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
