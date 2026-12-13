@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-13 05:47 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-13 09:12 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -11,28 +11,28 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
 | vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | — | — |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Escuchaban al profeta como a un cantante… y no cambiaban 🎤 #](https://youtube.com/shorts/Z8q41jbDEGE)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: El día que Moisés tuvo que decir: ya no traigan más ofrendas](https://youtube.com/shorts/YEXIoWYrqNY)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: ¿Se acabó el don de profecía? La Biblia responde 📜 #shorts](https://youtube.com/shorts/wqKGQuNxB4Q)
+**Escuchar:** [Short: La lluvia temprana y la tardía 🌧️ #shorts](https://youtube.com/shorts/eLeamvoAt2U)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: O dom de profecia acabou? A Bíblia responde 📜 #shorts](https://youtube.com/shorts/A81PTkakWOY)
+**Escuchar:** [Short: A chuva temporã e a serôdia 🌧️ #shorts](https://youtube.com/shorts/ywB1SnVlTr8)
 
 ## Top 10 Redes Sociales
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| dom 06 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) | [fijar](https://studio.youtube.com/video/crMv1sEikuo/comments) | [editar](https://studio.youtube.com/video/crMv1sEikuo/edit) | [revisar](https://studio.youtube.com/video/crMv1sEikuo/translations) | sí |
-| dom 13 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/MrxAQMipiQw) | [fijar](https://studio.youtube.com/video/MrxAQMipiQw/comments) | [editar](https://studio.youtube.com/video/MrxAQMipiQw/edit) | — | sí |
+| dom 13 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/MrxAQMipiQw) | [fijar](https://studio.youtube.com/video/MrxAQMipiQw/comments) | [editar](https://studio.youtube.com/video/MrxAQMipiQw/edit) | [revisar](https://studio.youtube.com/video/MrxAQMipiQw/translations) | sí |
+| dom 13 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/AEMrF8DnXbA) | [fijar](https://studio.youtube.com/video/AEMrF8DnXbA/comments) | [editar](https://studio.youtube.com/video/AEMrF8DnXbA/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/MrxAQMipiQw) · [Short: El #1 con más likes de América esta semana 🏆 #shorts](https://youtube.com/shorts/pTDEu9H5ATM)
+**Escuchar:** [largo: Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/AEMrF8DnXbA) · [Short: El #1 con más likes de América esta semana 🏆 #shorts](https://youtube.com/shorts/pTDEu9H5ATM)
 
 ## Cryptuline · Salud con ciencia
 
@@ -42,7 +42,7 @@ Sin videos largos publicados esta semana.
 | mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | — | sí |
 | vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) · [Short: Antes de probar espirulina: 3 preguntas para tu médico #shor](https://youtube.com/shorts/pOzdD8o8YtA)
+**Escuchar:** [largo: Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) · [Short: Tu cuerpo: ¿propiedad o encargo? Espirulina, colesterol y fe](https://youtube.com/shorts/K93OUzap1Rc)
 
 ## Salud por el buen comer
 
