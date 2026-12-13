@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-15T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What is the gift of prophecy for, according to Paul? 🧱 #shorts",
+        "description": "1 Corinthians 14:3 says that the one who prophesies speaks for edification, exhortation, and consolation, and Ephesians 4:11–12 includes prophets among the gifts for building up the church. Ephesians 4:11–12; 1 Corinthians 14:3 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Para que serve o dom da profecia, segundo Paulo 🧱 #shorts",
+        "description": "1 Coríntios 14:3 diz que aquele que profetiza fala para edificação, exortação e consolo, e Efésios 4:11-12 inclui os profetas entre os dons para edificar a igreja. Efésios 4:11-12; 1 Coríntios 14:3 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "ما فائدة موهبة النبوة، وفقًا لبولس الرسول 🧱 #shorts",
+        "description": "تقول رسالة كورنثوس الأولى 14: 3 إن من يتنبأ يتكلم للبنيان والوعظ والعزاء، وترسالة أفسس 4: 11-12 تذكر الأنبياء ضمن المواهب لبناء الكنيسة. أفسس 4: 11-12؛ كورنثوس الأولى 14: 3 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "根据保罗的说法，预言的恩赐有何作用🧱 #shorts",
+        "description": "哥林多前书 14:3 说，作先知讲道的，是对人说，为要造就、劝勉、安慰人；以弗所书 4:11-12 将先知列为造就教会的恩赐之一。以弗所书 4:11-12；哥林多前书 14:3 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "바울에 따르면 예언의 은사는 무엇에 유용합니까? 🧱 #shorts",
+        "description": "고린도전서 14장 3절은 예언하는 자는 권면과 위로를 위해 말한다고 말하며, 에베소서 4장 11~12절은 교회를 세우기 위한 은사들 가운데 예언자들을 포함하고 있습니다. 에베소서 4:11-12; 고린도전서 14:3 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "brick wall being built"
-      }
+      },
+      "texto_en": "Paul explains in three words what the gift of prophecy is for.",
+      "texto_pt": "Paulo explica em três palavras para que serve o dom da profecia.",
+      "texto_ar": "يشرح بولس في ثلاث كلمات ما هي فائدة موهبة النبوة.",
+      "texto_zh": "保罗用三个词解释了先知恩赐的用途。",
+      "texto_ko": "바울은 예언의 은사가 무엇에 유용한지 세 단어로 설명합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "friends encouraging each other silhouette"
-      }
+      },
+      "texto_en": "Today's topic in lesson twelve is “The Gifts of the Spirit.” In Ephesians 4:11–12, Paul says that Christ appointed some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for the work of ministry, for building up the body of Christ. And in 1 Corinthians 14:3, he summarizes the function of the prophetic gift: The one who prophesies speaks to people for their strengthening, encouragement and comfort. To edify, encourage and comfort. This is how God speaks to his church. He comments on \"Edification.\"",
+      "texto_pt": "O tema de hoje na lição doze é \"Os dons do Espírito\". Em Efésios 4, 11 e 12, Paulo diz que Cristo constituiu alguns apóstolos, outros profetas, outros evangelistas, outros pastores e mestres, a fim de aperfeiçoar os santos para a obra do ministério, para a edificação do corpo de Cristo. E em 1 Coríntios 14:3, ele resume a função do dom profético: o que profetiza fala aos homens para edificação, exortação e consolação. Edificar, encorajar e consolar. É assim que Deus fala à Sua Igreja. Comente \"Edificação\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"مواهب الروح\". في رسالة بولس الرسول إلى أهل أفسس الأصحاح الرابع، الآيات الحادية عشرة والثانية عشرة، يقول بولس إن المسيح عين بعضهم رسلًا، وبعضهم أنبياء، وبعضهم مبشرين، وبعضهم رعاة ومعلمين، لكي يكمل القديسين لعمل الخدمة، لبنيان جسد المسيح. وفي رسالة كورنثوس الأولى الإصحاح الرابع عشر، الآية الثالثة، يلخص وظيفة موهبة النبوة: أما الذي يتنبأ فيُكلِّم الناس للبنيان والوعظ والعزاء. البناء والتشجيع والتعزية. هكذا يتكلم الله إلى كنيسته. علق على كلمة \"بناء\".",
+      "texto_zh": "今天第十二课的主题是“圣灵的恩赐”。在《以弗所书》第四章第十一节和第十二节中，保罗说，基督设立了一些人作使徒，另一些人作先知，另一些人作传福音的，另一些人作牧师和教师，为要成全圣徒，各尽其职，建立基督的身体。 在哥林多前书第十四章第三节中，他总结了先知恩赐的作用：作先知讲道的就是与人说话，叫人得益处，得劝勉，得安慰。造就、劝勉和安慰。这就是神对祂教会的说话方式。请谈谈“劝勉”这一点。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '영의 은사'입니다. 에베소서 4장 11절과 12절에서 바울은 그리스도께서 어떤 사람들을 사도로, 어떤 사람들을 선지자로, 어떤 사람들을 복음 전하는 자로, 어떤 사람들을 목사와 교사로 세우셔서 성도들을 온전케 하여 봉사의 일을 하게 하시고 그리스도의 몸을 세우게 하셨다고 말합니다. 그리고 고린도전서 14장 3절에서 예언의 은사의 기능을 요약합니다. 예언하는 자는 교훈과 권면과 위로를 위하여 사람들에게 말합니다. 세우고, 격려하고, 위로합니다. 이것이 하나님께서 당신의 교회에 말씀하시는 방식입니다. \"교훈\"에 대해 설명해 주십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
