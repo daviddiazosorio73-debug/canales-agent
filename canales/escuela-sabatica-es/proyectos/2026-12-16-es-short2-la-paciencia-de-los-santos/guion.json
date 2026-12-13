@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-16T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Two marks of God's people at the end 🔖 #shorts",
+        "description": "Revelation 14:12 describes the saints of the end as those who keep the commandments of God and the faith of Jesus. Revelation 14:12 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Duas marcas do povo de Deus no fim dos tempos 🔖 #shorts",
+        "description": "Apocalipse 14:12 descreve os santos do fim como aqueles que guardam os mandamentos de Deus e a fé em Jesus. Apocalipse 14:12 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "علامتان لشعب الله في آخر الزمان 🔖 #shorts",
+        "description": "يصف سفر الرؤيا 14: 12 قديسي الأيام الأخيرة بأنهم الذين يحفظون وصايا الله وإيمان يسوع. رؤيا يوحنا 14: 12 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "末世神之子民的两大标志🔖 #shorts",
+        "description": "启示录 14:12 将末世的圣徒描述为那些遵守神的诫命和对耶稣的信仰的人。启示录 14:12 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "말세의 하나님의 백성의 두 가지 표징 🔖 #shorts",
+        "description": "요한계시록 14장 12절은 마지막 때의 성도들을 하나님의 계명과 예수님을 믿는 믿음을 지키는 자들로 묘사합니다. 요한계시록 14:12 1분 안식일학교 영상을 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "stone tablets ancient carved"
-      }
+      },
+      "texto_en": "The Book of Revelation describes God's people at the end with only two characteristics.",
+      "texto_pt": "O Apocalipse descreve o povo de Deus do fim dos tempos com apenas duas características.",
+      "texto_ar": "يصف سفر الرؤيا شعب الله في النهاية بصفَتين فقط.",
+      "texto_zh": "《启示录》仅用两个特征来描述末世的上帝子民。",
+      "texto_ko": "요한계시록은 마지막 때의 하나님의 백성을 단 두 가지 특징으로 묘사합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "person walking on long road at sunrise"
-      }
+      },
+      "texto_en": "Today's topic in Lesson 12 is \"The Remnant of the Last Days.\" After the messages of the three angels, Revelation 14:12 says: Here is the patience of the saints, those who keep the commandments of God and the faith of Jesus. Two hallmarks. Keeping God's commandments, that is, obeying out of love. And to have the faith of Jesus, that is, to trust in Him as He trusted in the Father. It is not obedience without faith, nor faith without obedience. And all with patience, persevering to the end. Comment on “Patience.”",
+      "texto_pt": "O tema de hoje na lição doze é \"O remanescente do tempo do fim\". Após as mensagens dos três anjos, Apocalipse 14:12 diz: \"Aqui está a paciência dos santos, os que guardam os mandamentos de Deus e a fé de Jesus.\" Duas características. Guardar os mandamentos de Deus, ou seja, obedecer por amor. E ter a fé de Jesus, ou seja, confiar Nele como Ele confiou no Pai. Não é obediência sem fé, nem fé sem obediência. E tudo com paciência, perseverando até o fim. Comente \"Paciência\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"بقية شعب الله في زمن النهاية\". بعد رسائل الملائكة الثلاثة، يقول سفر الرؤيا الإصحاح الرابع عشر، الآية الثانية عشرة: \"هَهُنا صَبْرُ الْقِدِّيسِينَ الَّذِينَ يَحْفَظُونَ أَوْامِرَ اللهِ وَإِيمَانَ يَسُوعَ\". علامتان. حفظ وصايا الله، أي الطاعة بدافع المحبة. والتمتع بإيمان يسوع، أي الثقة به كما وثق هو بالآب. ليست طاعةً بدون إيمان، ولا إيمانًا بدون طاعة. وكل ذلك بصبر، ومثابرة حتى النهاية. علّق على \"الصبر\".",
+      "texto_zh": "今天第十二课的主题是“末世的余民”。在三位天使的信息之后，启示录第十四章第十二节说：在这里有忍耐的圣徒，就是那守神诫命和有耶稣的信的。两个标志。遵守神的诫命，即出于爱而顺服。以及拥有耶稣的信心，也就是说，像祂信赖父一样信赖祂。没有信心的顺服不是顺服，没有顺服的信心也不是信心。 一切都要耐心，坚持到最后。评论“耐心”。",
+      "texto_ko": "제12과에서 오늘 다룰 주제는 \"말세의 남은 자\"입니다. 세 천사의 메시지 이후 요한계시록 14장 12절은 이렇게 말합니다. \"성도들의 인내가 여기 있는 것이니, 그들은 하나님의 계명과 예수님을 믿는 믿음을 지키는 자들이라.\" 두 가지 특징. 하나님의 계명을 지키는 것, 즉 사랑으로 순종하는 것. 그리고 예수님의 믿음을 갖는 것, 즉 예수님께서 아버지 하나님을 신뢰하셨던 것처럼 그분을 신뢰하는 것입니다. 믿음 없는 순종도, 순종 없는 믿음도 아닙니다. 그리고 모든 것을 인내하며 끝까지 견딥니다. '인내'에 대해 의견을 남겨주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
