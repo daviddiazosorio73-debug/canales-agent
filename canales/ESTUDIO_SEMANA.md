@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-13 03:04 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-13 05:47 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -30,8 +30,9 @@ Sin videos largos publicados esta semana.
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
 | dom 06 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) | [fijar](https://studio.youtube.com/video/crMv1sEikuo/comments) | [editar](https://studio.youtube.com/video/crMv1sEikuo/edit) | [revisar](https://studio.youtube.com/video/crMv1sEikuo/translations) | sí |
+| dom 13 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/MrxAQMipiQw) | [fijar](https://studio.youtube.com/video/MrxAQMipiQw/comments) | [editar](https://studio.youtube.com/video/MrxAQMipiQw/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) · [Short: El #1 con más likes de América esta semana 🏆 #shorts](https://youtube.com/shorts/pTDEu9H5ATM)
+**Escuchar:** [largo: Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/MrxAQMipiQw) · [Short: El #1 con más likes de América esta semana 🏆 #shorts](https://youtube.com/shorts/pTDEu9H5ATM)
 
 ## Cryptuline · Salud con ciencia
 
