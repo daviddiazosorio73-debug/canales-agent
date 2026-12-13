@@ -13,13 +13,16 @@
   "MrxAQMipiQw",
   "AEMrF8DnXbA",
   "ok56KBgq6NA",
-  "B2kALxZ4-gI"
+  "B2kALxZ4-gI",
+  "oZus3l5Jv8g"
  ],
  "enlazados": [
   "MrxAQMipiQw>AEMrF8DnXbA",
   "AEMrF8DnXbA>fin",
   "AEMrF8DnXbA>ok56KBgq6NA",
   "ok56KBgq6NA>B2kALxZ4-gI",
-  "B2kALxZ4-gI>fin"
+  "B2kALxZ4-gI>fin",
+  "B2kALxZ4-gI>oZus3l5Jv8g",
+  "oZus3l5Jv8g>fin"
  ]
 }
