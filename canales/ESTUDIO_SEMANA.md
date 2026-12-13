@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-12 19:28 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-12 19:30 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -29,8 +29,7 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| sáb 05 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/KwgdbJW9Koc) | [fijar](https://studio.youtube.com/video/KwgdbJW9Koc/comments) | [editar](https://studio.youtube.com/video/KwgdbJW9Koc/edit) | [revisar](https://studio.youtube.com/video/KwgdbJW9Koc/translations) | sí |
-| sáb 05 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/xQLeTuABaIA) | [fijar](https://studio.youtube.com/video/xQLeTuABaIA/comments) | [editar](https://studio.youtube.com/video/xQLeTuABaIA/edit) | — | sí |
+| sáb 05 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/xQLeTuABaIA) | [fijar](https://studio.youtube.com/video/xQLeTuABaIA/comments) | [editar](https://studio.youtube.com/video/xQLeTuABaIA/edit) | [revisar](https://studio.youtube.com/video/xQLeTuABaIA/translations) | sí |
 | dom 06 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/dHih30FQl5M) | [fijar](https://studio.youtube.com/video/dHih30FQl5M/comments) | [editar](https://studio.youtube.com/video/dHih30FQl5M/edit) | — | sí |
 | dom 06 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/crMv1sEikuo) | [fijar](https://studio.youtube.com/video/crMv1sEikuo/comments) | [editar](https://studio.youtube.com/video/crMv1sEikuo/edit) | — | sí |
 
