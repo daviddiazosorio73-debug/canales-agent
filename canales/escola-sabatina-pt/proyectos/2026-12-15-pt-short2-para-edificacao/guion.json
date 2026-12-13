@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-15T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What is the gift of prophecy for, according to Paul? 🧱 #shorts",
+        "description": "1 Corinthians 14:3 says that whoever prophesies speaks for edification, exhortation, and consolation, and Ephesians 4:11-12 includes prophets among the gifts for building up the church. Ephesians 4:11-12; 1 Corinthians 14:3 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "ما هي هدية النبوءة، وفقا لبول #shorts",
+        "description": "1 Corinthians 14:3 says that whatever prophesys speaks for edification, exhortation, and consolation, and Ephesians 4:11-12 includes the prophets among the gifts to build the church.\n\nEphesians 4:11-12; 1 Corinthians 14:3\n\nوقّعْ للمزيد من مدرسةِ ساباتينا في دقيقةِ واحدة. الغضب مع صوت اصطناعي #"
+      },
+      "zh-Hans": {
+        "title": "保罗说,预言的天赋是为了什么 #shorts",
+        "description": "1 哥林多14:3说,无论谁预言主张教化,劝导,安慰,而以弗所4:11-12将先知包括在建造教堂的礼物中.\n\n以弗派4:11-12; 1 哥林多派14:3\n\n一分钟后报名参加更多的萨巴蒂纳学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "Paul에 따라 prophecy의 선물은 무엇입니까? #shorts",
+        "description": "1 Corinthians 14 : 3은 누구든지 prophesys가 정정, exhortation 및 consolation에 대해 말하고 Ephesians 4 : 11-12는 교회를 구축하기 위해 선물 중 prophets를 포함합니다.\n\n에베소서 4:11-12; 1 코린도서 14:3\n\n1 분에 Sabatina 학교에 가입하십시오. 합성 음성과 비교. #짧은"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "brick wall being built"
-      }
+      },
+      "texto_en": "Paul explains in three words what the gift of prophecy is for.",
+      "texto_ar": "يشرح بولس الرسول في ثلاث كلمات ما هي فائدة موهبة النبوة.",
+      "texto_zh": "保罗用三个字解释预言的天赋是为了什么.",
+      "texto_ko": "Paul은 prophecy의 선물이 무엇인지 세 단어에서 설명합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "friends encouraging each other silhouette"
-      }
+      },
+      "texto_en": "Today's topic in Lesson 12 is \"The Gifts of the Spirit.\" In Ephesians 4:11-12, Paul says that Christ appointed some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for the work of ministry, for building up the body of Christ. And in 1 Corinthians 14:3, it summarizes the function of the prophetic gift: the one who prophesies speaks to people, building them up, encouraging them, and comforting them. To edify, encourage, and comfort. This is how God speaks to His Church. Comment on \"Edification.\"",
+      "texto_ar": "وموضوع اليوم في الدرس الثاني عشر هو &quot; هدايا الروح &quot; . وفي الفيفسيين أربعة، أحد عشر، واثنتي عشرة، يقول بول إن المسيح منح البعض للمربصات، والبعض إلى الأنصار، والبعض الآخر إلى الإنجيليين، والبعض الآخر إلى القساوسة والمعلمين، بغية تحسين القديسين لأداء خدمتهم، من أجل تحسين جسد المسيح. وفي أول كورينثيين أربعة عشر، ثلاثة، يوجز وظيفة الهدية النبوءية: هو أن النبوءة يتحدث إلى الرجال، البناء، الهز، والراحة. بناء وتشجيع وانطلاق. لذا الله يتحدث إلى كنيسته Comment ‘Edification’.",
+      "texto_zh": "今天的课程12的主题是 \" 精神的礼物 \" 。 在以弗所四世,十一世,十二世中,保罗说,基督授予使徒一些,先知一些,福音者一些,牧师和教师一些,以期改善圣徒的功劳,使基督的身体化. 在第一科林斯十四,三中,总结了先知天赋的功能:预言者对人说话,建立,劝导,安慰. 建设,鼓励和操纵. 故神语其教. 评论 \" 多样化 \" 。",
+      "texto_ko": "오늘 수업 12의 주제는 \"영의 선물\"입니다. Ephesians 4, eleven 및 12, Paul은 그리스도가 사도들에게 몇 가지를 부여한다고 말하며, 다른 사람들이 전도자들과 교사들에게 전도자들을 초대하고, 그들의 봉사의 성과에 대한 성도의 개선과 함께 그리스도의 몸의 정체를 위해. 그리고 첫 번째 Corinthians에서 14, 세, prophetic 선물의 기능을 요약 : 그는 자기가 남자에게 말하고, 건물, exhorting 및 안락. 빌드, 격려 및 콘솔. 그래서 하나님은 그의 교회에 말씀. 댓글 ‘Edification’."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
