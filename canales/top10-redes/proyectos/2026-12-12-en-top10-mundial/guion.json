@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-13T11:30:00Z",
   "siguiente_parada": "",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-13T06:48:39Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -79,7 +79,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "We toured Oceania, Asia, Africa, Europe and the Americas. Now, the ranking that brings it all together: this week's global Top 10. This week in the World, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over eight hundred and ninety-eight million views. But only one took number one. Welcome to Top 10 Social Media, the World edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Five continents, one week, and only three spots per list to make it here. We toured Oceania, Asia, Africa, Europe and the Americas, and now comes the ranking that brings it all together: this week's global Top 10. The thirty videos in this countdown add up to over eight hundred and ninety-eight million views. There are Hollywood studios, a tech giant, music from India, and tiny channels with only a few thousand subscribers standing next to all of them. Welcome to Top 10 Social Media, the World edition, week fifty. Today: the ten most viewed, the ten most commented and the ten most liked videos on the planet. Stay with us, because the number ones will surprise you.",
       "tarjeta": {
         "titulo": "TOP 10 · THE WORLD",
         "sub": "Week 50"
@@ -89,7 +89,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The world rules: the top three of every list from every continent compete here, the same videos and the same numbers from this Sunday's world tour. One video per creator on each list. Every number comes from the official YouTube API. Let's go.",
+      "texto": "The world rules, quick and clear. The top three of every list from every continent compete here: the same videos and the same numbers from this Sunday's world tour, with each continent's cutoff on Saturday at eleven fifty-nine p.m., local time. One video per creator on each list. Every number comes from the official YouTube API. Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -101,7 +101,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. In position number ten, Cairo Machado, with “He Cut My Son's Orange Branch So I Built This”. Over twenty-two million views. And get this: it's a channel with about sixty-three thousand subscribers, playing in the big leagues this week. A Short of just fifty-six seconds.",
+      "texto": "We open with the ten most viewed videos in the world. At number ten, Cairo Machado, a channel with about sixty-three thousand five hundred subscribers. A fifty-six second Short with over twenty-two million, three hundred thousand views. Remember that name.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -110,7 +110,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number nine, 1RBLXray, with “The Loud Friend”. Over twenty-two million views. It has the best engagement rate on this list: one out of every hundred viewers liked or commented. It also has over seven thousand comments."
+      "texto": "Number nine, 1RBLXray. Over twenty-two million, nine hundred thousand views, and more than seven thousand four hundred comments."
     },
     {
       "id": "v08",
@@ -118,7 +118,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number eight, from Australia, Double Trouble Squad, with “Christmas is coming”. Over twenty-eight million views. A Short of just seven seconds. It got there in just two days."
+      "texto": "Number eight, from Australia, Double Trouble Squad, with a Short that lasts just seven seconds. Seven seconds, and over twenty-eight million, four hundred thousand views."
     },
     {
       "id": "v07",
@@ -126,7 +126,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number seven, from United States, Warner Bros., with “Godzilla x Kong: Supernova Official Teaser Trailer”. Over thirty million views. It also has over twenty-two thousand comments."
+      "texto": "Number seven, from the United States, Warner Bros. Over thirty million, seven hundred thousand views, and more than twenty-two thousand five hundred comments. We will see this one again."
     },
     {
       "id": "v06",
@@ -134,7 +134,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number six, BullyJuice, with a video posted three days ago. Over thirty-four million views. A Short of just forty-one seconds. It also has three hundred and thirty-nine comments."
+      "texto": "Number six, BullyJuice, the number one in the Americas. A forty-one second Short with over thirty-four million, two hundred thousand views."
     },
     {
       "id": "v05",
@@ -142,7 +142,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number five, Beautiful Animation, with “It was a hot summer night.. until the power cut..”. Over thirty-nine million views. And get this: it's a channel with about twenty-three thousand subscribers, playing in the big leagues this week. A Short of just thirty-six seconds."
+      "texto": "Number five, Beautiful Animation, a channel with only about twenty-three thousand subscribers. A thirty-six second Short that passed thirty-nine million, five hundred thousand views. A small channel playing in the big leagues."
     },
     {
       "id": "v04",
@@ -150,7 +150,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number four, SEEDPIT Official, with “Kevin stole the blanket”. Over fifty-seven million views. A Short of just thirty-nine seconds. It also has over one thousand comments."
+      "texto": "Number four, SEEDPIT Official. A thirty-nine second Short with over fifty-seven million, nine hundred thousand views and more than three hundred and thirty-two thousand likes. And now, the podium."
     },
     {
       "id": "v03",
@@ -158,7 +158,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, TêteàClaques , with a video posted four days ago. Over seventy million views. And get this: it's a channel with about seventy-one thousand subscribers, playing in the big leagues this week. A Short of just fourteen seconds.",
+      "texto": "The bronze medal goes to TêteàClaques, a French-language channel with about seventy-one thousand nine hundred subscribers. A Short of just fourteen seconds, and over seventy million, seven hundred thousand views. Fourteen seconds that crossed the world.",
       "capitulo": "The podium"
     },
     {
@@ -167,7 +167,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, Google, with “2026 Year in Search”. Over one hundred and four million views. It also has over four thousand comments."
+      "texto": "The silver medal goes to Google. Over one hundred and four million views. A giant number. But one video went even higher."
     },
     {
       "id": "v01",
@@ -175,7 +175,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most viewed, from India, Bhansali Music, with a video posted two days ago. Over one hundred and sixteen million views. It was the fastest-growing video on this list: about one million, six hundred thousand views per hour. It got there in just two days."
+      "texto": "And the most viewed video in the world this week is... from India, Bhansali Music. Over one hundred and sixteen million views in just two days. It was the fastest-growing video on this list: about one million, six hundred thousand views per hour. And it was trending in fourteen countries. Congratulations, Bhansali Music!"
     },
     {
       "id": "c10",
@@ -183,7 +183,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. At number ten, Aphmau Diaries, with “Who Are You?... MyStreet: Faded Memories Ep.1”. Over eleven thousand comments. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. A video over fifty-seven minutes long, and people still stayed to watch.",
+      "texto": "Now, the conversation: the ten most commented videos in the world. At number ten, Aphmau Diaries, with a video over fifty-seven minutes long. More than eleven thousand six hundred comments.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -192,7 +192,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number nine, from United States, IGN, with “The Witcher 4 - Official Story Trailer The Game Awards 2026”. Over twelve thousand comments. It got there in just two days. It also has over seven point four million views."
+      "texto": "Number nine, from the United States, IGN. Over twelve thousand comments, and more than seven million, four hundred thousand views."
     },
     {
       "id": "c08",
@@ -200,7 +200,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number eight, from India, Techno Gamerz, with “We bought our first house gta 6 gameplay”. Over fifteen thousand comments. A video over sixty-three minutes long, and people still stayed to watch. It also has over eight point nine million views."
+      "texto": "Number eight, from India, Techno Gamerz, with a video over one hour long. More than fifteen thousand two hundred comments."
     },
     {
       "id": "c07",
@@ -208,7 +208,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number seven, from United Kingdom, Could You Survive History?, with “GTA 6 is DYING already? Rockstar is Panicking”. Over sixteen thousand comments. And get this: it's a channel with about sixteen thousand subscribers, playing in the big leagues this week. It also has over two point six million views."
+      "texto": "Number seven, from the United Kingdom, Could You Survive History?, a channel with only about sixteen thousand subscribers. Over sixteen thousand two hundred comments, on a video of almost twelve minutes. Nearly one comment for every subscriber."
     },
     {
       "id": "c06",
@@ -216,7 +216,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number six, Claws London, with “How to handle your picky client with kindness”. Over sixteen thousand comments. And get this: it's a channel with about ten thousand subscribers, playing in the big leagues this week. It also has over nine point eight million views."
+      "texto": "Number six, Claws London, a channel with about ten thousand three hundred subscribers. Over sixteen thousand eight hundred comments, and more than three hundred and seventy-eight thousand likes."
     },
     {
       "id": "c05",
@@ -224,7 +224,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number five, from India, Maddock Films, with a video posted five days ago. Over eighteen thousand comments. It also has over twenty-one million views."
+      "texto": "Number five, from India, Maddock Films. Over eighteen thousand four hundred comments, and more than twenty-one million, three hundred thousand views."
     },
     {
       "id": "c04",
@@ -232,7 +232,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number four, from Switzerland, Emma Boujee, with “Pink bathroom makeover”. Over nineteen thousand comments. A Short of just thirty-four seconds. It also has over seven point eight million views."
+      "texto": "Number four, from Switzerland, Emma Boujee. A thirty-four second Short with over nineteen thousand six hundred comments."
     },
     {
       "id": "c03",
@@ -240,7 +240,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, from United States, Warner Bros., with “Godzilla x Kong: Supernova Official Teaser Trailer”. Over twenty-two thousand comments. It also has over thirty million views."
+      "texto": "The bronze medal, from the United States, Warner Bros., back again. Over twenty-two thousand five hundred comments."
     },
     {
       "id": "c02",
@@ -248,7 +248,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, from India, Bhansali Music, with a video posted two days ago. Over thirty thousand comments. It was the fastest-growing video on this list: about one million, six hundred thousand views per hour. It got there in just two days."
+      "texto": "The silver medal, from India, Bhansali Music, the most viewed video in the world. Over thirty thousand five hundred comments. But number one is far ahead."
     },
     {
       "id": "c01",
@@ -256,7 +256,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And finally, number one most commented, from United States, Paramount Pictures, with “Sonic the Hedgehog 4 Official Trailer 2027 movie”. Over fifty-five thousand comments. It also has over seventeen million views."
+      "texto": "And the most commented video in the world is... from the United States, Paramount Pictures. Over fifty-five thousand three hundred comments. Number one in comments in the Americas, and now number one in the world."
     },
     {
       "id": "l10",
@@ -264,7 +264,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. In position number ten, Cairo Machado, with “He Cut My Son's Orange Branch So I Built This”. Over three hundred and fourteen thousand likes. And get this: it's a channel with about sixty-three thousand subscribers, playing in the big leagues this week. A Short of just fifty-six seconds.",
+      "texto": "And the last list: the ten most liked videos in the world. At number ten, Cairo Machado, closing the circle. Over three hundred and fourteen thousand likes.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -273,7 +273,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number nine, 1RBLXray, with “The Loud Friend”. Over three hundred and twenty-seven thousand likes. It also has over twenty-two million views."
+      "texto": "Number nine, 1RBLXray, also on two lists. Over three hundred and twenty-seven thousand likes."
     },
     {
       "id": "l08",
@@ -281,7 +281,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number eight, butter blox, with “The Birthday”. Over three hundred and sixty thousand likes. It also has over eleven million views."
+      "texto": "Number eight, butter blox. Over three hundred and sixty thousand likes."
     },
     {
       "id": "l07",
@@ -289,7 +289,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number seven, ai stories , with a video posted three days ago. Over three hundred and sixty-three thousand likes. It also has over ten million views."
+      "texto": "Number seven, ai stories. Over three hundred and sixty-three thousand likes, and more than ten million views."
     },
     {
       "id": "l06",
@@ -297,7 +297,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number six, from Finland, Brawl Stars, with “Ruby and Rey Love Story! Brawl Stars Animation”. Over three hundred and ninety-five thousand likes. It was the fastest-growing video on this list: about six hundred and thirty thousand views per hour. It got there in just one day."
+      "texto": "Number six, from Finland, Brawl Stars. Over three hundred and ninety-five thousand likes, and it was trending in thirty-two countries, more than any other video in this countdown."
     },
     {
       "id": "l05",
@@ -305,7 +305,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number five, superterr, with “Actor Mistakes That Made The Final Cut”. Over four hundred and twenty-three thousand likes. And get this: it's a channel with about seventy-five thousand subscribers, playing in the big leagues this week. It also has over fourteen million views."
+      "texto": "Number five, superterr, a channel with about seventy-five thousand subscribers. Over four hundred and twenty-three thousand likes."
     },
     {
       "id": "l04",
@@ -313,7 +313,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number four, from India, Babban AI 👨‍🍳, with a video posted three days ago. Over four hundred and forty-seven thousand likes. And get this: it's a channel with about one hundred and seventy thousand subscribers, playing in the big leagues this week. It also has over ten million views."
+      "texto": "Number four, from India, Babban AI. Over four hundred and forty-seven thousand likes. And the podium is incredibly close."
     },
     {
       "id": "l03",
@@ -321,7 +321,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, from India, FACT RADAR, with a video posted five days ago. Over four hundred and sixty-three thousand likes. It also has over sixteen million views."
+      "texto": "The bronze medal, from India, FACT RADAR. Over four hundred and sixty-three thousand likes."
     },
     {
       "id": "l02",
@@ -329,7 +329,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Snugbarn, with “Wants A Ride”. Over four hundred and eighty thousand likes. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. It also has over eight point four million views."
+      "texto": "The silver medal, Snugbarn. Over four hundred and eighty thousand likes on over eight million, four hundred thousand views. Just one video beat it."
     },
     {
       "id": "l01",
@@ -337,7 +337,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most liked, from United States, Paramount Pictures, with “Sonic the Hedgehog 4 Official Trailer 2027 movie”. Over four hundred and ninety-three thousand likes. It also has over seventeen million views."
+      "texto": "And the most liked video in the world is... once again, from the United States, Paramount Pictures. Over four hundred and ninety-three thousand likes. Number one in comments, number one in likes: the big winner of week fifty, across the whole planet."
     },
     {
       "id": "cierre",
