@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-16T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Elias thought he was alone. I wasn't. #shorts",
+        "description": "In 1 Kings 19:18 God tells Elijah that he keeps seven thousand believers, and Romans 11:5 says that there is also a remnant today according to the election of grace.\n\n1 Kings 19:14-18; Romans 11:4-5\n\nSign up for more Sabatina School in one minute. Narration with a synthetic voice. #shorts"
+      },
+      "ar": {
+        "title": "ظن (إلياس) أنه كان وحيداً لم أكن #shorts",
+        "description": "In 1 Kings 19:18 الرب يخبر (إيلايجا) أنه يحتفظ بـ7 آلاف مؤمنين و الرومان 11: 5 يقولون أن هناك أيضاً ذكرى اليوم\n\n1 Kings 19:14-18; Romans 11:4-5\n\nوقّعْ للمزيد من مدرسةِ ساباتينا في دقيقةِ واحدة. الغضب مع صوت اصطناعي #"
+      },
+      "zh-Hans": {
+        "title": "以利亚认为他是孤独的。 我没有。 #shorts",
+        "description": "在1国王 19: 18 神告诉以利亚,他保留了7000名信徒,罗马人11:5说,根据恩典的选举,今天也有一个残余.\n\n1 国王 19:14-18;罗马 11:4-5\n\n一分钟后报名参加更多的萨巴蒂纳学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "Elias 그는 혼자서 생각했다. 아니. #shorts",
+        "description": "에 1 왕 19:18 하나님은 7 천명의 신자들을 지키는 엘리야에게 말씀하며 로마인 11:5은 또한 은혜의 선거에 따라 오늘 부활절이 있음을 말한다.\n\n1 왕 19:14-18; 로마인 11:4-5\n\n1 분에 Sabatina 학교에 가입하십시오. 합성 음성과 비교. #짧은"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "lone man on mountain at dusk"
-      }
+      },
+      "texto_en": "A prophet said to God, \"Only I am.\" God answered you with a number.",
+      "texto_ar": "النبي قال للرب \"أنا فقط\" الرب أجابك برقم",
+      "texto_zh": "一位先知对上帝说:\"只有我才是\". 上帝用数字回答你",
+      "texto_ko": "선지자는 하나님께 말하노라 \"나는 단지.\" 하나님은 숫자로 당신을 대답했습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "many lights in valley at night"
-      }
+      },
+      "texto_en": "Today's theme in lesson twelve is \"The remnant of the time of the end\". In First Kings nineteen, Elijah flees discouraged and tells God that only he has become faithful. But God answers in verse eighteen: I have kept seven thousand in Israel, all the knees that have not bowed to Baal. And Paul uses this story in Romans eleven, five: so, also now, in this day and age, survives a remnant according to the election of grace. God has always had a faithful people, even when we do not see him. You're not alone. Comment ‘faithful’.",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"بقعة وقت النهاية\" في أول الملوك التاسع عشر، يهرب (إيلايجا) ويخبر الله أنه فقط أصبح مخلصاً لكن الله يجيب على الطريق الثامن عشر لقد أبقيت سبعة آلاف في إسرائيل كل الركبة التي لم تنحني لـ(بال) ويستخدم (بول) هذه القصّة في (رومان) 11، 5: لذا، أيضاً، في هذا اليوم والعمر، الله دائماً كان لديه شعب مخلص حتى عندما لا نراه لست وحدك Comment ‘faithful’.",
+      "texto_zh": "十二课中的今天的主题是\"末日的残余\". 在第一国王十九世中,以利亚逃走了,他劝说上帝,只有他才忠实. 但上帝在第18节中回答:我在以色列保留了7000个膝盖,所有膝盖都没有向巴力叩头. 保罗用这个故事在罗马人11,5中: 所以,现在,在这个时代,也根据优雅的选择,活了下来。 真主确已有一个忠实的民众,即使我们没有看见他。 你不是一个人。 评论「忠实」。",
+      "texto_ko": "오늘 수업 12의 테마는 \"끝의 시간의 잔존\"입니다. 첫 번째 왕 9 월, Elijah는 신중하고 그가 믿음을 가지고 하나님을 알려줍니다. 그러나 하나님은 구절에 대한 답변 : 나는 이스라엘에서 7 천을 지켰으며, 모든 무릎은 배를 낳지 않았습니다. 그리고 폴은 로마 시대에이 이야기를 사용합니다, 5 : 그래서, 또한 지금, 이 일과 나이에서, 은혜의 선거에 따라 공약을 살아. 하나님은 항상 믿음을 가지고, 심지어 우리가 그를 볼 때. 당신은 혼자 있지 않습니다. 댓글 ‘faithful’."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
