@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-15T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "According to the Bible, everyone has a gift 🎁 #shorts",
+        "description": "1 Corinthians 12:4-7 teaches that there are diversities of gifts but the same Spirit, and that each believer is given a manifestation of the Spirit for their benefit. 1 Corinthians 12:4-7 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "كل شخص لديه موهبة، وفقًا للكتاب المقدس 🎁 #shorts",
+        "description": "يعلمنا سفر كورنثوس الأولى 12: 4-7 أن هناك تنوعًا في المواهب ولكن الروح واحدة، وأن كل مؤمن يُعطى تجليًا من الروح من أجل المنفعة. 1 كورنثوس 12: 4-7 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "根据圣经，每个人都拥有一项天赋 🎁 #shorts",
+        "description": "哥林多前书 12:4-7 教导我们，恩赐有多种多样，但圣灵却是一位，并且每位信徒都蒙赐予圣灵的显现，以使人得益处。哥林多前书 12:4-7 订阅，1 分钟内获取更多安息日学课程。合成语音旁白。#shorts"
+      },
+      "ko": {
+        "title": "성경에 따르면 모든 사람은 은사를 가지고 있습니다. 🎁 #shorts",
+        "description": "고린도전서 12장 4~7절은 은사는 다양하지만 성령님은 한 분이시며, 각 신자에게 유익을 위한 성령님의 나타나심이 주어진다고 가르칩니다. 고린도전서 12:4-7 1분 안식일학교를 더 보려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "gift box with light glowing"
-      }
+      },
+      "texto_en": "According to the Bible, no believer is without a gift. Not even you.",
+      "texto_ar": "وفقًا للكتاب المقدس، لا يوجد مؤمن بدون موهبة. ولا حتى أنت.",
+      "texto_zh": "根据圣经，没有一个信徒没有恩赐。您也不例外。",
+      "texto_ko": "성경에 따르면, 어떤 신자도 은사를 받지 못한 사람은 없습니다. 여러분도 마찬가지입니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "hands working together on project"
-      }
+      },
+      "texto_en": "Today's theme in Lesson Twelve is \"The Gifts of the Spirit.\" In 1 Corinthians 12, Paul explains: There are different kinds of gifts, but the same Spirit distributes them. There are different kinds of service, but the same Lord. And in verse seven, he adds: Now to each one the manifestation of the Spirit is given for the common good. To each one. Gifts are not trophies to show off, but tools to serve. What God has given you is not just for you: it is to bless others. Do you already know what yours is? Comment «My gift».",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"مواهب الروح\". في رسالة بولس الأولى إلى أهل كورنثوس الإصحاح الثاني عشر، يشرح بولس: \"هناك أنواع مختلفة من المواهب، ولكن الروح واحد؛ وهناك أنواع مختلفة من الخدمات، ولكن الرب واحد\". ويضيف في الآية السابعة: إن إظهار الروح يُعطى لكل واحد من أجل المنفعة. لكل واحد. المواهب ليست جوائز للتباهي بها، بل هي أدوات للخدمة. ما وهبك الله إياه ليس لك وحدك: بل هو لكي تبارك الآخرين. هل تعرفين بالفعل ما هي هبتك؟ قومي بالتعليق بكلمة \"هبتي\".",
+      "texto_zh": "第十二课的今日主题是“圣灵的恩赐”。在《哥林多前书》第十二章中，保罗解释道：恩赐各有不同，但圣灵是一位；事奉各有不同，但主是一位。在第 7 节中，他补充道：圣灵显在各人身上，使人得益处。每个人。恩赐不是用来炫耀的奖杯，而是用来服务的工具。上帝赐予您的恩赐不仅仅是为了您自己：更是为了祝福他人。 您已经知道自己的天赋是什么了吗？请在评论区留言“我的天赋”。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '영의 은사'입니다. 고린도전서 12장에서 바울은 이렇게 설명합니다. 은사는 여러 가지이나 성령은 한 분이시며, 직분도 여러 가지이나 주님은 한 분이시라. 그리고 7절에서 바오로 사도는 이렇게 덧붙입니다. 성령의 나타나심은 각 사람에게 유익을 끼치기 위하여 주어집니다. 각자에게. 은사는 자랑할 만한 트로피가 아니라 섬기기 위한 도구입니다. 하나님께서 여러분에게 주신 것은 여러분만을 위한 것이 아니라 다른 사람들을 축복하기 위한 것입니다. 본인의 재능이 무엇인지 이미 알고 계신가요? '나의 재능'이라고 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
