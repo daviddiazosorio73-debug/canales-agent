@@ -39,6 +39,13 @@
    ]
   },
   {
+   "workflow": "sankys.yml",
+   "cron": [
+    "53 * * * *"
+   ],
+   "recuperar_h": 1
+  },
+  {
    "workflow": "tecnologia.yml",
    "cron": [
     "41 * * * *"
@@ -46,11 +53,10 @@
    "recuperar_h": 1
   },
   {
-   "workflow": "sankys.yml",
+   "workflow": "tendencias.yml",
    "cron": [
-    "53 * * * *"
-   ],
-   "recuperar_h": 1
+    "20 8 * * *"
+   ]
   },
   {
    "workflow": "top10-semanal.yml",

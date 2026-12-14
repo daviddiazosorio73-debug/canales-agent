@@ -1,0 +1,15 @@
+{
+  "_nota": "Shorts de tendencia (orden del Fundador, 13-dic-2026): 1 Short diario por canal (todos menos Escuela Sabática ES/PT) usa una tendencia del nicho de las últimas 48 h como pregunta, ángulo y gancho, DENTRO de la temática del canal. Lo escribe la tarea diaria «Canales: Shorts de tendencia» el día anterior; las tareas semanales NO escriben ese slot desde la fecha 'desde'. scripts/tendencias.py arma investigacion/tendencias_<canal>.md cada día (03:20 Lima, justo después del reinicio de cuota). 'token' = canal cuya llave hace la búsqueda (100 unidades por consulta); 'q' usa | como O lógico. 'dias': 0 = lunes … 6 = domingo.",
+  "canales": {
+    "mayordom": {"slot": "short3", "hora_z": "01:30", "desde": "2026-12-20", "token": "mayordom", "dias": [0,1,2,3,4,5,6],
+                 "q": "diezmo|ofrendas|mayordomía cristiana|finanzas cristianas|Elena G. de White"},
+    "cryptuline": {"slot": "short3", "hora_z": "01:30", "desde": "2026-12-27", "token": "cryptuline", "dias": [0,1,2,3,4,5,6],
+                   "q": "espirulina|spirulina|microalgas|chlorella"},
+    "spri": {"slot": "short2", "hora_z": "00:30", "desde": "2026-12-28", "token": "dadios7", "dias": [0,1,2,3,4,5],
+             "q": "radiología intervencionista|embolización|cateterismo|biopsia guiada|ablación tumoral"},
+    "brycto": {"slot": "short3", "hora_z": "01:30", "desde": "2026-12-20", "token": "brycto", "dias": [0,1,2,3,4,5,6],
+               "q": "estafa cripto|bitcoin regulación|impuestos criptomonedas|SUNAT cripto|seguridad wallet"},
+    "pentagono": {"slot": "short3", "hora_z": "01:30", "desde": "2026-12-20", "token": "pentagono", "dias": [0,1,2,3,4,5,6],
+                  "q": "seguridad minera|accidente minero|minería informal|seguridad vial carretera|REINFO"}
+  }
+}

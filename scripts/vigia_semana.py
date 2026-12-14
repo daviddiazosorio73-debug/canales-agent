@@ -16,7 +16,13 @@ LARGOS = {  # weekday(): 0 = lunes … 6 = domingo
     "escuela-sabatica-es": {},
     "escola-sabatina-pt": {},
     "cryptuline": {6: "divulgacion", 1: "divulgacion", 4: "divulgacion"},
+    "brycto": {0: "divulgacion"},  # 3 Shorts diarios desde el 20-dic-2026 (orden del Fundador 13-dic-2026)
+    "pentagono": {3: "divulgacion"},
 }
+DESDE = {"brycto": date(2026, 12, 20), "pentagono": date(2026, 12, 20)}
+# Short de tendencia: lo escribe la tarea diaria el día anterior; el vigía semanal no lo exige.
+TEND = {c: (t["slot"], date.fromisoformat(t["desde"]))
+        for c, t in json.loads((ROOT / "canales" / "tendencias.json").read_text())["canales"].items()}
 ADELANTO = {"cryptuline": 7}
 
 
@@ -52,7 +58,11 @@ def main():
         ini = inicio + timedelta(days=ADELANTO.get(canal, 0))
         for k in range(7):
             dia = ini + timedelta(days=k)
+            if dia < DESDE.get(canal, dia):
+                continue
             tipos = [f"short{n}" for n in (1, 2, 3)] + ([largos[dia.weekday()]] if dia.weekday() in largos else [])
+            if canal in TEND and dia >= TEND[canal][1]:
+                tipos = [t for t in tipos if t != TEND[canal][0]]
             faltan += [f"{canal} {dia} {t}" for t in tipos if not tiene(canal, dia, t)]
     if faltan:
         print(f"FALTAN {len(faltan)} guiones para la semana del {inicio}:")
