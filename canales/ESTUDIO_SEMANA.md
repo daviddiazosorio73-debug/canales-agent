@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-14 18:08 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-14 18:11 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -12,18 +12,6 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | lun 14 | [¿Quién sostiene la obra de Dios? El día que sobraron ofrenda](https://youtu.be/RpBt2eNj6Hw) | [fijar](https://studio.youtube.com/video/RpBt2eNj6Hw/comments) | [editar](https://studio.youtube.com/video/RpBt2eNj6Hw/edit) | — | — |
 
 **Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Ellas no tenían oro. Tenían manos… y lo cambiaron todo 🧶 #sh](https://youtube.com/shorts/mPoHXzx80MQ)
-
-## Maestro DD Escuela Sabática (ES)
-
-Sin videos largos publicados esta semana.
-
-**Escuchar:** [Short: Hablaron en idiomas que nunca habían aprendido 🌍 #shorts](https://youtube.com/shorts/x4QOdZac0P4)
-
-## A Escola Sabatina (PT)
-
-Sin videos largos publicados esta semana.
-
-**Escuchar:** [Short: Falaram em idiomas que nunca tinham aprendido 🌍 #shorts](https://youtube.com/shorts/PW_H7iXHOg8)
 
 ## Top 10 Redes Sociales
 
