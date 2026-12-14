@@ -13,12 +13,12 @@
 - **Repo:** [`daviddiazosorio73-debug/motor-escuela-sabatica`](https://github.com/daviddiazosorio73-debug/motor-escuela-sabatica)
 - **Canales:** `escuela-sabatica-es`, `escola-sabatina-pt`.
 - **Cómo se separó:** `scripts/separar_motor.py` (comando de ejemplo de su propio docstring) con workflows `producir, latido, validar, vigia-semana, leccion-semanal, verificar-tokens, diagnostico` y skills `youtube-agent-skill, director-canales, director-motores, control-calidad`.
-- **Estado:** contenido subido al repo nuevo (main). **Pendiente del Fundador antes de encenderlo** (pasos 1-2-4 de `director-motores`, nunca los hace Claude):
-  1. Crear el proyecto de Google Cloud propio de este motor (YouTube Data API v3 + Analytics, pantalla de consentimiento «En producción», cliente OAuth de escritorio).
-  2. Sacar la llave de cada canal (`escuela-sabatica-es`, `escola-sabatina-pt`) en OAuth Playground y pegarla como secreto (`GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `REFRESH_TOKEN_ES_SABATICA`, `REFRESH_TOKEN_PT_SABATINA`) en `motor-escuela-sabatica` (nunca en `canales-agent`, nunca en memoria de Claude).
-  3. Instalar la app de GitHub de Claude en este repo.
-  4. Recién ahí: apagar `escuela-sabatica-es` y `escola-sabatina-pt` en `canales-agent/canales.json` y encenderlos en el repo nuevo **en la misma hora** (nunca los dos motores subiendo el mismo canal). Hasta que esto pase, siguen activos y publicando desde `canales-agent`.
-  5. Vigilar 7 días con `diagnostico.yml` antes del siguiente motor.
+- **Estado:** contenido subido al repo nuevo (main).
+  1. ✅ **Proyecto de Google Cloud propio** (`motor-escuela-sabatica`), YouTube Data API v3 + Analytics activadas, pantalla de consentimiento en **Producción** (14-dic-2026). Nota: el cliente OAuth terminó siendo tipo **«Aplicación web»** (no «de escritorio» como en otros motores), porque el redirect del OAuth Playground (`https://developers.google.com/oauthplayground`) solo se puede registrar en ese tipo. Branding del consentimiento: `docs/escuela/` en `canales-agent` (GitHub Pages), sin logo (evita pedir verificación).
+  2. ✅ **Llaves de los 2 canales**, sacadas en OAuth Playground y guardadas como secretos de `motor-escuela-sabatica`: `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `REFRESH_TOKEN_ES_SABATICA`, `REFRESH_TOKEN_PT_SABATINA`. Verificadas con `diagnostico.yml` (14-dic-2026): ES → «Maestro DD Escuela Sabática» OK · PT → «A Escola Sabatina» OK (el primer intento de PT había quedado con la llave de ES por error de canal en el selector de Google; se corrigió y se reverificó).
+  3. ⬜ Instalar la app de GitHub de Claude en este repo (si corresponde; no bloquea las corridas de GitHub Actions).
+  4. ⬜ **Pendiente — el corte real:** apagar `escuela-sabatica-es` y `escola-sabatina-pt` en `canales-agent/canales.json` y encenderlos en `motor-escuela-sabatica/canales.json` **en la misma hora** (nunca los dos motores subiendo el mismo canal). Hasta que esto pase, siguen activos y publicando desde `canales-agent`. Requiere confirmación expresa del Fundador antes de ejecutarlo (toca canales en producción).
+  5. ⬜ Vigilar 7 días con `diagnostico.yml` antes del siguiente motor.
 
 ### Resto (12 motores)
 Sin separar todavía; sin orden ni fecha decidida por el Fundador. Siguen activos en el motor base (`canales-agent`) con su prioridad normal.
