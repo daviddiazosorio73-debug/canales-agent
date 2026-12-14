@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-14 06:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-14 07:50 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -11,19 +11,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
 | vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | — | — |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Dios no pidió un impuesto para su casa. Pidió esto ❤️ #short](https://youtube.com/shorts/sNGL1RQCD-0)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: No tenía oro para dar, pero Dios lo llenó de su Espíritu 🛠️ ](https://youtube.com/shorts/PmcVDmShxKY)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Dios promete devolver los años perdidos 🌱 #shorts](https://youtube.com/shorts/K21eqxNqKwA)
+**Escuchar:** [Short: Viento, fuego y un grupo unido 🔥 #shorts](https://youtube.com/shorts/n6DLgYVemrk)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Deus promete devolver os anos perdidos 🌱 #shorts](https://youtube.com/shorts/mzOxvkagKJs)
+**Escuchar:** [Short: Vento, fogo e um grupo unido 🔥 #shorts](https://youtube.com/shorts/nu1G5yf3Olo)
 
 ## Top 10 Redes Sociales
 
@@ -36,7 +36,7 @@ Sin videos largos publicados esta semana.
 | dom 13 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/oZus3l5Jv8g) | [fijar](https://studio.youtube.com/video/oZus3l5Jv8g/comments) | [editar](https://studio.youtube.com/video/oZus3l5Jv8g/edit) | — | sí |
 | dom 13 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/oDsCMqv4Gdw) | [fijar](https://studio.youtube.com/video/oDsCMqv4Gdw/comments) | [editar](https://studio.youtube.com/video/oDsCMqv4Gdw/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/oDsCMqv4Gdw) · [Short: El #1 con más likes de América esta semana 🏆 #shorts](https://youtube.com/shorts/pTDEu9H5ATM)
+**Escuchar:** [largo: Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/oDsCMqv4Gdw)
 
 ## Cryptuline · Salud con ciencia
 
@@ -46,7 +46,7 @@ Sin videos largos publicados esta semana.
 | vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | — | sí |
 | dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | — | sí |
 
-**Escuchar:** [largo: Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) · [Short: Daniel y la prueba de los diez días: ¿un ensayo clínico? #sh](https://youtube.com/shorts/1g_BoGgUc9I)
+**Escuchar:** [largo: Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) · [Short: LDL y HDL en 60 segundos: qué mide tu análisis #shorts](https://youtube.com/shorts/OpE12TkKzKI)
 
 ## Salud por el buen comer
 
@@ -85,5 +85,5 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** —
+**Escuchar:** [Short: Tormenta eléctrica en la mina: lo que exige el reglamento pe](https://youtube.com/shorts/zC1mX4lmmmE)
 
