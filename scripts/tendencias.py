@@ -31,10 +31,16 @@ def horas(iso, ahora):
 
 
 def tendencias(yt, q, ahora, idioma="es"):
-    desde = (ahora - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    r = yt.search().list(part="id", q=q, type="video", videoDuration="short", order="viewCount",
-                         publishedAfter=desde, relevanceLanguage=idioma, maxResults=50).execute()
-    ids = [i["id"]["videoId"] for i in r.get("items", [])]
+    # frases entre comillas para que el O lógico (|) de YouTube funcione con varias palabras
+    q = "|".join(f'"{t.strip()}"' if " " in t.strip() else t.strip() for t in q.split("|"))
+    ids = []
+    for horas_v in (48, 168):  # si en 48 h no hay nada, se amplía a 7 días (queda marcado)
+        desde = (ahora - timedelta(hours=horas_v)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        r = yt.search().list(part="id", q=q, type="video", videoDuration="short", order="viewCount",
+                             publishedAfter=desde, relevanceLanguage=idioma, maxResults=50).execute()
+        ids = [i["id"]["videoId"] for i in r.get("items", [])]
+        if len(ids) >= 5:
+            break
     if not ids:
         return []
     vids = yt.videos().list(part="snippet,statistics", id=",".join(ids)).execute().get("items", [])
@@ -52,7 +58,7 @@ def tendencias(yt, q, ahora, idioma="es"):
                       "likes": int(st.get("likeCount", 0)), "coment": int(st.get("commentCount", 0))})
     # supera a su canal (ratio >= 1.5) y con tracción real; orden por ratio y luego vistas por hora
     buenas = [f for f in filas if f["ratio"] >= 1.5 and f["vistas"] >= 500]
-    print(f"  {len(ids)} resultados, {len(buenas)} superan a su canal")
+    print(f"  {len(ids)} resultados ({horas_v} h), {len(buenas)} superan a su canal")
     if buenas:
         return sorted(buenas, key=lambda f: (f["ratio"], f["vh"]), reverse=True)[:12]
     # respaldo: los 5 con más vistas por hora (marcados: no superan a su canal)
