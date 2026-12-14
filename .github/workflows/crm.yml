@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python scripts/crm_estado.py
+      - run: python scripts/crm_estado.py && python scripts/panel_app.py
       - name: Guardar
         run: |
           git config user.name "canales-bot"
