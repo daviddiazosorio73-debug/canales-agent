@@ -1,0 +1,188 @@
+{
+ "generado_utc": "2026-12-14 16:23",
+ "hoy_lima": "2026-12-14",
+ "canales": {
+  "mayordom": {
+   "nombre": "MayorDom · Mayordomía Bíblica",
+   "activo": true,
+   "programados_7d": 23,
+   "publicados_7d": 26,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": "2026-12-20"
+  },
+  "escuela-sabatica-es": {
+   "nombre": "Maestro DD Escuela Sabática (ES)",
+   "activo": true,
+   "programados_7d": 18,
+   "publicados_7d": 21,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "escola-sabatina-pt": {
+   "nombre": "A Escola Sabatina (PT)",
+   "activo": true,
+   "programados_7d": 18,
+   "publicados_7d": 21,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "top10-redes": {
+   "nombre": "Top 10 Redes Sociales",
+   "activo": true,
+   "programados_7d": 0,
+   "publicados_7d": 11,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "cryptuline": {
+   "nombre": "Cryptuline · Salud con ciencia",
+   "activo": true,
+   "programados_7d": 24,
+   "publicados_7d": 24,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 24,
+   "tendencia_desde": "2026-12-27"
+  },
+  "nutricion-andreia": {
+   "nombre": "Salud por el buen comer",
+   "activo": true,
+   "programados_7d": 2,
+   "publicados_7d": 2,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 2,
+   "tendencia_desde": null
+  },
+  "spri": {
+   "nombre": "SPRI · Radiología Intervencionista",
+   "activo": false,
+   "programados_7d": 8,
+   "publicados_7d": 1,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 14,
+   "tendencia_desde": "2026-12-28"
+  },
+  "dadios7": {
+   "nombre": "DaDios7 · Radiología e Intervencionismo",
+   "activo": true,
+   "programados_7d": 0,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 1,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "parachique": {
+   "nombre": "IASD Parachique Central",
+   "activo": true,
+   "programados_7d": 0,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 17,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "imex": {
+   "nombre": "David \"IMEX\" Diaz Osorio · Comercio exterior",
+   "activo": true,
+   "programados_7d": 0,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "brycto": {
+   "nombre": "BRYCTO · Cripto con ley y sin humo",
+   "activo": true,
+   "programados_7d": 6,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": "2026-12-20"
+  },
+  "pentagono": {
+   "nombre": "D. E. Pentágono S. A. · Minería y seguridad vial",
+   "activo": true,
+   "programados_7d": 4,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": "2026-12-20"
+  },
+  "inicmes": {
+   "nombre": "INICMES Instituto",
+   "activo": false,
+   "programados_7d": 0,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "inmodad": {
+   "nombre": "INMODAD · Inmuebles",
+   "activo": false,
+   "programados_7d": 0,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "blueocean": {
+   "nombre": "BlueOceanNFT",
+   "activo": false,
+   "programados_7d": 0,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "llgo": {
+   "nombre": "LL GO ++",
+   "activo": false,
+   "programados_7d": 0,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  },
+  "metavirtualizer": {
+   "nombre": "MetaVirtualizer · Activos virtuales y fiscalidad",
+   "activo": false,
+   "programados_7d": 0,
+   "publicados_7d": 0,
+   "publicados_espejo_7d": 0,
+   "sin_subir_ult_48h": [],
+   "guiones_semana_siguiente": 0,
+   "tendencia_desde": null
+  }
+ },
+ "cuota": {
+  "cuota.json": {
+   "hasta": "2026-12-15T08:05:00Z",
+   "motivo": "cuota diaria de YouTube agotada en 2026-12-21-es-short1-ayunas-vs-hba1c"
+  },
+  "cuota_B.json": {
+   "hasta": "2026-12-15T07:05:00Z",
+   "motivo": "IMEX: cuota agotada"
+  }
+ },
+ "reporte": [],
+ "reporte_fecha": "# Último reporte (2026-12-14 16:20 UTC)"
+}

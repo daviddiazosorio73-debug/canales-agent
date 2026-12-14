@@ -34,6 +34,7 @@
 
 ## Gobierno del proyecto (orden del Fundador, 14-dic-2026)
 - Skills de gestión (copias en `skills/`): **directora-proyecto** (estrategia, ruta `claude/ruta-motores.md`, prioridades, decisiones), **director-motores** (GitHub, Google Cloud, cuota, llaves, migración a 13 motores), **director-canales** (contenido y calendarios), **control-calidad** (producción real, auditoría y métricas; motor 12 LL GO ++), **vigia-tecnologico** (novedades de YouTube, GEO, SEO, IA; registro `investigacion/novedades.md`; aplica solo con autorización del Fundador).
+- **CRM del proyecto** (orden del Fundador 14-dic-2026): hoja «CRM YouTube Project» (https://claude.ai/artifact/Y2s7msHQWPRqnnBTRuhKUR) con Canales, Producción, Controles, Temas por mes, Motores, Lineamientos y Decisiones; `scripts/crm_estado.py` (workflow `crm.yml`, 06:10 Lima) arma `crm/estado.json` y la skill directora-proyecto, con Claude, actualiza la hoja cada día.
 - **Lineal, sin espejos:** un tema propio por canal; espejos solo temporales (un par) hasta consolidar temas (el mismo video en varios canales puede contar como contenido reutilizado).
 
 ## Buenas prácticas para todos los canales (pedidas por el Fundador)
