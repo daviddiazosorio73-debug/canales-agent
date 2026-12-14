@@ -2410,7 +2410,11 @@
       "ids": []
     },
     "youtube_id": "bHWyK6fml1M",
-    "youtube_url": "https://youtube.com/shorts/bHWyK6fml1M"
+    "youtube_url": "https://youtube.com/shorts/bHWyK6fml1M",
+    "extra_fb": {
+      "iasd": "https://www.facebook.com/reel/1479220113742483",
+      "club": "https://www.facebook.com/reel/1674173147548139"
+    }
   },
   {
     "clave": "sk-20261214T1600-producto",
@@ -3002,6 +3006,33 @@
       "tipo": "producto",
       "ids": [
         "VMF3PS-480"
+      ],
+      "col": null
+    }
+  },
+  {
+    "clave": "sk-20261215T2100-producto",
+    "archivo": "gen/sk-20261215T2100-producto.mp4",
+    "titulo": "Visicooler 2 puertas vidrio 900 L · S/ 7,065.00 | Sankys Perú #Shorts",
+    "descripcion": "En resumen: Visicooler 2 puertas vidrio 900 L de Ventus cuesta S/ 7,065.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Visicoolers. Ideal para: Bodegas, minimarkets, licorerías y restaurantes que exhiben bebidas frías.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta visicooler 2 puertas vidrio 900 l en Perú?\n• ¿Dónde comprar visicoolers con envío a todo el Perú?\n• ¿Qué visicoolers me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=LG-900TC&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #Visicoolers #Sankys #Peru #Shorts",
+    "tags": [
+      "visicoolers",
+      "visicoolers perú",
+      "visicoolers precio",
+      "ventus",
+      "LG-900TC",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-15T21:00:00Z",
+    "texto_reel": "En resumen: Visicooler 2 puertas vidrio 900 L de Ventus cuesta S/ 7,065.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Visicoolers. Ideal para: Bodegas, minimarkets, licorerías y restaurantes que exhiben bebidas frías.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta visicooler 2 puertas vidrio 900 l en Perú?\n• ¿Dónde comprar visicoolers con envío a todo el Perú?\n• ¿Qué visicoolers me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=LG-900TC&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #Visicoolers #Sankys #Peru",
+    "gen": {
+      "tipo": "producto",
+      "ids": [
+        "LG-900TC"
       ],
       "col": null
     }
