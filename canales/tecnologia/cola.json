@@ -2843,7 +2843,10 @@
     "youtube_id": "cGoTr2cKfMQ",
     "youtube_url": "https://youtube.com/shorts/cGoTr2cKfMQ",
     "facebook_url": "https://www.facebook.com/reel/1464650558604415",
-    "instagram_url": "https://www.instagram.com/reel/DgrvIA-Rpv-/"
+    "instagram_url": "https://www.instagram.com/reel/DgrvIA-Rpv-/",
+    "imex_id": "ltWiLR6Isik",
+    "imex_desc_v2": true,
+    "imex_url": "https://youtube.com/shorts/ltWiLR6Isik"
   },
   {
     "clave": "gen-2026-12-06-1230-propia",
@@ -2912,7 +2915,7 @@
     },
     "youtube_id": "XWRxweIPzrY",
     "youtube_url": "https://youtube.com/shorts/XWRxweIPzrY",
-    "imex_intentos": 1
+    "imex_intentos": 2
   },
   {
     "clave": "gen-2026-12-06-1800-linea",
@@ -2944,7 +2947,7 @@
     },
     "youtube_id": "fFn5ozT6K58",
     "youtube_url": "https://youtube.com/shorts/fFn5ozT6K58",
-    "imex_intentos": 1
+    "imex_intentos": 2
   },
   {
     "clave": "gen-2026-12-06-2000-marca",
@@ -2981,7 +2984,7 @@
     },
     "youtube_id": "UAvVcXjUMU4",
     "youtube_url": "https://youtube.com/shorts/UAvVcXjUMU4",
-    "imex_intentos": 1
+    "imex_intentos": 2
   },
   {
     "clave": "gen-2026-12-06-2130-marca",
@@ -3058,7 +3061,7 @@
     },
     "youtube_id": "ApTjYqGLbew",
     "youtube_url": "https://youtube.com/shorts/ApTjYqGLbew",
-    "imex_intentos": 2
+    "imex_intentos": 3
   },
   {
     "clave": "gen-2026-12-07-0930-marca",
@@ -3095,7 +3098,7 @@
     },
     "youtube_id": "ygot4bJlXDc",
     "youtube_url": "https://youtube.com/shorts/ygot4bJlXDc",
-    "imex_intentos": 2
+    "imex_intentos": 3
   },
   {
     "clave": "gen-2026-12-07-1100-proveedores",
@@ -4401,7 +4404,12 @@
       "tipo": "propia",
       "tema": "asesoria",
       "ids": []
-    }
+    },
+    "youtube_id": "kjLY2Q1r-SI",
+    "youtube_url": "https://youtube.com/shorts/kjLY2Q1r-SI",
+    "imex_id": "7GU-2QZWJBQ",
+    "imex_desc_v2": true,
+    "imex_url": "https://youtube.com/shorts/7GU-2QZWJBQ"
   },
   {
     "clave": "gen-2026-12-16-1100-proveedores",
