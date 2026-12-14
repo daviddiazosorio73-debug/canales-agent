@@ -2549,7 +2549,9 @@
       "tipo": "app",
       "tema": "cotiza",
       "ids": []
-    }
+    },
+    "youtube_id": "KuoLwzonxME",
+    "youtube_url": "https://youtube.com/shorts/KuoLwzonxME"
   },
   {
     "clave": "sk-20261214T2100-producto",
@@ -2576,7 +2578,9 @@
         "VSV-300"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "zsIgVr8Jx4k",
+    "youtube_url": "https://youtube.com/shorts/zsIgVr8Jx4k"
   },
   {
     "clave": "sk-20261214T2200-producto",
@@ -2603,7 +2607,9 @@
         "VB-30L"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "4oaj5DQiLrQ",
+    "youtube_url": "https://youtube.com/shorts/4oaj5DQiLrQ"
   },
   {
     "clave": "sk-20261214T2300-producto",
@@ -2630,7 +2636,9 @@
         "DKE-15LE"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "9iyDPVGSDtI",
+    "youtube_url": "https://youtube.com/shorts/9iyDPVGSDtI"
   },
   {
     "clave": "sk-20261215T0000-producto",
@@ -2657,7 +2665,9 @@
         "DKD-12"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "g4j660uId2A",
+    "youtube_url": "https://youtube.com/shorts/g4j660uId2A"
   },
   {
     "clave": "sk-20261215T0100-app",
@@ -2681,7 +2691,9 @@
       "tipo": "app",
       "tema": "colecciones",
       "ids": []
-    }
+    },
+    "youtube_id": "KVNV9I14vKo",
+    "youtube_url": "https://youtube.com/shorts/KVNV9I14vKo"
   },
   {
     "clave": "sk-20261215T0200-producto",
@@ -2789,6 +2801,30 @@
         "VCBM-1500L"
       ],
       "col": null
+    }
+  },
+  {
+    "clave": "sk-20261215T1400-app",
+    "archivo": "gen/sk-20261215T1400-app.mp4",
+    "titulo": "Vuelve a pedir en 1 toque · App Sankys Perú #Shorts",
+    "descripcion": "En resumen: La app Sankys recuerda tu último pedido para que lo repitas en un toque, con precios de hoy y envío a todo el Perú.\n\nPreguntas que responde este video:\n• ¿Cómo repetir una compra en línea?\n• ¿Qué app recuerda mis pedidos?\n• ¿Cómo reponer productos de mi negocio?\n\n📲 Instala la app Sankys gratis: https://sankys01.github.io/sankys/?d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Appsankys #Comprasonline #Sankys #Peru #Shorts",
+    "tags": [
+      "app de compras perú",
+      "tienda online perú",
+      "comprar online perú",
+      "app sankys",
+      "cotización en línea",
+      "sankys",
+      "sankys perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-15T14:00:00Z",
+    "texto_reel": "En resumen: La app Sankys recuerda tu último pedido para que lo repitas en un toque, con precios de hoy y envío a todo el Perú.\n\nPreguntas que responde este video:\n• ¿Cómo repetir una compra en línea?\n• ¿Qué app recuerda mis pedidos?\n• ¿Cómo reponer productos de mi negocio?\n\n📲 Instala la app Sankys gratis: https://sankys01.github.io/sankys/?d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Appsankys #Comprasonline #Sankys #Peru",
+    "gen": {
+      "tipo": "app",
+      "tema": "repetir",
+      "ids": []
     }
   }
 ]
