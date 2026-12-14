@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-13 17:44 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-13 20:35 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -11,19 +11,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
 | vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | — | — |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: ¿Quién paga la obra de Dios? La respuesta te incluye 🤲 #shor](https://youtube.com/shorts/Upu2MbqbCSY)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Dios no pidió un impuesto para su casa. Pidió esto ❤️ #short](https://youtube.com/shorts/sNGL1RQCD-0)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Una promesa de Joel que Pablo repitió 📣 #shorts](https://youtube.com/shorts/4Go-3SH_vzA)
+**Escuchar:** [Short: Dios promete devolver los años perdidos 🌱 #shorts](https://youtube.com/shorts/K21eqxNqKwA)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Uma promessa de Joel que Paulo repetiu 📣 #shorts](https://youtube.com/shorts/pHfKYeQUp7A)
+**Escuchar:** [Short: Deus promete devolver os anos perdidos 🌱 #shorts](https://youtube.com/shorts/mzOxvkagKJs)
 
 ## Top 10 Redes Sociales
 
@@ -42,11 +42,11 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| dom 06 | [Espirulina y presión arterial: ¿puede un alga compensar una ](https://youtu.be/glvPP8kJPYU) | [fijar](https://studio.youtube.com/video/glvPP8kJPYU/comments) | [editar](https://studio.youtube.com/video/glvPP8kJPYU/edit) | [revisar](https://studio.youtube.com/video/glvPP8kJPYU/translations) | sí |
-| mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | — | sí |
+| mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | [revisar](https://studio.youtube.com/video/TpKBAtQyY4o/translations) | sí |
 | vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | — | sí |
+| dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) · [Short: Espirulina y colesterol: 20 estudios y 1 076 personas #short](https://youtube.com/shorts/4_6S89ZTbn0)
+**Escuchar:** [largo: Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) · [Short: Daniel y la prueba de los diez días: ¿un ensayo clínico? #sh](https://youtube.com/shorts/1g_BoGgUc9I)
 
 ## Salud por el buen comer
 
