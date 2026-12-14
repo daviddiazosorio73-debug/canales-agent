@@ -18,20 +18,20 @@ OFFSETS = {"views": timedelta(hours=7), "comments": timedelta(hours=14, minutes=
 TXT = {
     "es": {"cat": {"views": ("más visto", "vistas", "VISTAS"), "comments": ("más comentado", "comentarios", "COMENTARIOS"),
                    "likes": ("con más likes", "likes", "LIKES")},
-           "gancho": "¿Cuál fue el video {c} de {r} esta semana? Este es el podio. Mira hasta el final.",
+           "gancho": "¿Quién consiguió {x} en solo siete días? El video {c} de {r} esta semana. Mira el podio hasta el final.",
            "puesto": {3: "En el tercer lugar, {t}, de {n}, con {x} {u}.", 2: "En el segundo lugar, {t}, de {n}, con {x} {u}.",
                       1: "Y el número uno: {t}, de {n}, con {x} {u}."},
-           "cierre": "El conteo completo, del diez al uno, ya está en el canal. Búscalo en la descripción. Hashtag Top 10 RS.",
-           "titulo": "El #1 {c} de {r} esta semana 🏆 #shorts",
+           "cierre": "¿Merecía ganar? Comenta quién debió ser el número uno. El conteo completo, del diez al uno, está en la descripción. Hashtag Top 10 RS.",
+           "titulo": "¿Quién logró {xt} en 7 días? El #1 {c} de {r} 🏆 #shorts",
            "desc": "El podio de los videos {c} de {r} esta semana.\n\nConteo completo, del 10 al 1: {url}\n\nDatos de la API oficial de YouTube. Narración con voz sintética. #Top10RS #shorts",
            "tags": ["top 10", "videos virales", "tendencias youtube", "shorts", "top 10 redes sociales"]},
     "en": {"cat": {"views": ("most viewed", "views", "VIEWS"), "comments": ("most commented", "comments", "COMMENTS"),
                    "likes": ("most liked", "likes", "LIKES")},
-           "gancho": "Which was the {c} video in {r} this week? Here is the podium. Watch until the end.",
+           "gancho": "Who got {x} in just seven days? The {c} video in {r} this week. Watch the podium until the end.",
            "puesto": {3: "In third place, {t}, by {n}, with {x} {u}.", 2: "In second place, {t}, by {n}, with {x} {u}.",
                       1: "And number one: {t}, by {n}, with {x} {u}."},
-           "cierre": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
-           "titulo": "The {c} video in {r} this week 🏆 #shorts",
+           "cierre": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+           "titulo": "Who got {xt} in 7 days? The {c} #1 in {r} 🏆 #shorts",
            "desc": "The podium of the {c} videos in {r} this week.\n\nFull countdown, from 10 to 1: {url}\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
            "tags": ["top 10", "viral videos", "youtube trends", "shorts", "top 10 social media"]},
 }
@@ -92,7 +92,11 @@ def main():
             if (d / "guion.json").exists():
                 continue
             c, u, etq = T["cat"][cat]
-            esc = [{"id": "gancho", "capitulo": "Inicio", "texto": T["gancho"].format(c=c, r=r), "emocion": "gancho",
+            # Viralidad (orden del Fundador 14-dic-2026): gancho con la cifra real del #1 (sin revelar quién) y cierre que pide comentar.
+            x1 = cifra(lista[0][cat], u, lang)
+            xt = f"{lista[0][cat] // 1_000_000}M {u}" if lista[0][cat] >= 1_000_000 else (f"{lista[0][cat] // 1000}K {u}" if lista[0][cat] >= 1000 else f"{lista[0][cat]} {u}")
+            esc = [{"id": "gancho", "capitulo": "Inicio", "texto": T["gancho"].format(c=c, r=r, x=x1), "emocion": "gancho",
+                    "texto_pantalla": f"¿{xt.upper()} EN 7 DÍAS?" if lang == "es" else f"{xt.upper()} IN 7 DAYS?",
                     "video_id": lista[0]["post_id"], "solo_fondo": True}]
             for p in (3, 2, 1):
                 v = lista[p - 1]
@@ -104,7 +108,7 @@ def main():
                      "edicion": g.get("edicion"), "fecha": f"{cuando:%Y-%m-%d}", "tema": f"{g.get('tema')} · {etq}",
                      "color_marca": g.get("color_marca", [255, 45, 120]), "contenido_sintetico": True,
                      "miniatura": {"linea1": f"#1 {etq}", "linea2": r.upper(), "etiqueta": "TOP 10 RS", "imagen": "p1"},
-                     "seo": {"titulo": T["titulo"].format(c=c, r=r)[:100], "descripcion": T["desc"].format(c=c, r=r, url=url),
+                     "seo": {"titulo": T["titulo"].format(c=c, r=r, xt=xt)[:100], "descripcion": T["desc"].format(c=c, r=r, url=url),
                              "tags": T["tags"], "hashtags": ["Top10RS", "shorts"], "categoria_id": "24",
                              "privacidad": "private", "publicar_en": cuando.strftime("%Y-%m-%dT%H:%M:%SZ"), "lista_id": None},
                      "escenas": esc}

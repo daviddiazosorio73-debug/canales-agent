@@ -184,7 +184,7 @@ def elegir(rnd, tipo, evitar_ids, evitar_grupos):
     return None, []
 
 
-def seo(tipo, grupo, ps, tema=None):
+def _seo(tipo, grupo, ps, tema=None):
     cat = catalogo()
     n_total = len(cat["todos"])
     marcas = sorted({p.get("marca") for p in cat["todos"] if p.get("marca")})
@@ -245,6 +245,17 @@ def seo(tipo, grupo, ps, tema=None):
     while len(",".join(tags)) > 480:
         tags.pop()
     return titulo, desc[:4900], tags, texto_reel
+
+
+def seo(tipo, grupo, ps, tema=None):
+    """Viralidad comercial (orden del Fundador 14-dic-2026): cada Short lleva su propio código en el mensaje de WhatsApp
+    («vengo del Short TL-XXXXX»), para medir qué Shorts traen contactos de distribuidores y darles más espacio."""
+    from urllib.parse import quote
+    titulo, desc, tags, reel = _seo(tipo, grupo, ps, tema)
+    cod = "TL-" + hashlib.md5(f"{titulo}{datetime.now(timezone.utc).isoformat()}".encode()).hexdigest()[:5].upper()
+    wa = "https://wa.me/51928146619?text=" + quote(f"Hola, vengo del Short {cod} de Tecno Log IA")
+    desc, reel = desc.replace("https://wa.me/51928146619", wa), reel.replace("https://wa.me/51928146619", wa)
+    return titulo, desc, tags, reel
 
 
 def planificar(cola):

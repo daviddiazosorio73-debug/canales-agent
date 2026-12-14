@@ -10,6 +10,7 @@ planificar(cola): agrega a la cola los Shorts de las próximas horas (solo datos
 asegurar_video(it): arma el MP4 (Playwright + ffmpeg) si aún no existe.
 """
 import json
+import re
 import random
 import subprocess
 from datetime import datetime, timedelta, timezone
@@ -144,6 +145,10 @@ def seo(tipo, ps, col=None):
     return titulo[:100], desc[:4900], tags, desc.replace("#Shorts", "").strip()
 
 
+TEMPORADA = {12: r"navidad|regalo|fiesta|año nuevo", 1: r"verano|playa|año nuevo", 2: r"verano|playa|clases|escolar",
+             3: r"clases|escolar|útiles", 5: r"mamá|madre", 6: r"papá|padre", 7: r"fiestas patrias|patri"}
+
+
 def planificar(cola):
     cat = catalogo()
     ahora = datetime.now(LIMA)
@@ -171,6 +176,9 @@ def planificar(cola):
             if ciclo == 1 and cat["colecciones"]:
                 cols = cat["colecciones"][:]
                 rnd.shuffle(cols)
+                temporada = TEMPORADA.get(dia.month, "")
+                if temporada:  # colecciones de temporada primero
+                    cols.sort(key=lambda c: not re.search(temporada, (c.get("titulo", "") + " " + c.get("slug", "")).lower()))
                 for col in cols:
                     ps = [cat["porid"][i] for i in col["ids"] if i in cat["porid"] and i not in evitar]
                     ps = [p for p in ps if tg.foto_ok(p["imagen"])][:3]
@@ -266,10 +274,11 @@ def escenas(it, app=None):
     if g["tipo"] == "producto":
         p = ps[0]
         sub = tg.limpio(p.get("ideal_para"), 90) if p.get("ideal_para") else "para tu casa o tu negocio"
+        # Viralidad (orden del Fundador 14-dic-2026): el primer cuadro ya muestra el producto con su precio
+        E.append(html(tarjeta(p)))
         E.append(html(f"<div class='hook'><div class='k'>{e(p['categoria'].upper()[:28])}</div>"
                       f"<div class='h1' style='font-size:{100 if len(p['titulo']) < 40 else 80}px'>{e(tg.limpio(p['titulo'], 60))}</div>"
                       f"<div class='h3'>{e(sub)}</div></div>"))
-        E.append(html(tarjeta(p)))
         E.append(html("<div class='pts'>" + "".join(f"<div class='pt'><b>✓</b><span>{e(x)}</span></div>" for x in [
             f"Precio final: {soles(p['precio_pen_con_igv'])} con IGV", "Envío a todo el Perú", "Cotiza y pide en línea"]) + "</div>"))
         qr = link(p, "short")
