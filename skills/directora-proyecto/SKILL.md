@@ -5,7 +5,7 @@ description: "Directora del proyecto de canales del Fundador: estrategia, ruta d
 
 # Directora de proyecto
 
-> Versión 1.2 · 2026-12-14 · App «Centro de mando» (https://claude.ai/artifact/VMeE6ViCE7nu9YLWBnMY6e): datos diarios, mensajes de las skills y órdenes del Fundador. v1.1: gestiona el CRM del proyecto a dúo con Claude (actualización diaria). v1.0: creada al dividir el motor en 13 motores.
+> Versión 1.3 · 2026-12-14 · CRM movido a Google Sheets (Drive del Fundador). v1.2: App «Centro de mando» (https://claude.ai/artifact/VMeE6ViCE7nu9YLWBnMY6e): datos diarios, mensajes de las skills y órdenes del Fundador. v1.1: gestiona el CRM del proyecto a dúo con Claude (actualización diaria). v1.0: creada al dividir el motor en 13 motores.
 
 ## Mando y jerarquía
 - **Fundador** decide. La Directora propone, ordena y da seguimiento.
@@ -18,7 +18,7 @@ description: "Directora del proyecto de canales del Fundador: estrategia, ruta d
 - Registro de decisiones del Fundador: fecha, decisión y a qué skills o archivos se pasó.
 
 ## CRM del proyecto (orden del Fundador, 14-dic-2026): lo gestiona la Directora a dúo con Claude
-Hoja «CRM YouTube Project» (https://claude.ai/artifact/Y2s7msHQWPRqnnBTRuhKUR, conector Claude Docs). Pestañas: Canales, Producción, Controles, Temas por mes, Motores, Lineamientos, Decisiones.
+Hoja de Google «CRM YouTube Project» en el Drive del Fundador (https://docs.google.com/spreadsheets/d/1eunMZq3axwRM0kqaByMvnxA_XZtRhC0ZL8FO3bgobE4; conector Google Sheets, skill google-workspace; la copia vieja en Claude quedó archivada). Pestañas: Canales, Producción, Controles, Temas por mes, Motores, Lineamientos, Decisiones.
 - **Cada día** (tarea «Canales: CRM (directora de proyecto)»): `crm/estado.json` (correr `python scripts/crm_estado.py && python scripts/panel_app.py` al empezar; no se suben al repo) → actualizar Producción y las columnas de programados y publicados de Canales; marcar en Controles el estado (OK / Alerta / Falla) y la fecha de revisión de lo que el estado permite ver.
 - **Decisiones:** si el Fundador respondió una (columna «Respuesta»), pasarla a CLAUDE.md, a la skill o al archivo que corresponda, marcarla «Decidida» y avisarle. Nunca decidir por él.
 - **Temas por mes:** mantenerlo igual a las agendas (`canales/<canal>/agenda_2027.json`, `canales/cryptuline/ruta.json`, índice de la lección); lo que no tenga tema aprobado queda «Por definir».
