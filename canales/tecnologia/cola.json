@@ -2876,7 +2876,10 @@
     "youtube_id": "riPKg-SjV_M",
     "youtube_url": "https://youtube.com/shorts/riPKg-SjV_M",
     "facebook_url": "https://www.facebook.com/reel/2374129966773448",
-    "instagram_url": "https://www.instagram.com/reel/Dgr3ESFNsHE/"
+    "instagram_url": "https://www.instagram.com/reel/Dgr3ESFNsHE/",
+    "imex_id": "_t5jJETDf6k",
+    "imex_desc_v2": true,
+    "imex_url": "https://youtube.com/shorts/_t5jJETDf6k"
   },
   {
     "clave": "gen-2026-12-06-1530-linea",
@@ -2908,7 +2911,8 @@
       ]
     },
     "youtube_id": "XWRxweIPzrY",
-    "youtube_url": "https://youtube.com/shorts/XWRxweIPzrY"
+    "youtube_url": "https://youtube.com/shorts/XWRxweIPzrY",
+    "imex_intentos": 1
   },
   {
     "clave": "gen-2026-12-06-1800-linea",
@@ -2939,7 +2943,8 @@
       ]
     },
     "youtube_id": "fFn5ozT6K58",
-    "youtube_url": "https://youtube.com/shorts/fFn5ozT6K58"
+    "youtube_url": "https://youtube.com/shorts/fFn5ozT6K58",
+    "imex_intentos": 1
   },
   {
     "clave": "gen-2026-12-06-2000-marca",
@@ -2975,7 +2980,8 @@
       ]
     },
     "youtube_id": "UAvVcXjUMU4",
-    "youtube_url": "https://youtube.com/shorts/UAvVcXjUMU4"
+    "youtube_url": "https://youtube.com/shorts/UAvVcXjUMU4",
+    "imex_intentos": 1
   },
   {
     "clave": "gen-2026-12-06-2130-marca",
@@ -3052,7 +3058,7 @@
     },
     "youtube_id": "ApTjYqGLbew",
     "youtube_url": "https://youtube.com/shorts/ApTjYqGLbew",
-    "imex_intentos": 1
+    "imex_intentos": 2
   },
   {
     "clave": "gen-2026-12-07-0930-marca",
@@ -3089,7 +3095,7 @@
     },
     "youtube_id": "ygot4bJlXDc",
     "youtube_url": "https://youtube.com/shorts/ygot4bJlXDc",
-    "imex_intentos": 1
+    "imex_intentos": 2
   },
   {
     "clave": "gen-2026-12-07-1100-proveedores",
@@ -4364,7 +4370,12 @@
       "tipo": "proveedores",
       "tema": "comision",
       "ids": []
-    }
+    },
+    "youtube_id": "EU7HgxEm83E",
+    "youtube_url": "https://youtube.com/shorts/EU7HgxEm83E",
+    "imex_id": "PbAr2QeVesA",
+    "imex_desc_v2": true,
+    "imex_url": "https://youtube.com/shorts/PbAr2QeVesA"
   },
   {
     "clave": "gen-2026-12-15-1230-propia",
