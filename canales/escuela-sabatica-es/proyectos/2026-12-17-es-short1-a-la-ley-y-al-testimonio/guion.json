@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-17T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The biblical rule for testing a prophet 📏 #shorts",
+        "description": "Isaiah 8:20 states that every prophetic message is tested by the law and the testimony; Adventists believe that the gift of prophecy was manifested in Ellen G. White (1827–1915). Isaiah 8:20 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "A regra bíblica para testar um profeta 📏 #shorts",
+        "description": "Isaías 8:20 estabelece que toda mensagem profética é comprovada pela lei e pelo testemunho; os adventistas acreditam que o dom da profecia se manifestou em Elena G. de White (1827-1915). Isaías 8:20 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "القاعدة الكتابية لاختبار النبي 📏 #shorts",
+        "description": "ينص إشعياء 8: 20 على أن كل رسالة نبوية تُختبر بالناموس والشهادة؛ ويعتقد الأدفنتست أن موهبة النبوة تجلت في إيلين جي. وايت (1827-1915). إشعياء 8: 20 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "检验先知的圣经法则📏 #shorts",
+        "description": "以赛亚书 8:20 指出，所有先知的信息都要以律法和见证来检验；基督复临安息日会信徒认为，先知恩赐在怀爱伦（1827-1915）身上得到了彰显。以赛亚书 8:20 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "선지자를 시험하는 성경의 규칙 📏 #shorts",
+        "description": "이사야 8장 20절은 모든 예언의 메시지가 율법과 증거로 입증된다고 명시합니다. 재림교도들은 예언의 은사가 엘렌 G. 화이트(1827-1915)에게 나타났다고 믿습니다. 이사야 8:20 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "measuring ruler on open book"
-      }
+      },
+      "texto_en": "If someone says they are speaking on behalf of God today, how can we know if it is true? Isaiah gives the rule.",
+      "texto_pt": "Se alguém diz que fala em nome de Deus hoje, como saber se é verdade? Isaías estabelece a regra.",
+      "texto_ar": "إذا قال شخص ما إنه يتكلم باسم الله اليوم، فكيف نعرف ما إذا كان هذا صحيحًا؟ يعطي إشعياء القاعدة.",
+      "texto_zh": "如果今天有人说自己代表上帝说话，我们怎么知道他说的是不是真的？以赛亚提供了判断标准。",
+      "texto_ko": "오늘날 누군가가 하나님을 대신하여 말한다고 한다면, 그것이 사실인지 어떻게 알 수 있을까요? 이사야가 기준을 제시합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "sunrise over horizon"
-      }
+      },
+      "texto_en": "Today's topic in Lesson Twelve is \"Modern Manifestations.\" The Seventh-day Adventist Church believes that the gift of prophecy was manifested in modern times in Ellen G. White, who lived from 1827 to 1915. But no messenger is above the Bible. Isaiah 8:20 gives the rule: To the law and to the testimony! If they do not speak according to this word, they have no light of dawn. Every voice that claims to come from God is tested by what God has already said in His Word. Comment on \"To the Word.\"",
+      "texto_pt": "O tema de hoje na lição 12 é \"Manifestações modernas\". A Igreja Adventista do Sétimo Dia acredita que o dom da profecia se manifestou nos tempos modernos em Elena G. de White, que viveu de mil oitocentos e vinte e sete a mil novecentos e quinze. Mas nenhum mensageiro está acima da Bíblia. Isaías 8:20 estabelece a regra: à lei e ao testemunho! Se não falarem de acordo com isto, é porque não lhes nasceu o dia. Toda voz que diz vir de Deus é testada pelo que Deus já disse em Sua Palavra. Comente \"À Palavra\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"المظاهر الحديثة\". تعتقد كنيسة السبتيين أن موهبة النبوة تجلت في العصر الحديث في إيلينا جي. وايت، التي عاشت من عام ألف وثمانمائة وسبعة وعشرين إلى عام ألف وتسعمائة وخمسة عشر. لكن لا يوجد رسول فوق الكتاب المقدس. إشعياء ثمانية وعشرون، يعطي القاعدة: إلى الشريعة والشهادة! فإن لم يقولوا حسب هذا القول، فإنه ليس فيهم فجر. كل صوت يدعي أنه من الله يتم اختباره بما قاله الله بالفعل في كلمته. علق على \"الكلمة\".",
+      "texto_zh": "今天第十二课的主题是“现代显现”。基督复临安息日会相信，先知恩赐在现代体现在怀爱伦身上，她生活在1827年至1915年之间。但任何使者都不能凌驾于圣经之上。以赛亚书第八章第二十节给出了准则：要以律法和见证为准！他们若不照这话说，那就是因他们无晨光。 每一个声称来自神的声音都要对照神已经在祂的话语中所说的话来检验。请就“圣言”发表评论。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '현대의 나타남'입니다. 제칠일안식일예수재림교회는 예언의 은사가 1827년부터 1915년까지 살았던 엘레나 G. 화이트에게 현대에 나타났다고 믿습니다. 그러나 어떤 선지자도 성경보다 위에 있지 않습니다. 이사야 8장 20절은 다음과 같은 원칙을 제시합니다. 율법과 증거로 돌아가라! 그들이 이 말씀대로 말하지 아니하면 그들에게는 아침이 없느니라. 하나님으로부터 온다고 하는 모든 음성은 하나님께서 이미 그분의 말씀에서 하신 말씀으로 검증됩니다. \"말씀에\"에 대해 의견을 제시하십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
