@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "serie": "Shorts · SPRI",
+  "tema": "La pregunta del paciente: ¿la próstata vuelve a crecer después de embolizarla?",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿VUELVE A",
+    "linea2": "CRECER?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "¿La próstata vuelve a crecer después de la embolización? #shorts",
+    "descripcion": "La pregunta del paciente: ¿la próstata vuelve a crecer después de embolizarla?.\n\nEn resumen: Puede pasar: en el caso de Villard (Front Urol 2024), la próstata embolizada bajó a 142 mL y volvió a crecer hasta 205 mL a los 4,5 años, sin que regresaran los síntomas; si vuelven, se puede repetir la embolización u operar.\n\n📚 Fuentes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "Puede pasar: en el caso de Villard (Front Urol 2024), la próstata embolizada bajó a 142 mL y volvió a crecer hasta 205 mL a los 4,5 años, sin que regresaran los síntomas; si vuelven, se puede repetir la embolización u operar.",
+    "preguntas": [
+      "¿La próstata vuelve a crecer después de la embolización?",
+      "¿Se puede repetir la embolización de próstata?",
+      "¿Cuánto dura el efecto de la embolización prostática?"
+    ],
+    "tags": [
+      "embolización de próstata",
+      "PAE",
+      "hiperplasia benigna de próstata",
+      "recrecimiento",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T00:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Does the prostate grow back after embolization? #shorts",
+        "description": "It can happen: in Villard's case (Front Urol 2024), the embolized prostate fell to 142 mL and grew back to 205 mL at 4.5 years, without symptoms returning; if they return, embolization can be repeated or surgery performed.\n\n📚 Sources (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "A próstata volta a crescer depois da embolização? #shorts",
+        "description": "Pode acontecer: no caso de Villard (Front Urol 2024), a próstata embolizada caiu para 142 mL e voltou a crescer até 205 mL aos 4,5 anos, sem que os sintomas voltassem; se voltarem, pode-se repetir a embolização ou operar.\n\n📚 Fontes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿VUELVE A CRECER?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hourglass on doctor desk hospital office"
+      },
+      "texto": "«Doctor, si me embolizan la próstata, ¿puede volver a crecer?»",
+      "texto_en": "\"Doctor, if my prostate is embolized, can it grow back?\"",
+      "texto_pt": "«Doutor, se embolizarem a minha próstata, ela pode voltar a crescer?»"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Villard N, Front Urol, 2024",
+      "visual": {
+        "query": "doctor explaining prostate anatomy model to older man hands"
+      },
+      "texto": "Puede pasar. En el caso publicado por Villard y colaboradores en 2024, la próstata bajó a ciento cuarenta y dos mililitros a los tres meses y luego volvió a crecer poco a poco, hasta doscientos cinco a los cuatro años y medio. Aun así, el paciente siguió sin síntomas y sin medicamentos. Si los síntomas regresan, se puede repetir la embolización u optar por cirugía. Por eso importa el seguimiento. Es un solo caso; pregunta a tu urólogo y consulta a tu médico.",
+      "texto_en": "It can happen. In the case published by Villard and colleagues in 2024, the prostate fell to one hundred forty-two milliliters at three months and then slowly grew back, to two hundred five at four and a half years. Even so, the patient remained symptom-free and off medication. If symptoms return, embolization can be repeated or surgery chosen. That is why follow-up matters. It is a single case; ask your urologist and consult your doctor.",
+      "texto_pt": "Pode acontecer. No caso publicado por Villard e colaboradores em 2024, a próstata caiu para cento e quarenta e dois mililitros aos três meses e depois voltou a crescer pouco a pouco, até duzentos e cinco aos quatro anos e meio. Mesmo assim, o paciente continuou sem sintomas e sem medicamentos. Se os sintomas voltarem, pode-se repetir a embolização ou optar pela cirurgia. Por isso o seguimento importa. É um único caso; pergunte ao seu urologista e consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural"
+  }
+}

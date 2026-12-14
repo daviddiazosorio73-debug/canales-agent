@@ -1,0 +1,83 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "serie": "Shorts · SPRI",
+  "tema": "El número que importa: 5 frente a 15 mL/s de flujo urinario",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "5 vs 15",
+    "linea2": "¿QUIÉN GANA?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "Embolización vs cirugía de próstata: el número donde gana la cirugía #shorts",
+    "descripcion": "El número que importa: 5 frente a 15 mL/s de flujo urinario.\n\nEn resumen: En el ensayo de Abt (BMJ 2018; 103 pacientes), a las 12 semanas el flujo de orina mejoró unos 5 mL/s con la embolización y unos 15 mL/s con la resección transuretral; los síntomas mejoraron de forma parecida y la embolización tuvo menos eventos adversos.\n\n📚 Fuentes (PubMed):\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Comparison of prostatic artery embolisation (PAE) versus transurethral resection of the prostate (TURP) for benign prostatic hyperplasia: randomised, open label, non-inferiority trial. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "En el ensayo de Abt (BMJ 2018; 103 pacientes), a las 12 semanas el flujo de orina mejoró unos 5 mL/s con la embolización y unos 15 mL/s con la resección transuretral; los síntomas mejoraron de forma parecida y la embolización tuvo menos eventos adversos.",
+    "preguntas": [
+      "¿La embolización de próstata mejora el flujo de orina?",
+      "¿Qué es mejor, embolización o RTU de próstata?",
+      "¿En qué gana la cirugía de próstata a la embolización?"
+    ],
+    "tags": [
+      "embolización de próstata",
+      "PAE",
+      "hiperplasia benigna de próstata",
+      "flujo urinario",
+      "RTU",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T00:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Embolization vs prostate surgery: the number where surgery wins #shorts",
+        "description": "In Abt's trial (BMJ 2018; 103 patients), at 12 weeks urine flow improved about 5 mL/s with embolization and about 15 mL/s with transurethral resection; symptoms improved similarly and embolization had fewer adverse events.\n\n📚 Sources (PubMed):\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Comparison of prostatic artery embolisation (PAE) versus transurethral resection of the prostate (TURP) for benign prostatic hyperplasia: randomised, open label, non-inferiority trial. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Embolização vs cirurgia da próstata: o número em que a cirurgia ganha #shorts",
+        "description": "No ensaio de Abt (BMJ 2018; 103 pacientes), em 12 semanas o fluxo de urina melhorou cerca de 5 mL/s com a embolização e cerca de 15 mL/s com a ressecção transuretral; os sintomas melhoraram de forma parecida e a embolização teve menos eventos adversos.\n\n📚 Fontes (PubMed):\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Comparison of prostatic artery embolisation (PAE) versus transurethral resection of the prostate (TURP) for benign prostatic hyperplasia: randomised, open label, non-inferiority trial. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "5 vs 15",
+      "emocion": "gancho",
+      "visual": {
+        "query": "laboratory measuring cylinder water flow close up"
+      },
+      "texto": "Cinco frente a quince. Es el número donde la cirugía de próstata todavía gana.",
+      "texto_en": "Five versus fifteen. It is the number where prostate surgery still wins.",
+      "texto_pt": "Cinco contra quinze. É o número em que a cirurgia da próstata ainda ganha."
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Abt D, BMJ, 2018",
+      "visual": {
+        "query": "doctor reviewing clinical trial data charts on screen"
+      },
+      "texto": "En el ensayo aleatorizado de Abt, en el BMJ, en 2018, con ciento tres pacientes, el flujo de orina mejoró unos cinco mililitros por segundo con la embolización y unos quince con la resección por la uretra, a las doce semanas. En síntomas, la diferencia fue pequeña, y la embolización tuvo menos eventos adversos. Por eso no hay una opción mejor para todos: se elige según cada paciente, en equipo entre urología y radiología intervencionista. Consulta a tu médico.",
+      "texto_en": "In Abt's randomized trial in the BMJ in 2018, with one hundred three patients, urine flow improved about five milliliters per second with embolization and about fifteen with transurethral resection, at twelve weeks. In symptoms, the difference was small, and embolization had fewer adverse events. That is why there is no single best option for everyone: it is chosen for each patient, as a team between urology and interventional radiology. Consult your doctor.",
+      "texto_pt": "No ensaio randomizado de Abt, no BMJ, em 2018, com cento e três pacientes, o fluxo de urina melhorou cerca de cinco mililitros por segundo com a embolização e cerca de quinze com a ressecção pela uretra, em doze semanas. Nos sintomas, a diferença foi pequena, e a embolização teve menos eventos adversos. Por isso não há uma opção melhor para todos: escolhe-se para cada paciente, em equipe entre urologia e radiologia intervencionista. Consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "serie": "Shorts · SPRI",
+  "tema": "Mito vs evidencia: «si la próstata es enorme, solo queda la cirugía abierta»",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿SOLO",
+    "linea2": "CIRUGÍA?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "¿Próstata enorme = cirugía abierta? Mito vs evidencia #shorts",
+    "descripcion": "Mito vs evidencia: «si la próstata es enorme, solo queda la cirugía abierta».\n\nEn resumen: La adenomectomía abierta es la cirugía de referencia para próstatas de más de 200 mL, pero la embolización no tiene límite superior de tamaño; en el caso de Villard (Front Urol 2024), una próstata de 265 mL se redujo 46 % a los 3 meses. No hay estudios que comparen ambas técnicas.\n\n📚 Fuentes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "La adenomectomía abierta es la cirugía de referencia para próstatas de más de 200 mL, pero la embolización no tiene límite superior de tamaño; en el caso de Villard (Front Urol 2024), una próstata de 265 mL se redujo 46 % a los 3 meses. No hay estudios que comparen ambas técnicas.",
+    "preguntas": [
+      "¿Una próstata muy grande siempre necesita cirugía abierta?",
+      "¿La embolización de próstata tiene límite de tamaño?",
+      "¿Qué es la adenomectomía abierta?"
+    ],
+    "tags": [
+      "embolización de próstata",
+      "PAE",
+      "hiperplasia benigna de próstata",
+      "próstata gigante",
+      "mito",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-26T00:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Huge prostate = open surgery? Myth vs evidence #shorts",
+        "description": "Open adenomectomy is the reference surgery for prostates over 200 mL, but embolization has no upper size limit; in Villard's case (Front Urol 2024), a 265 mL prostate shrank 46% at 3 months. No studies compare both techniques.\n\n📚 Sources (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Próstata enorme = cirurgia aberta? Mito vs evidência #shorts",
+        "description": "A adenomectomia aberta é a cirurgia de referência para próstatas com mais de 200 mL, mas a embolização não tem limite superior de tamanho; no caso de Villard (Front Urol 2024), uma próstata de 265 mL diminuiu 46 % aos 3 meses. Não há estudos que comparem as duas técnicas.\n\n📚 Fontes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SOLO CIRUGÍA?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hospital operating room lights empty surgical table"
+      },
+      "texto": "Mito: «si la próstata es enorme, solo queda la cirugía abierta».",
+      "texto_en": "Myth: 'if the prostate is huge, open surgery is the only option.'",
+      "texto_pt": "Mito: «se a próstata é enorme, só resta a cirurgia aberta»."
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Villard N, Front Urol, 2024",
+      "visual": {
+        "query": "3D anatomy render enlarged prostate bladder urethra"
+      },
+      "texto": "La evidencia: para próstatas de más de doscientos mililitros, la cirugía de referencia sigue siendo la adenomectomía abierta. Pero, como señalan Villard y colaboradores en Frontiers in Urology en 2024, la embolización no tiene límite superior de tamaño. En su caso, una próstata de doscientos sesenta y cinco mililitros se redujo un cuarenta y seis por ciento a los tres meses. Ojo: es un solo caso, y no hay estudios que comparen ambas técnicas. Pregunta por todas tus opciones y consulta a tu médico.",
+      "texto_en": "The evidence: for prostates over two hundred milliliters, the reference surgery is still open adenomectomy. But, as Villard and colleagues note in Frontiers in Urology in 2024, embolization has no upper size limit. In their case, a prostate of two hundred sixty-five milliliters shrank forty-six percent at three months. Note: it is a single case, and no studies compare both techniques. Ask about all your options and consult your doctor.",
+      "texto_pt": "A evidência: para próstatas com mais de duzentos mililitros, a cirurgia de referência continua sendo a adenomectomia aberta. Mas, como apontam Villard e colaboradores na Frontiers in Urology em 2024, a embolização não tem limite superior de tamanho. No caso deles, uma próstata de duzentos e sessenta e cinco mililitros diminuiu quarenta e seis por cento aos três meses. Atenção: é um único caso, e não há estudos que comparem as duas técnicas. Pergunte por todas as suas opções e consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural"
+  }
+}

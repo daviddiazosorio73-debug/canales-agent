@@ -1,0 +1,81 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "serie": "Shorts · SPRI",
+  "tema": "¿Sabías que…? La embolización de próstata se hizo con anestesia local en un ensayo del BMJ",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿SIN ANESTESIA",
+    "linea2": "GENERAL?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "¿Próstata tratada sin anestesia general? Lo que mostró el BMJ #shorts",
+    "descripcion": "¿Sabías que…? La embolización de próstata se hizo con anestesia local en un ensayo del BMJ.\n\nEn resumen: En el ensayo aleatorizado de Abt (BMJ 2018; 103 pacientes), la embolización de las arterias prostáticas se hizo con anestesia local, mientras la resección transuretral usó anestesia raquídea o general; la embolización tuvo menos eventos adversos (36 frente a 70).\n\n📚 Fuentes (PubMed):\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Comparison of prostatic artery embolisation (PAE) versus transurethral resection of the prostate (TURP) for benign prostatic hyperplasia: randomised, open label, non-inferiority trial. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "En el ensayo aleatorizado de Abt (BMJ 2018; 103 pacientes), la embolización de las arterias prostáticas se hizo con anestesia local, mientras la resección transuretral usó anestesia raquídea o general; la embolización tuvo menos eventos adversos (36 frente a 70).",
+    "preguntas": [
+      "¿La embolización de próstata necesita anestesia general?",
+      "¿Qué es la embolización de las arterias prostáticas?",
+      "¿La embolización de próstata tiene menos complicaciones que la RTU?"
+    ],
+    "tags": [
+      "embolización de próstata",
+      "PAE",
+      "hiperplasia benigna de próstata",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Prostate treated without general anesthesia? What the BMJ showed #shorts",
+        "description": "In Abt's randomized trial (BMJ 2018; 103 patients), prostatic artery embolization was performed under local anesthesia, while transurethral resection used spinal or general anesthesia; embolization had fewer adverse events (36 vs 70).\n\n📚 Sources (PubMed):\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Comparison of prostatic artery embolisation (PAE) versus transurethral resection of the prostate (TURP) for benign prostatic hyperplasia: randomised, open label, non-inferiority trial. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Próstata tratada sem anestesia geral? O que mostrou o BMJ #shorts",
+        "description": "No ensaio randomizado de Abt (BMJ 2018; 103 pacientes), a embolização das artérias prostáticas foi feita com anestesia local, enquanto a ressecção transuretral usou anestesia raquidiana ou geral; a embolização teve menos eventos adversos (36 contra 70).\n\n📚 Fontes (PubMed):\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Comparison of prostatic artery embolisation (PAE) versus transurethral resection of the prostate (TURP) for benign prostatic hyperplasia: randomised, open label, non-inferiority trial. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SIN ANESTESIA GENERAL?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "interventional radiology suite angiography table empty blue light"
+      },
+      "texto": "¿Sabías que la próstata agrandada se puede tratar sin anestesia general y sin cortarla?",
+      "texto_en": "Did you know an enlarged prostate can be treated without general anesthesia and without cutting it?",
+      "texto_pt": "Você sabia que a próstata aumentada pode ser tratada sem anestesia geral e sem cortá-la?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Abt D, BMJ, 2018",
+      "visual": {
+        "query": "microcatheter guidewire close up sterile gloves hands"
+      },
+      "texto": "Se llama embolización de las arterias prostáticas. En el ensayo aleatorizado de Abt y colaboradores, publicado en el BMJ en 2018, con ciento tres pacientes, se hizo con anestesia local: un catéter delgado llega a las arterias de la próstata y suelta microesferas que las tapan. La cirugía de comparación, la resección por la uretra, usó anestesia raquídea o general. La embolización tuvo menos eventos adversos: treinta y seis frente a setenta. Pero mejoró menos el flujo de orina. Consulta a tu médico; el martes, el análisis completo.",
+      "texto_en": "It is called prostatic artery embolization. In the randomized trial by Abt and colleagues, published in the BMJ in 2018, with one hundred three patients, it was done under local anesthesia: a thin catheter reaches the prostate arteries and releases microspheres that block them. The comparison surgery, transurethral resection, used spinal or general anesthesia. Embolization had fewer adverse events: thirty-six versus seventy. But it improved urine flow less. Consult your doctor; full analysis on Tuesday.",
+      "texto_pt": "Chama-se embolização das artérias prostáticas. No ensaio randomizado de Abt e colaboradores, publicado no BMJ em 2018, com cento e três pacientes, foi feita com anestesia local: um cateter fino chega às artérias da próstata e libera microesferas que as fecham. A cirurgia de comparação, a ressecção pela uretra, usou anestesia raquidiana ou geral. A embolização teve menos eventos adversos: trinta e seis contra setenta. Mas melhorou menos o fluxo de urina. Consulte o seu médico; na terça, a análise completa."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural"
+  }
+}

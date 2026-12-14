@@ -1,0 +1,83 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "serie": "Shorts · SPRI",
+  "tema": "El procedimiento en 60 segundos: el paso que evita embolizar donde no se debe",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "EL PASO",
+    "linea2": "CLAVE",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "Embolización de próstata: el paso que evita dañar otros órganos #shorts",
+    "descripcion": "El procedimiento en 60 segundos: el paso que evita embolizar donde no se debe.\n\nEn resumen: Antes de soltar las microesferas, se confirma con angiografía y tomografía de haz cónico que la arteria no irriga otros órganos (Villard, Front Urol 2024); se han publicado complicaciones raras como la necrosis isquémica del glande (Liu, BMC Urol 2023).\n\n📚 Fuentes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n• Liu J, Gong YY, Ran C, Liu HJ, Zeng DS, Feng YG. Case report of avascular necrosis of the glans penis after PAE embolization. BMC Urol. 2023;23(1):31. https://pubmed.ncbi.nlm.nih.gov/36870955/ · https://doi.org/10.1186/s12894-023-01201-0\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "Antes de soltar las microesferas, se confirma con angiografía y tomografía de haz cónico que la arteria no irriga otros órganos (Villard, Front Urol 2024); se han publicado complicaciones raras como la necrosis isquémica del glande (Liu, BMC Urol 2023).",
+    "preguntas": [
+      "¿Qué es la tomografía de haz cónico en radiología intervencionista?",
+      "¿Qué complicaciones raras tiene la embolización de próstata?",
+      "¿Cómo se evita la embolización fuera del blanco?"
+    ],
+    "tags": [
+      "embolización de próstata",
+      "PAE",
+      "hiperplasia benigna de próstata",
+      "cone beam CT",
+      "complicaciones",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Prostate embolization: the step that avoids harming other organs #shorts",
+        "description": "Before releasing the microspheres, angiography and cone-beam CT confirm the artery does not supply other organs (Villard, Front Urol 2024); rare complications such as ischemic necrosis of the glans have been published (Liu, BMC Urol 2023).\n\n📚 Sources (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n• Liu J, Gong YY, Ran C, Liu HJ, Zeng DS, Feng YG. Case report of avascular necrosis of the glans penis after PAE embolization. BMC Urol. 2023;23(1):31. https://pubmed.ncbi.nlm.nih.gov/36870955/ · https://doi.org/10.1186/s12894-023-01201-0\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Embolização da próstata: o passo que evita lesar outros órgãos #shorts",
+        "description": "Antes de liberar as microesferas, confirma-se com angiografia e tomografia de feixe cônico que a artéria não irriga outros órgãos (Villard, Front Urol 2024); foram publicadas complicações raras como a necrose isquêmica da glande (Liu, BMC Urol 2023).\n\n📚 Fontes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n• Liu J, Gong YY, Ran C, Liu HJ, Zeng DS, Feng YG. Case report of avascular necrosis of the glans penis after PAE embolization. BMC Urol. 2023;23(1):31. https://pubmed.ncbi.nlm.nih.gov/36870955/ · https://doi.org/10.1186/s12894-023-01201-0\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "EL PASO CLAVE",
+      "emocion": "gancho",
+      "visual": {
+        "query": "c-arm x-ray machine rotating hospital angiography room"
+      },
+      "texto": "En la embolización de próstata hay un paso que nunca se debe saltar.",
+      "texto_en": "In prostate embolization there is a step that must never be skipped.",
+      "texto_pt": "Na embolização da próstata há um passo que nunca se deve pular."
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Villard N, Front Urol, 2024 · Liu J, BMC Urol, 2023",
+      "visual": {
+        "query": "angiography monitor contrast blood vessels image close up"
+      },
+      "texto": "Antes de soltar las microesferas, el equipo confirma que esa arteria solo lleva sangre a la próstata. En el caso publicado por Villard en 2024, se usó una angiografía y una tomografía de haz cónico, hecha en la misma sala con el arco de rayos X que gira alrededor del paciente. ¿Por qué importa? Porque se han publicado complicaciones raras, como la necrosis isquémica del glande descrita por Liu y colaboradores en BMC Urology en 2023. Consulta a tu médico.",
+      "texto_en": "Before releasing the microspheres, the team confirms that the artery only carries blood to the prostate. In the case published by Villard in 2024, an angiogram and a cone-beam CT were used, done in the same room with the X-ray arm rotating around the patient. Why does it matter? Because rare complications have been published, such as ischemic necrosis of the glans described by Liu and colleagues in BMC Urology in 2023. Consult your doctor.",
+      "texto_pt": "Antes de liberar as microesferas, a equipe confirma que essa artéria só leva sangue à próstata. No caso publicado por Villard em 2024, usou-se uma angiografia e uma tomografia de feixe cônico, feita na mesma sala com o arco de raios X que gira ao redor do paciente. Por que importa? Porque foram publicadas complicações raras, como a necrose isquêmica da glande descrita por Liu e colaboradores na BMC Urology em 2023. Consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural"
+  }
+}

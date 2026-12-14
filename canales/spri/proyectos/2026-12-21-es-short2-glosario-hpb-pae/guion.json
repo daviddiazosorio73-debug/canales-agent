@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "serie": "Shorts · SPRI",
+  "tema": "Glosario IR: HPB y PAE, qué significan",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "HPB",
+    "linea2": "Y PAE",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "HPB y PAE: dos siglas de la próstata que debes conocer #shorts",
+    "descripcion": "Glosario IR: HPB y PAE, qué significan.\n\nEn resumen: HPB es la hiperplasia benigna de próstata, un crecimiento no canceroso que estrecha la uretra; PAE (prostatic artery embolization) es la embolización de las arterias prostáticas, que en la revisión Cochrane de Jung (BJU Int 2023) mostró síntomas parecidos a la resección transuretral, con certeza baja.\n\n📚 Fuentes (PubMed):\n• Jung JH, McCutcheon KA, Borofsky M, Young S, Golzarian J, Kim MH, Narayan V, Dahm P. Prostatic arterial embolisation for men with benign prostatic hyperplasia: a Cochrane review. BJU Int. 2023;131(1):32-45. https://pubmed.ncbi.nlm.nih.gov/35696302/ · https://doi.org/10.1111/bju.15823\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "HPB es la hiperplasia benigna de próstata, un crecimiento no canceroso que estrecha la uretra; PAE (prostatic artery embolization) es la embolización de las arterias prostáticas, que en la revisión Cochrane de Jung (BJU Int 2023) mostró síntomas parecidos a la resección transuretral, con certeza baja.",
+    "preguntas": [
+      "¿Qué significa HPB?",
+      "¿Qué significa PAE en urología?",
+      "¿La embolización de próstata es igual de efectiva que la cirugía?"
+    ],
+    "tags": [
+      "embolización de próstata",
+      "PAE",
+      "hiperplasia benigna de próstata",
+      "glosario médico",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-22T00:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "BPH and PAE: two prostate acronyms you should know #shorts",
+        "description": "BPH is benign prostatic hyperplasia, a non-cancerous growth that narrows the urethra; PAE is prostatic artery embolization, which in Jung's Cochrane review (BJU Int 2023) showed symptoms similar to transurethral resection, with low certainty.\n\n📚 Sources (PubMed):\n• Jung JH, McCutcheon KA, Borofsky M, Young S, Golzarian J, Kim MH, Narayan V, Dahm P. Prostatic arterial embolisation for men with benign prostatic hyperplasia: a Cochrane review. BJU Int. 2023;131(1):32-45. https://pubmed.ncbi.nlm.nih.gov/35696302/ · https://doi.org/10.1111/bju.15823\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "HPB e PAE: duas siglas da próstata que você deve conhecer #shorts",
+        "description": "HPB é a hiperplasia benigna da próstata, um crescimento não canceroso que estreita a uretra; PAE é a embolização das artérias prostáticas, que na revisão Cochrane de Jung (BJU Int 2023) mostrou sintomas parecidos com a ressecção transuretral, com certeza baixa.\n\n📚 Fontes (PubMed):\n• Jung JH, McCutcheon KA, Borofsky M, Young S, Golzarian J, Kim MH, Narayan V, Dahm P. Prostatic arterial embolisation for men with benign prostatic hyperplasia: a Cochrane review. BJU Int. 2023;131(1):32-45. https://pubmed.ncbi.nlm.nih.gov/35696302/ · https://doi.org/10.1111/bju.15823\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "HPB · PAE",
+      "emocion": "gancho",
+      "visual": {
+        "query": "3D anatomy render male pelvis prostate bladder"
+      },
+      "texto": "Dos siglas que todo hombre mayor de cincuenta debería entender: HPB y PAE.",
+      "texto_en": "Two acronyms every man over fifty should understand: BPH and PAE.",
+      "texto_pt": "Duas siglas que todo homem com mais de cinquenta deveria entender: HPB e PAE."
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Jung JH, BJU Int, 2023",
+      "visual": {
+        "query": "garden hose squeezed by hand close up water"
+      },
+      "texto": "HPB es la hiperplasia benigna de próstata: un crecimiento no canceroso de la glándula que aprieta la uretra, como una mano sobre una manguera. Por eso el chorro débil y las idas al baño de noche. PAE es la sigla en inglés de embolización de las arterias prostáticas: se tapan los vasos que alimentan la próstata con microesferas, desde dentro de una arteria. La revisión Cochrane de Jung, en 2023, encontró que puede haber poca o ninguna diferencia en síntomas frente a la cirugía por la uretra, con certeza baja. Consulta a tu médico.",
+      "texto_en": "BPH is benign prostatic hyperplasia: a non-cancerous growth of the gland that squeezes the urethra, like a hand on a hose. That is why the weak stream and nighttime trips to the bathroom. PAE stands for prostatic artery embolization: the vessels feeding the prostate are blocked with microspheres, from inside an artery. Jung's 2023 Cochrane review found there may be little or no difference in symptoms compared with transurethral surgery, with low certainty. Consult your doctor.",
+      "texto_pt": "HPB é a hiperplasia benigna da próstata: um crescimento não canceroso da glândula que aperta a uretra, como uma mão sobre uma mangueira. Por isso o jato fraco e as idas ao banheiro à noite. PAE é a sigla em inglês de embolização das artérias prostáticas: os vasos que alimentam a próstata são fechados com microesferas, por dentro de uma artéria. A revisão Cochrane de Jung, em 2023, encontrou que pode haver pouca ou nenhuma diferença nos sintomas frente à cirurgia pela uretra, com certeza baixa. Consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural"
+  }
+}
