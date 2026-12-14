@@ -31,6 +31,6 @@ for k, v in d.items():
                     "prog7": e.get("programados_7d", 0), "sig": e.get("guiones_semana_siguiente", 0), "hoy": items,
                     "tendencia": e.get("tendencia_desde"), "tema": "Por definir"})
 out = {"actualizado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-       "crm": "https://claude.ai/artifact/Y2s7msHQWPRqnnBTRuhKUR", "canales": canales, "controles": [], "decisiones": []}
+       "crm": "https://docs.google.com/spreadsheets/d/1eunMZq3axwRM0kqaByMvnxA_XZtRhC0ZL8FO3bgobE4/edit", "canales": canales, "controles": [], "decisiones": []}
 Path("crm/panel.json").write_text(json.dumps(out, ensure_ascii=False))
 print(len(canales), "canales")
