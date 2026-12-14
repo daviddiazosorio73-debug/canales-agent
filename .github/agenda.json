@@ -9,12 +9,6 @@
    ]
   },
   {
-   "workflow": "crm.yml",
-   "cron": [
-    "10 11 * * *"
-   ]
-  },
-  {
    "workflow": "investigar.yml",
    "cron": [
     "0 23 * * 6"
