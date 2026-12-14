@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-17T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The final message for the whole planet 🌎 #shorts",
+        "description": "Revelation 14:6-7 presents an angel with the everlasting gospel for every nation, calling people to fear God, give Him glory, and worship the Creator. Revelation 14:6-7 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "الرسالة الأخيرة إلى العالم بأسره 🌎 #shorts",
+        "description": "يقدم سفر الرؤيا 14: 6-7 ملاكًا يحمل البشارة الأبدية لكل أمة، يدعو إلى مخافة الله وإعطائه المجد وعبادة الخالق. رؤيا يوحنا 14: 6-7 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "致全世界的最后一条消息 🌎 #shorts",
+        "description": "启示录 14:6-7 描述了一位天使带着永恒的福音来到万国，呼吁人们敬畏神、将荣耀归于祂并敬拜造物主。启示录 14:6-7 订阅，1 分钟内了解更多安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "전 세계를 위한 마지막 메시지 🌎 #shorts",
+        "description": "요한계시록 14장 6~7절은 모든 민족에게 영원한 복음을 전하는 천사를 소개하며, 하나님을 경외하고 그분께 영광을 돌리며 창조주를 예배하라고 촉구합니다. 요한계시록 14:6-7 1분 안식일학교 더 보기를 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "earth from space at sunrise"
-      }
+      },
+      "texto_en": "Revelation shows an angel flying with a message for every nation, tribe, language, and people.",
+      "texto_ar": "يوضح سفر الرؤيا ملاكًا يحلق حاملاً رسالة لكل أمة وقبيلة ولسان وشعب.",
+      "texto_zh": "《启示录》中描绘了一位天使飞翔着，向每个国家、部落、语言和民族传达信息。",
+      "texto_ko": "요한계시록은 천사가 각 나라, 지파, 언어, 민족에게 전할 메시지를 가지고 날아가는 모습을 보여줍니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "ocean waves and spring water"
-      }
+      },
+      "texto_en": "Today's theme in Lesson 12 is \"The Remnant of the Time of the End.\" In Revelation 14:6-7, John sees another angel flying through the midst of heaven, having an everlasting gospel to preach to every nation, tribe, tongue, and people. And he said with a loud voice, “Fear God and give him glory, because the hour of his judgment has come, and worship him who made heaven and earth, the sea and the springs of water.” God's people of the end times are not here to isolate themselves, but to take this message to the world. Comment on \"Eternal Gospel.\"",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"البقية في زمن النهاية\". في سفر الرؤيا الإصحاح الرابع عشر، الآيتان السادسة والسابعة، يرى يوحنا ملاكًا آخر يطير في وسط السماء، يحمل بشارة أبدية ليعظ بها كل أمة وقبيلة ولسان وشعب. وكان يقول بصوت عظيم: خافوا الله وأعطوه المجد، لأن ساعة دينونته قد جاءت. واسجدوا للذي صنع السماء والأرض والبحر وينابيع المياه. شعب الله في النهاية لم يُوجَد ليعزل نفسه، بل ليحمل هذه الرسالة إلى العالم. علِّق على عبارة \"الإنجيل الأبدي\".",
+      "texto_zh": "第十二课的今日主题是“末世的余民”。在《启示录》第十四章第六节和第七节中，约翰看见另一位天使飞在空中，带着永远的福音传给各国民、各族、各方、各人。他大声说：“应当敬畏神，将荣耀归给他；因他施行审判的时候已经到了。应当敬拜那创造天、地、海和众水泉源的。” 末世的上帝子民存在的目的不是为了封闭自己，而是为了将这一信息传达给世人。请评论“永恒的福音”。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '마지막 때의 남은 자'입니다. 요한계시록 14장 6절과 7절에서 요한은 또 다른 천사가 하늘 한가운데를 날아다니며 모든 민족과 지파와 언어와 백성에게 전할 영원한 복음을 가지고 있는 것을 봅니다. 그가 큰 음성으로 이르되 하나님을 두려워하고 그에게 영광을 돌리라 그의 심판하실 때가 이르렀으니 하늘과 땅과 바다와 샘들의 주재를 경배하라 하더라. 말세의 하나님의 백성은 자신을 폐쇄하기 위해 존재하는 것이 아니라 이 메시지를 세상에 전하기 위해 존재합니다. «영원한 복음»에 대해 의견을 남겨주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
