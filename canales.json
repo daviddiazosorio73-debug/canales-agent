@@ -56,7 +56,7 @@
     "tts": "edge",
     "voz": "es-MX-JorgeNeural",
     "skill": "youtube-agent-skill",
-    "activo": true,
+    "activo": false,
     "nicho": [
       "escuela sabática",
       "lección escuela sabática",
@@ -103,7 +103,7 @@
     "tts": "edge",
     "voz": "pt-BR-AntonioNeural",
     "skill": "youtube-agent-skill",
-    "activo": true,
+    "activo": false,
     "nicho": [
       "escola sabatina",
       "lição da escola sabatina",
