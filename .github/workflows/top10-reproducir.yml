@@ -46,7 +46,7 @@ jobs:
           VOICE_KEY: ${{ secrets.VOICE_KEY }}
         run: |
           mkdir -p voces
-          openssl enc -d -aes-256-cbc -pbkdf2 -in voces_ref/david.wav.enc -out voces/david.wav -pass env:VOICE_KEY
+          for f in voces_ref/*.wav.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "voces/$(basename "$f" .enc)" -pass env:VOICE_KEY; done
       - name: Esperar el libreto de Claude (si no llega a tiempo, sale el de plantilla)
         env:
           P: ${{ matrix.proyecto }}

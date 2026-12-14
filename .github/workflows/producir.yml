@@ -49,7 +49,7 @@ jobs:
           if [ "$necesita" = 1 ] && [ -n "$VOICE_KEY" ]; then
             pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
             pip install -q chatterbox-tts
-            openssl enc -d -aes-256-cbc -pbkdf2 -in voces_ref/david.wav.enc -out voces/david.wav -pass env:VOICE_KEY
+            for f in voces_ref/*.wav.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "voces/$(basename "$f" .enc)" -pass env:VOICE_KEY; done
             echo "Voz del Fundador lista"
           else
             echo "No se necesita la voz del Fundador en esta corrida"

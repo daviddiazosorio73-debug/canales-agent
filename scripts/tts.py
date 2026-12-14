@@ -129,7 +129,12 @@ def chatterbox_scene(text, mp3, align, lang, emocion=None, perfil=None):
             _CB = ChatterboxMultilingualTTS.from_pretrained(device="cpu", t3_model="v3")
         except TypeError:
             _CB = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-    ref = str(Path(__file__).resolve().parent.parent / "voces" / os.environ.get("VOZ_REF", "david.wav"))
+    # Laboratorio de voz (orden del Fundador 14-dic-2026): si hay una referencia aprobada para esta emoción o
+    # especialización (voces/<clave>.wav, descifrada de voces_ref/<clave>.wav.enc), se usa; si no, david.wav.
+    vdir = Path(__file__).resolve().parent.parent / "voces"
+    claves = [c for c in (perfil if isinstance(perfil, str) else None, emocion) if c]
+    ref = next((str(vdir / f"{c}.wav") for c in claves if (vdir / f"{c}.wav").exists()),
+               str(vdir / os.environ.get("VOZ_REF", "david.wav")))
     import re as _re
     partes = [p for p in _re.split(r"(?<=[.!?¿¡])\s+", text) if p.strip()]
     trozos, buf = [], ""
