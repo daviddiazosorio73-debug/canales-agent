@@ -52,7 +52,14 @@ def tendencias(yt, q, ahora, idioma="es"):
                       "likes": int(st.get("likeCount", 0)), "coment": int(st.get("commentCount", 0))})
     # supera a su canal (ratio >= 1.5) y con tracción real; orden por ratio y luego vistas por hora
     buenas = [f for f in filas if f["ratio"] >= 1.5 and f["vistas"] >= 500]
-    return sorted(buenas, key=lambda f: (f["ratio"], f["vh"]), reverse=True)[:12]
+    print(f"  {len(ids)} resultados, {len(buenas)} superan a su canal")
+    if buenas:
+        return sorted(buenas, key=lambda f: (f["ratio"], f["vh"]), reverse=True)[:12]
+    # respaldo: los 5 con más vistas por hora (marcados: no superan a su canal)
+    resto = sorted([f for f in filas if f["vistas"] >= 100], key=lambda f: f["vh"], reverse=True)[:5]
+    for f in resto:
+        f["titulo"] = "(respaldo) " + f["titulo"]
+    return resto
 
 
 def main():
