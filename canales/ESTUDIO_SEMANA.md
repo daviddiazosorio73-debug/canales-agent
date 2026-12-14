@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-14 12:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-14 13:20 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -11,19 +11,19 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | — | sí |
 | vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | — | — |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: No tenía oro para dar, pero Dios lo llenó de su Espíritu 🛠️ ](https://youtube.com/shorts/PmcVDmShxKY)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: Ellas no tenían oro. Tenían manos… y lo cambiaron todo 🧶 #sh](https://youtube.com/shorts/mPoHXzx80MQ)
 
 ## Maestro DD Escuela Sabática (ES)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Viento, fuego y un grupo unido 🔥 #shorts](https://youtube.com/shorts/n6DLgYVemrk)
+**Escuchar:** [Short: Hablaron en idiomas que nunca habían aprendido 🌍 #shorts](https://youtube.com/shorts/x4QOdZac0P4)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Vento, fogo e um grupo unido 🔥 #shorts](https://youtube.com/shorts/nu1G5yf3Olo)
+**Escuchar:** [Short: Falaram em idiomas que nunca tinham aprendido 🌍 #shorts](https://youtube.com/shorts/PW_H7iXHOg8)
 
 ## Top 10 Redes Sociales
 
@@ -46,7 +46,7 @@ Sin videos largos publicados esta semana.
 | vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | — | sí |
 | dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | — | sí |
 
-**Escuchar:** [largo: Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) · [Short: LDL y HDL en 60 segundos: qué mide tu análisis #shorts](https://youtube.com/shorts/OpE12TkKzKI)
+**Escuchar:** [largo: Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) · [Short: Triglicéridos: la otra grasa de tu análisis (y la espirulina](https://youtube.com/shorts/uQchKq-1WE8)
 
 ## Salud por el buen comer
 
