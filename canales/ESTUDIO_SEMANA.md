@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-14 11:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-14 12:20 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -79,7 +79,7 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** —
+**Escuchar:** [Short: ¿Qué es un PSAV? La norma peruana que obliga a reportar #sho](https://youtube.com/shorts/7M-F1AEEW9c)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
