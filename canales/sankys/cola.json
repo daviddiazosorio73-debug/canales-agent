@@ -3010,7 +3010,9 @@
         "VMF3PS-480"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "I5W_m8bsZiI",
+    "youtube_url": "https://youtube.com/shorts/I5W_m8bsZiI"
   },
   {
     "clave": "sk-20261215T2100-producto",
@@ -3037,7 +3039,9 @@
         "LG-900TC"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "Qx18bKO4N4A",
+    "youtube_url": "https://youtube.com/shorts/Qx18bKO4N4A"
   },
   {
     "clave": "sk-20261215T2200-producto",
@@ -3064,7 +3068,9 @@
         "VSV-400"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "ZYCBfjkQcJw",
+    "youtube_url": "https://youtube.com/shorts/ZYCBfjkQcJw"
   },
   {
     "clave": "sk-20261215T2300-producto",
@@ -3091,7 +3097,9 @@
         "VR1PS-700"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "spd4mlXFh_c",
+    "youtube_url": "https://youtube.com/shorts/spd4mlXFh_c"
   },
   {
     "clave": "sk-20261216T0000-app",
@@ -3115,7 +3123,9 @@
       "tipo": "app",
       "tema": "busca",
       "ids": []
-    }
+    },
+    "youtube_id": "MktBpsdDzDo",
+    "youtube_url": "https://youtube.com/shorts/MktBpsdDzDo"
   },
   {
     "clave": "sk-20261216T0100-producto",
@@ -3141,7 +3151,9 @@
         "TF-2600"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "UWa5x0PyiPs",
+    "youtube_url": "https://youtube.com/shorts/UWa5x0PyiPs"
   },
   {
     "clave": "sk-20261216T0200-producto",
@@ -3222,6 +3234,30 @@
         "VWE-2"
       ],
       "col": null
+    }
+  },
+  {
+    "clave": "sk-20261216T1300-app",
+    "archivo": "gen/sk-20261216T1300-app.mp4",
+    "titulo": "Cotiza desde tu celular y recibe tu PDF · App Sankys #Shorts",
+    "descripcion": "En resumen: En la app Sankys armas tu carrito, generas tu cotización en PDF y la envías por WhatsApp; luego confirmas tu orden de compra en línea.\n\nPreguntas que responde este video:\n• ¿Cómo pido una cotización en línea en Perú?\n• ¿Puedo recibir mi cotización en PDF?\n• ¿Cómo confirmo mi pedido en Sankys?\n\n📲 Instala la app Sankys gratis: https://sankys01.github.io/sankys/?d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Appsankys #Comprasonline #Sankys #Peru #Shorts",
+    "tags": [
+      "app de compras perú",
+      "tienda online perú",
+      "comprar online perú",
+      "app sankys",
+      "cotización en línea",
+      "sankys",
+      "sankys perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-16T13:00:00Z",
+    "texto_reel": "En resumen: En la app Sankys armas tu carrito, generas tu cotización en PDF y la envías por WhatsApp; luego confirmas tu orden de compra en línea.\n\nPreguntas que responde este video:\n• ¿Cómo pido una cotización en línea en Perú?\n• ¿Puedo recibir mi cotización en PDF?\n• ¿Cómo confirmo mi pedido en Sankys?\n\n📲 Instala la app Sankys gratis: https://sankys01.github.io/sankys/?d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Appsankys #Comprasonline #Sankys #Peru",
+    "gen": {
+      "tipo": "app",
+      "tema": "cotiza",
+      "ids": []
     }
   }
 ]
