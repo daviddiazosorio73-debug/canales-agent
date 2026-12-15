@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-16T17:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Someone friendly writes and tells you about crypt: 2 scammer sign #shorts",
+        "description": "To sum up: According to SEC's alert, CFTC, FINRA and NASAA, demand payback and promise high low-risk performance are signs of fraud. The MTS (2025) warns that there are no specific regulations to support cryptomoneda offers in Peru.\n\nInvestment scams by ratio: two sign\n\n) Official sources:\n• SEC, CFTC, FINRA and NASAA, Investor Alert: Relations Investment Scams: https: / / www.cftc.gov / LearnAndProtect / AdvisoriesAndArticles / Relations shipInvestmentScam.html\n• SMV, alert about cryptomonedas frauds (El Peruano, 06-mar-2025): https: / / www.elperuan.pe / novel.265609-cryptomonedas -in-Peru -smv-alerta -about-frauds -and -scames-at-offers-without-regulation\n\nEducational content and its financial and legal advice. Narration with synthetic voice. BRYCTO · Fitted with law and without smoke."
+      },
+      "pt": {
+        "title": "Alguém amigável escreve e fala sobre cripta: 2 scammer sinal #shorts",
+        "description": "Resumindo: De acordo com o alerta da SEC, CFTC, FINRA e NASAA, exigir vingança e prometer desempenho de alto risco são sinais de fraude. O MTS (2025) adverte que não há regulamentação específica para apoiar ofertas criptomonadas no Peru.\n\nFraudes de investimento por rácio: dois sinais\n\n) Fontes oficiais:\n• SEC, CFTC, FINRA e NASAA, Alerta de Investidores: Relations Investment Scams: https: // www.cftc.gov / LearnAndProtect / AdvisóriosEArtigos / Relations shipInvestimentoScam.html\n• SMV, alerta sobre fraudes criptomonadas (El Peruano, 06-mar-2025): https: // www.elperuan.pe / novel.265609- cryptomonedas - in- Peru -smv- alerta - about- fraudes - and -cames- a- offers- without- regulation\n\nConteúdo educacional e seu aconselhamento financeiro e jurídico. Narração com voz sintética. BRYCTO · Equipado com lei e sem fumo."
+      },
+      "ar": {
+        "title": "شخص ودود يكتب ويخبرك عن البكاء #shorts",
+        "description": "وفقاً لتنبيه لجنة الأمن والتعاون، لجنة مكافحة الإرهاب، وكالة الاستخبارات المالية، وكالة الاستخبارات المالية، وكالة الأمن القومي، وكالة ناسا، The MTS (2025) warnings that there are no specific regulations to support cryptomoneda offers in Peru.\n\nاحتياطات الاستثمار حسب النسب: علامتان\n\nالمصادر الرسمية:\n• SEC, CFTC, FINRA and NASA, Investor Alert: Relations Investment Scams: https:\n• SMV, alert about cryptomonedas frauds (El Peruano, 06-mar-2025): https: / www.elperuan.pe / novel.265609-cryptomonedas -in-Peru -smv-alerta -about-frauds - and -scames-at-offers-without-regulation\n\nالمحتوى التعليمي والمشورة المالية والقانونية. الغضب مع الصوت الاصطناعي BRYCTO · Fitted with law and without smoke."
+      },
+      "zh-Hans": {
+        "title": "朋友写下并告诉你密码:两个骗局标志 #shorts",
+        "description": "总而言之:根据证交会的警示,CFTC,FINRA和NASAA,要求还款并许诺高低风险表现都是欺诈的迹象. 多边贸易体制(2025年)警告说,秘鲁没有具体条例支持密码提议。\n\n按比例分列的投资骗局:两个标志\n\n官方来源:\n• SEC、CFTC、FINRA和美国航天局,《投资者警报:关系投资相机:https: ///www.cftc.gov / LearnAndProtect / 顾问AndArticles / 关系船InvestmentScam.html\n• SMV,关于密码欺诈的警报(El Peruano,06-mar-2025):https: // www.elperuan.pe/小说265609-cryptomonedas-in-Perua-smv-alerta-about-fraws-scames-at-offers-无管制\n\n教育内容及其财政和法律咨询。 以合成声闻. 符合法律,没有烟雾。"
+      },
+      "ko": {
+        "title": "누군가 친화적 인 쓰기 및 암호화에 대해 알려줍니다 : 2 사기꾼 기호 #shorts",
+        "description": "정상까지: SEC의 경고에 따르면, CFTC, FINRA 및 NASAA의 수요 페이백 및 약속 높은 낮은 위험 성과는 사기의 표시입니다. MTS (2025)는 페루에서 Cryptomoneda 제안을 지원하는 특정 규정이 없습니다.\n\n비율로 투자 사기: 2개의 표시\n\n) 공식적인 근원:\n• SEC, CFTC, FINRA 및 NASAA, 투자자 경고 : 관계 투자 사기 : https : / / www.cftc.gov / LearnAndProtect / AdvisoriesAndArticles / 관계 shipInvestmentScam.html\n• SMV, 암호화 사기에 대한 경고 (El Peruano, 06-mar-2025) : https : / / www.elperuan.pe / 소설.265609-cryptomonedas -in-Peru -smv-alerta -about-frauds -and -scames-at-offers-without-regulation\n\n교육 내용 및 금융 및 법적 조언. 합성 목소리와 비교. BRYCTO · 법과 연기가없는."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "phone message notification night"
-      }
+      },
+      "texto_en": "A very kind person writes to you, gain your confidence and one day tells you about an investment in crypt. Stop.",
+      "texto_pt": "Uma pessoa muito gentil escreve-lhe, ganha a sua confiança e um dia fala-lhe sobre um investimento na cripta. Pára.",
+      "texto_ar": "شخص لطيف جداً يكتب لك ويكسب ثقتك و يوماً ما يخبرك عن إستثمار في البهجة توقف",
+      "texto_zh": "一个非常善良的人写信给你,赢得你的信心,有一天会告诉你在地窖投资的事. 停下来",
+      "texto_ko": "아주 친절한 사람은 당신에게 쓴다, 당신의 신뢰를 얻고 1 일은 crypt에 있는 투자에 관하여 당신을 말합니다. 관련 기사"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "warning sign red alert"
-      }
+      },
+      "texto_en": "The SEC, CFTC, FINRA and NASAA, regulators and autoregulators from the US, published a joint alert for ratio investment scams. First sign: an investment may not be legitimate if you are required to pay with cryptoagents. Second sign: high performance promises with little or no risk are classic signs of fraud. And in Peru, the MTS warned in March of two thousand and 25 that there's no specific regulation that supports the offer and promotion of cryptomonedas. Educational content and its financial and legal advice.",
+      "texto_pt": "A SEC, CFTC, FINRA e NASAA, reguladores e auto-reguladores dos EUA, publicaram um alerta conjunto para fraudes de investimento de rácios. Primeiro sinal: um investimento pode não ser legítimo se você é obrigado a pagar com criptoagentes. Segundo sinal: promessas de alto desempenho com pouco ou nenhum risco são sinais clássicos de fraude. E no Peru, o MTS advertiu em março de dois mil e 25 que não há regulamentação específica que apoie a oferta e promoção de criptomonadas. Conteúdo educacional e seu aconselhamento financeiro e jurídico.",
+      "texto_ar": "The SEC, CFTC, FINRA and NASA, regulators and autoregulators from the US, published a joint alert for ratio investment scams. العلامة الأولى: قد لا يكون الاستثمار مشروعاً إذا كان مطلوباً منك أن تدفع مع المبردات. العلامة الثانية: إن الوعود العالية بالأداء التي تنطوي على مخاطر ضئيلة أو لا تنطوي على مخاطر، هي علامات احتيال تقليدية. وفي (بيرو)، حذرت شركة (إم تي) في شهر مارس من ألفين و25 أنه لا توجد لائحة محددة تدعم عرض وترويج الـ\"البيتومونداس\". المحتوى التعليمي والمشورة المالية والقانونية.",
+      "texto_zh": "证监会、公平贸易委员会、林业局和美国国家航空航天局、美国监管机构和自动监管机构发布了关于比例投资骗局的联合警报。 第一个标志:如果需要用加密剂支付,投资可能不合法。 第二个标志:低风险或无风险的高性能承诺是典型的欺诈迹象. 在秘鲁, MTS在3月警告两千两十五人, 没有具体条例支持提供和推广密码。 教育内容及其财政和法律咨询。",
+      "texto_ko": "SEC, CFTC, FINRA 및 NASAA, 규제 기관 및 자동차 규제 기관은 미국의 비율 투자 사기에 대한 공동 경고를 발표했습니다. 첫 번째 서명 : 투자는 암호 시약으로 지불해야하는 경우 합법적 일 수 없습니다. 두 번째 기호 : 고성능은 약간 또는 위험없이 사기의 고전적인 징후입니다. 페루에서 MTS는 2 천과 25 년 3 월에 경고했습니다. Cryptomonedas의 제안 및 홍보를 지원하는 특정 규정이 없습니다. 교육 내용 및 금융 및 법적 조언."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
