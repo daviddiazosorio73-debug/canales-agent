@@ -45,6 +45,18 @@
       "pt": {
         "title": "Próstata tratada sem anestesia geral? O que mostrou o BMJ #shorts",
         "description": "No ensaio randomizado de Abt (BMJ 2018; 103 pacientes), a embolização das artérias prostáticas foi feita com anestesia local, enquanto a ressecção transuretral usou anestesia raquidiana ou geral; a embolização teve menos eventos adversos (36 contra 70).\n\n📚 Fontes (PubMed):\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Comparison of prostatic artery embolisation (PAE) versus transurethral resection of the prostate (TURP) for benign prostatic hyperplasia: randomised, open label, non-inferiority trial. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "(بروستا) تعامل بدون تخدير عام؟ بي إم جي أظهر #shorts",
+        "description": "هل تعرف ذلك... Prostate embolisation was performed with local anesthesia in a BMJ trial.\n\nTo sum up: In the randomized Abt (BMJ 2018 and 103 patients) study, embolization of the prostatic arteries was performed with local anesthesia while transurethral resection used rabid or general anesthesia and embolization had less adverse events (36 against 70).\n\n-\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Comparison of prosthetic arterand embolisation (PAE) versus transurethral resection of the prostate (TURP) for benign prostheticizeds. BMJ 2018; 361: k2338. https: / / pubmed.ncbi.nlm.nih.gov / 29921613 / · https: / doi.org / 10.1136 / bmj.k2338\n\nالمحتوى التعليمي ولا يحل محل الرعاية الطبية. تحقق من طبيبك الغضب مع الصوت الاصطناعي"
+      },
+      "zh-Hans": {
+        "title": "前列腺没有麻醉? BMJ 显示的内容 #shorts",
+        "description": "你知道吗... 前列腺栓塞在一次BMJ试验中与当地麻醉一起进行.\n\n总而言之:在随机Abt(BMJ 2018年和103位患者)研究中,静脉动脉的栓塞用局部麻醉进行,而转尿道重新剖析使用的狂躁或一般麻醉和栓塞的不良事件较少(36对70).\n\n阴茎 :\n• Abt D、Hechelhammer L、Müllhaupt G、Markart S、Güsewell S、Kessler TM、Schmid HP、Engeler DS、Mordasini L. 假肢动脉栓塞(PAE)与前列腺转尿分解(TURP)的比较,用于良性假肢高血压:随机化、开放标签、非低等试验。 BMJ. 2018; 361: k2338. https:// pubmed.ncbi.nlm.nih.gov / 29921613 / · https:// doi.org/ 10.1136 / bmj.k2338\n\n教育内容不取代医疗护理。 去看看你的医生 以合成声闻."
+      },
+      "ko": {
+        "title": "일반적으로 마취없이 치료? 어떤 BMJ 표시 #shorts",
+        "description": "당신이 알고... Prostate embolisation는 BMJ 재판에서 국부적으로 마취로 실행되었습니다.\n\n요약 : 무작위 아랫 (BMJ 2018 및 103 환자) 연구에서 prostatic arteries의 embolization은 지방 마취로 수행되었으며, 투여 량 또는 일반 마취 및 embolization은 덜 불리한 사건 (36 versus 70).\n\npubMed:\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Prosthetic arterand embolisation (PAE) versus transurethral resection of the 전립선 (TURP) : 무작위, 오픈 라벨, 비 열등성 평가판. 2018년 11월 1일 (금) 오후 3시 (금) 오후 3시 (한국시간)\n\n교육 내용 및 의료 관리를 대체하지 않습니다. 의사 확인. 합성 목소리와 비교."
       }
     }
   },
@@ -59,7 +71,10 @@
       },
       "texto": "¿Sabías que la próstata agrandada se puede tratar sin anestesia general y sin cortarla?",
       "texto_en": "Did you know an enlarged prostate can be treated without general anesthesia and without cutting it?",
-      "texto_pt": "Você sabia que a próstata aumentada pode ser tratada sem anestesia geral e sem cortá-la?"
+      "texto_pt": "Você sabia que a próstata aumentada pode ser tratada sem anestesia geral e sem cortá-la?",
+      "texto_ar": "هل تعلم أن البروستات الموسّعة يمكن علاجها بدون تخدير عام وبدون قطعه؟",
+      "texto_zh": "你知道一个扩大的前列腺 可以治疗 没有一般麻醉和不切除它?",
+      "texto_ko": "확대 된 전립선이 일반적인 마취없이 처리 될 수 있음을 알고 있습니까?"
     },
     {
       "id": "mensaje",
@@ -70,12 +85,18 @@
       },
       "texto": "Se llama embolización de las arterias prostáticas. En el ensayo aleatorizado de Abt y colaboradores, publicado en el BMJ en 2018, con ciento tres pacientes, se hizo con anestesia local: un catéter delgado llega a las arterias de la próstata y suelta microesferas que las tapan. La cirugía de comparación, la resección por la uretra, usó anestesia raquídea o general. La embolización tuvo menos eventos adversos: treinta y seis frente a setenta. Pero mejoró menos el flujo de orina. Consulta a tu médico; el martes, el análisis completo.",
       "texto_en": "It is called prostatic artery embolization. In the randomized trial by Abt and colleagues, published in the BMJ in 2018, with one hundred three patients, it was done under local anesthesia: a thin catheter reaches the prostate arteries and releases microspheres that block them. The comparison surgery, transurethral resection, used spinal or general anesthesia. Embolization had fewer adverse events: thirty-six versus seventy. But it improved urine flow less. Consult your doctor; full analysis on Tuesday.",
-      "texto_pt": "Chama-se embolização das artérias prostáticas. No ensaio randomizado de Abt e colaboradores, publicado no BMJ em 2018, com cento e três pacientes, foi feita com anestesia local: um cateter fino chega às artérias da próstata e libera microesferas que as fecham. A cirurgia de comparação, a ressecção pela uretra, usou anestesia raquidiana ou geral. A embolização teve menos eventos adversos: trinta e seis contra setenta. Mas melhorou menos o fluxo de urina. Consulte o seu médico; na terça, a análise completa."
+      "texto_pt": "Chama-se embolização das artérias prostáticas. No ensaio randomizado de Abt e colaboradores, publicado no BMJ em 2018, com cento e três pacientes, foi feita com anestesia local: um cateter fino chega às artérias da próstata e libera microesferas que as fecham. A cirurgia de comparação, a ressecção pela uretra, usou anestesia raquidiana ou geral. A embolização teve menos eventos adversos: trinta e seis contra setenta. Mas melhorou menos o fluxo de urina. Consulte o seu médico; na terça, a análise completa.",
+      "texto_ar": "يُدعى إنزال الشرايين الإستوائية The randomized study of Abt and co-workers published at BMJ in 2018 with a hundred and three patients was performed with local anesthesia: a little catheter reaches the arteries of the prostate and releases microspheres that cover them. جراحة مقارنة، إعادة تقطيع (يورثرا) أستخدمت (راشيد) أو التخدير العام The embolization had fewer adverse events: 36 against 70. لكن تدفق بوله تحسن أقل تحقق من طبيبك يوم الثلاثاء، تحليل كامل.",
+      "texto_zh": "称为前动脉的栓塞. 2018年在BMJ发布的Abt与同事的随机研究中,有一百三名患者与当地麻醉者一起进行: 一根细导管到达前列腺的动脉,并释放覆盖他们的微球. 比较外科,尿道复剖,使用拉氏或一般麻醉. 栓塞的不良事件较少:36起对70起。 但他的尿液流改善较少. 去看看你的医生 星期二,完成分析。",
+      "texto_ko": "그것은 prostatic arteries의 embolization 라고 합니다. 2018 년 BMJ에서 출판 된 Abt 및 co-workers의 무작위 연구는 백 세 명의 환자가 지역 마취와 함께 수행되었습니다. 얇은 catheter는 전립선의 동맥에 도달하고 그들을 커버하는 미생물을 방출합니다. 비교 수술, urethra resection, 사용 rachid 또는 일반적인 마취. embolization는 더 적은 불리한 사건이 있었습니다: 36 versus 70. 그러나 그의 소변 흐름은 덜 향상. 의사 확인. 화요일, 완전한 분석."
     }
   ],
   "res_4k": true,
   "audios_extra": {
     "en": "en-US-AndrewNeural",
-    "pt": "pt-BR-AntonioNeural"
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
