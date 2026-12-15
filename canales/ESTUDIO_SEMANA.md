@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-14 18:58 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-14 19:01 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -65,9 +65,11 @@ Sin videos largos publicados esta semana.
 
 ## BRYCTO · Cripto con ley y sin humo
 
-Sin videos largos publicados esta semana.
+| Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
+|---|---|---|---|---|---|
+| lun 14 | [¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) | [fijar](https://studio.youtube.com/video/ETLXhjUTee8/comments) | [editar](https://studio.youtube.com/video/ETLXhjUTee8/edit) | [revisar](https://studio.youtube.com/video/ETLXhjUTee8/translations) | — |
 
-**Escuchar:** [Short: ¿Qué es un PSAV? La norma peruana que obliga a reportar #sho](https://youtube.com/shorts/7M-F1AEEW9c)
+**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: ¿Qué es un PSAV? La norma peruana que obliga a reportar #sho](https://youtube.com/shorts/7M-F1AEEW9c)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
