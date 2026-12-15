@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-15 12:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-15 13:32 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -11,7 +11,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | — | — |
 | lun 14 | [¿Quién sostiene la obra de Dios? El día que sobraron ofrenda](https://youtu.be/RpBt2eNj6Hw) | [fijar](https://studio.youtube.com/video/RpBt2eNj6Hw/comments) | [editar](https://studio.youtube.com/video/RpBt2eNj6Hw/edit) | — | — |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: ¿Quién dijo «mejor dáselo a los pobres»? No es quien imagina](https://youtube.com/shorts/unIL6uJvgo0)
+**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: La primera iglesia tuvo un problema con la comida. Así lo re](https://youtube.com/shorts/0joMru0g9jA)
 
 ## Top 10 Redes Sociales
 
@@ -34,7 +34,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | — | sí |
 | dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | — | sí |
 
-**Escuchar:** [largo: Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) · [Short: Espirulina: ¿qué significa «menos 0,6» en un metaanálisis? #](https://youtube.com/shorts/n3KHLaLLyZ0)
+**Escuchar:** [largo: Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) · [Short: ¿Bajó el colesterol con espirulina en este metaanálisis? #sh](https://youtube.com/shorts/jcq3gLcRAnI)
 
 ## Salud por el buen comer
 
