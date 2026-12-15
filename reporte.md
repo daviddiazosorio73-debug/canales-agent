@@ -1,8 +1,6 @@
-# Último reporte (2026-12-15 07:22 UTC)
+# Último reporte (2026-12-15 07:29 UTC)
 
 ## Subidos
-- pentagono: 2026-12-16-es-short1-derecho-a-retirarte: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
-- pentagono: 2026-12-16-es-short1-derecho-a-retirarte → https://youtu.be/rhuUolTPxRU
 
 ## Fallos
 
