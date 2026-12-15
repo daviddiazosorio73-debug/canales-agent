@@ -1,15 +1,16 @@
-# Último reporte (2026-12-15 08:07 UTC)
+# Último reporte (2026-12-15 09:16 UTC)
 
 ## Subidos
-- mayordom: 2026-12-15-es-short1-judas-y-el-perfume: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
-- mayordom: 2026-12-15-es-short1-judas-y-el-perfume → https://youtu.be/unIL6uJvgo0
-- mayordom: 2026-12-17-es-short2-pobres-pero-generosos: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
-- mayordom: 2026-12-17-es-short2-pobres-pero-generosos → https://youtu.be/NadHzWhVqOU
-- mayordom: 2026-12-17-es-analisis-dare-cuando-me-sobre: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
-- mayordom: 2026-12-17-es-analisis-dare-cuando-me-sobre → https://youtu.be/QuW_bn_DkUM
-- mayordom: 2026-12-17-es-short3-hazme-a-mi-primero: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
-- mayordom: 2026-12-17-es-short3-hazme-a-mi-primero → https://youtu.be/db09HrlXoQk
-- cryptuline: 2026-12-18-es-short1-desayuno-verde: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
-- cryptuline: 2026-12-18-es-short1-desayuno-verde → https://youtu.be/ecH8VKE1li0
+- cryptuline: 2026-12-19-es-short1-sabado-salud-alma: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
+- cryptuline: 2026-12-19-es-short1-sabado-salud-alma → https://youtu.be/FCsU_QPnCN8
+- cryptuline: 2026-12-21-es-short1-ayunas-vs-hba1c: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
+- cryptuline: 2026-12-21-es-short1-ayunas-vs-hba1c → https://youtu.be/Rict0zWqGyQ
+- cryptuline: 2026-12-21-es-short2-ratas-y-personas: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
+- cryptuline: 2026-12-21-es-short2-ratas-y-personas → https://youtu.be/JyxMbyzx6E0
+- cryptuline: 2026-12-21-es-short3-ficocianina: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
+- cryptuline: 2026-12-21-es-short3-ficocianina → https://youtu.be/J8ePpZ_EnKU
 
 ## Fallos
+
+## En pausa
+- Cuota diaria de YouTube agotada (cuota_B): espera hasta las 02:05 de Lima y sigue solo.
