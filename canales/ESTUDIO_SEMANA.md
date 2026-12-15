@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-15 17:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-15 18:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 08 | [¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) | [fijar](https://studio.youtube.com/video/YbQEsKmLimc/comments) | [editar](https://studio.youtube.com/video/YbQEsKmLimc/edit) | [revisar](https://studio.youtube.com/video/YbQEsKmLimc/translations) | sí |
-| vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | — | — |
+| vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | [revisar](https://studio.youtube.com/video/NrfPYubvdAI/translations) | — |
 | lun 14 | [¿Quién sostiene la obra de Dios? El día que sobraron ofrenda](https://youtu.be/RpBt2eNj6Hw) | [fijar](https://studio.youtube.com/video/RpBt2eNj6Hw/comments) | [editar](https://studio.youtube.com/video/RpBt2eNj6Hw/edit) | — | — |
+| mar 15 | [¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) | [fijar](https://studio.youtube.com/video/5OM-caMycSA/comments) | [editar](https://studio.youtube.com/video/5OM-caMycSA/edit) | — | sí |
 
-**Escuchar:** [largo: ¿Las iglesias solo hablan de dinero? Lo que Jesús realmente ](https://youtu.be/YbQEsKmLimc) · [Short: La primera iglesia tuvo un problema con la comida. Así lo re](https://youtube.com/shorts/0joMru0g9jA)
+**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: La primera iglesia tuvo un problema con la comida. Así lo re](https://youtube.com/shorts/0joMru0g9jA)
 
 ## Top 10 Redes Sociales
 
@@ -30,11 +30,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 08 | [Espirulina y presión arterial: ¿cuánto baja, en quién y en c](https://youtu.be/TpKBAtQyY4o) | [fijar](https://studio.youtube.com/video/TpKBAtQyY4o/comments) | [editar](https://studio.youtube.com/video/TpKBAtQyY4o/edit) | [revisar](https://studio.youtube.com/video/TpKBAtQyY4o/translations) | sí |
-| vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | — | sí |
+| vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | [revisar](https://studio.youtube.com/video/vUOGYsU8Wr0/translations) | sí |
 | dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | — | sí |
+| mar 15 | [Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) | [fijar](https://studio.youtube.com/video/YjGL5F8BwIM/comments) | [editar](https://studio.youtube.com/video/YjGL5F8BwIM/edit) | — | sí |
 
-**Escuchar:** [largo: Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) · [Short: ¿Bajó el colesterol con espirulina en este metaanálisis? #sh](https://youtube.com/shorts/jcq3gLcRAnI)
+**Escuchar:** [largo: Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) · [Short: ¿Bajó el colesterol con espirulina en este metaanálisis? #sh](https://youtube.com/shorts/jcq3gLcRAnI)
 
 ## Salud por el buen comer
 
