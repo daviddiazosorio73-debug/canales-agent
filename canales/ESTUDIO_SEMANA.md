@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-15 11:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-15 12:20 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -40,10 +40,10 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 08 | [FRULLATO VERDE alla SPIRULINA in 4 ingredienti: cosa dice la](https://youtu.be/Y0GwMGA6o2g) | [fijar](https://studio.youtube.com/video/Y0GwMGA6o2g/comments) | [editar](https://studio.youtube.com/video/Y0GwMGA6o2g/edit) | [revisar](https://studio.youtube.com/video/Y0GwMGA6o2g/translations) | — |
-| vie 11 | [PESTO VERDE alla CLORELLA in 5 minuti: e il colesterolo? Cos](https://youtu.be/GEMNYvmC8Ho) | [fijar](https://studio.youtube.com/video/GEMNYvmC8Ho/comments) | [editar](https://studio.youtube.com/video/GEMNYvmC8Ho/edit) | — | — |
+| vie 11 | [PESTO VERDE alla CLORELLA in 5 minuti: e il colesterolo? Cos](https://youtu.be/GEMNYvmC8Ho) | [fijar](https://studio.youtube.com/video/GEMNYvmC8Ho/comments) | [editar](https://studio.youtube.com/video/GEMNYvmC8Ho/edit) | [revisar](https://studio.youtube.com/video/GEMNYvmC8Ho/translations) | — |
+| mar 15 | [HUMMUS VERDE alla SPIRULINA in 5 minuti: abbassa la pression](https://youtu.be/YiZEhcU5P6c) | [fijar](https://studio.youtube.com/video/YiZEhcU5P6c/comments) | [editar](https://studio.youtube.com/video/YiZEhcU5P6c/edit) | — | — |
 
-**Escuchar:** [largo: PESTO VERDE alla CLORELLA in 5 minuti: e il colesterolo? Cos](https://youtu.be/GEMNYvmC8Ho)
+**Escuchar:** [largo: HUMMUS VERDE alla SPIRULINA in 5 minuti: abbassa la pression](https://youtu.be/YiZEhcU5P6c)
 
 ## DaDios7 · Radiología e Intervencionismo
 
@@ -69,7 +69,7 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | lun 14 | [¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) | [fijar](https://studio.youtube.com/video/ETLXhjUTee8/comments) | [editar](https://studio.youtube.com/video/ETLXhjUTee8/edit) | [revisar](https://studio.youtube.com/video/ETLXhjUTee8/translations) | — |
 
-**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: ¿Qué es un PSAV? La norma peruana que obliga a reportar #sho](https://youtube.com/shorts/7M-F1AEEW9c)
+**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: Regla de viaje: lo que viaja con tu transferencia cripto #sh](https://youtube.com/shorts/vsGSeto7bNo)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
