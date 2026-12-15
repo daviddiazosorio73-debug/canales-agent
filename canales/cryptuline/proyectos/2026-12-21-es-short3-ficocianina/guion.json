@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-22T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulina phycocyanin: Are there any studies in humans? #shorts",
+        "description": "Phycocyanin from spirulina: Are there any studies in humans? In summary: Ziyaei's 2023 review on phycocyanin and diabetes only found studies in animals and cells; there is no evidence included in humans. 📚 Sources (PubMed):\n• Ziyaei K, Abdi F, Mokhtari M, Daneshmehr MA, Ataie Z. Phycocyanin as a nature-inspired antidiabetic agent: A systematic review. Phytomedicine. 2023; 119:154964. https://pubmed.ncbi.nlm.nih.gov/37544212/ · https://doi.org/10.1016/j.phymed.2023.154964 Educational content for people over 18. It does not replace a medical consultation: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthetic voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Ficocianina da espirulina: existem estudos em humanos? #shorts",
+        "description": "Ficocianina da espirulina: existem estudos em humanos? Resumindo: A revisão de Ziyaei de 2023 sobre a ficocianina e o diabetes encontrou apenas estudos em animais e células; não há evidências em humanos. 📚 Fontes (PubMed):\n• Ziyaei K, Abdi F, Mokhtari M, Daneshmehr MA, Ataie Z. Phycocyanin as a nature-inspired antidiabetic agent: A systematic review. Phytomedicine. 2023;119:154964. https://pubmed.ncbi.nlm.nih.gov/37544212/ · https://doi.org/10.1016/j.phymed.2023.154964 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "الفي कोशियाينين من سبيرولينا: هل توجد دراسات على البشر؟ #shorts",
+        "description": "الفيوكوسيانين المستخلص من سبيرولينا: هل توجد دراسات على البشر؟ باختصار: وجدت مراجعة زيايي لعام 2023 حول الفيكوسيانين ومرض السكري دراسات على الحيوانات والخلايا فقط؛ ولا توجد أدلة تشمل البشر. 📚 المصادر (PubMed):\n• زيايي ك، عبدي ف، مختاري م، دانش مهر م أ، عطائي ز. الفي कोशيانين كعامل مضاد لمرض السكري مستوحى من الطبيعة: مراجعة منهجية. الطب النباتي. 2023؛119:154964. https://pubmed.ncbi.nlm.nih.gov/37544212/ · https://doi.org/10.1016/j.phymed.2023.154964 محتوى تعليمي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشيري طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتيولين."
+      },
+      "zh-Hans": {
+        "title": "螺旋藻中的藻蓝蛋白：是否有针对人体进行的研究？ #shorts",
+        "description": "螺旋藻中的藻蓝蛋白：是否有针对人体进行的研究？综上所述：Ziyaei 2023 年对蓝藻蛋白和糖尿病的综述仅发现了动物和细胞研究；未纳入人体证据。📚 来源（PubMed）：\n• Ziyaei K、Abdi F、Mokhtari M、Daneshmehr MA、Ataie Z。《藻蓝蛋白作为一种源于自然的抗糖尿病剂：系统综述》。《植物药学》。2023 年；119：154964。 https://pubmed.ncbi.nlm.nih.gov/37544212/ · https://doi.org/10.1016/j.phymed.2023.154964 适合 18 岁以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "스피룰리나 피코시아닌: 인간을 대상으로 한 연구가 있나요? #shorts",
+        "description": "스피룰리나 피코시아닌: 사람을 대상으로 한 연구가 있나요? 요약: 피코시아닌과 당뇨병에 대한 Ziyaei 2023의 검토에서는 동물 및 세포 연구만 발견되었으며, 인간을 대상으로 한 증거는 포함되지 않았습니다. 📚 출처(PubMed):\n• Ziyaei K, Abdi F, Mokhtari M, Daneshmehr MA, Ataie Z. 자연에서 영감을 받은 항당뇨제로서의 피코시아닌: 체계적 문헌고찰. 식물약학. 2023;119:154964. https://pubmed.ncbi.nlm.nih.gov/37544212/ · https://doi.org/10.1016/j.phymed.2023.154964 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "blue phycocyanin powder in glass"
-      }
+      },
+      "texto_en": "The blue pigment in spirulina, phycocyanin, is touted as a remedy for diabetes. How many studies have been conducted in humans?",
+      "texto_pt": "O pigmento azul da espirulina, a ficocianina, é promovido como um agente contra o diabetes. Quantos estudos existem em humanos?",
+      "texto_ar": "يُروج للصبغة الزرقاء الموجودة في سبيرولينا، وهي الفيكوسيانين، على أنها مفيدة ضد مرض السكري. كم عدد الدراسات التي أجريت على البشر؟",
+      "texto_zh": "螺旋藻中的蓝色色素——藻蓝蛋白，被宣传具有抗糖尿病的功效。有多少项针对人体进行的研究？",
+      "texto_ko": "스피룰리나의 청색 색소인 피코시아닌은 당뇨병에 효과가 있는 것으로 알려져 있습니다. 인간을 대상으로 한 연구는 몇 건이나 있습니까?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "microscope in modern research laboratory"
-      }
+      },
+      "texto_en": "The 2023 systematic review by Ziyaei et al. in Phytomedicine searched five databases and found only studies in animals and cells. In animals, phycocyanin was associated with lower fasting glucose and higher fasting insulin. But no studies in humans were included. So, when someone tells you that phycocyanin controls diabetes, remember: for now, it's a laboratory hypothesis. Tomorrow at 6:00 p.m. Lima time, the full video will be available on Cryptuline. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "A revisão sistemática de Ziyaei e colaboradores, de 2023, na Phytomedicine, buscou em cinco bases de dados e encontrou apenas estudos em animais e em células. Em animais, a ficocianina foi associada a níveis mais baixos de glicose em jejum e níveis mais altos de insulina em jejum. Mas, em humanos, não havia estudos incluídos. Portanto, quando alguém lhe disser que a ficocianina controla o diabetes, lembre-se: por enquanto, é uma hipótese de laboratório. Amanhã, às 18h, horário de Lima, o vídeo completo estará disponível no Cryptuline. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "بحثت المراجعة المنهجية التي أجراها زيايي وزملاؤه، في عام ألفين وثلاثة وعشرين، في مجلة الطب النباتي، في خمس قواعد بيانات ووجدت فقط دراسات على الحيوانات وعلى الخلايا. لدى الحيوانات، ارتبطت الفيكوسيانين بانخفاض نسبة الجلوكوز في الدم أثناء الصيام وزيادة نسبة الأنسولين في الدم أثناء الصيام. لكن لم تكن هناك دراسات تشمل البشر. لذلك، عندما يخبرك شخص ما أن الفيكوسيانين يتحكم في مرض السكري، تذكر: إنه في الوقت الحالي مجرد فرضية مختبرية. غدًا الساعة السادسة مساءً بتوقيت ليما، الفيديو الكامل على Cryptuline. استشر طبيبك قبل إجراء أي تغييرات. تابعونا على Cryptuline لمزيد من العلوم الصحية.",
+      "texto_zh": "Ziyaei及其合作者在2023年发表于《植物药学》（Phytomedicine）上的系统综述检索了五个数据库，但仅发现了动物和细胞研究。在动物中，藻蓝蛋白与空腹血糖降低和空腹胰岛素升高相关。但没有纳入针对人体进行的研究。因此，当有人告诉您藻蓝蛋白可以控制糖尿病时，请记住：目前这只是一个实验室假设。 明天下午 6 点（利马时间），完整视频将在 Cryptuline 上发布。在做出改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学资讯。",
+      "texto_ko": "2023년 Ziyaei와 공동 연구자들이 Phytomedicine에 발표한 체계적 문헌 고찰에서는 5개의 데이터베이스를 검색한 결과 동물 및 세포 연구만 발견되었습니다. 동물에서 피코시아닌은 공복 혈당 수치 감소 및 공복 인슐린 수치 증가와 관련이 있었습니다. 하지만 인간을 대상으로 한 연구는 포함되지 않았습니다. 그러니 누군가 피코시아닌이 당뇨병을 조절한다고 말한다면, 현재로서는 실험실에서의 가설일 뿐이라는 점을 기억하세요. 내일 오후 6시(리마 시간)에 Cryptuline에서 전체 동영상을 확인하세요. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 보려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
