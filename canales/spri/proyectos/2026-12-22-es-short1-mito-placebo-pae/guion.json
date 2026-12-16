@@ -47,6 +47,18 @@
       "pt": {
         "title": "A embolização da próstata é placebo? Um ensaio colocou à prova #shorts",
         "description": "Não segundo o ensaio de Pisco (Eur Urol 2020; 80 homens com sintomas graves): aos 6 meses, a embolização melhorou 13 pontos a mais a pontuação de sintomas que um procedimento simulado; um só centro, 12 meses de seguimento.\n\n📚 Fontes (PubMed):\n• Pisco JM, Bilhim T, Costa NV, Torres D, Pisco J, Pinheiro LC, Oliveira AG. Randomised Clinical Trial of Prostatic Artery Embolisation Versus a Sham Procedure for Benign Prostatic Hyperplasia. Eur Urol. 2020;77(3):354-362. https://pubmed.ncbi.nlm.nih.gov/31831295/ · https://doi.org/10.1016/j.eururo.2019.11.010\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "هل انسداد الأوعية الدموية للبروستاتا مجرد وهم؟ اختبرتها تجربة سريرية #shorts",
+        "description": "الخرافة مقابل الأدلة: \"انسداد الشرايين البروستاتية هو مجرد دواء وهمي\". باختصار: ليس وفقًا لتجربة بيسكو (Eur Urol 2020؛ 80 رجلاً يعانون من أعراض شديدة): بعد 6 أشهر، حسّن الانصمام درجة الأعراض بمقدار 13 نقطة أكثر من الإجراء الوهمي؛ وكانت تجربة أحادية المركز مع متابعة لمدة 12 شهرًا. 📚 المصادر (PubMed):\n• بيسكو ج. م.، بيلهيم ت.، كوستا ن. ف.، توريس د.، بيسكو ج.، بينهيرو ل. س.، أوليفيرا أ. ج. تجربة سريرية عشوائية لانصمام الشريان البروستاتي مقابل إجراء وهمي لتضخم البروستاتا الحميد. مجلة المسالك البولية الأوروبية. 2020؛77(3):354-362. https://pubmed.ncbi.nlm.nih.gov/31831295/ · https://doi.org/10.1016/j.eururo.2019.11.010 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "前列腺栓塞术是安慰剂吗？一项试验对其进行了检验 #shorts",
+        "description": "谬论与证据：“前列腺栓塞术纯属安慰剂效应。” 综上所述：根据 Pisco 的试验（Eur Urol 2020；80 名有严重症状的男性），并非如此：在 6 个月时，栓塞术使症状评分比模拟手术提高了 13 分；这是一项单中心研究，随访期为 12 个月。📚 来源（PubMed）：\n• Pisco JM、Bilhim T、Costa NV、Torres D、Pisco J、Pinheiro LC、Oliveira AG。 前列腺动脉栓塞术与假手术治疗良性前列腺增生的随机临床试验。《欧洲泌尿学杂志》。2020 年；77(3)：354-362。https://pubmed.ncbi.nlm.nih.gov/31831295/ · https://doi.org/10.1016/j.eururo.2019.11.010 教育性内容；不能替代就医。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "전립선 색전술은 위약 효과인가? 한 임상시험이 이를 검증했습니다. #shorts",
+        "description": "신화 vs 증거: \"전립선 색전술은 순전히 위약 효과이다.\" 요약: 피스코(Pisco) 임상시험(Eur Urol 2020, 중증 증상을 가진 남성 80명)에 따르면 그렇지 않습니다. 6개월 시점에서, 색전술은 모의 시술보다 증상 점수를 13점 더 개선했습니다. 이 임상시험은 단일 기관에서 진행되었으며 12개월 동안 추적 관찰되었습니다. 📚 출처(PubMed):\n• Pisco JM, Bilhim T, Costa NV, Torres D, Pisco J, Pinheiro LC, Oliveira AG. 양성 전립선 비대증에 대한 전립선 동맥 색전술과 위약 절차의 무작위배정 임상시험. Eur Urol. 2020;77(3):354-362. https://pubmed.ncbi.nlm.nih.gov/31831295/ · https://doi.org/10.1016/j.eururo.2019.11.010 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성 내레이션."
       }
     }
   },
@@ -61,7 +73,10 @@
       },
       "texto": "Mito: «la embolización de próstata funciona solo porque el paciente cree que funciona».",
       "texto_en": "Myth: 'prostate embolization only works because the patient believes it works.'",
-      "texto_pt": "Mito: «a embolização da próstata só funciona porque o paciente acredita que funciona»."
+      "texto_pt": "Mito: «a embolização da próstata só funciona porque o paciente acredita que funciona».",
+      "texto_ar": "الخرافة: \"ينجح انسداد الأوعية الدموية للبروستاتا فقط لأن المريض يعتقد أنه ينجح\".",
+      "texto_zh": "误区：“前列腺栓塞术之所以有效，只是因为患者相信它有效。”",
+      "texto_ko": "오해: \"전립선 색전술은 환자가 효과가 있다고 믿기 때문에 효과가 있는 것입니다.\""
     },
     {
       "id": "mensaje",
@@ -72,12 +87,18 @@
       },
       "texto": "La evidencia: Pisco y colaboradores, en European Urology, en 2020, lo pusieron a prueba con ochenta hombres con síntomas graves. A la mitad se le hizo la embolización; a la otra, un procedimiento simulado: el catéter llegó a la arteria, pero no se soltaron partículas, y los pacientes no sabían qué habían recibido. A los seis meses, el grupo embolizado mejoró trece puntos más en el puntaje de síntomas. Límites: un solo centro y un año de seguimiento. Consulta a tu médico; esta noche, el análisis completo.",
       "texto_en": "The evidence: Pisco and colleagues, in European Urology in 2020, tested it with eighty men with severe symptoms. Half underwent embolization; the other half a sham procedure: the catheter reached the artery, but no particles were released, and patients did not know what they had received. At six months, the embolized group improved thirteen points more on the symptom score. Limitations: a single center and one year of follow-up. Consult your doctor; full analysis tonight.",
-      "texto_pt": "A evidência: Pisco e colaboradores, na European Urology em 2020, colocaram à prova com oitenta homens com sintomas graves. Metade fez a embolização; a outra, um procedimento simulado: o cateter chegou à artéria, mas não foram liberadas partículas, e os pacientes não sabiam o que tinham recebido. Aos seis meses, o grupo embolizado melhorou treze pontos a mais na pontuação de sintomas. Limites: um só centro e um ano de seguimento. Consulte o seu médico; hoje à noite, a análise completa."
+      "texto_pt": "A evidência: Pisco e colaboradores, na European Urology em 2020, colocaram à prova com oitenta homens com sintomas graves. Metade fez a embolização; a outra, um procedimento simulado: o cateter chegou à artéria, mas não foram liberadas partículas, e os pacientes não sabiam o que tinham recebido. Aos seis meses, o grupo embolizado melhorou treze pontos a mais na pontuação de sintomas. Limites: um só centro e um ano de seguimento. Consulte o seu médico; hoje à noite, a análise completa.",
+      "texto_ar": "الدليل: اختبره بيسكو وزملاؤه، في مجلة المسالك البولية الأوروبية، في عام 2020، على ثمانين رجلًا يعانون من أعراض شديدة. خضع نصفهم للانصمام؛ والنصف الآخر لإجراء وهمي: وصل القسطرة إلى الشريان، ولكن لم يتم إطلاق أي جزيئات، ولم يكن المرضى يعرفون ما الذي تلقوه. بعد ستة أشهر، تحسنت مجموعة الانصمام ثلاث عشرة نقطة أخرى في درجة الأعراض. القيود: مركز واحد وسنة واحدة من المتابعة. استشر طبيبك؛ الليلة، التحليل الكامل.",
+      "texto_zh": "证据：2020 年，Pisco 及其同事在《欧洲泌尿学》上对 80 名症状严重的男性进行了该疗法的试验。其中一半接受了栓塞术；另一半接受了模拟手术：导管进入动脉，但没有释放颗粒，患者也不知道自己接受了哪种治疗。六个月后，栓塞组的症状评分提高了 13 分。 限制条件：仅限一家中心，且为期一年的随访。请咨询您的医生；今晚将进行全面分析。",
+      "texto_ko": "근거: 2020년 European Urology에서 피스코(Pisco)와 공동 연구자들은 심한 증상을 보이는 남성 80명을 대상으로 이 시술을 시험했습니다. 절반에게는 색전술을 시행했고, 나머지 절반에게는 모의 시술을 시행했습니다. 즉, 카테터를 동맥에 삽입했지만 입자를 방출하지 않았으며, 환자들은 어떤 시술을 받았는지 알지 못했습니다. 6개월 후, 색전술을 받은 그룹은 증상 점수가 13점 더 향상되었습니다. 제한 사항: 단일 센터 및 1년간의 추적 조사. 의사와 상의하세요. 오늘 밤, 전체 분석이 제공됩니다."
     }
   ],
   "res_4k": true,
   "audios_extra": {
     "en": "en-US-AndrewNeural",
-    "pt": "pt-BR-AntonioNeural"
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
