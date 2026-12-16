@@ -3186,7 +3186,8 @@
         "DKV-680LC3"
       ],
       "col": null
-    }
+    },
+    "saltado": "atrasado"
   },
   {
     "clave": "sk-20261216T0300-producto",
@@ -3213,7 +3214,8 @@
         "DK-52P"
       ],
       "col": null
-    }
+    },
+    "saltado": "atrasado"
   },
   {
     "clave": "sk-20261216T1200-producto",
@@ -3240,7 +3242,9 @@
         "VWE-2"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "oM7O7rpHQ9M",
+    "youtube_url": "https://youtube.com/shorts/oM7O7rpHQ9M"
   },
   {
     "clave": "sk-20261216T1300-app",
@@ -3264,7 +3268,9 @@
       "tipo": "app",
       "tema": "cotiza",
       "ids": []
-    }
+    },
+    "youtube_id": "Ngzv9hoQ9yk",
+    "youtube_url": "https://youtube.com/shorts/Ngzv9hoQ9yk"
   },
   {
     "clave": "sk-20261216T1400-producto",
@@ -3290,7 +3296,9 @@
         "TFI-3200FC"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "CFcG_IRs9Pk",
+    "youtube_url": "https://youtube.com/shorts/CFcG_IRs9Pk"
   },
   {
     "clave": "sk-20261216T1500-producto",
@@ -3317,7 +3325,9 @@
         "OST-NAV-09"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "6z6trYx_KGI",
+    "youtube_url": "https://youtube.com/shorts/6z6trYx_KGI"
   },
   {
     "clave": "sk-20261216T1600-coleccion",
@@ -3344,7 +3354,9 @@
         "VDA-20"
       ],
       "col": "ano-nuevo"
-    }
+    },
+    "youtube_id": "dHso0vzYam0",
+    "youtube_url": "https://youtube.com/shorts/dHso0vzYam0"
   },
   {
     "clave": "sk-20261216T1700-producto",
@@ -3371,7 +3383,9 @@
         "CTV-160C"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "jZ7oxihIsyc",
+    "youtube_url": "https://youtube.com/shorts/jZ7oxihIsyc"
   },
   {
     "clave": "sk-20261216T1800-app",
@@ -3658,6 +3672,33 @@
       "tipo": "app",
       "tema": "instala",
       "ids": []
+    }
+  },
+  {
+    "clave": "sk-20261217T1300-producto",
+    "archivo": "gen/sk-20261217T1300-producto.mp4",
+    "titulo": "Visicooler Top Mounted 3ptas 1400 L · S/ 11,800.00 | Sankys Perú #Shorts",
+    "descripcion": "En resumen: Visicooler Top Mounted 3ptas 1400 L de Ventus cuesta S/ 11,800.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Visicoolers. Ideal para: Bodegas, minimarkets, licorerías y restaurantes que exhiben bebidas frías.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta visicooler top mounted 3ptas 1400 l en Perú?\n• ¿Dónde comprar visicoolers con envío a todo el Perú?\n• ¿Qué visicoolers me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=VCTM-1400L&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #Visicoolers #Sankys #Peru #Shorts",
+    "tags": [
+      "visicoolers",
+      "visicoolers perú",
+      "visicoolers precio",
+      "ventus",
+      "VCTM-1400L",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-17T13:00:00Z",
+    "texto_reel": "En resumen: Visicooler Top Mounted 3ptas 1400 L de Ventus cuesta S/ 11,800.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Visicoolers. Ideal para: Bodegas, minimarkets, licorerías y restaurantes que exhiben bebidas frías.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta visicooler top mounted 3ptas 1400 l en Perú?\n• ¿Dónde comprar visicoolers con envío a todo el Perú?\n• ¿Qué visicoolers me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=VCTM-1400L&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #Visicoolers #Sankys #Peru",
+    "gen": {
+      "tipo": "producto",
+      "ids": [
+        "VCTM-1400L"
+      ],
+      "col": null
     }
   }
 ]
