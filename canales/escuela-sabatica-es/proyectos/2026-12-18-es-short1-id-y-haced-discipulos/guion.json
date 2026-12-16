@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-18T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Jesus' last command before leaving 🌍 #shorts",
+        "description": "In Matthew 28:19–20, Jesus commands us to make disciples of all nations and promises to be with His followers every day until the end of the world. Matthew 28:19–20 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "A última ordem de Jesus antes de partir 🌍 #shorts",
+        "description": "Em Mateus 28:19-20, Jesus ordena que se façam discípulos em todas as nações e promete estar com os seus todos os dias até o fim do mundo. Mateus 28:19-20 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "وصية يسوع الأخيرة قبل رحيله 🌍 #shorts",
+        "description": "في متى 28: 19-20، يأمر يسوع بتلمذة جميع الأمم ويعد بأن يكون مع أتباعه كل الأيام إلى انقضاء الدهر. متى 28: 19-20 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "耶稣离世前的最后一条命令 🌍 #shorts",
+        "description": "在马太福音 28:19-20 中，耶稣吩咐门徒使万民作门徒，并应许祂将天天与他们同在，直到世界的末了。马太福音 28:19-20 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "예수님께서 떠나시기 전 마지막 명령 🌍 #shorts",
+        "description": "마태복음 28장 19~20절에서 예수님께서는 모든 민족을 제자로 삼으라고 명령하시고, 세상 끝날까지 항상 그들과 함께하시겠다고 약속하십니다. 마태복음 28:19-20 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "road leading to horizon at sunrise"
-      }
+      },
+      "texto_en": "A person's last words are usually the most important. These were Jesus's.",
+      "texto_pt": "As últimas palavras de alguém costumam ser as mais importantes. Estas foram as de Jesus.",
+      "texto_ar": "غالبًا ما تكون الكلمات الأخيرة لشخص ما هي الأكثر أهمية. كانت هذه كلمات يسوع.",
+      "texto_zh": "一个人的临终遗言通常是最重要的。这些是耶稣的遗言。",
+      "texto_ko": "사람의 마지막 말은 보통 가장 중요합니다. 이것이 예수님의 마지막 말씀이었습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "globe and map on table"
-      }
+      },
+      "texto_en": "Today's topic in Lesson Twelve is \"It's All About the Mission.\" At the end of the Gospel of Matthew, in chapter twenty-eight, Jesus says: Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And it ends with a promise: And behold, I am with you always, to the end of the age. Prophecy, gifts, and the Spirit have one purpose: the mission. And in it, Jesus goes with you. Say, \"I'm going.\"",
+      "texto_pt": "O tema de hoje na lição doze é \"Tudo gira em torno da missão\". No final do Evangelho de Mateus, no capítulo vinte e oito, Jesus diz: Portanto, ide, fazei discípulos de todas as nações, batizando-os em nome do Pai, e do Filho, e do Espírito Santo; ensinando-os a guardar todas as coisas que vos tenho mandado. E termina com uma promessa: eis que estou convosco todos os dias, até o fim do mundo. A profecia, os dons e o Espírito têm um propósito: a missão. E nela, Jesus vai com você. Comente \"Eu vou\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"كل شيء يتعلق بالرسالة\". في نهاية إنجيل متى، في الإصحاح الثامن والعشرين، يقول يسوع: \"اذهبوا وتلمذوا جميع الأمم، وعمّدوهم باسم الآب والابن والروح القدس؛ وعلموهم أن يحفظوا جميع ما أوصيتكم به\". وينتهي بوعد: ها أنا معكم كل الأيام إلى انقضاء الدهر. النبوة والمواهب والروح لها هدف واحد: الرسالة. وفيها، يسوع يرافقك. علّق بكلمة \"سأذهب\".",
+      "texto_zh": "第十二课的今天主题是“一切都与使命有关”。在马太福音的结尾，即第二十八章，耶稣说：“所以，你们要去，使万民作我的门徒，奉父、子、圣灵的名给他们施洗，并且教训他们遵守我所吩咐你们的一切。最后祂以一个应许作结：看哪，我天天与你们同在，直到世界的末了。 预言、恩赐和圣灵都有一个目的：使命。在使命中，耶稣与你同在。请评论“我去”。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '모든 것은 선교에 관한 것'입니다. 마태복음의 마지막, 28장에 예수님께서 말씀하시기를, 그러므로 너희는 가서 모든 민족을 제자로 삼아 아버지와 아들과 성령의 이름으로 세례를 주고 내가 너희에게 명령한 모든 것을 지키도록 가르치라. 그리고 다음과 같은 약속으로 끝맺으십니다. 보라, 내가 세상 끝날까지 너희와 항상 함께 있으리라. 예언과 은사와 성령은 하나의 목적, 즉 사명을 가지고 있습니다. 그리고 그 안에서 예수님께서 여러분과 함께하십니다. \"가겠습니다\"라고 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
