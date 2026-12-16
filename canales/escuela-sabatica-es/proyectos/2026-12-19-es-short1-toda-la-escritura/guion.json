@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-19T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The Bible says what the Bible's good for #shorts",
+        "description": "2 Timothy 3: 16-17: All Scripture is inspired by God and useful for teaching, reclaiming, rectifying and instructing in righteousness.\n\n2 Timothy 3: 16-17\n\nSubscribe for more Sabbatical School in 1 minute. Narration with synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "A Bíblia diz para que a Bíblia serve #shorts",
+        "description": "2 Timóteo 3: 16-17: Toda a Escritura é inspirada por Deus e útil para ensinar, reclamar, corrigir e instruir na justiça.\n\n2 Timóteo 3: 16-17\n\nInscreva-se para mais Escola Sabática em 1 minuto. Narração com voz sintética. Calções"
+      },
+      "ar": {
+        "title": "الكتاب المقدس يقول ما فائدة الإنجيل #shorts",
+        "description": "2 Timothy 3: 16-17: All Scripture is inspiration by God and useful for teaching, reclaiming, rectifying and instructing in righteousness.\n\n2 Timothy 3: 16-17\n\nSubscribe for more Sabbatical School in 1 minute. الغضب مع الصوت الاصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "圣经说圣经有什么用 #shorts",
+        "description": "2 Timothy 3: 16–17:所有经典都受上帝的启发,对教导,收回,纠正和教导正义有用.\n\n2 蒂莫西3:16-17\n\n在1分钟内订阅更多萨巴蒂克学校. 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "성경은 성경의 좋은 것을 말한다 #shorts",
+        "description": "2 Timothy 3 : 16-17 : 모든 성경은 하나님에 의해 영감을하고 가르치고, 존중하고, 정당한 의로 인도하는 데 유용합니다.\n\n2 Timothy 3 : 16-17\n\n1 분에 더 Sabbatical 학교에 가입하십시오. 합성 목소리와 비교. 이름 *"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "open old book with sunlight on pages"
-      }
+      },
+      "texto_en": "The Bible itself explain what it's for. And that's four things.",
+      "texto_pt": "A própria Bíblia explica para que serve. E isso são quatro coisas.",
+      "texto_ar": "الإنجيل نفسه يفسر ما هو عليه وهذه أربعة أشياء",
+      "texto_zh": "圣经本身解释了它的目的. 而说四谛.",
+      "texto_ko": "성경 자체는 그것이 무엇인지 설명합니다. 그리고 네 가지 일입니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "hands turning pages of a book near window"
-      }
+      },
+      "texto_en": "Today begins lesson thirteen, blessings of the prophetic word. His verse to memorize is second from Timothy 3, 16 and 17. Paul says that all Scripture is inspired by God and useful for teaching, for reclaiming, for rectifying and for instructing in righteousness. The purpose? May the person of God be fully prepared for every good work. The Bible isn't just information: it teaches you, shows you the error, challenges and trains you to live well. To open them every day is to let God prepare you. The second memory of Timothy 3, 16, and comments \"Inspired.\"",
+      "texto_pt": "Hoje começa a lição treze, bênçãos da palavra profética. Seu versículo para memorizar é o segundo de Timóteo 3, 16 e 17. Paulo diz que toda a Escritura é inspirada por Deus e útil para ensinar, para reclamar, para corrigir e para instruir na justiça. Qual é o propósito? Que a pessoa de Deus esteja plenamente preparada para toda boa obra. A Bíblia não é apenas informação: ensina-lhe, mostra-lhe o erro, desafios e treina-o para viver bem. Abri-los todos os dias é deixar que Deus vos prepare. A segunda memória de Timóteo 3, 16, e comenta \"Inspirado\".",
+      "texto_ar": "اليوم يَبْدأُ الدرسَ الثالث عشر، مباركة الكلمةِ النبوءةِ. آية تذكاره هي الثانية من تيموثي 3 و 16 و 17 يقول (بول) أنّ كلّ الإحتياطات ملهمة بالربّ والمفيدة للتدريس، للإستعادة، للتصحيح، ولتعليم الحق. الهدف؟ فليكن الله مستعداً تماماً لكل عمل جيد الكتاب المقدس ليس مجرد معلومات إنه يعلّمك ويُظهر لك الخطأ وتحديات و يدربك على العيش بشكل جيد لفتحهم كل يوم هو السماح للرب بإعدادك الذكرى الثانية لـ (تيموثي) 3 و 16 و التعليقات \"مُلهمة\"",
+      "texto_zh": "今天开始13课 预言的祝福 他对记忆的诗歌是Timothy 3,16和17的第二首. 保罗说,所有经典都是受上帝的启发,对教学、恢复、纠正和教导正义有用。 目的吗? 愿上帝的人为一切善事做好充分准备. 圣经不仅仅是信息:它教你,告诉你错误,挑战,训练你过上好日子. 每天打开就是让上帝让你做好准备 Timothy 3, 16的第二个记忆,以及评论\"灵感\".",
+      "texto_ko": "오늘 수업 시작 thirteen, 성경 단어의 축복. 그의 구절은 Timothy 3, 16 및 17에서 두 번째입니다. Paul은 모든 성경이 하나님과 가르침에 의해 영감을 얻고, 재발견을 위해, 의로움을 파괴하는 것을 말한다. 목적? 하나님은 모든 좋은 일을 위해 완전히 준비됩니다. 성경은 단지 정보가 아닙니다 : 그것은 당신에게 가르치고, 오류, 도전과 훈련을 잘 살 수 있습니다. 매일 열려면 하나님을 준비하십시오. Timothy 3, 16 및 댓글의 두 번째 메모리 \"Inspired.\""
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
