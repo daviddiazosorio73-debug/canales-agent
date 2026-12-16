@@ -1,8 +1,6 @@
-# Último reporte (2026-12-16 14:20 UTC)
+# Último reporte (2026-12-16 15:19 UTC)
 
 ## Subidos
-- cryptuline: 2026-12-23-es-short1-con-ejercicio: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
-- cryptuline: 2026-12-23-es-short1-con-ejercicio → https://youtu.be/dGvgVP-QaxY
 
 ## Fallos
 
