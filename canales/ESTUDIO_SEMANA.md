@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-16 11:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-16 12:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -69,7 +69,7 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | lun 14 | [¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) | [fijar](https://studio.youtube.com/video/ETLXhjUTee8/comments) | [editar](https://studio.youtube.com/video/ETLXhjUTee8/edit) | [revisar](https://studio.youtube.com/video/ETLXhjUTee8/translations) | — |
 
-**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: Regla de viaje: lo que viaja con tu transferencia cripto #sh](https://youtube.com/shorts/vsGSeto7bNo)
+**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: Te escribe alguien amable y te habla de cripto: 2 señales de](https://youtube.com/shorts/D2FKvcSyvSk)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
