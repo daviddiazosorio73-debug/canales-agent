@@ -3409,7 +3409,9 @@
       "tipo": "app",
       "tema": "colecciones",
       "ids": []
-    }
+    },
+    "youtube_id": "H9nyGUdauTw",
+    "youtube_url": "https://youtube.com/shorts/H9nyGUdauTw"
   },
   {
     "clave": "sk-20261216T1900-producto",
@@ -3436,7 +3438,9 @@
         "DK-20S"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "kE5E_M8KmKQ",
+    "youtube_url": "https://youtube.com/shorts/kE5E_M8KmKQ"
   },
   {
     "clave": "sk-20261216T2000-producto",
@@ -3462,7 +3466,9 @@
         "TF-3600"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "qV_EZsxgaGo",
+    "youtube_url": "https://youtube.com/shorts/qV_EZsxgaGo"
   },
   {
     "clave": "sk-20261216T2100-coleccion",
@@ -3490,7 +3496,9 @@
         "VASO#3"
       ],
       "col": "ano-nuevo"
-    }
+    },
+    "youtube_id": "iB9Vxz4mhd0",
+    "youtube_url": "https://youtube.com/shorts/iB9Vxz4mhd0"
   },
   {
     "clave": "sk-20261216T2200-producto",
@@ -3516,7 +3524,9 @@
         "VRD-1500AI"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "7QnC_E9i6i8",
+    "youtube_url": "https://youtube.com/shorts/7QnC_E9i6i8"
   },
   {
     "clave": "sk-20261216T2300-app",
@@ -3540,7 +3550,9 @@
       "tipo": "app",
       "tema": "repetir",
       "ids": []
-    }
+    },
+    "youtube_id": "w3-bY4kjCzE",
+    "youtube_url": "https://youtube.com/shorts/w3-bY4kjCzE"
   },
   {
     "clave": "sk-20261217T0000-producto",
@@ -3697,6 +3709,33 @@
       "tipo": "producto",
       "ids": [
         "VCTM-1400L"
+      ],
+      "col": null
+    }
+  },
+  {
+    "clave": "sk-20261217T1400-producto",
+    "archivo": "gen/sk-20261217T1400-producto.mp4",
+    "titulo": "Freidora Eléctrica Sobre Mesa · S/ 359.00 | Sankys Perú #Shorts",
+    "descripcion": "En resumen: Freidora Eléctrica Sobre Mesa de Ventus cuesta S/ 359.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Freidoras y planchas. Ideal para: Sangucherías, hamburgueserías, snacks y fast food.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta freidora eléctrica sobre mesa en Perú?\n• ¿Dónde comprar freidoras y planchas con envío a todo el Perú?\n• ¿Qué freidoras y planchas me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=VFS-061&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #FreidorasYPlanchas #Sankys #Peru #Shorts",
+    "tags": [
+      "freidoras y planchas",
+      "freidoras y planchas perú",
+      "freidoras y planchas precio",
+      "ventus",
+      "VFS-061",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-17T14:00:00Z",
+    "texto_reel": "En resumen: Freidora Eléctrica Sobre Mesa de Ventus cuesta S/ 359.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Freidoras y planchas. Ideal para: Sangucherías, hamburgueserías, snacks y fast food.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta freidora eléctrica sobre mesa en Perú?\n• ¿Dónde comprar freidoras y planchas con envío a todo el Perú?\n• ¿Qué freidoras y planchas me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=VFS-061&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #FreidorasYPlanchas #Sankys #Peru",
+    "gen": {
+      "tipo": "producto",
+      "ids": [
+        "VFS-061"
       ],
       "col": null
     }
