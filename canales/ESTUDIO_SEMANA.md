@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-16 17:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-16 18:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -10,6 +10,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | [revisar](https://studio.youtube.com/video/NrfPYubvdAI/translations) | — |
 | lun 14 | [¿Quién sostiene la obra de Dios? El día que sobraron ofrenda](https://youtu.be/RpBt2eNj6Hw) | [fijar](https://studio.youtube.com/video/RpBt2eNj6Hw/comments) | [editar](https://studio.youtube.com/video/RpBt2eNj6Hw/edit) | — | — |
 | mar 15 | [¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) | [fijar](https://studio.youtube.com/video/5OM-caMycSA/comments) | [editar](https://studio.youtube.com/video/5OM-caMycSA/edit) | — | sí |
+| mié 16 | [El cofre de Joás: cómo dar y administrar la ofrenda con fide](https://youtu.be/6_gzO7l9ajM) | [fijar](https://studio.youtube.com/video/6_gzO7l9ajM/comments) | [editar](https://studio.youtube.com/video/6_gzO7l9ajM/edit) | — | — |
 
 **Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: No les pedían cuentas. ¿Por qué? Por esta razón 👷 #shorts](https://youtube.com/shorts/ObkVDMdRaJw)
 
