@@ -3360,7 +3360,11 @@
       "col": "ano-nuevo"
     },
     "youtube_id": "dHso0vzYam0",
-    "youtube_url": "https://youtube.com/shorts/dHso0vzYam0"
+    "youtube_url": "https://youtube.com/shorts/dHso0vzYam0",
+    "extra_fb": {
+      "iasd": "https://www.facebook.com/reel/1503389548598912",
+      "club": "https://www.facebook.com/reel/2381428186006445"
+    }
   },
   {
     "clave": "sk-20261216T1700-producto",
@@ -3951,6 +3955,30 @@
         "DKF-2C"
       ],
       "col": null
+    }
+  },
+  {
+    "clave": "sk-20261217T2200-app",
+    "archivo": "gen/sk-20261217T2200-app.mp4",
+    "titulo": "Cotiza desde tu celular y recibe tu PDF · App Sankys #Shorts",
+    "descripcion": "En resumen: En la app Sankys armas tu carrito, generas tu cotización en PDF y la envías por WhatsApp; luego confirmas tu orden de compra en línea.\n\nPreguntas que responde este video:\n• ¿Cómo pido una cotización en línea en Perú?\n• ¿Puedo recibir mi cotización en PDF?\n• ¿Cómo confirmo mi pedido en Sankys?\n\n📲 Instala la app Sankys gratis: https://sankys01.github.io/sankys/?d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Appsankys #Comprasonline #Sankys #Peru #Shorts",
+    "tags": [
+      "app de compras perú",
+      "tienda online perú",
+      "comprar online perú",
+      "app sankys",
+      "cotización en línea",
+      "sankys",
+      "sankys perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-17T22:00:00Z",
+    "texto_reel": "En resumen: En la app Sankys armas tu carrito, generas tu cotización en PDF y la envías por WhatsApp; luego confirmas tu orden de compra en línea.\n\nPreguntas que responde este video:\n• ¿Cómo pido una cotización en línea en Perú?\n• ¿Puedo recibir mi cotización en PDF?\n• ¿Cómo confirmo mi pedido en Sankys?\n\n📲 Instala la app Sankys gratis: https://sankys01.github.io/sankys/?d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Appsankys #Comprasonline #Sankys #Peru",
+    "gen": {
+      "tipo": "app",
+      "tema": "cotiza",
+      "ids": []
     }
   }
 ]
