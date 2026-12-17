@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-17 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-17 13:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -12,7 +12,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 15 | [¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) | [fijar](https://studio.youtube.com/video/5OM-caMycSA/comments) | [editar](https://studio.youtube.com/video/5OM-caMycSA/edit) | — | sí |
 | mié 16 | [El cofre de Joás: cómo dar y administrar la ofrenda con fide](https://youtu.be/6_gzO7l9ajM) | [fijar](https://studio.youtube.com/video/6_gzO7l9ajM/comments) | [editar](https://studio.youtube.com/video/6_gzO7l9ajM/edit) | — | — |
 
-**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: Dios nunca pidió las sobras. Pidió esto 🌾 #shorts](https://youtube.com/shorts/-ravK4JIQ9Y)
+**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: Eran muy pobres… y rogaban que los dejaran ofrendar 😯 #short](https://youtube.com/shorts/NadHzWhVqOU)
 
 ## Top 10 Redes Sociales
 
@@ -35,7 +35,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | — | sí |
 | mar 15 | [Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) | [fijar](https://studio.youtube.com/video/YjGL5F8BwIM/comments) | [editar](https://studio.youtube.com/video/YjGL5F8BwIM/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) · [Short: ¿La espirulina tiene vitamina B12? Lo que encontró el labora](https://youtube.com/shorts/1oOShYoa04A)
+**Escuchar:** [largo: Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) · [Short: Espirulina: por qué la calidad del producto importa #shorts](https://youtube.com/shorts/NZXCxFFRWd4)
 
 ## Salud por el buen comer
 
