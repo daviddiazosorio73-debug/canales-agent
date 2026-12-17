@@ -40,7 +40,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-18T12:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Mining truck: the half-wheel berm and the belt that saves lives #shorts",
+        "description": "In summary: MSHA recommends operating trucks only on roads with berms at least as high as the mid-axle of the wheel, always wearing a seat belt, and not attempting to jump out of the vehicle. Mining trucks: berms and seat belts 📚 Official sources:\n• MSHA, Best Practices BP-42 Truck Haulage: https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert Educational content: does not replace mandatory training or your company's procedures. Narration with synthetic voice. D.E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "Caminhão de mineração: a berma na altura da metade da roda e a correia que salva vidas #shorts",
+        "description": "Resumindo: A MSHA recomenda operar caminhões apenas em vias com bermas de pelo menos a altura do eixo central da roda, usar sempre o cinto de segurança e não tentar pular do veículo. Caminhões de mineração: bermas e cinto de segurança 📚 Fontes oficiais:\n• MSHA, Best Practices BP-42 Truck Haulage: https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, Alerta de Segurança para Acidentes com Veículos de Transporte Motorizados: https://www.msha.gov/powered-haulage-accidents-safety-alert Conteúdo educacional: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintetizada. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "شاحنة التعدين: الحافة عند منتصف العجلة والحزام المنقذ للحياة #shorts",
+        "description": "باختصار: توصي إدارة السلامة والصحة في المناجم (MSHA) بتشغيل الشاحنات فقط على الطرق التي تحتوي على حواجز جانبية بارتفاع لا يقل عن ارتفاع محور العجلة الأوسط، وارتداء حزام الأمان دائمًا وعدم محاولة القفز من المركبة. شاحنات التعدين: الحواجز وأحزمة الأمان 📚 المصادر الرسمية:\n• إدارة السلامة والصحة في المناجم (MSHA)، أفضل الممارسات BP-42 لنقل الشاحنات: https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• إدارة السلامة والصحة في المناجم (MSHA)، تنبيه السلامة بشأن حوادث النقل الآلي: https://www.msha.gov/powered-haulage-accidents-safety-alert المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م."
+      },
+      "zh-Hans": {
+        "title": "矿用卡车：半轮高护道和救命传送带 #shorts",
+        "description": "总之：美国矿山安全与健康管理局 (MSHA) 建议仅在路肩高度至少与车轮中轴等高的道路上驾驶卡车，始终系好安全带，切勿试图从车上跳下。矿用卡车：路肩和安全带 📚 官方资料来源：\n• 美国矿山安全与健康管理局 (MSHA)，最佳实践 BP-42 卡车运输：https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• 美国矿山安全与健康管理局（MSHA），动力运输事故安全警示：https://www.msha.gov/powered-haulage-accidents-safety-alert 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A.（五角大楼股份有限公司）"
+      },
+      "ko": {
+        "title": "광산 트럭: 바퀴 중간 높이의 갓길과 생명을 구하는 벨트 #shorts",
+        "description": "요약: MSHA는 적어도 바퀴의 중앙 차축 높이만큼 갓길이 있는 도로에서만 트럭을 운행하고, 항상 안전벨트를 착용하며, 차량에서 뛰어내리려고 하지 말 것을 권고합니다. 광산 트럭: 갓길 및 안전벨트 📚 공식 출처:\n• MSHA, 모범 사례 BP-42 트럭 운송: https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, 동력 운반 사고 안전 경보: https://www.msha.gov/powered-haulage-accidents-safety-alert 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다. 인공 음성 내레이션. D. E. 펜타고노 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -51,7 +73,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "haul truck open pit mine road"
-      }
+      },
+      "texto_en": "If your haul truck is heading for the edge, do you jump? The experts' answer is no.",
+      "texto_pt": "Se o seu caminhão de mineração estiver indo para a beirada, você pula? A resposta dos especialistas é não.",
+      "texto_ar": "إذا كانت شاحنتك الخاصة بالتعدين تتجه نحو الحافة، فهل تقفز؟ إجابة الخبراء هي لا.",
+      "texto_zh": "如果您的矿用卡车驶向边缘，您会跳车吗？专家的答案是否定的。",
+      "texto_ko": "광산 트럭이 가장자리로 향한다면, 뛰어내리시겠습니까? 전문가들의 답변은 '아니요'입니다."
     },
     {
       "id": "mensaje",
@@ -60,7 +87,19 @@
       "emocion": "agil",
       "visual": {
         "query": "seat belt driver cabin close up"
-      }
+      },
+      "texto_en": "The MSHA, the U.S. Mine Safety and Health Administration, in its best practices card on truck hauling, recommends operating only on roads with good berms and in stable areas, with berms or guardrails at least as high as the mid-axle of the wheel. It also advises wearing a seat belt and not attempting to jump out of the vehicle. In its alert on hauling accidents, it adds: Keep seat belts in good condition and always wear them. This does not replace your mandatory training.",
+      "texto_pt": "A MSHA, agência de segurança em mineração dos Estados Unidos, em seu cartão de boas práticas para o transporte com caminhões, recomenda operar apenas em vias com boas bermas e em áreas estáveis, com bermas ou guarda-corpos de pelo menos a altura do eixo central da roda. E pede para usar o cinto de segurança e não tentar pular do veículo. Em seu alerta sobre acidentes de transporte, ela acrescenta: manter os cintos de segurança em boas condições e usá-los sempre. Isso não substitui seu treinamento obrigatório.",
+      "texto_ar": "توصي إدارة السلامة والصحة في المناجم (MSHA)، وهي وكالة السلامة في المناجم في الولايات المتحدة، في بطاقة الممارسات الجيدة الخاصة بها بشأن النقل بالشاحنات، بالعمل فقط على الطرق ذات الحواجز الجانبية الجيدة وفي المناطق المستقرة، مع وجود حواجز جانبية أو درابزين بارتفاع لا يقل عن ارتفاع محور العجلة الأوسط. وتطلب ارتداء حزام الأمان وعدم محاولة القفز من المركبة. وتضيف في تحذيرها بشأن حوادث النقل: حافظوا على أحزمة الأمان في حالة جيدة واستخدموها دائمًا. هذا لا يحل محل تدريبك الإلزامي.",
+      "texto_zh": "美国矿山安全与健康管理局（MSHA）在其关于卡车运输的最佳做法卡片中建议，仅在设有良好路堤的道路和稳定的区域进行作业，路堤或护栏的高度至少应与车轮中轴的高度持平。并要求系好安全带，不要试图跳出车辆。在其关于运输事故的警示中，MSHA 还补充道：保持安全带状况良好，并始终佩戴安全带。 这并不能替代您的必修培训。",
+      "texto_ko": "미국 광산 안전 기관인 MSHA는 트럭 운반에 관한 모범 사례 카드에서 양호한 갓길이 있는 도로와 안정적인 구역에서만 운행하고, 갓길이나 가드레일의 높이가 적어도 바퀴의 중앙 차축 높이 이상이어야 한다고 권고합니다. 또한 안전벨트를 착용하고 차량에서 뛰어내리려고 하지 말 것을 당부합니다. 운반 사고에 대한 경고에서 MSHA는 안전벨트를 양호한 상태로 유지하고 항상 착용할 것을 덧붙입니다. 이는 필수 교육을 대체하지 않습니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
