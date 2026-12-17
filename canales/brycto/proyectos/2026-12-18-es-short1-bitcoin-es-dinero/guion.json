@@ -41,7 +41,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-18T17:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Is Bitcoin money? What the Central Bank of Peru wrote #shorts",
+        "description": "In summary: The BCRP (Financial Stability Report, May 2025) states that unbacked crypto assets, such as Bitcoin, do not fulfill the functions of money and experience significant fluctuations in value. Is Bitcoin money? What the BCRP says 📚 Official sources:\n• BCRP, Financial Stability Report, May 2025, Box 3: https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Estabilidad-Financiera/2025/mayo/ref-mayo-2025-recuadro-3.pdf Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "O Bitcoin é dinheiro? O que o Banco Central do Peru escreveu #shorts",
+        "description": "Em resumo: O BCRP (Relatório de Estabilidade Financeira, maio de 2025) aponta que os criptoativos sem lastro, como o Bitcoin, não cumprem as funções do dinheiro e apresentam flutuações significativas de valor. O Bitcoin é dinheiro? O que diz o BCRP 📚 Fontes oficiais:\n• BCRP, Relatório de Estabilidade Financeira, maio de 2025, Quadro 3: https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Estabilidad-Financiera/2025/mayo/ref-mayo-2025-recuadro-3.pdf Conteúdo educativo. Não é aconselhamento financeiro nem jurídico. Narração com voz sintetizada. BRYCTO · Criptomoedas com respaldo legal e sem enrolação."
+      },
+      "ar": {
+        "title": "هل البيتكوين عملة؟ ما كتبه البنك المركزي البيروفي #shorts",
+        "description": "باختصار: يشير البنك المركزي لجمهورية بيرو (تقرير الاستقرار المالي، مايو 2025) إلى أن الأصول المشفرة غير المدعومة، مثل البيتكوين، لا تؤدي وظائف النقود وتشهد تقلبات كبيرة في قيمتها. هل البيتكوين عملة؟ ما يقوله البنك المركزي لجمهورية بيرو 📚 المصادر الرسمية:\n• البنك المركزي لجمهورية بيرو، تقرير الاستقرار المالي، مايو 2025، الإطار 3: https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Estabilidad-Financiera/2025/mayo/ref-mayo-2025-recuadro-3.pdf محتوى تعليمي؛ ليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. برايكتو · العملات المشفرة وفقًا للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "比特币是货币吗？秘鲁中央银行的看法 #shorts",
+        "description": "综上所述：秘鲁中央储备银行（BCRP）（《金融稳定报告》，2025 年 5 月）指出，像比特币这样的无支撑加密资产不具备货币的职能，且其价值波动幅度较大。比特币是货币吗？秘鲁中央储备银行的观点 📚 官方来源：\n• 秘鲁中央储备银行，《金融稳定报告》，2025年5月，方框3：https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Estabilidad-Financiera/2025/mayo/ref-mayo-2025-recuadro-3.pdf 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "비트코인은 화폐일까요? 페루 중앙은행이 쓴 글 #shorts",
+        "description": "요약: BCRP(금융 안정성 보고서, 2025년 5월)는 비트코인과 같은 담보가 없는 가상자산은 화폐의 기능을 수행하지 못하고 가치 변동이 심하다고 지적합니다. 비트코인은 화폐일까요? 페루중앙은행(BCRP)의 입장 📚 공식 출처:\n• BCRP, 금융 안정성 보고서, 2025년 5월, 박스 3: https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Estabilidad-Financiera/2025/mayo/ref-mayo-2025-recuadro-3.pdf 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률에 따라 투명하게 운영되는 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -52,7 +74,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "coins on wooden table close up"
-      }
+      },
+      "texto_en": "Is Bitcoin money? The Central Reserve Bank of Peru put it in writing.",
+      "texto_pt": "O Bitcoin é dinheiro? O Banco Central de Reserva do Peru deixou isso por escrito.",
+      "texto_ar": "هل البيتكوين عملة؟ أعلن البنك المركزي الاحتياطي في بيرو ذلك كتابيًا.",
+      "texto_zh": "比特币是钱吗？秘鲁中央储备银行已书面确认。",
+      "texto_ko": "비트코인은 화폐일까요? 페루 중앙은행이 서면으로 밝혔습니다."
     },
     {
       "id": "mensaje",
@@ -61,7 +88,19 @@
       "emocion": "agil",
       "visual": {
         "query": "bank vault door"
-      }
+      },
+      "texto_en": "In its Financial Stability Report of May 2025, Box 3, the BCRP states that unbacked crypto-assets do not fulfill the functions of money, and cites Bitcoin as an example. It adds that they are exposed to significant fluctuations in their value, and that the providers of these services are under the supervision of the FIU-Peru. This supervision is to prevent money laundering; it does not guarantee your money. Educational content; not financial or legal advice.",
+      "texto_pt": "Em seu Relatório de Estabilidade Financeira de maio de dois mil e vinte e cinco, quadro três, o BCRP afirma que os criptoativos sem lastro não cumprem as funções do dinheiro e cita o Bitcoin como exemplo. Ele acrescenta que eles estão expostos a flutuações significativas no seu valor e que os prestadores desses serviços estão sob a supervisão da UIF-Peru. Essa supervisão serve para prevenir a lavagem de dinheiro; ela não garante o seu dinheiro. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "في تقرير الاستقرار المالي الصادر في مايو من عام ألفين وخمسة وعشرين، الإطار الثالث، يذكر البنك المركزي لجمهورية بيرو أن الأصول المشفرة غير المدعومة لا تفي بوظائف النقود، ويضرب مثالًا على ذلك بعملة البيتكوين. ويضيف أن هذه الأصول معرضة لتقلبات كبيرة في قيمتها، وأن مقدمي هذه الخدمات يخضعون لإشراف وحدة التحقيقات المالية في بيرو. تهدف هذه الرقابة إلى منع غسل الأموال؛ وهي لا تضمن أموالك. محتوى تعليمي؛ ليس استشارة مالية أو قانونية.",
+      "texto_zh": "秘鲁中央储备银行在其 2025 年 5 月的《金融稳定报告》第三框中写道，无支撑的加密资产不具备货币的职能，并以比特币为例。报告还指出，这些资产的价值容易出现大幅波动，且此类服务的提供商受秘鲁金融情报机构（UIF-Perú）的监管。这种监管是为了防止洗钱，并不对您的资金提供保障。 教育内容；不构成财务或法律建议。",
+      "texto_ko": "페루중앙은행(BCRP)은 2025년 5월 금융 안정성 보고서 3항에서 담보가 없는 가상자산은 화폐의 기능을 수행하지 못한다고 명시하고 있으며, 비트코인을 그 예로 들고 있습니다. 또한 가상자산은 가치 변동이 심하며, 이러한 서비스 제공업체는 페루 금융정보분석원(UIF-Perú)의 감독을 받는다고 덧붙입니다. 이러한 감독은 자금 세탁을 방지하기 위한 것이며, 귀하의 자금을 보장하지는 않습니다. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
