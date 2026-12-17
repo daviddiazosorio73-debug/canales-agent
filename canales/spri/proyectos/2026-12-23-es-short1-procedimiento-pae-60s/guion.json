@@ -46,6 +46,18 @@
       "pt": {
         "title": "Embolização da próstata em 60 segundos: assim se faz #shorts",
         "description": "A embolização das artérias prostáticas é feita com sedação e anestesia local: um microcateter chega pela artéria femoral a cada artéria prostática e são liberadas microesferas após confirmar que não irrigam outros órgãos; no caso de Villard (Front Urol 2024) o paciente foi para casa no mesmo dia.\n\n📚 Fontes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "انصمام البروستاتا في 60 ثانية: إليك كيفية القيام بذلك #shorts",
+        "description": "الإجراء في 60 ثانية: انصمام الشرايين البروستاتية. باختصار: يتم إجراء انصمام الشرايين البروستاتية تحت التخدير والتبنيج الموضعي: يصل قسطرة دقيقة عبر الشريان الفخذي إلى كل شريان بروستاتي ويتم إطلاق الكريات الدقيقة بعد التأكد من أنها لا تغذي أعضاء أخرى؛ وفي حالة فيلار (Front Urol 2024)، عاد المريض إلى المنزل في نفس اليوم. 📚 المصادر (PubMed):\n• فيلار ن، تسوماكيدو ج، مولدوفان ب ك، روسيه ر، روفيير أ، فاسي-فِهري ح، باغنو ج. تضخم البروستاتا العملاق لدى مريض يبلغ من العمر 54 عامًا عُولج عن طريق انصمام الشريان البروستاتي: تقرير حالة. مجلة فرونت للطب البولي. 2024؛4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "60 秒内完成前列腺栓塞术：具体操作如下 #shorts",
+        "description": "60 秒了解手术过程：前列腺动脉栓塞术。简而言之：前列腺动脉栓塞术在镇静和局部麻醉下进行：通过股动脉将微导管送入每条前列腺动脉，并在确认其不向其他器官供血后释放微球；在 Villard 的病例中（Front Urol 2024），患者当天即可出院回家。 📚 参考资料（PubMed）：\n• Villard N、Tsoumakidou G、Moldovan PC、Rosset R、Rouvière O、Fassi-Fehri H、Pagnoux G。《一名 54 岁患者通过前列腺动脉栓塞术治疗的巨大型前列腺增生：病例报告》。《泌尿学前沿》。2024 年；4：1446650。https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 教育性内容；不能替代医疗咨询。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "60초 만에 알아보는 전립선 색전술: 이렇게 진행됩니다 #shorts",
+        "description": "60초에 걸친 시술: 전립선 동맥 색전술. 요약: 전립선 동맥 색전술은 진정제와 국소 마취를 사용하여 시행됩니다. 대퇴 동맥을 통해 전립선 동맥 각각에 미세 카테터를 삽입하고 다른 장기에 혈액을 공급하지 않는다는 것을 확인한 후 미립구를 방출합니다. 빌라르(Villard, Front Urol 2024)의 경우, 환자는 시술 당일 퇴원했습니다. 📚 출처(PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. 전립선 동맥 색전술로 치료받은 54세 환자의 거대 전립선 비대증: 증례 보고. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성 내레이션."
       }
     }
   },
@@ -60,7 +72,10 @@
       },
       "texto": "La embolización de próstata en sesenta segundos. Sin cortar la próstata.",
       "texto_en": "Prostate embolization in sixty seconds. Without cutting the prostate.",
-      "texto_pt": "A embolização da próstata em sessenta segundos. Sem cortar a próstata."
+      "texto_pt": "A embolização da próstata em sessenta segundos. Sem cortar a próstata.",
+      "texto_ar": "انسداد الأوعية الدموية للبروستاتا في ستين ثانية. دون استئصال البروستاتا.",
+      "texto_zh": "60 秒完成前列腺栓塞术。无需切除前列腺。",
+      "texto_ko": "60초 만에 끝나는 전립선 색전술. 전립선을 절제하지 않고."
     },
     {
       "id": "mensaje",
@@ -71,12 +86,18 @@
       },
       "texto": "Para quién: hombres con crecimiento benigno de la próstata y síntomas que no mejoran con medicamentos, elegidos en equipo. Cómo: sedación y anestesia local; una punción en la arteria de la ingle; un microcatéter llega a cada arteria prostática; se confirma que el contraste no va a otros órganos y se sueltan microesferas que la tapan. En el caso publicado por Villard en 2024, el paciente se fue a casa el mismo día, tras cuatro horas acostado. Consulta a tu médico.",
       "texto_en": "Who for: men with benign prostate enlargement and symptoms not improving with medication, selected as a team. How: sedation and local anesthesia; a puncture in the groin artery; a microcatheter reaches each prostatic artery; it is confirmed that contrast does not go to other organs, and microspheres are released to block it. In the case published by Villard in 2024, the patient went home the same day, after four hours lying down. Consult your doctor.",
-      "texto_pt": "Para quem: homens com crescimento benigno da próstata e sintomas que não melhoram com medicamentos, escolhidos em equipe. Como: sedação e anestesia local; uma punção na artéria da virilha; um microcateter chega a cada artéria prostática; confirma-se que o contraste não vai para outros órgãos e liberam-se microesferas que a fecham. No caso publicado por Villard em 2024, o paciente foi para casa no mesmo dia, após quatro horas deitado. Consulte o seu médico."
+      "texto_pt": "Para quem: homens com crescimento benigno da próstata e sintomas que não melhoram com medicamentos, escolhidos em equipe. Como: sedação e anestesia local; uma punção na artéria da virilha; um microcateter chega a cada artéria prostática; confirma-se que o contraste não vai para outros órgãos e liberam-se microesferas que a fecham. No caso publicado por Villard em 2024, o paciente foi para casa no mesmo dia, após quatro horas deitado. Consulte o seu médico.",
+      "texto_ar": "لمن: الرجال الذين يعانون من تضخم البروستاتا الحميد والأعراض التي لا تتحسن مع الأدوية، ويتم اختيارهم من قبل الفريق. كيف: التخدير والتبنيج الموضعي؛ وخز في شريان الفخذ؛ وصول قسطرة دقيقة إلى كل شريان من شرايين البروستاتا؛ التأكد من عدم وصول الصبغة إلى الأعضاء الأخرى وإطلاق كريات دقيقة تسد الشريان. في الحالة التي نشرها فيلار في عام 2024، عاد المريض إلى المنزل في اليوم نفسه، بعد أن بقي مستلقيًا لمدة أربع ساعات. استشيري طبيبك.",
+      "texto_zh": "适用人群：患有良性前列腺增生且症状未因药物治疗而得到改善的男性，由团队共同选择。方法：镇静和局部麻醉；穿刺腹股沟动脉；将微导管送入每条前列腺动脉；确认造影剂不会进入其他器官，然后释放微球以堵塞动脉。在维拉尔（Villard）于2024年发表的病例中，患者在平躺四小时后于当天出院。 请咨询您的医生。",
+      "texto_ko": "대상: 양성 전립선 비대증이 있고 약물 치료로 증상이 호전되지 않는 남성으로, 의료진이 선정한 환자. 방법: 진정 및 국소 마취; 서혜부 동맥 천자; 미세 카테터를 각 전립선 동맥에 삽입; 조영제가 다른 장기로 이동하지 않는지 확인하고 동맥을 막는 미립구를 주입합니다. 2024년 빌라르가 발표한 사례에서 환자는 4시간 동안 누워 휴식을 취한 후 당일 퇴원했습니다. 의사와 상의하십시오."
     }
   ],
   "res_4k": true,
   "audios_extra": {
     "en": "en-US-AndrewNeural",
-    "pt": "pt-BR-AntonioNeural"
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
