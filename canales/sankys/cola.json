@@ -3943,7 +3943,8 @@
       "col": "regalos-200"
     },
     "youtube_id": "ShGiITYH8_U",
-    "youtube_url": "https://youtube.com/shorts/ShGiITYH8_U"
+    "youtube_url": "https://youtube.com/shorts/ShGiITYH8_U",
+    "extra_fb": {}
   },
   {
     "clave": "sk-20261217T2100-producto",
@@ -4533,6 +4534,30 @@
         "MR-A100"
       ],
       "col": null
+    }
+  },
+  {
+    "clave": "sk-20261219T0200-app",
+    "archivo": "gen/sk-20261219T0200-app.mp4",
+    "titulo": "Encuentra lo que buscas en segundos · App Sankys Perú #Shorts",
+    "descripcion": "En resumen: En la app Sankys buscas por producto, marca o categoría entre más de 972 productos con precio en soles con IGV y envío a todo el Perú.\n\nPreguntas que responde este video:\n• ¿Dónde ver precios de equipos y menaje en Perú?\n• ¿Cómo buscar productos por marca o categoría?\n• ¿Cuántos productos tiene Sankys?\n\n📲 Instala la app Sankys gratis: https://sankys01.github.io/sankys/?d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Appsankys #Comprasonline #Sankys #Peru #Shorts",
+    "tags": [
+      "app de compras perú",
+      "tienda online perú",
+      "comprar online perú",
+      "app sankys",
+      "cotización en línea",
+      "sankys",
+      "sankys perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-19T02:00:00Z",
+    "texto_reel": "En resumen: En la app Sankys buscas por producto, marca o categoría entre más de 972 productos con precio en soles con IGV y envío a todo el Perú.\n\nPreguntas que responde este video:\n• ¿Dónde ver precios de equipos y menaje en Perú?\n• ¿Cómo buscar productos por marca o categoría?\n• ¿Cuántos productos tiene Sankys?\n\n📲 Instala la app Sankys gratis: https://sankys01.github.io/sankys/?d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Appsankys #Comprasonline #Sankys #Peru",
+    "gen": {
+      "tipo": "app",
+      "tema": "busca",
+      "ids": []
     }
   }
 ]
