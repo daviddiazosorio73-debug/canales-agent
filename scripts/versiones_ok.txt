@@ -16,7 +16,7 @@ aiosignal==1.4.0
 annotated-doc==0.0.7
 annotated-types==0.8.0
 anyio==4.16.0
-argcomplete==3.9.1
+argcomplete==3.8.0
 argostranslate==1.11.0
 attrs==25.4.0
 audioop-lts==0.3.1
@@ -63,7 +63,7 @@ einops==0.8.2
 emoji==2.16.0
 fastapi==0.163.2
 ffmpy==1.0.0
-filelock==4.6.0
+filelock==4.3.2
 flatbuffers==26.12.11
 frozenlist==1.8.0
 fsspec==2026.9.0
@@ -137,7 +137,7 @@ pandas==3.1.2
 pexpect==4.9.0
 pillow==12.3.0
 pipx==1.17.10
-platformdirs==4.15.0
+platformdirs==4.14.9
 pooch==1.9.0
 pre_commit==4.7.0
 preshed==3.0.16
