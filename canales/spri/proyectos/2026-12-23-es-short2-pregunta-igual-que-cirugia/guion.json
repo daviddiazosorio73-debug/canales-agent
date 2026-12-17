@@ -47,6 +47,18 @@
       "pt": {
         "title": "A embolização da próstata é tão boa quanto operar? #shorts",
         "description": "Segundo a revisão Cochrane de Jung (BJU Int 2023), em sintomas e qualidade de vida pode haver pouca ou nenhuma diferença entre a embolização e a ressecção transuretral (certeza baixa), e há muita incerteza sobre as complicações maiores.\n\n📚 Fontes (PubMed):\n• Jung JH, McCutcheon KA, Borofsky M, Young S, Golzarian J, Kim MH, Narayan V, Dahm P. Prostatic arterial embolisation for men with benign prostatic hyperplasia: a Cochrane review. BJU Int. 2023;131(1):32-45. https://pubmed.ncbi.nlm.nih.gov/35696302/ · https://doi.org/10.1111/bju.15823\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "هل الانصمام البروستاتي بنفس فعالية الخضوع لعملية جراحية؟ #shorts",
+        "description": "سؤال المريض: هل الانصمام بنفس فعالية عملية البروستاتا؟ باختصار: وفقًا لمراجعة كوكرين التي أجراها يونغ (BJU Int 2023)، قد يكون هناك فرق ضئيل أو معدوم بين الانصمام والاستئصال عبر الإحليل من حيث الأعراض وجودة الحياة (يقين منخفض)، وهناك قدر كبير من عدم اليقين بشأن المضاعفات الكبرى. 📚 المصادر (PubMed):\n• جونغ جيه إتش، ماك كوتشون كيه إيه، بوروفسكي إم، يونغ إس، غولزاريان جيه، كيم إم إتش، نارايان في، دهم بي. الانصمام الشرياني البروستاتي للرجال المصابين بتضخم البروستاتا الحميد: مراجعة كوكرين. BJU Int. 2023;131(1):32-45. https://pubmed.ncbi.nlm.nih.gov/35696302/ · https://doi.org/10.1111/bju.15823 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "前列腺栓塞术的效果是否与手术一样好？ #shorts",
+        "description": "患者提问：栓塞术的效果是否与前列腺手术一样好？综上所述：根据Jung的Cochrane综述（BJU Int 2023），在症状和生活质量方面，栓塞术与经尿道切除术之间可能几乎没有或根本没有差异（证据确定性较低），并且在主要并发症方面存在很大的不确定性。 📚 参考资料（PubMed）：\n• Jung JH、McCutcheon KA、Borofsky M、Young S、Golzarian J、Kim MH、Narayan V、Dahm P。《前列腺动脉栓塞术治疗良性前列腺增生男性患者：一项 Cochrane 系统综述》。《英国泌尿学杂志》2023 年；131(1)：32-45。https://pubmed.ncbi.nlm.nih.gov/35696302/ · https://doi.org/10.1111/bju.15823 教育性内容；不能替代就医。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "전립선 색전술은 수술만큼이나 효과가 있나요? #shorts",
+        "description": "환자의 질문: 색전술이 전립선 수술만큼 좋은가요? 요약: 정(Jung)의 코크레인 리뷰(BJU Int 2023)에 따르면, 증상 및 삶의 질 측면에서 색전술과 경요도 절제술 간의 차이가 거의 없거나 전혀 없을 수 있으며(낮은 확실성), 주요 합병증에 대해서는 많은 불확실성이 있습니다. 📚 출처(PubMed):\n• Jung JH, McCutcheon KA, Borofsky M, Young S, Golzarian J, Kim MH, Narayan V, Dahm P. 양성 전립선 비대증 환자를 위한 전립선 동맥색전술: 코크레인 리뷰. BJU Int. 2023;131(1):32-45. https://pubmed.ncbi.nlm.nih.gov/35696302/ · https://doi.org/10.1111/bju.15823 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성으로 내레이션."
       }
     }
   },
@@ -61,7 +73,10 @@
       },
       "texto": "«Doctor, ¿la embolización es tan buena como operarme la próstata?»",
       "texto_en": "\"Doctor, is embolization as good as having prostate surgery?\"",
-      "texto_pt": "«Doutor, a embolização é tão boa quanto operar a próstata?»"
+      "texto_pt": "«Doutor, a embolização é tão boa quanto operar a próstata?»",
+      "texto_ar": "\"يا دكتور، هل الانصمام جيد مثل إجراء عملية جراحية في البروستاتا؟\"",
+      "texto_zh": "“医生，栓塞术的效果和前列腺手术一样好吗？”",
+      "texto_ko": "\"선생님, 색전술이 전립선 수술만큼 좋은가요?\""
     },
     {
       "id": "mensaje",
@@ -72,12 +87,18 @@
       },
       "texto": "La respuesta honesta: la revisión Cochrane de Jung y colaboradores, de 2023, reunió seis ensayos aleatorizados frente a la resección por la uretra. En síntomas y calidad de vida, percibidos por el paciente, puede haber poca o ninguna diferencia, pero la certeza es baja. Y sobre las complicaciones mayores, la incertidumbre es muy grande. Lo que sí está claro: es una opción real que vale la pena conversar. Pregunta a tu urólogo qué opción conviene en tu caso. Mañana, en Nochebuena, un caso paso a paso.",
       "texto_en": "The honest answer: the 2023 Cochrane review by Jung and colleagues pooled six randomized trials versus transurethral resection. For symptoms and quality of life, as perceived by the patient, there may be little or no difference, but certainty is low. And regarding major complications, uncertainty is very large. What is clear: it is a real option worth discussing. Ask your urologist which option suits your case. Tomorrow, on Christmas Eve, a case step by step.",
-      "texto_pt": "A resposta honesta: a revisão Cochrane de Jung e colaboradores, de 2023, reuniu seis ensaios randomizados frente à ressecção pela uretra. Em sintomas e qualidade de vida, percebidos pelo paciente, pode haver pouca ou nenhuma diferença, mas a certeza é baixa. E sobre as complicações maiores, a incerteza é muito grande. O que está claro: é uma opção real que vale a pena conversar. Pergunte ao seu urologista qual opção convém no seu caso. Amanhã, na véspera de Natal, um caso passo a passo."
+      "texto_pt": "A resposta honesta: a revisão Cochrane de Jung e colaboradores, de 2023, reuniu seis ensaios randomizados frente à ressecção pela uretra. Em sintomas e qualidade de vida, percebidos pelo paciente, pode haver pouca ou nenhuma diferença, mas a certeza é baixa. E sobre as complicações maiores, a incerteza é muito grande. O que está claro: é uma opção real que vale a pena conversar. Pergunte ao seu urologista qual opção convém no seu caso. Amanhã, na véspera de Natal, um caso passo a passo.",
+      "texto_ar": "الإجابة الصادقة: جمعت مراجعة كوكرين التي أجراها يونغ وزملاؤه عام 2023 ست تجارب عشوائية مقارنةً بالاستئصال عبر الإحليل. فيما يتعلق بالأعراض ونوعية الحياة، التي يدركها المريض، قد يكون هناك فرق ضئيل أو معدوم، ولكن اليقين منخفض. وفيما يتعلق بالمضاعفات الكبرى، فإن عدم اليقين كبير للغاية. ما هو واضح: إنه خيار حقيقي يستحق المناقشة. اسأل طبيب المسالك البولية عن الخيار المناسب لحالتك. غدًا، في ليلة عيد الميلاد، حالة خطوة بخطوة.",
+      "texto_zh": "坦诚的回答：Jung及其同事在2023年进行的Cochrane综述汇集了六项与经尿道切除术进行比较的随机对照试验。在患者感知的症状和生活质量方面，可能几乎没有或根本没有差异，但证据的确定性较低。至于重大并发症，不确定性非常大。有一点很明确：这是一个值得讨论的真正选择。 请咨询您的泌尿科医生，了解哪种方案最适合您的情况。明天，在平安夜，我们将分步介绍一个病例。",
+      "texto_ko": "솔직한 답변: 2023년 정(Jung)과 공동 연구자들의 코크레인(Cochrane) 리뷰는 요도를 통한 절제술과 비교한 6건의 무작위배정 시험을 모았습니다. 환자가 인식하는 증상과 삶의 질 측면에서는 차이가 거의 없거나 전혀 없을 수 있지만, 이에 대한 확실성은 낮습니다. 그리고 주요 합병증에 대해서는 불확실성이 매우 큽니다. 확실한 것은 이것이 논의할 가치가 있는 실제적인 선택지라는 점입니다. 귀하의 경우에 어떤 옵션이 적합한지 비뇨기과 전문의에게 문의하십시오. 내일 크리스마스 이브에 단계별 사례를 소개해 드리겠습니다."
     }
   ],
   "res_4k": true,
   "audios_extra": {
     "en": "en-US-AndrewNeural",
-    "pt": "pt-BR-AntonioNeural"
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
