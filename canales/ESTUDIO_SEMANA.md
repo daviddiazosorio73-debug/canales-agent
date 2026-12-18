@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-18 06:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-18 07:30 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,7 +13,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mié 16 | [El cofre de Joás: cómo dar y administrar la ofrenda con fide](https://youtu.be/6_gzO7l9ajM) | [fijar](https://studio.youtube.com/video/6_gzO7l9ajM/comments) | [editar](https://studio.youtube.com/video/6_gzO7l9ajM/edit) | — | — |
 | jue 17 | [«Daré cuando me sobre»: ¿qué dice la Biblia sobre ofrendar c](https://youtu.be/QuW_bn_DkUM) | [fijar](https://studio.youtube.com/video/QuW_bn_DkUM/comments) | [editar](https://studio.youtube.com/video/QuW_bn_DkUM/edit) | — | — |
 
-**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: «Hazme a mí primero» le dijo el profeta a una viuda hambrien](https://youtube.com/shorts/db09HrlXoQk)
+**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: Pablo no los llamó donantes. Los llamó socios 🤝 #shorts](https://youtube.com/shorts/VHyD8Wu0Tk0)
 
 ## Top 10 Redes Sociales
 
@@ -36,7 +36,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | — | sí |
 | mar 15 | [Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) | [fijar](https://studio.youtube.com/video/YjGL5F8BwIM/comments) | [editar](https://studio.youtube.com/video/YjGL5F8BwIM/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) · [Short: Avena y colesterol: 58 ensayos (y por qué importa para la es](https://youtube.com/shorts/VZA_DfYUK7E)
+**Escuchar:** [largo: Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) · [Short: Desayuno verde con espirulina: lo que se sabe y lo que no #s](https://youtube.com/shorts/ecH8VKE1li0)
 
 ## Salud por el buen comer
 
@@ -79,5 +79,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 17 | [Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) | [fijar](https://studio.youtube.com/video/bWDhY8ToKzI/comments) | [editar](https://studio.youtube.com/video/bWDhY8ToKzI/edit) | [revisar](https://studio.youtube.com/video/bWDhY8ToKzI/translations) | — |
 
-**Escuchar:** [largo: Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) · [Short: ¿Puedes retirarte si ves un peligro en la mina? Lo que dice ](https://youtube.com/shorts/rhuUolTPxRU)
+**Escuchar:** [largo: Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) · [Short: Camión minero: la berma a media rueda y el cinturón que salv](https://youtube.com/shorts/QkLVbtRAy5I)
 
