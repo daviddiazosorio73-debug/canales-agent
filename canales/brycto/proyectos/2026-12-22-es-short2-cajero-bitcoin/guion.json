@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "tema": "¿Te piden depositar en un cajero de bitcoin? Lo que advierte la SEC",
+  "miniatura": {
+    "linea1": "¿CAJERO BITCOIN?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Te piden depositar en un cajero de bitcoin? Lo que advierte la SEC #shorts",
+    "descripcion": "En resumen: La SEC y la CFTC advierten que los estafadores pueden pedir depósitos en cajeros de bitcoin y que una inversión que exige pagar con criptoactivos podría no ser legítima.\n\n¿Te piden depositar en un cajero de bitcoin? Lo que advierte la SEC\n\n📚 Fuentes oficiales:\n• SEC, CFTC, FINRA y NASAA, Investor Alert: Relationship Investment Scams: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "La SEC y la CFTC advierten que los estafadores pueden pedir depósitos en cajeros de bitcoin y que una inversión que exige pagar con criptoactivos podría no ser legítima.",
+    "preguntas": [
+      "¿Es seguro depositar en un cajero de bitcoin?",
+      "¿Por qué los estafadores piden pagar con criptomonedas?",
+      "¿Se puede recuperar dinero enviado en cripto a un estafador?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-22T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CAJERO BITCOIN?",
+      "texto": "¿Un desconocido te pide depositar en un cajero de bitcoin?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "atm machine at night city"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La alerta de la SEC, la CFTC, FINRA y NASAA sobre estafas de inversión por relación menciona que los estafadores pueden dirigir a sus víctimas a depositar en un cajero de bitcoin, o quiosco. Y la misma alerta advierte que una inversión podría no ser legítima si te exigen pagarla con criptoactivos. Además recuerda: si usas criptoactivos en una inversión que resulta ser una estafa, es probable que nunca vuelvas a ver tu dinero. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "SEC-CFTC-FINRA-NASAA, Investor Alert",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}

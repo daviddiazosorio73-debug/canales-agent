@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "¿Qué es la estafa «pig butchering»? Así la describe el FBI",
+  "miniatura": {
+    "linea1": "¿ENGORDAR AL CERDO?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Qué es la estafa «pig butchering»? Así la describe el FBI #shorts",
+    "descripcion": "En resumen: El IC3 del FBI (informe 2024) describe el «pig butchering» como un fraude de inversión con criptomonedas basado en la confianza: animan a la víctima a invertir cada vez más en una plataforma que parece rentable y luego no puede retirar sus fondos.\n\n¿Qué es la estafa «pig butchering»? Así la describe el FBI\n\n📚 Fuentes oficiales:\n• FBI, IC3, Internet Crime Report 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "El IC3 del FBI (informe 2024) describe el «pig butchering» como un fraude de inversión con criptomonedas basado en la confianza: animan a la víctima a invertir cada vez más en una plataforma que parece rentable y luego no puede retirar sus fondos.",
+    "preguntas": [
+      "¿Qué es pig butchering?",
+      "¿Cómo funciona la estafa de inversión con criptomonedas?",
+      "¿Por qué no puedo retirar mi dinero de una plataforma cripto?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿ENGORDAR AL CERDO?",
+      "texto": "¿Por qué el FBI llama a una estafa «engordar al cerdo»?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "piggy bank shadow dramatic light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En su informe dos mil veinticuatro, el IC3 del FBI explica que el fraude de inversión con criptomonedas, también llamado pig butchering, es una estafa basada en la confianza. Primero te ganan con conversación, amistad o romance. Después te muestran una plataforma que parece muy rentable y te animan a invertir cada vez más. ¿El final? Según el FBI, la víctima no puede retirar sus fondos. Engordan la cuenta en la pantalla para sacarte más dinero real. Si alguien que conociste en línea te enseña ganancias, desconfía. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "FBI IC3, Internet Crime Report 2024, p. 14",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}

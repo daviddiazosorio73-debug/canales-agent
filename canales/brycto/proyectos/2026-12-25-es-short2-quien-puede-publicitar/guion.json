@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "tema": "¿Quién puede ofrecerte inversiones en el Perú? Lo que recuerda la SMV",
+  "miniatura": {
+    "linea1": "¿QUIÉN PUEDE?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Quién puede ofrecerte inversiones en el Perú? Lo que recuerda la SMV #shorts",
+    "descripcion": "En resumen: La SMV recordó (06-mar-2025) que la publicidad de activos financieros para captar dinero del público solo pueden hacerla entidades autorizadas por la SMV o la SBS, y que no existe regulación específica que respalde la oferta de criptomonedas.\n\n¿Quién puede ofrecerte inversiones en el Perú? Lo que recuerda la SMV\n\n📚 Fuentes oficiales:\n• SMV, alerta sobre criptomonedas (El Peruano, 06-mar-2025): https://www.elperuano.pe/noticia/265609-criptomonedas-en-peru-smv-alerta-sobre-fraudes-y-estafas-en-ofertas-sin-regulacion\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "La SMV recordó (06-mar-2025) que la publicidad de activos financieros para captar dinero del público solo pueden hacerla entidades autorizadas por la SMV o la SBS, y que no existe regulación específica que respalde la oferta de criptomonedas.",
+    "preguntas": [
+      "¿Quién puede ofrecer inversiones en el Perú?",
+      "¿La SMV regula las criptomonedas?",
+      "¿Es legal publicitar criptomonedas en Perú?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN PUEDE?",
+      "texto": "En el Perú, ¿cualquiera puede publicitar inversiones para captar tu dinero? No.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "official government building columns"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En su alerta de marzo de dos mil veinticinco, publicada en El Peruano, la SMV recordó que, según la Ley treinta mil cincuenta modificada por el Decreto de Urgencia cero trece del dos mil veinte, la publicidad de activos financieros para captar dinero del público solo pueden hacerla entidades autorizadas por la SMV o la SBS. También dijo que en el Perú no existe una regulación específica que respalde la oferta y promoción de criptomonedas o tokens. Antes de invertir, verifica la legalidad de la oferta. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "SMV, El Peruano, 06-mar-2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}

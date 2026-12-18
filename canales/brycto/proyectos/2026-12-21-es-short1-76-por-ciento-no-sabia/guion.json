@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "El 76 % no sabía que lo estaban estafando: Operación Level Up del FBI",
+  "miniatura": {
+    "linea1": "76 % NO LO SABÍA",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "El 76 % no sabía que lo estaban estafando: Operación Level Up del FBI #shorts",
+    "descripcion": "En resumen: Según el IC3 del FBI (informe 2024), en la Operación Level Up se notificó a 4323 víctimas de fraude de inversión con criptomonedas y el 76 % no sabía que estaba siendo estafado.\n\nEl 76 % no sabía que lo estaban estafando: Operación Level Up del FBI\n\n📚 Fuentes oficiales:\n• FBI, IC3, Internet Crime Report 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según el IC3 del FBI (informe 2024), en la Operación Level Up se notificó a 4323 víctimas de fraude de inversión con criptomonedas y el 76 % no sabía que estaba siendo estafado.",
+    "preguntas": [
+      "¿Qué es la Operación Level Up del FBI?",
+      "¿Cómo saber si me están estafando con criptomonedas?",
+      "¿Las víctimas de estafas cripto se dan cuenta?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "76 % NO LO SABÍA",
+      "texto": "Setenta y seis de cada cien víctimas no sabían que las estaban estafando.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "person looking at phone in dark room"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El dato está en el informe dos mil veinticuatro del IC3 del FBI. Con la Operación Level Up, el FBI avisó a cuatro mil trescientas veintitrés víctimas de fraude de inversión con criptomonedas. Y el setenta y seis por ciento no sabía que estaba siendo estafado. Piénsalo: la víctima típica no se siente víctima. Se siente inversionista, con un amigo que la ayuda y una cuenta que sube. Por eso la mejor defensa es preguntarle a alguien de confianza antes de enviar un sol más. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "FBI IC3, Internet Crime Report 2024, p. 14",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}

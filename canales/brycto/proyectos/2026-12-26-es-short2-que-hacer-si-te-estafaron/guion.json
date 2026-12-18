@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "¿Te estafaron con criptomonedas? Los primeros pasos que recomienda el FBI",
+  "miniatura": {
+    "linea1": "¿TE ESTAFARON?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Te estafaron con criptomonedas? Los primeros pasos que recomienda el FBI #shorts",
+    "descripcion": "En resumen: El FBI recomienda a las víctimas de estafas avisar de inmediato a sus entidades financieras, denunciar ante las autoridades y no pagar a quien promete recuperar fondos.\n\n¿Te estafaron con criptomonedas? Los primeros pasos que recomienda el FBI\n\n📚 Fuentes oficiales:\n• FBI, nota de prensa del 23-abr-2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report\n• IC3 y ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "El FBI recomienda a las víctimas de estafas avisar de inmediato a sus entidades financieras, denunciar ante las autoridades y no pagar a quien promete recuperar fondos.",
+    "preguntas": [
+      "¿Qué hacer si me estafaron con criptomonedas?",
+      "¿Dónde denunciar una estafa cripto?",
+      "¿Se puede recuperar dinero perdido en cripto?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-26T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TE ESTAFARON?",
+      "texto": "¿Crees que te estafaron? Lo primero no es esconderlo.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "person calling bank on phone worried"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En la presentación de su informe dos mil veinticuatro, el veintitrés de abril de dos mil veinticinco, el FBI recomendó a las víctimas avisar de inmediato a todas las entidades financieras involucradas en las transacciones, presentar una denuncia y contactar a las autoridades. En tu país, eso significa hablar con tu banco y denunciar ante la policía. Y recuerda: no pagues a quien promete recuperar tus fondos. Contarlo a tiempo puede ayudar a otros a no caer. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "FBI, nota de prensa 23-abr-2025; IC3-ABA Foundation 2024",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}

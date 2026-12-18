@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "tema": "¿Te piden pagar «impuestos» para retirar tu dinero? Señal de estafa",
+  "miniatura": {
+    "linea1": "¿PAGAR PARA RETIRAR?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Te piden pagar «impuestos» para retirar tu dinero? Señal de estafa #shorts",
+    "descripcion": "En resumen: La SEC, la CFTC y el IC3 del FBI advierten que exigir un pago de «comisiones o impuestos» para retirar fondos es una señal típica de estafa de inversión con criptomonedas.\n\n¿Te piden pagar «impuestos» para retirar tu dinero? Señal de estafa\n\n📚 Fuentes oficiales:\n• SEC, CFTC, FINRA y NASAA, Investor Alert: Relationship Investment Scams: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html\n• IC3 y ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "La SEC, la CFTC y el IC3 del FBI advierten que exigir un pago de «comisiones o impuestos» para retirar fondos es una señal típica de estafa de inversión con criptomonedas.",
+    "preguntas": [
+      "¿Por qué me piden pagar impuestos para retirar mis criptomonedas?",
+      "¿Es estafa si me cobran para retirar?",
+      "¿Cómo reconocer una plataforma cripto falsa?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-22T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PAGAR PARA RETIRAR?",
+      "texto": "¿Te piden pagar impuestos o comisiones para poder retirar tu dinero?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "locked padlock on laptop keyboard"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Esa es una de las señales que describe la alerta de la SEC y la CFTC: cuando intentas retirar, el estafador te dice por primera vez que debes pagar más para cubrir comisiones o impuestos. Y el material del IC3 del FBI con la ABA Foundation lo resume igual: a la víctima le dicen que necesita pagar una comisión o impuestos, pero no hay forma de recuperar el dinero. Si para sacar tu dinero primero tienes que meter más, detente. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "SEC-CFTC Investor Alert; IC3-ABA Foundation 2024",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}

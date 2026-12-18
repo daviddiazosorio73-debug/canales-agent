@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-24",
+  "tema": "Fiestas, mensajes y un «amigo nuevo» con una inversión imperdible",
+  "miniatura": {
+    "linea1": "¿AMIGO NUEVO?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "Fiestas, mensajes y un «amigo nuevo» con una inversión imperdible #shorts",
+    "descripcion": "En resumen: El IC3 del FBI señala como alertas el contacto inesperado de desconocidos, los nuevos amigos en línea con inversiones «imperdibles» y el pedido de no consultar al banco.\n\nFiestas, mensajes y un «amigo nuevo» con una inversión imperdible\n\n📚 Fuentes oficiales:\n• IC3 y ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf\n• SEC, CFTC, FINRA y NASAA, Investor Alert: Relationship Investment Scams: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "El IC3 del FBI señala como alertas el contacto inesperado de desconocidos, los nuevos amigos en línea con inversiones «imperdibles» y el pedido de no consultar al banco.",
+    "preguntas": [
+      "¿Cómo empiezan las estafas de inversión con criptomonedas?",
+      "¿Es estafa si un desconocido me ofrece invertir?",
+      "¿Qué señales de alerta da el FBI?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-24T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿AMIGO NUEVO?",
+      "texto": "En estas fiestas llega un mensaje de alguien que no conoces. Muy amable. Muy oportuno.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "christmas lights phone notification"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El material del IC3 del FBI y la ABA Foundation enumera señales de alerta: contacto inesperado de una persona desconocida; nuevos amigos en línea que comparten oportunidades de inversión que no te puedes perder; y pedidos de que limites el contacto con tu banco o tus asesores. La alerta de la SEC y la CFTC añade que el estafador construye confianza poco a poco, antes de hablar de dinero. Si un amigo nuevo termina hablando de invertir, ya sabes. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "IC3-ABA Foundation 2024; SEC-CFTC Investor Alert",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}

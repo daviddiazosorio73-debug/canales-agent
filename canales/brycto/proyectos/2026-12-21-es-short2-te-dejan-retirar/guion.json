@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "Te dejaron retirar un poco… ¿entonces es seguro? La alerta de la SEC y la CFTC",
+  "miniatura": {
+    "linea1": "¿TE DEJARON RETIRAR?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "Te dejaron retirar un poco… ¿entonces es seguro? La alerta de la SEC y la CFTC #shorts",
+    "descripcion": "En resumen: La alerta de la SEC, la CFTC, FINRA y NASAA advierte que poder hacer retiros tempranos o ver «ganancias» en la cuenta no debe dar una falsa sensación de seguridad.\n\nTe dejaron retirar un poco… ¿entonces es seguro? La alerta de la SEC y la CFTC\n\n📚 Fuentes oficiales:\n• SEC, CFTC, FINRA y NASAA, Investor Alert: Relationship Investment Scams: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "La alerta de la SEC, la CFTC, FINRA y NASAA advierte que poder hacer retiros tempranos o ver «ganancias» en la cuenta no debe dar una falsa sensación de seguridad.",
+    "preguntas": [
+      "¿Si puedo retirar dinero, la plataforma es segura?",
+      "¿Qué es una estafa de inversión por relación?",
+      "¿Qué dice la SEC sobre las estafas con criptomonedas?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TE DEJARON RETIRAR?",
+      "texto": "¿Te dejaron retirar tus primeras ganancias? Cuidado: eso también es parte del guion.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hand holding few coins close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La alerta conjunta de la SEC, la CFTC, FINRA y NASAA sobre estafas de inversión por relación lo dice claro: no ganes una falsa sensación de comodidad por poder hacer retiros tempranos o ver ganancias en tu cuenta. Los estafadores dejan salir un poco para que confíes y metas mucho más. Un retiro pequeño no prueba que la plataforma sea real. Lo que importa es quién la opera y si está autorizada. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "SEC-CFTC-FINRA-NASAA, Investor Alert: Relationship Investment Scams",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "tema": "Mayores de 60: el grupo que más perdió en estafas por internet según el FBI",
+  "miniatura": {
+    "linea1": "4800 MILLONES",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "Mayores de 60: el grupo que más perdió en estafas por internet según el FBI #shorts",
+    "descripcion": "En resumen: Según el IC3 del FBI (informe 2024), los mayores de 60 años presentaron 147 127 denuncias y perdieron 4800 millones de dólares, el grupo con más pérdidas.\n\nMayores de 60: el grupo que más perdió en estafas por internet según el FBI\n\n📚 Fuentes oficiales:\n• FBI, IC3, Internet Crime Report 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• FBI, nota de prensa del 23-abr-2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según el IC3 del FBI (informe 2024), los mayores de 60 años presentaron 147 127 denuncias y perdieron 4800 millones de dólares, el grupo con más pérdidas.",
+    "preguntas": [
+      "¿Quiénes pierden más dinero en estafas por internet?",
+      "¿Cómo proteger a mis padres de estafas cripto?",
+      "¿Cuánto perdieron los mayores de 60 en estafas en 2024?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "4800 MILLONES",
+      "texto": "¿Quién perdió más dinero en estafas por internet? No fueron los jóvenes.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "elderly hands holding smartphone"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el informe dos mil veinticuatro del IC3 del FBI, las personas mayores de sesenta años sufrieron las mayores pérdidas y presentaron la mayor cantidad de denuncias: ciento cuarenta y siete mil ciento veintisiete denuncias y cuatro mil ochocientos millones de dólares en pérdidas. En estas fiestas, cuando visites a tus padres o abuelos, conversa con ellos: nadie serio les pedirá invertir por WhatsApp, ni pagar para retirar, ni guardar el secreto ante el banco. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "FBI IC3, Internet Crime Report 2024, p. 8",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}

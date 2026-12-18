@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "¿Altas ganancias sin riesgo? La señal clásica de fraude según la SEC",
+  "miniatura": {
+    "linea1": "¿SIN RIESGO?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Altas ganancias sin riesgo? La señal clásica de fraude según la SEC #shorts",
+    "descripcion": "En resumen: La SEC, la CFTC y el IC3 del FBI coinciden: prometer altos rendimientos con poco o ningún riesgo es una señal clásica de fraude, porque toda inversión implica riesgo.\n\n¿Altas ganancias sin riesgo? La señal clásica de fraude según la SEC\n\n📚 Fuentes oficiales:\n• SEC, CFTC, FINRA y NASAA, Investor Alert: Relationship Investment Scams: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html\n• IC3 y ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "La SEC, la CFTC y el IC3 del FBI coinciden: prometer altos rendimientos con poco o ningún riesgo es una señal clásica de fraude, porque toda inversión implica riesgo.",
+    "preguntas": [
+      "¿Existen inversiones sin riesgo?",
+      "¿Cuáles son las señales clásicas de fraude?",
+      "¿Qué dice la SEC sobre promesas de ganancias?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "criptomonedas",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-26T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SIN RIESGO?",
+      "texto": "¿Ganancias altas y sin riesgo? Es la frase más vieja del fraude.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "red warning light flashing"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La alerta conjunta de la SEC, la CFTC, FINRA y NASAA lo dice así: las promesas de altos rendimientos con poco o ningún riesgo son señales clásicas de fraude. Y el IC3 del FBI agrega: no confíes en nadie que ofrezca una apuesta segura, porque todas las inversiones implican riesgo. Si te prometen lo contrario, ya tienes tu respuesta: no es una oportunidad, es una señal. Antes de enviar dinero, consulta con alguien de confianza. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "SEC-CFTC Investor Alert; IC3-ABA Foundation 2024",
+      "emocion": "agil",
+      "visual": {
+        "query": "smartphone scam warning screen"
+      }
+    }
+  ]
+}
