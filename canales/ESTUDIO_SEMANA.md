@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-17 20:29 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-17 20:31 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,7 +13,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mié 16 | [El cofre de Joás: cómo dar y administrar la ofrenda con fide](https://youtu.be/6_gzO7l9ajM) | [fijar](https://studio.youtube.com/video/6_gzO7l9ajM/comments) | [editar](https://studio.youtube.com/video/6_gzO7l9ajM/edit) | — | — |
 | jue 17 | [«Daré cuando me sobre»: ¿qué dice la Biblia sobre ofrendar c](https://youtu.be/QuW_bn_DkUM) | [fijar](https://studio.youtube.com/video/QuW_bn_DkUM/comments) | [editar](https://studio.youtube.com/video/QuW_bn_DkUM/edit) | — | — |
 
-**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: Eran muy pobres… y rogaban que los dejaran ofrendar 😯 #short](https://youtube.com/shorts/NadHzWhVqOU)
+**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: «Hazme a mí primero» le dijo el profeta a una viuda hambrien](https://youtube.com/shorts/db09HrlXoQk)
 
 ## Top 10 Redes Sociales
 
@@ -36,7 +36,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | — | sí |
 | mar 15 | [Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) | [fijar](https://studio.youtube.com/video/YjGL5F8BwIM/comments) | [editar](https://studio.youtube.com/video/YjGL5F8BwIM/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) · [Short: Espirulina: por qué la calidad del producto importa #shorts](https://youtube.com/shorts/NZXCxFFRWd4)
+**Escuchar:** [largo: Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) · [Short: Avena y colesterol: 58 ensayos (y por qué importa para la es](https://youtube.com/shorts/VZA_DfYUK7E)
 
 ## Salud por el buen comer
 
