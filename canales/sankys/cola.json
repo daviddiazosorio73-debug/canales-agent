@@ -4291,7 +4291,11 @@
       "ids": []
     },
     "youtube_id": "_TK4R1c5GKA",
-    "youtube_url": "https://youtube.com/shorts/_TK4R1c5GKA"
+    "youtube_url": "https://youtube.com/shorts/_TK4R1c5GKA",
+    "extra_fb": {
+      "iasd": "https://www.facebook.com/reel/1414800727205780",
+      "club": "https://www.facebook.com/reel/1172103828522969"
+    }
   },
   {
     "clave": "sk-20261218T1700-producto",
@@ -4890,5 +4894,34 @@
     },
     "youtube_id": "MZVA-gtk-Io",
     "youtube_url": "https://youtube.com/shorts/MZVA-gtk-Io"
+  },
+  {
+    "clave": "sk-20261219T2200-producto",
+    "archivo": "gen/sk-20261219T2200-producto.mp4",
+    "titulo": "Selladora continua 85 cm · S/ 860.00 | Sankys Perú #Shorts",
+    "descripcion": "En resumen: Selladora continua 85 cm de Dakota cuesta S/ 860.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Selladoras continuas. Ideal para: Productores que empacan snacks, granos y polvos en serie.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta selladora continua 85 cm en Perú?\n• ¿Dónde comprar selladoras continuas con envío a todo el Perú?\n• ¿Qué selladoras continuas me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=DKS-85S&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Dakota #SelladorasContinuas #Sankys #Peru #Shorts",
+    "tags": [
+      "selladoras continuas",
+      "selladoras continuas perú",
+      "selladoras continuas precio",
+      "dakota",
+      "DKS-85S",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-19T22:00:00Z",
+    "texto_reel": "En resumen: Selladora continua 85 cm de Dakota cuesta S/ 860.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Selladoras continuas. Ideal para: Productores que empacan snacks, granos y polvos en serie.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta selladora continua 85 cm en Perú?\n• ¿Dónde comprar selladoras continuas con envío a todo el Perú?\n• ¿Qué selladoras continuas me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=DKS-85S&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Dakota #SelladorasContinuas #Sankys #Peru",
+    "gen": {
+      "tipo": "producto",
+      "ids": [
+        "DKS-85S"
+      ],
+      "col": null
+    },
+    "youtube_id": "-nMtwx1StWk",
+    "youtube_url": "https://youtube.com/shorts/-nMtwx1StWk"
   }
 ]
