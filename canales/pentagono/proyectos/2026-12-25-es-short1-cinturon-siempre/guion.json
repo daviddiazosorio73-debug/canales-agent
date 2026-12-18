@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "tema": "Cinturón en buen estado y puesto siempre: la regla de la MSHA",
+  "miniatura": {
+    "linea1": "¿SIEMPRE?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "Cinturón en buen estado y puesto siempre: la regla de la MSHA #shorts",
+    "descripcion": "En resumen: La MSHA pide que los cinturones de seguridad de los equipos móviles se mantengan en buen estado y se usen en todo momento.\n\nCinturón en buen estado y puesto siempre: la regla de la MSHA\n\n📚 Fuentes oficiales:\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA pide que los cinturones de seguridad de los equipos móviles se mantengan en buen estado y se usen en todo momento.",
+    "preguntas": [
+      "¿Hay que usar cinturón en tramos cortos dentro de la mina?",
+      "¿Qué hacer si el cinturón del equipo está dañado?",
+      "¿Qué dice la MSHA sobre los cinturones?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SIEMPRE?",
+      "texto": "¿Para un tramo corto dentro de la mina también va el cinturón?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "worker fastening seat belt heavy machinery"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Sí. La alerta de la MSHA sobre accidentes con equipos de acarreo pide asegurar que los cinturones de seguridad se mantengan en buen estado y se usen en todo momento. Fíjate en las dos partes. Usarlo siempre, aunque el tramo sea corto. Y mantenerlo en buen estado: un cinturón roto, cortado o que no traba no protege a nadie. Si el tuyo falla, se reporta antes de mover el equipo. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, Powered Haulage Safety Alert",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

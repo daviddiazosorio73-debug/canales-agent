@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "tema": "Sistemas que avisan antes del choque: detección de proximidad en minería",
+  "miniatura": {
+    "linea1": "¿QUIÉN AVISA?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "Sistemas que avisan antes del choque: detección de proximidad en minería #shorts",
+    "descripcion": "En resumen: La MSHA recomienda usar sistemas de detección de proximidad y de prevención de colisiones en los equipos móviles, junto con evitar puntos ciegos y comunicarse.\n\nSistemas que avisan antes del choque: detección de proximidad en minería\n\n📚 Fuentes oficiales:\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA recomienda usar sistemas de detección de proximidad y de prevención de colisiones en los equipos móviles, junto con evitar puntos ciegos y comunicarse.",
+    "preguntas": [
+      "¿Qué es un sistema de detección de proximidad en minería?",
+      "¿Cómo prevenir choques con equipos mineros?",
+      "¿La tecnología evita accidentes en la mina?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN AVISA?",
+      "texto": "¿Y si el equipo pudiera avisar antes de que alguien se cruce?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "radar sensor screen vehicle dashboard"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Entre las buenas prácticas de su alerta sobre accidentes con equipos de acarreo, la MSHA recomienda usar sistemas de detección de proximidad y de prevención de colisiones. Son tecnologías que alertan al operador cuando una persona o un vehículo se acerca. Pero ojo: la misma alerta pide también mantenerse lejos de los puntos ciegos y comunicarse con los demás. La tecnología ayuda; no reemplaza tu atención. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, Powered Haulage Safety Alert",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

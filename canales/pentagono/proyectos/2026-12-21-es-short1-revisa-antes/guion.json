@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "¿Revisaste el equipo antes de arrancar? La primera regla de la MSHA",
+  "miniatura": {
+    "linea1": "¿LO REVISASTE?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Revisaste el equipo antes de arrancar? La primera regla de la MSHA #shorts",
+    "descripcion": "En resumen: La MSHA recomienda revisar el equipo y corregir todos los defectos de seguridad antes de usarlo, e informar cualquier problema a la gerencia de la mina.\n\n¿Revisaste el equipo antes de arrancar? La primera regla de la MSHA\n\n📚 Fuentes oficiales:\n• MSHA, Best Practices BP-42 Truck Haulage (ene-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA recomienda revisar el equipo y corregir todos los defectos de seguridad antes de usarlo, e informar cualquier problema a la gerencia de la mina.",
+    "preguntas": [
+      "¿Qué revisar antes de manejar un camión minero?",
+      "¿Debo reportar fallas del equipo en la mina?",
+      "¿Qué es la tarjeta BP-42 de la MSHA?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿LO REVISASTE?",
+      "texto": "¿Arrancas el camión sin revisarlo porque ayer funcionaba bien?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "mechanic inspecting truck tire"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La primera buena práctica de la tarjeta de la MSHA sobre acarreo con camiones es esta: revisa el equipo y corrige todos los defectos de seguridad antes de usarlo, e informa cualquier problema a la gerencia de la mina. Frenos, luces, bocina, espejos, neumáticos, cinturón. Lo que hoy es un ruido extraño mañana puede ser una falla en una bajada. Reportar no es quejarse: es parte del trabajo seguro. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, BP-42 Truck Haulage",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

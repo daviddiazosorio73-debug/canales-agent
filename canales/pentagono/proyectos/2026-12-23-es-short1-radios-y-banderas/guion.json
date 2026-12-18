@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-23",
+  "tema": "Radios, bocinas y banderas: cómo comunicarse con equipos mineros",
+  "miniatura": {
+    "linea1": "¿TE COMUNICAS?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "Radios, bocinas y banderas: cómo comunicarse con equipos mineros #shorts",
+    "descripcion": "En resumen: La MSHA recomienda comunicarse con los demás en la mina usando radios, espejos, cámaras, faros, luces estroboscópicas, bocinas y banderas de látigo.\n\nRadios, bocinas y banderas: cómo comunicarse con equipos mineros\n\n📚 Fuentes oficiales:\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA recomienda comunicarse con los demás en la mina usando radios, espejos, cámaras, faros, luces estroboscópicas, bocinas y banderas de látigo.",
+    "preguntas": [
+      "¿Cómo se comunican los vehículos en una mina?",
+      "¿Qué es una bandera de látigo en minería?",
+      "¿Por qué las camionetas mineras llevan luces estroboscópicas?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TE COMUNICAS?",
+      "texto": "En la mina, ¿cómo sabe el operador que tu camioneta está ahí?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "strobe warning light on vehicle night"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La alerta de la MSHA sobre accidentes con equipos de acarreo lo explica: debes saber dónde están los demás y comunicarte con ellos usando radios, espejos, cámaras, faros, luces estroboscópicas de advertencia, bocinas y banderas de látigo, esas banderas altas en una vara flexible que hacen visible a un vehículo pequeño. Ninguna de ellas sirve sola. Juntas, hacen que te vean y te escuchen. Antes de entrar a una vía de acarreo, confirma tu ingreso por radio. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, Powered Haulage Safety Alert",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

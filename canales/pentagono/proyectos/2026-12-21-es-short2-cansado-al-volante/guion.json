@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "¿Manejar cansado en la mina? Lo que dice la MSHA",
+  "miniatura": {
+    "linea1": "¿CANSADO?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Manejar cansado en la mina? Lo que dice la MSHA #shorts",
+    "descripcion": "En resumen: La MSHA señala como peligro manejar cansado, con sueño o bajo efectos de drogas o alcohol, y recomienda descansar lo suficiente antes de operar camiones.\n\n¿Manejar cansado en la mina? Lo que dice la MSHA\n\n📚 Fuentes oficiales:\n• MSHA, Best Practices BP-42 Truck Haulage (ene-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA señala como peligro manejar cansado, con sueño o bajo efectos de drogas o alcohol, y recomienda descansar lo suficiente antes de operar camiones.",
+    "preguntas": [
+      "¿Es peligroso manejar cansado en la mina?",
+      "¿Qué recomienda la MSHA sobre la fatiga?",
+      "¿Qué hacer si tengo sueño antes de mi turno?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CANSADO?",
+      "texto": "Doble turno, poco sueño y un camión de muchas toneladas. ¿Qué podría salir mal?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "tired driver yawning night truck cabin"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La tarjeta de buenas prácticas de la MSHA sobre acarreo con camiones pone entre los peligros manejar cansado o con sueño, o bajo la influencia de drogas o alcohol. Y su recomendación es directa: descansa lo suficiente y nunca manejes bajo la influencia de drogas o alcohol. En fin de año los turnos se alargan y las celebraciones también. Si sientes que te cierras de sueño, avisa a tu supervisor antes de subir al equipo. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, BP-42 Truck Haulage",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

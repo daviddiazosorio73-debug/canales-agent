@@ -1,0 +1,137 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "tipo": "divulgacion",
+  "fecha": "2026-12-24",
+  "serie": "Minería segura · Pentágono",
+  "tema": "Fin de año en mina y carretera: cansancio, alcohol, cinturón y puntos ciegos",
+  "titulos_alternativos": [
+    "Mina y carretera en fin de año: lo que recomienda la MSHA y sanciona el MTC",
+    "¿Qué tienen en común la vía minera y la carretera? Las reglas que salvan vidas"
+  ],
+  "miniatura": {
+    "linea1": "¿LLEGAS",
+    "linea2": "A CASA?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Fin de año en mina y carretera: cansancio, alcohol, cinturón y puntos ciegos (MSHA y MTC)",
+    "resumen": "La MSHA recomienda revisar el equipo antes de usarlo, operar solo en vías con bermas de al menos media altura del eje, usar siempre el cinturón, evitar puntos ciegos y no manejar cansado ni bajo alcohol o drogas; en el Perú, el manual del MTC sanciona el alcohol al volante con accidente (M.1) con el 100 % de la UIT e inhabilitación definitiva.",
+    "descripcion": "En resumen: La MSHA recomienda revisar el equipo antes de usarlo, operar solo en vías con bermas de al menos media altura del eje, usar siempre el cinturón, evitar puntos ciegos y no manejar cansado ni bajo alcohol o drogas; en el Perú, el manual del MTC sanciona el alcohol al volante con accidente (M.1) con el 100 % de la UIT e inhabilitación definitiva.\n\nRepasamos la tarjeta de buenas prácticas BP-42 de la MSHA sobre acarreo con camiones, su alerta sobre accidentes con equipos de acarreo, el manual de infracciones del MTC (DS 016-2009-MTC y modificatorias: M.1, M.2, G.18 y G.28) el artículo 40 del DS 024-2016-EM y el Convenio 176 de la OIT. Las infracciones citadas son del manual del MTC: revisa el texto vigente y el valor de la UIT del año.\n\n💬 ¿Qué regla de seguridad nunca olvidas? Cuéntanos en los comentarios.\n\n📚 Fuentes oficiales:\n• MSHA, Best Practices BP-42 Truck Haulage (ene-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n• MTC, Manual de infracciones, DS 016-2009-MTC y modificatorias (Anexo I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf\n• Decreto Supremo N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/dispositivo/NL/1409579-1\n• OIT, Convenio 176 sobre seguridad y salud en las minas, 1995 (publicación OIT Lima): https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@americas/@ro-lima/@sro-lima/documents/publication/wcms_672892.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "preguntas": [
+      "¿Qué recomienda la MSHA a los conductores de camiones mineros?",
+      "¿Qué altura deben tener las bermas en una vía minera?",
+      "¿Cuál es la sanción por manejar ebrio con accidente en Perú?",
+      "¿Cuál es la multa por usar el celular al manejar en Perú?",
+      "¿Qué derecho tiene el trabajador minero ante un peligro de alto riesgo?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "camiones mineros",
+      "alcohol al volante",
+      "cinturón de seguridad",
+      "puntos ciegos",
+      "DS 024-2016-EM",
+      "Perú",
+      "Pentágono"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "SeguridadVial",
+      "Pentagono"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T00:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Introducción",
+      "emocion": "gancho",
+      "visual": {
+        "query": "mining haul truck night headlights"
+      },
+      "texto": "Es Nochebuena. Unos terminan turno en la mina; otros manejan horas por la sierra para llegar a casa. Y en ambos casos, la última parte del día es la más peligrosa: cansancio, prisa, celebración. Hoy en Pentágono vamos a juntar dos mundos que se parecen mucho: la vía de acarreo dentro de la mina y la carretera de regreso. Vamos a leer lo que recomienda la MSHA, la agencia de seguridad minera de Estados Unidos, y lo que sanciona el manual de infracciones del Ministerio de Transportes del Perú. Y al final te dejo una pregunta que conviene hacerse antes de girar la llave."
+    },
+    {
+      "id": "revision",
+      "capitulo": "Antes de arrancar",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "mechanic inspecting truck tire"
+      },
+      "texto": "La MSHA tiene una tarjeta de buenas prácticas sobre acarreo con camiones, la BP cuarenta y dos, de enero de dos mil nueve. Su primera recomendación es revisar el equipo y corregir todos los defectos de seguridad antes de usarlo, e informar cualquier problema a la gerencia de la mina. La misma tarjeta pide operar los camiones solo en vías con buenas bermas y en zonas estables, y precisa que las bermas o barandas deberían tener por lo menos la altura de la mitad del eje. Y si el camión se va hacia el borde, la recomendación es usar el cinturón y no intentar saltar. La revisión previa no es un trámite: es el momento en que un ruido extraño todavía es solo un ruido. Piensa en una lista sencilla antes de cada turno: frenos, luces, bocina, espejos, neumáticos, cinturón y radio. Si algo falla, se reporta y el equipo no sale hasta que se corrija. Ese reporte puede parecer una demora, pero es la demora más barata de todo el día.",
+      "referencia": "MSHA, BP-42 Truck Haulage"
+    },
+    {
+      "id": "ciegos",
+      "capitulo": "Puntos ciegos y comunicación",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "giant mining truck blind spot"
+      },
+      "texto": "La MSHA también publicó una alerta sobre accidentes con equipos de acarreo. Allí pide saber dónde están los demás en el lugar de trabajo y comunicarse con ellos usando radios, espejos, cámaras, faros, luces estroboscópicas de advertencia, bocinas y banderas de látigo. Y da una instrucción corta: mantente lejos de los puntos ciegos del equipo móvil. Recomienda además usar sistemas de detección de proximidad y de prevención de colisiones. Ninguna tecnología reemplaza la atención: si no tienes contacto con el operador, no te acerques. En la práctica, eso significa varias cosas sencillas: confirmar por radio antes de entrar a una vía de acarreo, no estacionar la camioneta cerca de un equipo grande, y nunca caminar por detrás o al costado de un camión que puede moverse. Un camión de acarreo puede tapar por completo a una persona o a una camioneta.",
+      "referencia": "MSHA, Powered Haulage Safety Alert"
+    },
+    {
+      "id": "transito",
+      "capitulo": "Reglas de tránsito en mina",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "mining haul road dust truck"
+      },
+      "texto": "Dentro de la mina también hay reglas de tránsito. La alerta de la MSHA pide establecer patrones y reglas de tránsito seguros: poner señalización, asegurar que las reglas se cumplan, respetar los límites de velocidad y acercarse con precaución a las intersecciones. La tarjeta BP cuarenta y dos añade: sigue las reglas de tránsito y las señales, conoce los patrones de tránsito en uso y reduce la velocidad donde las condiciones lo requieran. Y antes de dejar el equipo: pon el freno de estacionamiento, y calza las ruedas si el vehículo queda sin vigilancia. Estamos en temporada de lluvias en la sierra: barro, niebla y granizo son justamente esas condiciones.",
+      "referencia": "MSHA, Powered Haulage Safety Alert; BP-42"
+    },
+    {
+      "id": "fatiga",
+      "capitulo": "Cansancio y alcohol",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "tired driver yawning truck cabin night"
+      },
+      "texto": "Ahora el punto que más pesa en estas fechas. Entre los peligros que lista la tarjeta de la MSHA está manejar cansado o con sueño, o bajo la influencia de drogas o alcohol. Y la recomendación es clara: descansa lo suficiente y nunca manejes bajo la influencia de drogas o alcohol. Fin de año trae turnos largos, viajes largos y celebraciones. Si sientes que te cierras de sueño, dilo a tu supervisor antes de subir al equipo, o detente en un lugar seguro antes de seguir por la carretera. Y si vas a celebrar, decide antes quién maneja de regreso. Esa decisión se toma sobrio, no al final de la noche.",
+      "referencia": "MSHA, BP-42 Truck Haulage"
+    },
+    {
+      "id": "carretera",
+      "capitulo": "En la carretera: el MTC",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "mountain road curves andes"
+      },
+      "texto": "Salimos de la mina a la carretera. El manual de infracciones del MTC, que es el anexo del Reglamento Nacional de Tránsito, describe varias infracciones que conviene conocer. La M punto uno, muy grave: conducir con alcohol en la sangre por encima de lo previsto en el Código Penal y haber participado en un accidente. Sanción: multa del cien por ciento de la UIT, cancelación de la licencia e inhabilitación definitiva para obtener otra. La M punto dos, también muy grave, sin accidente: multa del cincuenta por ciento de la UIT y suspensión de la licencia por tres años. La G punto dieciocho, grave: conducir usando el celular u otro objeto que impida tener ambas manos en el volante, con multa del ocho por ciento de la UIT y retención del vehículo. Y la G punto veintiocho, grave: no usar el cinturón o permitir que los ocupantes no lo usen, con multa del ocho por ciento de la UIT. Revisa siempre el texto vigente y el valor de la UIT del año. Fíjate en un detalle: en la infracción del cinturón, el conductor también responde si permite que sus ocupantes no lo usen. Antes de salir, mira a todos los que van contigo.",
+      "referencia": "MTC, DS 016-2009-MTC, Anexo I: M.1, M.2, G.18, G.28"
+    },
+    {
+      "id": "norma",
+      "capitulo": "Tu derecho en la mina",
+      "emocion": "calido",
+      "visual": {
+        "query": "miner helmet sunset"
+      },
+      "texto": "Y una última norma, peruana, que vimos la semana pasada. El Reglamento de Seguridad y Salud Ocupacional en Minería, el Decreto Supremo cero veinticuatro de dos mil dieciséis, en su artículo cuarenta reconoce al trabajador el derecho a retirarse de cualquier área de trabajo al detectar un peligro de alto riesgo. Si el equipo no está en condiciones, o tú no lo estás, decirlo es parte de trabajar seguro. Y no es solo una norma peruana. La Organización Internacional del Trabajo adoptó el veintidós de junio de mil novecientos noventa y cinco el Convenio ciento setenta y seis sobre seguridad y salud en las minas. Según una publicación de la OIT en Lima, ese convenio reconoce el derecho de los trabajadores a alejarse de cualquier parte de la mina cuando haya motivos razonables para creer que existe un peligro grave para su seguridad o su salud. Dos textos, de dos lugares distintos, dicen lo mismo: tu vida está antes que la producción.",
+      "referencia": "DS 024-2016-EM, art. 40; OIT C176 (1995)"
+    },
+    {
+      "id": "respuesta",
+      "capitulo": "La pregunta antes de girar la llave",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "family christmas table warm light"
+      },
+      "texto": "Te prometí una pregunta. Aquí va: si hoy me pasa algo en esta vía, ¿lo que estoy haciendo ahora mismo sería la causa? Si la respuesta es sí, porque no dormiste, porque brindaste, porque vas mirando el celular o porque no te pusiste el cinturón, todavía estás a tiempo de cambiarlo. Te esperan en casa. Cuéntanos en los comentarios qué regla de seguridad te enseñaron que nunca olvidas. Feliz Navidad desde D. E. Pentágono. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa."
+    }
+  ]
+}

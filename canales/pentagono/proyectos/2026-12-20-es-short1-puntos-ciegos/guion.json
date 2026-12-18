@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "¿El operador del camión minero te ve? Puntos ciegos, según la MSHA",
+  "miniatura": {
+    "linea1": "¿TE VE?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿El operador del camión minero te ve? Puntos ciegos, según la MSHA #shorts",
+    "descripcion": "En resumen: La MSHA recomienda mantenerse lejos de los puntos ciegos del equipo móvil y saber dónde están los demás y comunicarse con ellos.\n\n¿El operador del camión minero te ve? Puntos ciegos, según la MSHA\n\n📚 Fuentes oficiales:\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA recomienda mantenerse lejos de los puntos ciegos del equipo móvil y saber dónde están los demás y comunicarse con ellos.",
+    "preguntas": [
+      "¿Qué son los puntos ciegos de un camión minero?",
+      "¿Cómo evitar accidentes con camiones mineros?",
+      "¿Qué recomienda la MSHA sobre equipos de acarreo?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TE VE?",
+      "texto": "Estás a pocos metros de un camión minero. ¿El operador te ve? Probablemente no.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "giant mining haul truck close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La MSHA, la agencia de seguridad minera de Estados Unidos, en su alerta sobre accidentes con equipos de acarreo, da una instrucción clara: mantente lejos de los puntos ciegos del equipo móvil. Y agrega: debes saber dónde están los demás en el lugar de trabajo y comunicarte con ellos. Un equipo grande tiene zonas donde una persona o una camioneta simplemente desaparecen del espejo. Si no tienes contacto visual o por radio con el operador, no te acerques. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, Powered Haulage Safety Alert",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-24",
+  "tema": "¿Y si no chocaste? Alcohol al volante: infracción M.2 del MTC",
+  "miniatura": {
+    "linea1": "¿SIN CHOQUE?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Y si no chocaste? Alcohol al volante: infracción M.2 del MTC #shorts",
+    "descripcion": "En resumen: Según el manual de infracciones del MTC, conducir con alcohol por encima del límite del Código Penal, aunque no haya accidente, es la infracción muy grave M.2: multa del 50 % de la UIT y suspensión de la licencia por tres años.\n\n¿Y si no chocaste? Alcohol al volante: infracción M.2 del MTC\n\n📚 Fuentes oficiales:\n• MTC, Manual de infracciones, DS 016-2009-MTC y modificatorias (Anexo I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el manual de infracciones del MTC, conducir con alcohol por encima del límite del Código Penal, aunque no haya accidente, es la infracción muy grave M.2: multa del 50 % de la UIT y suspensión de la licencia por tres años.",
+    "preguntas": [
+      "¿Cuál es la multa por manejar ebrio en Perú sin accidente?",
+      "¿Qué es la infracción M.2?",
+      "¿Cuánto tiempo suspenden la licencia por alcohol?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-24T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SIN CHOQUE?",
+      "texto": "No chocaste. Solo te pararon en un control. ¿Te salvas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "police checkpoint night road lights"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "No. El manual de infracciones del MTC describe la infracción muy grave M punto dos: conducir con presencia de alcohol en la sangre en proporción mayor a lo previsto en el Código Penal, o bajo los efectos de estupefacientes. Sanción: multa del cincuenta por ciento de la UIT y suspensión de la licencia de conducir por tres años. Tres años sin licencia, para quien vive de manejar, es perder el trabajo. Las infracciones citadas son del manual del MTC (DS 016-2009-MTC y modificatorias); revisa el texto vigente y el valor de la UIT del año. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MTC, DS 016-2009-MTC, Anexo I, M.2",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

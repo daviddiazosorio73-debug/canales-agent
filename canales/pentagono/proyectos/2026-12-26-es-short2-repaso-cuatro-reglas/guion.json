@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "Cuatro reglas que salvan vidas en mina y carretera",
+  "miniatura": {
+    "linea1": "4 REGLAS",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "Cuatro reglas que salvan vidas en mina y carretera #shorts",
+    "descripcion": "En resumen: Cuatro reglas de la MSHA y del MTC: revisar el equipo, usar siempre el cinturón, evitar puntos ciegos y no manejar cansado ni bajo alcohol o drogas.\n\nCuatro reglas que salvan vidas en mina y carretera\n\n📚 Fuentes oficiales:\n• MSHA, Best Practices BP-42 Truck Haulage (ene-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n• MTC, Manual de infracciones, DS 016-2009-MTC y modificatorias (Anexo I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Cuatro reglas de la MSHA y del MTC: revisar el equipo, usar siempre el cinturón, evitar puntos ciegos y no manejar cansado ni bajo alcohol o drogas.",
+    "preguntas": [
+      "¿Cuáles son las reglas básicas de seguridad para conductores mineros?",
+      "¿Qué recomienda la MSHA a los conductores?",
+      "¿Qué infracciones del MTC son más graves?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-26T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "4 REGLAS",
+      "texto": "Si solo recuerdas cuatro reglas para manejar en mina y carretera, que sean estas.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "mining trucks convoy sunrise"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Uno: revisa el equipo antes de usarlo y reporta las fallas, como pide la MSHA. Dos: cinturón siempre, en buen estado; en carretera, no usarlo es la infracción grave G punto veintiocho del MTC. Tres: lejos de los puntos ciegos y comunicado por radio. Cuatro: descansa lo suficiente y nunca manejes bajo alcohol o drogas; en el Perú, con accidente, puede costarte la licencia para siempre. Comparte esto con quien trabaja contigo. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, BP-42 y Powered Haulage Safety Alert; MTC, Anexo I",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

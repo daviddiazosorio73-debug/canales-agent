@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "Antes de bajar del camión: freno de parqueo y cuñas, según la MSHA",
+  "miniatura": {
+    "linea1": "¿LO DEJASTE ASÍ?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "Antes de bajar del camión: freno de parqueo y cuñas, según la MSHA #shorts",
+    "descripcion": "En resumen: La MSHA recomienda poner el freno de estacionamiento antes de bajar del camión y calzar las ruedas cuando el equipo móvil queda sin vigilancia.\n\nAntes de bajar del camión: freno de parqueo y cuñas, según la MSHA\n\n📚 Fuentes oficiales:\n• MSHA, Best Practices BP-42 Truck Haulage (ene-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA recomienda poner el freno de estacionamiento antes de bajar del camión y calzar las ruedas cuando el equipo móvil queda sin vigilancia.",
+    "preguntas": [
+      "¿Qué hacer antes de bajar de un camión minero?",
+      "¿Por qué calzar las ruedas de un vehículo en mina?",
+      "¿Qué es el freno de estacionamiento en equipos mineros?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿LO DEJASTE ASÍ?",
+      "texto": "Bajas un minuto del vehículo. ¿Pusiste el freno? ¿Y las cuñas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "wheel chock tire close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La MSHA lo repite en dos documentos. En su tarjeta de buenas prácticas sobre acarreo con camiones: pon el freno de estacionamiento antes de bajar o dejar el camión. Y en su alerta sobre accidentes con equipos de acarreo: pon el freno de estacionamiento del equipo móvil y calza las ruedas cuando los vehículos queden sin vigilancia. En una mina hay pendientes por todas partes. Un vehículo que se desplaza solo no avisa. Un minuto de descuido puede costar una vida. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, BP-42; Powered Haulage Safety Alert",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

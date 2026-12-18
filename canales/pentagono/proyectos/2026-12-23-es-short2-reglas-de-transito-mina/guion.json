@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-23",
+  "tema": "¿Hay reglas de tránsito dentro de una mina? La MSHA dice que sí",
+  "miniatura": {
+    "linea1": "¿HAY REGLAS?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Hay reglas de tránsito dentro de una mina? La MSHA dice que sí #shorts",
+    "descripcion": "En resumen: La MSHA recomienda reglas de tránsito en mina: señalización, límites de velocidad, precaución en intersecciones y reducir la velocidad cuando las condiciones lo exijan.\n\n¿Hay reglas de tránsito dentro de una mina? La MSHA dice que sí\n\n📚 Fuentes oficiales:\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n• MSHA, Best Practices BP-42 Truck Haulage (ene-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA recomienda reglas de tránsito en mina: señalización, límites de velocidad, precaución en intersecciones y reducir la velocidad cuando las condiciones lo exijan.",
+    "preguntas": [
+      "¿Hay reglas de tránsito dentro de una mina?",
+      "¿Qué velocidad se maneja en una mina?",
+      "¿Qué recomienda la MSHA en intersecciones?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿HAY REGLAS?",
+      "texto": "¿Dentro de la mina se maneja como uno quiere? No.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "mining haul road dust truck"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La MSHA pide establecer patrones y reglas de tránsito seguros: poner señalización, asegurar que las reglas se cumplan, respetar los límites de velocidad y acercarse con precaución a las intersecciones. Y su tarjeta sobre acarreo con camiones agrega: sigue las reglas de tránsito y las señales, conoce los patrones de tránsito en uso y reduce la velocidad donde las condiciones lo requieran. Lluvia, polvo o niebla son esas condiciones. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, Powered Haulage Safety Alert; BP-42",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

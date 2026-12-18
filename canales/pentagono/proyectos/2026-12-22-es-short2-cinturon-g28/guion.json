@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "tema": "¿Y si tu acompañante no usa cinturón? Infracción G.28 del MTC",
+  "miniatura": {
+    "linea1": "¿CINTURÓN?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Y si tu acompañante no usa cinturón? Infracción G.28 del MTC #shorts",
+    "descripcion": "En resumen: Según el manual de infracciones del MTC, no usar el cinturón o permitir que los ocupantes no lo usen es la infracción grave G.28, con multa del 8 % de la UIT.\n\n¿Y si tu acompañante no usa cinturón? Infracción G.28 del MTC\n\n📚 Fuentes oficiales:\n• MTC, Manual de infracciones, DS 016-2009-MTC y modificatorias (Anexo I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el manual de infracciones del MTC, no usar el cinturón o permitir que los ocupantes no lo usen es la infracción grave G.28, con multa del 8 % de la UIT.",
+    "preguntas": [
+      "¿Cuál es la multa por no usar cinturón en Perú?",
+      "¿El conductor responde por el cinturón de sus pasajeros?",
+      "¿Qué es la infracción G.28?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-22T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CINTURÓN?",
+      "texto": "Tú llevas cinturón. Tu acompañante no. ¿La multa es solo para él?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "seat belt buckle close up car"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El manual de infracciones del MTC describe la infracción G punto veintiocho así: en vehículos de las categorías M y N, no llevar puesto el cinturón de seguridad y, o, permitir que los ocupantes del vehículo no lo utilicen, en los casos en que exista esa obligación. Es grave, con multa del ocho por ciento de la UIT. Como conductor, también respondes por tus ocupantes. Y en la mina, la MSHA pide que los cinturones se mantengan en buen estado y se usen siempre. Las infracciones citadas son del manual del MTC (DS 016-2009-MTC y modificatorias); revisa el texto vigente y el valor de la UIT del año. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MTC, DS 016-2009-MTC, Anexo I, G.28; MSHA, Powered Haulage Safety Alert",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

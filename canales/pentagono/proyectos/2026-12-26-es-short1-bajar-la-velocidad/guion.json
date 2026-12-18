@@ -1,0 +1,66 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "¿Cuándo bajar la velocidad en una vía minera? La MSHA responde",
+  "miniatura": {
+    "linea1": "¿TAN RÁPIDO?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Cuándo bajar la velocidad en una vía minera? La MSHA responde #shorts",
+    "descripcion": "En resumen: La MSHA pide respetar los límites de velocidad, acercarse con precaución a las intersecciones y reducir la velocidad cuando las condiciones lo requieran.\n\n¿Cuándo bajar la velocidad en una vía minera? La MSHA responde\n\n📚 Fuentes oficiales:\n• MSHA, Best Practices BP-42 Truck Haulage (ene-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "La MSHA pide respetar los límites de velocidad, acercarse con precaución a las intersecciones y reducir la velocidad cuando las condiciones lo requieran.",
+    "preguntas": [
+      "¿Cuándo reducir la velocidad en una mina?",
+      "¿Cómo manejar en vías mineras con lluvia?",
+      "¿Qué dice la MSHA sobre la velocidad?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "seguridad vial",
+      "MSHA",
+      "MTC",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-26T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TAN RÁPIDO?",
+      "texto": "El límite dice una cifra. ¿Basta con respetarla?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "truck driving on muddy mountain road rain"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "No siempre. La tarjeta de buenas prácticas de la MSHA sobre acarreo con camiones pide reducir la velocidad donde las condiciones lo requieran. Y su alerta sobre equipos de acarreo pide respetar los límites de velocidad y acercarse con precaución a las intersecciones. En temporada de lluvias en la sierra, barro, niebla o granizo cambian la vía en minutos. El límite es el máximo, no la meta. Maneja según lo que ves, no según el apuro. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "MSHA, BP-42; Powered Haulage Safety Alert",
+      "emocion": "agil",
+      "visual": {
+        "query": "open pit mine aerial view"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}
