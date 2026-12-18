@@ -46,6 +46,18 @@
       "pt": {
         "title": "36 vs 70: complicações da embolização frente à cirurgia da próstata #shorts",
         "description": "No ensaio de Abt (BMJ 2018; 103 pacientes) houve 36 eventos adversos após a embolização das artérias prostáticas e 70 após a ressecção transuretral; em troca, a embolização melhorou menos o fluxo de urina.\n\n📚 Fontes (PubMed):\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. Comparison of prostatic artery embolisation (PAE) versus transurethral resection of the prostate (TURP) for benign prostatic hyperplasia: randomised, open label, non-inferiority trial. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "36 مقابل 70: مضاعفات الانصمام مقابل جراحة البروستاتا #shorts",
+        "description": "الرقم المهم: 36 مقابل 70 حدثًا سلبيًا. باختصار: في تجربة أبت (BMJ 2018؛ 103 مرضى) حدثت 36 حالة سلبية بعد انصمام الشرايين البروستاتية و70 حالة بعد الاستئصال عبر الإحليل؛ من ناحية أخرى، أدى الانصمام إلى تحسن أقل في تدفق البول. 📚 المصادر (PubMed):\n• أبت د، هيشل-هامير ل، مولهاوبت ج، ماركارت س، جوسيفيل س، كيسلر ت م، شميد ه ب، إنجيلر د س، مورداسيني ل. مقارنة بين انصمام الشريان البروستاتي (PAE) مقابل استئصال البروستاتا عبر الإحليل (TURP) لعلاج تضخم البروستاتا الحميد: تجربة عشوائية، مفتوحة، غير دونية. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338 محتوى تثقيفي؛ لا يحل محل استشارة الطبيب. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "36比70：栓塞术与前列腺手术的并发症对比 #shorts",
+        "description": "关键数字：36 例不良事件对比 70 例不良事件。综上所述：在 Abt 的试验（BMJ 2018；103 名患者）中，前列腺动脉栓塞术后发生 36 起不良事件，经尿道前列腺切除术后发生 70 起不良事件；另一方面，栓塞术对尿流的改善效果较差。📚 参考资料（PubMed）：\n• Abt D、Hechelhammer L、Müllhaupt G、Markart S、Güsewell S、Kessler TM、Schmid HP、Engeler DS、Mordasini L。 前列腺动脉栓塞术（PAE）与经尿道前列腺切除术（TURP）治疗良性前列腺增生的比较：一项随机、开放标签、非劣效性试验。《英国医学杂志》。2018 年；361：k2338。https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338 教育性内容；不能替代医疗咨询。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "36 대 70: 전립선 색전술과 전립선 수술의 합병증 비교 #shorts",
+        "description": "중요한 수치: 36건 대 70건의 이상 반응. 요약: Abt의 임상시험(BMJ 2018; 환자 103명)에서 전립선 동맥 색전술 후 36건, 경요도 절제술 후 70건의 이상 반응이 발생했습니다. 반면, 색전술은 소변 배출을 덜 개선했습니다. 📚 출처(PubMed):\n• Abt D, Hechelhammer L, Müllhaupt G, Markart S, Güsewell S, Kessler TM, Schmid HP, Engeler DS, Mordasini L. 양성 전립선 비대증에 대한 전립선 동맥색전술(PAE)과 경요도 전립선 절제술(TURP)의 비교: 무작위배정, 공개, 비열등성 시험. BMJ. 2018;361:k2338. https://pubmed.ncbi.nlm.nih.gov/29921613/ · https://doi.org/10.1136/bmj.k2338 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상담하세요. 인공 음성 내레이션."
       }
     }
   },
@@ -60,7 +72,10 @@
       },
       "texto": "Treinta y seis frente a setenta. ¿Qué significan estos números para tu próstata?",
       "texto_en": "Thirty-six versus seventy. What do these numbers mean for your prostate?",
-      "texto_pt": "Trinta e seis contra setenta. O que esses números significam para a sua próstata?"
+      "texto_pt": "Trinta e seis contra setenta. O que esses números significam para a sua próstata?",
+      "texto_ar": "ستة وثلاثون مقابل سبعين. ماذا تعني هذه الأرقام لبروستاتك؟",
+      "texto_zh": "36 对 70。这些数字对您的前列腺有何意义？",
+      "texto_ko": "36 대 70. 이 수치는 전립선에 어떤 의미가 있을까요?"
     },
     {
       "id": "mensaje",
@@ -71,12 +86,18 @@
       },
       "texto": "Son los eventos adversos del ensayo aleatorizado de Abt y colaboradores, en el BMJ, en 2018, con ciento tres pacientes: treinta y seis tras la embolización de las arterias prostáticas y setenta tras la resección por la uretra. Es decir, menos complicaciones con la embolización. Pero hay una contracara: mejoró menos el flujo de orina y destapó menos la salida de la vejiga. Por eso se decide caso por caso. Consulta a tu médico. Esta noche, un caso real publicado, paso a paso.",
       "texto_en": "These are the adverse events in the randomized trial by Abt and colleagues, in the BMJ in 2018, with one hundred three patients: thirty-six after prostatic artery embolization and seventy after transurethral resection. That is, fewer complications with embolization. But there is a downside: it improved urine flow less and relieved bladder outlet obstruction less. That is why it is decided case by case. Consult your doctor. Tonight, a real published case, step by step.",
-      "texto_pt": "São os eventos adversos do ensaio randomizado de Abt e colaboradores, no BMJ, em 2018, com cento e três pacientes: trinta e seis após a embolização das artérias prostáticas e setenta após a ressecção pela uretra. Ou seja, menos complicações com a embolização. Mas há um outro lado: melhorou menos o fluxo de urina e desobstruiu menos a saída da bexiga. Por isso se decide caso a caso. Consulte o seu médico. Hoje à noite, um caso real publicado, passo a passo."
+      "texto_pt": "São os eventos adversos do ensaio randomizado de Abt e colaboradores, no BMJ, em 2018, com cento e três pacientes: trinta e seis após a embolização das artérias prostáticas e setenta após a ressecção pela uretra. Ou seja, menos complicações com a embolização. Mas há um outro lado: melhorou menos o fluxo de urina e desobstruiu menos a saída da bexiga. Por isso se decide caso a caso. Consulte o seu médico. Hoje à noite, um caso real publicado, passo a passo.",
+      "texto_ar": "هذه هي الأحداث السلبية للتجربة العشوائية التي أجراها آبت وزملاؤه، في المجلة الطبية البريطانية، في عام 2018، مع مائة وثلاثة مرضى: ستة وثلاثون بعد انصمام الشرايين البروستاتية وسبعون بعد الاستئصال عبر الإحليل. بمعنى آخر، مضاعفات أقل مع الانصمام. ولكن هناك جانب سلبي: تحسن تدفق البول بشكل أقل وانفتح مخرج المثانة بشكل أقل. لهذا السبب يتم اتخاذ القرار على أساس كل حالة على حدة. استشر طبيبك. الليلة، سنعرض حالة حقيقية منشورة، خطوة بخطوة.",
+      "texto_zh": "这些是 Abt 及其合作者于 2018 年在《英国医学杂志》（BMJ）上发表的随机对照试验中的不良事件，该试验涉及 103 名患者：其中 36 名接受了前列腺动脉栓塞术，70 名接受了经尿道前列腺切除术。也就是说，栓塞术的并发症更少。但也有一个缺点：尿流改善的程度较小，膀胱出口的梗阻缓解程度也较小。因此，需要根据具体情况做出决定。请咨询您的医生。 今晚，将发布一个真实案例，并分步讲解。",
+      "texto_ko": "이것은 2018년 BMJ에 실린 Abt와 공동 연구자들의 무작위배정 시험에서 발생한 이상 반응으로, 환자 103명 중 36명은 전립선 동맥 색전술 후, 70명은 요도를 통한 절제술 후 이상 반응을 보였습니다. 즉, 색전술에서 합병증이 더 적었습니다. 하지만 단점도 있습니다. 소변의 흐름이 덜 개선되었고 방광 출구가 덜 개방되었습니다. 따라서 사례별로 결정됩니다. 의사와 상의하십시오. 오늘 밤, 실제 사례를 단계별로 소개해 드리겠습니다."
     }
   ],
   "res_4k": true,
   "audios_extra": {
     "en": "en-US-AndrewNeural",
-    "pt": "pt-BR-AntonioNeural"
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
