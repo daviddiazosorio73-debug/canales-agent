@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-17 18:58 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-17 19:01 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -75,7 +75,9 @@ Sin videos largos publicados esta semana.
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
-Sin videos largos publicados esta semana.
+| Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
+|---|---|---|---|---|---|
+| jue 17 | [Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) | [fijar](https://studio.youtube.com/video/bWDhY8ToKzI/comments) | [editar](https://studio.youtube.com/video/bWDhY8ToKzI/edit) | [revisar](https://studio.youtube.com/video/bWDhY8ToKzI/translations) | — |
 
-**Escuchar:** [Short: ¿Puedes retirarte si ves un peligro en la mina? Lo que dice ](https://youtube.com/shorts/rhuUolTPxRU)
+**Escuchar:** [largo: Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) · [Short: ¿Puedes retirarte si ves un peligro en la mina? Lo que dice ](https://youtube.com/shorts/rhuUolTPxRU)
 
