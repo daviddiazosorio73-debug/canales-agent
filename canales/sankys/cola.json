@@ -4456,7 +4456,9 @@
         "DK-2AH"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "5dwwnTwPX08",
+    "youtube_url": "https://youtube.com/shorts/5dwwnTwPX08"
   },
   {
     "clave": "sk-20261218T2300-producto",
@@ -4483,7 +4485,9 @@
         "OST-NAV-10"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "4Ew1RVOqceg",
+    "youtube_url": "https://youtube.com/shorts/4Ew1RVOqceg"
   },
   {
     "clave": "sk-20261219T0000-coleccion",
@@ -4510,7 +4514,9 @@
         "DK-2R"
       ],
       "col": "snacks-eventos"
-    }
+    },
+    "youtube_id": "HKHYgZL0-FM",
+    "youtube_url": "https://youtube.com/shorts/HKHYgZL0-FM"
   },
   {
     "clave": "sk-20261219T0100-producto",
@@ -4537,7 +4543,9 @@
         "MR-A100"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "VQcw8-qIam4",
+    "youtube_url": "https://youtube.com/shorts/VQcw8-qIam4"
   },
   {
     "clave": "sk-20261219T0200-app",
@@ -4561,7 +4569,9 @@
       "tipo": "app",
       "tema": "busca",
       "ids": []
-    }
+    },
+    "youtube_id": "RShDDxfTW_8",
+    "youtube_url": "https://youtube.com/shorts/RShDDxfTW_8"
   },
   {
     "clave": "sk-20261219T0300-producto",
@@ -4588,7 +4598,9 @@
         "DK-30CM"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "JrET5UxFxQc",
+    "youtube_url": "https://youtube.com/shorts/JrET5UxFxQc"
   },
   {
     "clave": "sk-20261219T1200-producto",
@@ -4615,6 +4627,34 @@
         "VAAG-52"
       ],
       "col": null
+    }
+  },
+  {
+    "clave": "sk-20261219T1300-coleccion",
+    "archivo": "gen/sk-20261219T1300-coleccion.mp4",
+    "titulo": "Arma tu panadería y pastelería: 3 ideas con precio · Sankys Perú #Shorts",
+    "descripcion": "En resumen: Hornos, amasadoras, batidoras, laminadoras y vitrinas pasteleras. En este video: Laminadora 35 cm rodillo de fierro (S/ 2,350.00); Vitrina pastel. 1.5MT 2 rep (S/ 7,392.00); Amasador vertical acero inoxidable 25 kg 4 HP (S/ 5,330.00). Precios con IGV y envío a todo el Perú.\n\nPreguntas que responde este video:\n• ¿Qué comprar para arma tu panadería y pastelería?\n• ¿Dónde comprar con envío a todo el Perú?\n• ¿Cuánto cuesta equipar mi casa o mi negocio?\n\n✨ Colección completa: https://sankys01.github.io/sankys/#col=panaderia\n🛒 Laminadora 35 cm rodillo de fierro: https://sankys01.github.io/sankys/?p=DKL-35&d=yt\n🛒 Vitrina pastel. 1.5MT 2 rep: https://sankys01.github.io/sankys/?p=VP-1500-2&d=yt\n🛒 Amasador vertical acero inoxidable 25 kg 4 HP: https://sankys01.github.io/sankys/?p=DKM-50&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#ArmaTuPanaderíaYPastelería #Sankys #Peru #Shorts",
+    "tags": [
+      "arma tu panadería y pastelería",
+      "laminadoras de masa",
+      "vitrinas sobremesa y pasteleras",
+      "amasadoras monofásicas aceradas",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-19T13:00:00Z",
+    "texto_reel": "En resumen: Hornos, amasadoras, batidoras, laminadoras y vitrinas pasteleras. En este video: Laminadora 35 cm rodillo de fierro (S/ 2,350.00); Vitrina pastel. 1.5MT 2 rep (S/ 7,392.00); Amasador vertical acero inoxidable 25 kg 4 HP (S/ 5,330.00). Precios con IGV y envío a todo el Perú.\n\nPreguntas que responde este video:\n• ¿Qué comprar para arma tu panadería y pastelería?\n• ¿Dónde comprar con envío a todo el Perú?\n• ¿Cuánto cuesta equipar mi casa o mi negocio?\n\n✨ Colección completa: https://sankys01.github.io/sankys/#col=panaderia\n🛒 Laminadora 35 cm rodillo de fierro: https://sankys01.github.io/sankys/?p=DKL-35&d=yt\n🛒 Vitrina pastel. 1.5MT 2 rep: https://sankys01.github.io/sankys/?p=VP-1500-2&d=yt\n🛒 Amasador vertical acero inoxidable 25 kg 4 HP: https://sankys01.github.io/sankys/?p=DKM-50&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#ArmaTuPanaderíaYPastelería #Sankys #Peru",
+    "gen": {
+      "tipo": "coleccion",
+      "ids": [
+        "DKL-35",
+        "VP-1500-2",
+        "DKM-50"
+      ],
+      "col": "panaderia"
     }
   }
 ]
