@@ -1,7 +1,6 @@
-# Último reporte (2026-12-18 07:06 UTC)
+# Último reporte (2026-12-18 07:21 UTC)
 
 ## Subidos
-- dadios7 (espejo de spri): 2026-12-24-es-short1-numero-36-70-eventos → https://youtu.be/jz_oSMXDOk0
-- dadios7 (espejo de spri): 2026-12-24-es-short2-sabias-prostata-gigante → https://youtu.be/N2oGO9TEJCw
+- dadios7 (espejo de spri): 2026-12-24-es-analisis-prostata-gigante-embolizacion → https://youtu.be/AtV6LW7wYGU
 
 ## Fallos
