@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-18 11:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-18 12:51 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -42,10 +42,10 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 11 | [PESTO VERDE alla CLORELLA in 5 minuti: e il colesterolo? Cos](https://youtu.be/GEMNYvmC8Ho) | [fijar](https://studio.youtube.com/video/GEMNYvmC8Ho/comments) | [editar](https://studio.youtube.com/video/GEMNYvmC8Ho/edit) | [revisar](https://studio.youtube.com/video/GEMNYvmC8Ho/translations) | — |
-| mar 15 | [HUMMUS VERDE alla SPIRULINA in 5 minuti: abbassa la pression](https://youtu.be/YiZEhcU5P6c) | [fijar](https://studio.youtube.com/video/YiZEhcU5P6c/comments) | [editar](https://studio.youtube.com/video/YiZEhcU5P6c/edit) | — | — |
+| mar 15 | [HUMMUS VERDE alla SPIRULINA in 5 minuti: abbassa la pression](https://youtu.be/YiZEhcU5P6c) | [fijar](https://studio.youtube.com/video/YiZEhcU5P6c/comments) | [editar](https://studio.youtube.com/video/YiZEhcU5P6c/edit) | [revisar](https://studio.youtube.com/video/YiZEhcU5P6c/translations) | — |
+| vie 18 | [ZUPPA DI LENTICCHIE alla SPIRULINA: ferro e anemia, cosa dic](https://youtu.be/c5l8pJvDr7E) | [fijar](https://studio.youtube.com/video/c5l8pJvDr7E/comments) | [editar](https://studio.youtube.com/video/c5l8pJvDr7E/edit) | — | — |
 
-**Escuchar:** [largo: HUMMUS VERDE alla SPIRULINA in 5 minuti: abbassa la pression](https://youtu.be/YiZEhcU5P6c)
+**Escuchar:** [largo: ZUPPA DI LENTICCHIE alla SPIRULINA: ferro e anemia, cosa dic](https://youtu.be/c5l8pJvDr7E)
 
 ## DaDios7 · Radiología e Intervencionismo
 
@@ -71,7 +71,7 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | lun 14 | [¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) | [fijar](https://studio.youtube.com/video/ETLXhjUTee8/comments) | [editar](https://studio.youtube.com/video/ETLXhjUTee8/edit) | [revisar](https://studio.youtube.com/video/ETLXhjUTee8/translations) | — |
 
-**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: MiCA: así regula Europa las criptomonedas #shorts](https://youtube.com/shorts/LvrcUn8bEKk)
+**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: ¿Bitcoin es dinero? Lo que escribió el Banco Central del Per](https://youtube.com/shorts/6fU1x0tZSuI)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
