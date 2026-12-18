@@ -1,8 +1,6 @@
-# Último reporte (2026-12-18 18:31 UTC)
+# Último reporte (2026-12-18 19:20 UTC)
 
 ## Subidos
-- cryptuline: 2026-12-25-es-short2-proteina-espirulina: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
-- cryptuline: 2026-12-25-es-short2-proteina-espirulina → https://youtu.be/O0nm-GA0jNY
 
 ## Fallos
 
