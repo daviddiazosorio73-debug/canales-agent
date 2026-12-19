@@ -47,6 +47,18 @@
       "pt": {
         "title": "Próstata enorme = cirurgia aberta? Mito vs evidência #shorts",
         "description": "A adenomectomia aberta é a cirurgia de referência para próstatas com mais de 200 mL, mas a embolização não tem limite superior de tamanho; no caso de Villard (Front Urol 2024), uma próstata de 265 mL diminuiu 46 % aos 3 meses. Não há estudos que comparem as duas técnicas.\n\n📚 Fontes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "هل البروستاتا المتضخمة = جراحة مفتوحة؟ الخرافة مقابل الأدلة #shorts",
+        "description": "الخرافة مقابل الدليل: \"إذا كانت البروستاتا كبيرة جدًا، فلا يبقى سوى الجراحة المفتوحة\". باختصار: استئصال الورم الحميد المفتوح هو الجراحة المرجعية للبروستاتا التي يزيد حجمها عن 200 مل، ولكن الانصمام ليس له حد أقصى للحجم؛ في حالة فيلار (Front Urol 2024)، تقلصت بروستاتا حجمها 265 مل بنسبة 46% بعد 3 أشهر. لا توجد دراسات تقارن بين التقنيتين. 📚 المصادر (PubMed):\n• فيلار ن، تسوماكيدو ج، مولدوفان ب ك، روسيه ر، روفيير أ، فاسي-فِهري ح، باغنو ج. تضخم البروستاتا العملاق لدى مريض يبلغ من العمر 54 عامًا عولج عن طريق انصمام الشريان البروستاتي: تقرير حالة. مجلة فرونت أورول. 2024؛4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "前列腺肥大 = 开刀手术？迷思与证据 #shorts",
+        "description": "谬论与证据：“如果前列腺过大，就只能进行开放式手术。” 综上所述：对于体积超过200 mL的前列腺，开放性腺瘤切除术是标准手术，但栓塞术对前列腺体积没有上限；在Villard的病例中（Front Urol 2024），一个265 mL的前列腺在3个月后缩小了46%。目前尚无研究对这两种技术进行比较。 📚 参考资料（PubMed）：\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. 一名54岁患者经前列腺动脉栓塞术治疗的巨大型前列腺增生：病例报告。《泌尿学前沿》。2024 年；4：1446650。https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 教育性内容；不能替代就医。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "거대한 전립선 = 개복 수술? 통념 vs. 근거 #shorts",
+        "description": "신화 vs 증거: \"전립선이 매우 크다면 개복 수술밖에 남지 않는다.\" 요약: 개복 전립선적출술은 200mL를 초과하는 전립선에 대한 표준 수술이지만, 색전술에는 크기에 대한 상한이 없습니다. 빌라르(Front Urol 2024)의 경우, 265mL의 전립선이 3개월 만에 46% 감소했습니다. 두 가지 기법을 비교한 연구는 없습니다. 📚 출처(PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. 전립선 동맥 색전술로 치료받은 54세 환자의 거대 전립선 비대증: 증례 보고. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성으로 내레이션."
       }
     }
   },
@@ -61,7 +73,10 @@
       },
       "texto": "Mito: «si la próstata es enorme, solo queda la cirugía abierta».",
       "texto_en": "Myth: 'if the prostate is huge, open surgery is the only option.'",
-      "texto_pt": "Mito: «se a próstata é enorme, só resta a cirurgia aberta»."
+      "texto_pt": "Mito: «se a próstata é enorme, só resta a cirurgia aberta».",
+      "texto_ar": "خرافة: \"إذا كانت البروستاتا كبيرة جدًا، فلا يبقى سوى الجراحة المفتوحة\".",
+      "texto_zh": "误区：“如果前列腺很大，就只能做开腹手术。”",
+      "texto_ko": "오해: \"전립선이 매우 크다면 개복 수술밖에 답이 없습니다.\""
     },
     {
       "id": "mensaje",
@@ -72,12 +87,18 @@
       },
       "texto": "La evidencia: para próstatas de más de doscientos mililitros, la cirugía de referencia sigue siendo la adenomectomía abierta. Pero, como señalan Villard y colaboradores en Frontiers in Urology en 2024, la embolización no tiene límite superior de tamaño. En su caso, una próstata de doscientos sesenta y cinco mililitros se redujo un cuarenta y seis por ciento a los tres meses. Ojo: es un solo caso, y no hay estudios que comparen ambas técnicas. Pregunta por todas tus opciones y consulta a tu médico.",
       "texto_en": "The evidence: for prostates over two hundred milliliters, the reference surgery is still open adenomectomy. But, as Villard and colleagues note in Frontiers in Urology in 2024, embolization has no upper size limit. In their case, a prostate of two hundred sixty-five milliliters shrank forty-six percent at three months. Note: it is a single case, and no studies compare both techniques. Ask about all your options and consult your doctor.",
-      "texto_pt": "A evidência: para próstatas com mais de duzentos mililitros, a cirurgia de referência continua sendo a adenomectomia aberta. Mas, como apontam Villard e colaboradores na Frontiers in Urology em 2024, a embolização não tem limite superior de tamanho. No caso deles, uma próstata de duzentos e sessenta e cinco mililitros diminuiu quarenta e seis por cento aos três meses. Atenção: é um único caso, e não há estudos que comparem as duas técnicas. Pergunte por todas as suas opções e consulte o seu médico."
+      "texto_pt": "A evidência: para próstatas com mais de duzentos mililitros, a cirurgia de referência continua sendo a adenomectomia aberta. Mas, como apontam Villard e colaboradores na Frontiers in Urology em 2024, a embolização não tem limite superior de tamanho. No caso deles, uma próstata de duzentos e sessenta e cinco mililitros diminuiu quarenta e seis por cento aos três meses. Atenção: é um único caso, e não há estudos que comparem as duas técnicas. Pergunte por todas as suas opções e consulte o seu médico.",
+      "texto_ar": "الدليل: بالنسبة للبروستاتا التي يزيد حجمها عن مائتي مليلتر، لا تزال الجراحة المرجعية هي استئصال الورم الحميد المفتوح. ولكن، كما أشار فيلار وزملاؤه في مجلة فرونتيرز إن يورولوجي في عام 2024، لا يوجد حد أقصى لحجم البروستاتا في حالة الانصمام. في حالته، تقلصت البروستاتا التي يبلغ حجمها مائتين وخمسة وستين ملليترًا بنسبة ستة وأربعين في المائة بعد ثلاثة أشهر. انتبه: هذه حالة واحدة فقط، ولا توجد دراسات تقارن بين التقنيتين. استفسري عن جميع خياراتك واستشيري طبيبك.",
+      "texto_zh": "证据：对于体积超过 200 毫升的前列腺，标准手术仍然是开放式前列腺切除术。但是，正如Villard及其合作者在2024年《泌尿学前沿》中指出的那样，栓塞术对前列腺大小没有上限。在他们的病例中，一个 265 毫升的前列腺在三个月后缩小了 46%。请注意：这只是一个病例，目前尚无研究对这两种技术进行比较。 询问所有可供选择的方案，并咨询您的医生。",
+      "texto_ko": "근거: 200mL를 초과하는 전립선의 경우, 표준 수술은 여전히 개복 전립선적출술입니다. 그러나 2024년 Frontiers in Urology에서 빌라드(Villard)와 공동 연구자들이 지적한 바와 같이, 색전술에는 크기에 대한 상한이 없습니다. 이 경우, 265밀리리터의 전립선이 3개월 만에 46% 감소했습니다. 주의: 이는 단일 사례이며, 두 기법을 비교하는 연구는 없습니다. 모든 선택지에 대해 문의하고 의사와 상의하십시오."
     }
   ],
   "res_4k": true,
   "audios_extra": {
     "en": "en-US-AndrewNeural",
-    "pt": "pt-BR-AntonioNeural"
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
