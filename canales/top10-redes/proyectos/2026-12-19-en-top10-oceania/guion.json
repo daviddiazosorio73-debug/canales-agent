@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-19T19:00:00Z",
   "siguiente_parada": "Asia",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-19T14:48:30Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -80,7 +80,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Oceania, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over four hundred and five million views. But only one took number one. Welcome to Top 10 Social Media, Oceania edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Thirty videos. More than four hundred and five million views between them. And in Oceania this week, only three of them can claim a crown. Good morning, and welcome to Top 10 Social Media, Oceania edition. Today we count down the ten most viewed, the ten most commented and the ten most liked videos of the week. One of tonight's podium finishes was decided by fewer than fifty views. Stay with us, because number one is not who you think.",
       "tarjeta": {
         "titulo": "TOP 10 · OCEANIA",
         "sub": "Week 51"
@@ -90,7 +90,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Oceania. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, the rules, quick and clear. Only videos posted in the last seven days that trended in Oceania. One video per creator on each list. Music and news have their own space. Every number comes straight from the official YouTube API, and the weekly cut is every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -102,7 +102,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. Coming in at number ten, Jesse Moncur, with “POV: you’re a young dad trying to teach your baby to swim day 1”. Over eleven million views. A Short of just fifty-eight seconds. It also has over three thousand comments.",
+      "texto": "We open with the ten most viewed. At number ten, Jesse Moncur, with “POV: you’re a young dad trying to teach your baby to swim, day one”. Over eleven million views for a Short of just fifty-eight seconds, and over three thousand comments. Remember this one: you'll hear that name again tonight.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -111,7 +111,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number nine, Daniel in Seoul, with “5 tiny rooms. 5 skin moods.”. Over thirteen million views. And get this: it's a channel with about eleven thousand subscribers, playing in the big leagues this week. A Short of just nineteen seconds."
+      "texto": "Number nine, Daniel in Seoul, with “5 tiny rooms. 5 skin moods.” Over thirteen million views. And here's the surprise: a channel with about eleven thousand subscribers, punching far above its weight, with a Short of only nineteen seconds."
     },
     {
       "id": "v08",
@@ -119,7 +119,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number eight, Valeria Kokur, with a video posted four days ago. Over fourteen million views. And get this: it's a channel with about nine thousand, four hundred subscribers, playing in the big leagues this week. A Short of just fifteen seconds."
+      "texto": "Number eight, Valeria Kokur, with a craft Short posted four days ago. Over fourteen million views from a channel of about nine thousand, four hundred subscribers. Fifteen seconds was all it needed."
     },
     {
       "id": "v07",
@@ -127,7 +127,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number seven, Sumaya Ghibli , with a video posted four days ago. Over fifteen million views. And get this: it's a channel with about thirteen thousand subscribers, playing in the big leagues this week. A Short of just twenty-two seconds."
+      "texto": "At number seven, Sumaya Ghibli, with a summer-night Short in animation style, posted four days ago. Over fifteen million views. A channel of about thirteen thousand subscribers, and a clip of twenty-two seconds."
     },
     {
       "id": "v06",
@@ -135,7 +135,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number six, Tanya Singh, with “You can now customise your mascara ?”. Over seventeen million views. A Short of just twenty-six seconds. It also has three hundred and thirty-one comments."
+      "texto": "Number six, Tanya Singh, with “You can now customise your mascara”. Over seventeen million views in twenty-six seconds, and three hundred and thirty-one comments."
     },
     {
       "id": "v05",
@@ -143,7 +143,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number five, JLaservideo, with “Everything I Made In 2026”. Over nineteen million views. It has the best engagement rate on this list: five out of every hundred viewers liked or commented. It also has over three thousand comments."
+      "texto": "Number five, JLaservideo, with “Everything I Made In 2026”. Over nineteen million views. And look at the engagement: five out of every hundred viewers liked or commented, the best rate on this list. Keep an eye on this one."
     },
     {
       "id": "v04",
@@ -151,7 +151,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number four, from Australia, Sir Gronk, with “This CANNOT be good parenting”. Over twenty million views. It was the fastest-growing video on this list: about four hundred and ten thousand views per hour. And get this: it's a channel with about one hundred and fifty thousand subscribers, playing in the big leagues this week."
+      "texto": "Number four, and this is where it gets tight. From Australia, Sir Gronk, with “This CANNOT be good parenting”. Over twenty million views, growing at about four hundred and ten thousand views per hour, the fastest on the list, from a channel of about one hundred and fifty thousand subscribers. So why only fourth? Hold that thought."
     },
     {
       "id": "v03",
@@ -159,7 +159,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Kalau Boleh Tau, with a video posted five days ago. Over twenty million views. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. It also has over five thousand comments.",
+      "texto": "Now, the podium. Bronze medal, Kalau Boleh Tau, with a video posted five days ago about a wooden board turned sports car with a V8 engine. Over twenty million views. And the gap with Sir Gronk in fourth place? Just forty views. Forty. From a channel of about one hundred and twenty thousand subscribers, with over five thousand comments.",
       "capitulo": "The podium"
     },
     {
@@ -168,7 +168,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, معلومات طبية, with a video posted four days ago. Over twenty-three million views. And get this: it's a channel with about thirty-five thousand subscribers, playing in the big leagues this week. It also has four hundred and fifty-three comments."
+      "texto": "Silver medal, a medical explainer channel writing in Arabic, with a video posted four days ago on how the body digests food. Over twenty-three million views, from a channel of about thirty-five thousand subscribers, and four hundred and fifty-three comments."
     },
     {
       "id": "v01",
@@ -176,7 +176,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "And finally, number one most viewed, from Australia, Double Trouble Squad, with “Christmas is coming”. Over thirty-five million views. A Short of just six seconds. It also has three hundred and one comments."
+      "texto": "And number one most viewed in Oceania... from Australia, Double Trouble Squad, with “Christmas is coming”. Over thirty-five million views. For a Short of just six seconds. Six seconds, and more than twelve million views ahead of second place."
     },
     {
       "id": "c10",
@@ -184,7 +184,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. In position number ten, Maypick, with “Beating Minecraft While Chained to HIM.”. Over two thousand comments. And get this: it's a channel with about one hundred and fifty thousand subscribers, playing in the big leagues this week. A video over twenty-two minutes long, and people still stayed to watch.",
+      "texto": "Now let's move from watching to talking: the ten most commented videos. At number ten, Maypick, with “Beating Minecraft While Chained to HIM”. Over two thousand comments, from a channel of about one hundred and fifty thousand subscribers, on a video longer than twenty-two minutes.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -193,7 +193,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number nine, Foltyn, with “Roblox the hob!”. Over two thousand comments. A video over twenty-nine minutes long, and people still stayed to watch. It got there in just one day."
+      "texto": "Number nine, Foltyn, with “Roblox the hob”. Over two thousand comments on a video almost thirty minutes long, and it got there in just one day."
     },
     {
       "id": "c08",
@@ -201,7 +201,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number eight, Squadron 42, with “Squadron 42 Official Release Date Trailer”. Over two thousand comments. And get this: it's a channel with about fifteen thousand subscribers, playing in the big leagues this week. A Short of just thirty-one seconds."
+      "texto": "Number eight, Squadron 42, with its official release date trailer. Over two thousand comments in thirty-one seconds, from a channel of about fifteen thousand subscribers."
     },
     {
       "id": "c07",
@@ -209,7 +209,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number seven, Twifies, with “The Vanishing of Bloopers204”. Over two thousand comments. It also has over nine hundred and fifty-five thousand views."
+      "texto": "Number seven, Twifies, with “The Vanishing of Bloopers204”. Over two thousand comments and over nine hundred and fifty-five thousand views."
     },
     {
       "id": "c06",
@@ -217,7 +217,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number six, Jesse Moncur, with “POV: you’re a young dad trying to teach your baby to swim day 1”. Over three thousand comments. A Short of just fifty-eight seconds. It also has over eleven million views."
+      "texto": "Number six, a familiar face: Jesse Moncur and the baby swimming lesson. Over three thousand comments, on top of eleven million views."
     },
     {
       "id": "c05",
@@ -225,7 +225,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number five, from New Zealand, Dolan Darkest, with “The Doomsday Disaster”. Over three thousand comments. It got there in just one day. It also has over nine hundred and fifty-seven thousand views."
+      "texto": "Number five, from New Zealand, Dolan Darkest, with “The Doomsday Disaster”. Over three thousand comments in just one day, and over nine hundred and fifty-seven thousand views."
     },
     {
       "id": "c04",
@@ -233,7 +233,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number four, from Australia, Sir Gronk, with “This CANNOT be good parenting”. Over three thousand comments. It was the fastest-growing video on this list: about four hundred and ten thousand views per hour. And get this: it's a channel with about one hundred and fifty thousand subscribers, playing in the big leagues this week."
+      "texto": "Number four, from Australia, Sir Gronk again. Over three thousand comments. Fourth in views, fourth in comments: a week of near misses."
     },
     {
       "id": "c03",
@@ -241,7 +241,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, JLaservideo, with “Everything I Made In 2026”. Over three thousand comments. It also has over nineteen million views."
+      "texto": "The podium of the conversation. Bronze medal, JLaservideo, with “Everything I Made In 2026”. Over three thousand comments, plus over nineteen million views."
     },
     {
       "id": "c02",
@@ -249,7 +249,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Kalau Boleh Tau, with a video posted five days ago. Over five thousand comments. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. It also has over twenty million views."
+      "texto": "Silver medal, Kalau Boleh Tau and the V8 wooden car. Over five thousand comments. Second podium of the night for this channel."
     },
     {
       "id": "c01",
@@ -257,7 +257,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most commented, from Australia, GLITCH, with “Pomni hasnt been doing well since the last adventure”. Over fifteen thousand comments. It has the best engagement rate on this list: ten out of every hundred viewers liked or commented. It got there in just two days."
+      "texto": "And the most commented video in Oceania this week... from Australia, GLITCH, with “Pomni hasnt been doing well since the last adventure”. Over fifteen thousand comments, almost three times the silver medal. Ten out of every hundred viewers liked or commented, the best rate on the list. And it got there in just two days."
     },
     {
       "id": "l10",
@@ -265,7 +265,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. Next up, number ten, BuiltWild, with “The Fish That Keeps Its Babies Dry”. Over one hundred and twenty-seven thousand likes. And get this: it's a channel with about seventeen thousand subscribers, playing in the big leagues this week. It also has over seven point nine million views.",
+      "texto": "And the final list, the one that tells us what people truly loved: the ten most liked. At number ten, BuiltWild, with “The Fish That Keeps Its Babies Dry”. Over one hundred and twenty-seven thousand likes, from a channel of about seventeen thousand subscribers, and over seven point nine million views.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -274,7 +274,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number nine, Tanya Singh, with “You can now customise your mascara ?”. Over one hundred and thirty-two thousand likes. A Short of just twenty-six seconds. It also has over seventeen million views."
+      "texto": "Number nine, Tanya Singh and the custom mascara. Over one hundred and thirty-two thousand likes."
     },
     {
       "id": "l08",
@@ -282,7 +282,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number eight, ابنيها بنفسك!, with a video posted six days ago. Over one hundred and forty-one thousand likes. And get this: it's a channel with about eighty-nine thousand subscribers, playing in the big leagues this week. It also has over seven point eight million views."
+      "texto": "Number eight, a build-it-yourself channel writing in Arabic, with a video posted six days ago about a pipe that becomes an undersea tunnel. Over one hundred and forty-one thousand likes, from a channel of about eighty-nine thousand subscribers."
     },
     {
       "id": "l07",
@@ -290,7 +290,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number seven, Zack D. Films, with “How The Hollow Mask Illusion Works”. Over one hundred and seventy-six thousand likes. A Short of just thirty-five seconds. It also has over six point six million views."
+      "texto": "Number seven, Zack D. Films, with “How The Hollow Mask Illusion Works”. Over one hundred and seventy-six thousand likes, in thirty-five seconds."
     },
     {
       "id": "l06",
@@ -298,7 +298,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number six, from Australia, Sir Gronk, with “This CANNOT be good parenting”. Over two hundred and four thousand likes. It was the fastest-growing video on this list: about four hundred and ten thousand views per hour. And get this: it's a channel with about one hundred and fifty thousand subscribers, playing in the big leagues this week."
+      "texto": "Number six, Sir Gronk, on a third list. Over two hundred and four thousand likes."
     },
     {
       "id": "l05",
@@ -306,7 +306,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number five, Bloxy Productions, with “Old Man Pocket.”. Over two hundred and six thousand likes. It also has over six point six million views."
+      "texto": "Number five, Bloxy Productions, with “Old Man Pocket”. Over two hundred and six thousand likes and over six point six million views."
     },
     {
       "id": "l04",
@@ -314,7 +314,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number four, Kalau Boleh Tau, with a video posted five days ago. Over two hundred and thirty-seven thousand likes. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. It also has over twenty million views."
+      "texto": "Number four, Kalau Boleh Tau, also on all three lists. Over two hundred and thirty-seven thousand likes."
     },
     {
       "id": "l03",
@@ -322,7 +322,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Jesse Moncur, with “POV: you’re a young dad trying to teach your baby to swim day 1”. Over two hundred and forty-eight thousand likes. A Short of just fifty-eight seconds. It also has over eleven million views."
+      "texto": "The last podium of the night. Bronze medal, Jesse Moncur, with the baby swimming lesson. Over two hundred and forty-eight thousand likes. Three lists, three appearances."
     },
     {
       "id": "l02",
@@ -330,7 +330,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, from Australia, GLITCH, with “Priorities.”. Over six hundred and forty-six thousand likes. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. A Short of just thirty-seven seconds."
+      "texto": "Silver medal, from Australia, GLITCH, with “Priorities”. Over six hundred and forty-six thousand likes in thirty-seven seconds. GLITCH already owns the comments crown. Could it take a second one?"
     },
     {
       "id": "l01",
@@ -338,13 +338,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And finally, number one most liked, JLaservideo, with “Everything I Made In 2026”. Over one million likes. It also has over nineteen million views."
+      "texto": "Not this time. Number one most liked in Oceania... JLaservideo, with “Everything I Made In 2026”. Over one million likes. One million. On a video with over nineteen million views. Fifth in views, third in comments, and first where it counts for the fans."
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And the world tour isn't over. Next stop: Asia. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Oceania every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "That's Oceania. But the world tour isn't over: next stop, Asia. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description, so go support the creators. Subscribe and hit the bell, to be the first to meet the winners in Oceania every Sunday. And remember: the top three of each list move on to the global ranking. Next week, that video could be yours. One more question: do you want a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show. See you next week.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ Asia"
