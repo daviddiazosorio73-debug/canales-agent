@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-20T02:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "Quem conseguiu 35 milhões de visualizações em 7 dias? O vídeo mais visto nº 1 na Oceania 🏆 #shorts",
+        "description": "O pódio dos vídeos mais vistos na Oceania esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/62nIOomNNNk Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "من حصل على 35 مليون مشاهدة في 7 أيام؟ الأكثر مشاهدة رقم 1 في أوقيانوسيا 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر مشاهدة في أوقيانوسيا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/62nIOomNNNk البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "谁在7天内获得了3500万次观看？大洋洲观看次数最多的视频排名第1 🏆 #shorts",
+        "description": "本周大洋洲观看次数最多的视频榜单。完整倒数，从第 10 名到第 1 名：https://youtu.be/62nIOomNNNk 数据来自 YouTube 官方 API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "7일 만에 조회수 3,500만 회를 기록한 사람은 누구일까요? 오세아니아에서 가장 많이 본 동영상 1위 🏆 #shorts",
+        "description": "이번 주 오세아니아에서 가장 많이 조회된 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/62nIOomNNNk 공식 YouTube API에서 제공한 데이터입니다. 인공 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -45,7 +63,11 @@
       "emocion": "gancho",
       "texto_pantalla": "35M VIEWS IN 7 DAYS?",
       "video_id": "2At2CUowMWI",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Quem conseguiu mais de 35 milhões de visualizações em apenas sete dias? O vídeo mais visto na Oceania esta semana. Assista ao pódio até o final.",
+      "texto_ar": "من حصل على أكثر من 35 مليون مشاهدة في سبعة أيام فقط؟ الفيديو الأكثر مشاهدة في أوقيانوسيا هذا الأسبوع. شاهد المنصة حتى النهاية.",
+      "texto_zh": "谁在短短七天内获得了超过3500万次观看？本周大洋洲观看次数最多的视频。请一直看到颁奖台的最后。",
+      "texto_ko": "단 7일 만에 조회수 3,500만 회를 돌파한 주인공은 누구일까요? 이번 주 오세아니아에서 가장 많이 본 동영상. 끝까지 포디움을 지켜보세요."
     },
     {
       "id": "p3",
@@ -55,7 +77,11 @@
       "puesto": 3,
       "creador": "Kalau Boleh Tau",
       "cifra": 20439905,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em terceiro lugar, Papan, Jadi Mobil Sport? Begini Nasibnya Saat…, de Kalau Boleh Tau, com mais de 20 milhões de visualizações.",
+      "texto_ar": "في المركز الثالث، Papan, Jadi Mobil Sport? Begini Nasibnya Saat…، بواسطة Kalau Boleh Tau، مع أكثر من 20 مليون مشاهدة.",
+      "texto_zh": "排名第三的是《Papan, Jadi Mobil Sport? 《Begini Nasibnya Saat…》，作者：Kalau Boleh Tau，观看量超过 2000 万次。",
+      "texto_ko": "3위는 Papan, Jadi Mobil Sport? Kalau Boleh Tau의 'Begini Nasibnya Saat…'는 조회수 2천만 회 이상을 기록했습니다."
     },
     {
       "id": "p2",
@@ -65,7 +91,11 @@
       "puesto": 2,
       "creador": "معلومات طبية",
       "cifra": 23163058,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em segundo lugar, شاهد كيف يحول الجسم الطعام الي براز _ Como o…, de معلومات طبية, com mais de 23 milhões de visualizações.",
+      "texto_ar": "في المرتبة الثانية، شاهد كيف يحول الجسم الطعام إلى براز _ How does the…، من معلومات طبية، مع أكثر من 23 مليون مشاهدة.",
+      "texto_zh": "排名第二的是 شاهد كيف يحول الجسم الطعام الي براز _ How does the…，发布者为 معلومات طبية，浏览量超过2300万次。",
+      "texto_ko": "2위는 معلومات طبية의 'شاهد كيف يحول الجسم الطعام الي براز _ How does the…'로, 조회수가 2,300만 회를 넘었습니다."
     },
     {
       "id": "p1",
@@ -75,14 +105,28 @@
       "puesto": 1,
       "creador": "Double Trouble Squad",
       "cifra": 35280374,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "E em primeiro lugar: \"Christmas is coming\" 🎄🎅, do Double Trouble Squad, com mais de 35 milhões de visualizações.",
+      "texto_ar": "والأغنية الأولى: Christmas is coming 🎄🎅، من فريق Double Trouble Squad، مع أكثر من 35 مليون مشاهدة.",
+      "texto_zh": "第一名：《圣诞节快到了》🎄🎅，由Double Trouble Squad演唱，观看量超过3500万次。",
+      "texto_ko": "1위는 3,500만 회 이상의 조회수를 기록한 Double Trouble Squad의 '크리스마스가 다가오고 있어요 🎄🎅'입니다."
     },
     {
       "id": "cierre",
       "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "2At2CUowMWI",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Merecia vencer? Comente quem deveria ter sido o número um. A contagem regressiva completa, de dez a um, está na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "هل استحق الفوز؟ علّقوا من كان يجب أن يكون في المرتبة الأولى. العد التنازلي الكامل، من عشرة إلى واحد، موجود في الوصف. هاشتاغ أفضل 10 RS.",
+      "texto_zh": "它配得上冠军吗？请在评论区说说谁本该是第一名。从第十名到第一名的完整倒数排名列于描述中。话题标签：Top 10 RS。",
+      "texto_ko": "우승할 자격이 있었나요? 1위가 되어야 했던 곡이 무엇인지 댓글로 알려주세요. 10위부터 1위까지의 전체 순위는 설명란에 있습니다. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
