@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "asia",
+  "fecha": "2026-12-20",
+  "tema": "Top 10 Asia · 2026-W51 · VIEWS",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 VIEWS",
+    "linea2": "ASIA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "Who got 118M views in 7 days? The most viewed #1 in Asia 🏆 #shorts",
+    "descripcion": "The podium of the most viewed videos in Asia this week.\n\nFull countdown, from 10 to 1: https://youtu.be/t9WDN20MATw\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T07:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Who got over 118 million views in just seven days? The most viewed video in Asia this week. Watch the podium until the end.",
+      "emocion": "gancho",
+      "texto_pantalla": "118M VIEWS IN 7 DAYS?",
+      "video_id": "ICA0FzFn1eE",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, شاهد كيف يحول الجسم الطعام الي براز _ How does the…, by معلومات طبية, with over 23 million views.",
+      "emocion": "agil",
+      "video_id": "4-SefD9whZc",
+      "puesto": 3,
+      "creador": "معلومات طبية",
+      "cifra": 23478583,
+      "categoria": "VIEWS"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, I Made a LUXURY Chocolate & Rose Tower for My Best…, by Ruhi Creates, with over 43 million views.",
+      "emocion": "agil",
+      "video_id": "bb61EaQNAlc",
+      "puesto": 2,
+      "creador": "Ruhi Creates",
+      "cifra": 43347760,
+      "categoria": "VIEWS"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: KING | Official Hindi Trailer | Shah Rukh Khan |…, by Red Chillies Entertainment, with over 118 million views.",
+      "emocion": "enfasis",
+      "video_id": "ICA0FzFn1eE",
+      "puesto": 1,
+      "creador": "Red Chillies Entertainment",
+      "cifra": 118261594,
+      "categoria": "VIEWS"
+    },
+    {
+      "id": "cierre",
+      "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "ICA0FzFn1eE",
+      "solo_fondo": true
+    }
+  ]
+}

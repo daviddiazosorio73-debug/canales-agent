@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "asia",
+  "fecha": "2026-12-21",
+  "tema": "Top 10 Asia · 2026-W51 · LIKES",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 LIKES",
+    "linea2": "ASIA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "Who got 1M likes in 7 days? The most liked #1 in Asia 🏆 #shorts",
+    "descripcion": "The podium of the most liked videos in Asia this week.\n\nFull countdown, from 10 to 1: https://youtu.be/t9WDN20MATw\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Who got over 1 million likes in just seven days? The most liked video in Asia this week. Watch the podium until the end.",
+      "emocion": "gancho",
+      "texto_pantalla": "1M LIKES IN 7 DAYS?",
+      "video_id": "79MN901IlXk",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, bagaimana kursi bisa jadi helikopter, by Brights Brain, with over 391 thousand likes.",
+      "emocion": "agil",
+      "video_id": "Kp-0cfo-fRo",
+      "puesto": 3,
+      "creador": "Brights Brain",
+      "cifra": 391821,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, KING | Official Hindi Trailer | Shah Rukh Khan |…, by Red Chillies Entertainment, with over 804 thousand likes.",
+      "emocion": "agil",
+      "video_id": "ICA0FzFn1eE",
+      "puesto": 2,
+      "creador": "Red Chillies Entertainment",
+      "cifra": 804761,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: Everything I Made In 2026, by JLaservideo, with over 1 million likes.",
+      "emocion": "enfasis",
+      "video_id": "79MN901IlXk",
+      "puesto": 1,
+      "creador": "JLaservideo",
+      "cifra": 1070592,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "cierre",
+      "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "79MN901IlXk",
+      "solo_fondo": true
+    }
+  ]
+}

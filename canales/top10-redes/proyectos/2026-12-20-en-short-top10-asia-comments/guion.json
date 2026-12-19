@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "asia",
+  "fecha": "2026-12-20",
+  "tema": "Top 10 Asia · 2026-W51 · COMMENTS",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 COMMENTS",
+    "linea2": "ASIA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "Who got 89K comments in 7 days? The most commented #1 in Asia 🏆 #shorts",
+    "descripcion": "The podium of the most commented videos in Asia this week.\n\nFull countdown, from 10 to 1: https://youtu.be/t9WDN20MATw\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T15:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Who got over 89 thousand comments in just seven days? The most commented video in Asia this week. Watch the podium until the end.",
+      "emocion": "gancho",
+      "texto_pantalla": "89K COMMENTS IN 7 DAYS?",
+      "video_id": "ICA0FzFn1eE",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, Golmaal 5 | Official Trailer | Releasing at PVR INOX…, by PVR, with over 14 thousand comments.",
+      "emocion": "agil",
+      "video_id": "Olfqn9XLvdI",
+      "puesto": 3,
+      "creador": "PVR",
+      "cifra": 14998,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, I'm Back to FF, by Rai Star, with over 41 thousand comments.",
+      "emocion": "agil",
+      "video_id": "JYc1uRVY8v0",
+      "puesto": 2,
+      "creador": "Rai Star",
+      "cifra": 41156,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: KING | Official Hindi Trailer | Shah Rukh Khan |…, by Red Chillies Entertainment, with over 89 thousand comments.",
+      "emocion": "enfasis",
+      "video_id": "ICA0FzFn1eE",
+      "puesto": 1,
+      "creador": "Red Chillies Entertainment",
+      "cifra": 89500,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "cierre",
+      "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "ICA0FzFn1eE",
+      "solo_fondo": true
+    }
+  ]
+}
