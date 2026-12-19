@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "oceania",
+  "fecha": "2026-12-20",
+  "tema": "Top 10 Oceania · 2026-W51 · LIKES",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 LIKES",
+    "linea2": "OCEANIA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "Who got 1M likes in 7 days? The most liked #1 in Oceania 🏆 #shorts",
+    "descripcion": "The podium of the most liked videos in Oceania this week.\n\nFull countdown, from 10 to 1: https://youtu.be/62nIOomNNNk\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T20:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Who got over 1 million likes in just seven days? The most liked video in Oceania this week. Watch the podium until the end.",
+      "emocion": "gancho",
+      "texto_pantalla": "1M LIKES IN 7 DAYS?",
+      "video_id": "79MN901IlXk",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, POV: you’re a young dad trying to teach your baby to…, by Jesse Moncur, with over 248 thousand likes.",
+      "emocion": "agil",
+      "video_id": "uEDFkOJ7h4U",
+      "puesto": 3,
+      "creador": "Jesse Moncur",
+      "cifra": 248152,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, Priorities. 🃏, by GLITCH, with over 646 thousand likes.",
+      "emocion": "agil",
+      "video_id": "IHMaTwIoenc",
+      "puesto": 2,
+      "creador": "GLITCH",
+      "cifra": 646770,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: Everything I Made In 2026, by JLaservideo, with over 1 million likes.",
+      "emocion": "enfasis",
+      "video_id": "79MN901IlXk",
+      "puesto": 1,
+      "creador": "JLaservideo",
+      "cifra": 1026494,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "cierre",
+      "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "79MN901IlXk",
+      "solo_fondo": true
+    }
+  ]
+}

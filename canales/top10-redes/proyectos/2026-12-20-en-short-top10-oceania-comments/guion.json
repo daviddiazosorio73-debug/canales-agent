@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "oceania",
+  "fecha": "2026-12-20",
+  "tema": "Top 10 Oceania · 2026-W51 · COMMENTS",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 COMMENTS",
+    "linea2": "OCEANIA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "Who got 15K comments in 7 days? The most commented #1 in Oceania 🏆 #shorts",
+    "descripcion": "The podium of the most commented videos in Oceania this week.\n\nFull countdown, from 10 to 1: https://youtu.be/62nIOomNNNk\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T09:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Who got over 15 thousand comments in just seven days? The most commented video in Oceania this week. Watch the podium until the end.",
+      "emocion": "gancho",
+      "texto_pantalla": "15K COMMENTS IN 7 DAYS?",
+      "video_id": "sAfID8v696U",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, Everything I Made In 2026, by JLaservideo, with over 3 thousand comments.",
+      "emocion": "agil",
+      "video_id": "79MN901IlXk",
+      "puesto": 3,
+      "creador": "JLaservideo",
+      "cifra": 3975,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, Papan, Jadi Mobil Sport? Begini Nasibnya Saat…, by Kalau Boleh Tau, with over 5 thousand comments.",
+      "emocion": "agil",
+      "video_id": "85BQI8WRayQ",
+      "puesto": 2,
+      "creador": "Kalau Boleh Tau",
+      "cifra": 5225,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: Pomni hasnt been doing well since the last adventure, by GLITCH, with over 15 thousand comments.",
+      "emocion": "enfasis",
+      "video_id": "sAfID8v696U",
+      "puesto": 1,
+      "creador": "GLITCH",
+      "cifra": 15207,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "cierre",
+      "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "sAfID8v696U",
+      "solo_fondo": true
+    }
+  ]
+}
