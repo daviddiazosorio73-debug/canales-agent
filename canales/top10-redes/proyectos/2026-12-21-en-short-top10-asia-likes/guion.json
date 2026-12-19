@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-21T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "Quem conseguiu 1 milhão de curtidas em 7 dias? O número 1 mais curtido da Ásia 🏆 #shorts",
+        "description": "O pódio dos vídeos mais curtidos na Ásia esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/t9WDN20MATw Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "من حصل على مليون إعجاب في 7 أيام؟ المرتبة الأولى من حيث الإعجابات في آسيا 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر إعجابًا في آسيا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/t9WDN20MATw البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "谁在7天内获得了100万个赞？亚洲点赞数最多的网红排名第一🏆 #shorts",
+        "description": "本周亚洲点赞数最多的视频排行榜。完整倒数，从第 10 名到第 1 名：https://youtu.be/t9WDN20MATw数据来自 YouTube 官方 API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "7일 만에 좋아요 100만 개를 받은 사람은 누구일까요? 아시아에서 가장 많은 '좋아요'를 받은 #1 🏆 #shorts",
+        "description": "이번 주 아시아에서 가장 많은 '좋아요'를 받은 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/t9WDN20MATw 공식 YouTube API에서 제공한 데이터입니다. 합성 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -45,7 +63,11 @@
       "emocion": "gancho",
       "texto_pantalla": "1M LIKES IN 7 DAYS?",
       "video_id": "79MN901IlXk",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Quem conseguiu mais de 1 milhão de curtidas em apenas sete dias? O vídeo mais curtido na Ásia esta semana. Assista ao pódio até o final.",
+      "texto_ar": "من حصل على أكثر من مليون إعجاب في سبعة أيام فقط؟ الفيديو الأكثر إعجابًا في آسيا هذا الأسبوع. شاهد المنصة حتى النهاية.",
+      "texto_zh": "谁在短短七天内获得了超过 100 万个赞？本周亚洲点赞最多的视频。请一直看到颁奖台的最后。",
+      "texto_ko": "단 7일 만에 100만 개 이상의 '좋아요'를 받은 사람은 누구일까요? 이번 주 아시아에서 가장 많은 '좋아요'를 받은 동영상입니다. 끝까지 포디움을 지켜보세요."
     },
     {
       "id": "p3",
@@ -55,7 +77,11 @@
       "puesto": 3,
       "creador": "Brights Brain",
       "cifra": 391821,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "Em terceiro lugar, \"Bagaimana kursi bisa jadi helikopter\", da Brights Brain, com mais de 391 mil curtidas.",
+      "texto_ar": "في المركز الثالث، bagaimana kursi bisa jadi helikopter، بواسطة Brights Brain، مع أكثر من 391 ألف إعجاب.",
+      "texto_zh": "排名第三的是Brights Brain的《椅子怎么会变成直升机？》，获得了超过39.1万个赞。",
+      "texto_ko": "3위는 Brights Brain의 'bagaimana kursi bisa jadi helikopter'로, 39만 1천 개 이상의 '좋아요'를 받았습니다."
     },
     {
       "id": "p2",
@@ -65,7 +91,11 @@
       "puesto": 2,
       "creador": "Red Chillies Entertainment",
       "cifra": 804761,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "Em segundo lugar, KING | Official Hindi Trailer | Shah Rukh Khan |…, da Red Chillies Entertainment, com mais de 804 mil curtidas.",
+      "texto_ar": "في المرتبة الثانية، KING | Official Hindi Trailer | Shah Rukh Khan |…، من إنتاج Red Chillies Entertainment، مع أكثر من 804 آلاف إعجاب.",
+      "texto_zh": "排名第二的是 Red Chillies Entertainment 的《KING | 官方印地语预告片 | 沙 Rukh 汗 |…》，获得了超过 80.4 万个赞。",
+      "texto_ko": "2위는 Red Chillies Entertainment의 '킹 | 공식 힌디어 예고편 | 샤룩 칸 |…'으로, '좋아요' 수가 80만 4천 개를 넘었습니다."
     },
     {
       "id": "p1",
@@ -75,14 +105,28 @@
       "puesto": 1,
       "creador": "JLaservideo",
       "cifra": 1070592,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "E o número um: \"Everything I Made In 2026\", de JLaservideo, com mais de 1 milhão de curtidas.",
+      "texto_ar": "والرقم واحد: كل ما صنعته في عام 2026، بواسطة JLaservideo، مع أكثر من مليون إعجاب.",
+      "texto_zh": "排名第一的是JLaservideo的《2026年我所做的一切》，获得了超过100万个赞。",
+      "texto_ko": "그리고 1위는 JLaservideo의 '2026년에 제가 만든 모든 것'으로, 좋아요 100만 개 이상을 받았습니다."
     },
     {
       "id": "cierre",
       "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "79MN901IlXk",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Merecia vencer? Comentem quem deveria ter sido o número um. A contagem regressiva completa, de dez a um, está na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "هل استحق الفوز؟ علّقوا من كان يجب أن يكون في المرتبة الأولى. العد التنازلي الكامل، من عشرة إلى واحد، موجود في الوصف. هاشتاغ أفضل 10 RS.",
+      "texto_zh": "它配得上冠军吗？请在评论区说说谁本该是第一名。从第十名到第一名的完整倒数排名列于描述中。话题标签：Top 10 RS。",
+      "texto_ko": "우승할 자격이 있었나요? 1위가 되어야 했던 곡이 무엇인지 댓글로 알려주세요. 10위부터 1위까지의 전체 순위는 설명란에 있습니다. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
