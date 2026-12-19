@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-20T04:00:00Z",
   "siguiente_parada": "Europe",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-19T23:48:35Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -79,7 +79,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Africa, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over four hundred and fourteen million views. But only one took number one. Welcome to Top 10 Social Media, Africa edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Nineteen different videos. Thirty spots on three lists. Together, over two hundred and eleven million views, all in just seven days. And this week in Africa, three creators managed something rare: a place on all three lists. But only one of them takes the crown. Who? I'm not telling you yet. Good morning, and welcome to Top 10 Social Media, Africa edition. Today we count down the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay with me until the very end, because the number one is not who you think.",
       "tarjeta": {
         "titulo": "TOP 10 · AFRICA",
         "sub": "Week 51"
@@ -89,7 +89,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Africa. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, the rules, quick and clear. Only videos posted in the last seven days that trended in Africa. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, and the weekly cut is every Saturday at eleven fifty-nine at night, local time on each continent. Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -101,7 +101,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. Coming in at number ten, E.M Rankings, with “Gangnam style trend”. Over nine point seven million views. And get this: it's a channel with about thirty-two thousand subscribers, playing in the big leagues this week. A Short of just eleven seconds.",
+      "texto": "We open with the ten most viewed videos of the week. At number ten, E.M Rankings, with “Gangnam style trend”. Over nine point seven million views. And here's the surprise: a channel with about thirty-two thousand subscribers, and a Short of just eleven seconds. Remember this name, because we'll see it again.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -110,7 +110,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number nine, tyty, with a video posted five days ago. Over ten million views. And get this: it's a channel with about fourteen thousand subscribers, playing in the big leagues this week. A Short of just thirty-one seconds."
+      "texto": "Number nine, tyty, with a Spanish-language Short of thirty-one seconds, posted five days ago. Over ten million views, from a channel with about fourteen thousand subscribers. Small channel, big week."
     },
     {
       "id": "v08",
@@ -118,7 +118,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number eight, Jesse Moncur, with “POV: you’re a young dad trying to teach your baby to swim day 1”. Over twelve million views. A Short of just fifty-eight seconds. It also has over three thousand comments."
+      "texto": "At number eight, Jesse Moncur, with “POV: you’re a young dad trying to teach your baby to swim day 1”. Over twelve million views in a Short of fifty-eight seconds, and over three thousand comments. Keep an eye on this one too."
     },
     {
       "id": "v07",
@@ -126,7 +126,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number seven, Daniel in Seoul, with “5 tiny rooms. 5 skin moods.”. Over thirteen million views. And get this: it's a channel with about eleven thousand subscribers, playing in the big leagues this week. A Short of just nineteen seconds."
+      "texto": "Number seven, Daniel in Seoul, with “5 tiny rooms. 5 skin moods.”. Over thirteen million views. A Short of nineteen seconds, from a channel with about eleven thousand subscribers."
     },
     {
       "id": "v06",
@@ -134,7 +134,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number six, Valeria Kokur, with a video posted five days ago. Over fourteen million views. And get this: it's a channel with about nine thousand, eight hundred subscribers, playing in the big leagues this week. A Short of just fifteen seconds."
+      "texto": "Number six, Valeria Kokur, with a Short of just fifteen seconds, posted five days ago. Over fourteen million views. And the channel? About nine thousand, eight hundred subscribers. The smallest channel in this top ten, playing in the big leagues."
     },
     {
       "id": "v05",
@@ -142,7 +142,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number five, Sumaya Ghibli , with a video posted four days ago. Over fifteen million views. And get this: it's a channel with about thirteen thousand subscribers, playing in the big leagues this week. A Short of just twenty-two seconds."
+      "texto": "At number five, Sumaya Ghibli, with a twenty-two-second Short posted four days ago. Over fifteen million views, from a channel with about thirteen thousand subscribers."
     },
     {
       "id": "v04",
@@ -150,7 +150,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number four, Kalau Boleh Tau, with a video posted five days ago. Over twenty-one million views. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. It also has over five thousand comments."
+      "texto": "Number four, Kalau Boleh Tau, with an Indonesian-language video posted five days ago. Over twenty-one million views and over five thousand comments, from a channel with about one hundred and twenty thousand subscribers. We are one step from the podium."
     },
     {
       "id": "v03",
@@ -158,7 +158,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Joe Smith, with “How many bounces on the Trampoline?”. Over twenty-one million views. It also has three hundred and twenty-nine comments.",
+      "texto": "And now, the podium. Bronze medal, Joe Smith, with “How many bounces on the Trampoline?”. Over twenty-one million views, in a video of sixty-five seconds. So close to number four that barely one hundred and twenty-eight thousand views separate them.",
       "capitulo": "The podium"
     },
     {
@@ -167,7 +167,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, معلومات طبية, with a video posted five days ago. Over twenty-three million views. It was the fastest-growing video on this list: about one hundred and eighty thousand views per hour. And get this: it's a channel with about thirty-five thousand subscribers, playing in the big leagues this week."
+      "texto": "Silver medal, معلومات طبية, with an Arabic-language video posted five days ago. Over twenty-three million views. It was the fastest-growing video on this list: about one hundred and eighty thousand views per hour. And it comes from a channel with about thirty-five thousand subscribers."
     },
     {
       "id": "v01",
@@ -175,7 +175,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most viewed, Unhinged Moments TV, with “She Had Every Right to Scream”. Over twenty-nine million views. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. And get this: it's a channel with about twenty-five thousand subscribers, playing in the big leagues this week."
+      "texto": "Drum roll, please. Number one most viewed in Africa, Unhinged Moments TV, with “She Had Every Right to Scream”. Over twenty-nine million views. Almost three out of every hundred viewers liked or commented, the best engagement on this list. And all of this from a channel with about twenty-five thousand subscribers. Remember this name."
     },
     {
       "id": "c10",
@@ -183,7 +183,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. In position number ten, Algazal, with a video posted two days ago. Over one thousand comments. A video over ninety-two minutes long, and people still stayed to watch. It got there in just two days.",
+      "texto": "Now, the conversation: the ten most commented videos. At number ten, Algazal, with an Arabic-language video over ninety-two minutes long. Over one thousand, eight hundred comments, and it got there in just two days.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -192,7 +192,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number nine, E.M Rankings, with “Gangnam style trend”. Over two thousand comments. And get this: it's a channel with about thirty-two thousand subscribers, playing in the big leagues this week. A Short of just eleven seconds."
+      "texto": "Number nine, a familiar face: E.M Rankings, with “Gangnam style trend”. Over two thousand, five hundred comments for an eleven-second Short."
     },
     {
       "id": "c08",
@@ -200,7 +200,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number eight, Mob Entertainment, with “RESTRICTED_construction.mp4”. Over two thousand comments. A Short of just fifty-five seconds. It also has over one point four million views."
+      "texto": "At number eight, Mob Entertainment, with “RESTRICTED_construction.mp4”. Over two thousand, five hundred comments, and over one point four million views, in a Short of fifty-five seconds."
     },
     {
       "id": "c07",
@@ -208,7 +208,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number seven, Jesse Moncur, with “POV: you’re a young dad trying to teach your baby to swim day 1”. Over three thousand comments. A Short of just fifty-eight seconds. It also has over twelve million views."
+      "texto": "Number seven, Jesse Moncur again, with “POV: you’re a young dad trying to teach your baby to swim day 1”. Over three thousand comments. Second list for this young dad."
     },
     {
       "id": "c06",
@@ -216,7 +216,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number six, Foltyn, with “Roblox the hob!”. Over three thousand comments. A video over twenty-nine minutes long, and people still stayed to watch. It got there in just one day."
+      "texto": "Number six, Foltyn, with “ROBLOX THE HOB!”. Over three thousand, one hundred comments on a video over twenty-nine minutes long. And it did it in just one day."
     },
     {
       "id": "c05",
@@ -224,7 +224,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number five, from Tunisia, Ury 2, with a video posted four days ago. Over three thousand comments. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. And get this: it's a channel with about one hundred and thirty thousand subscribers, playing in the big leagues this week."
+      "texto": "At number five, from Tunisia, Ury 2, with an Arabic-language video posted four days ago. Over three thousand, two hundred comments. Six out of every hundred viewers liked or commented: the best engagement on this list."
     },
     {
       "id": "c04",
@@ -232,7 +232,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number four, Unhinged Moments TV, with “She Had Every Right to Scream”. Over three thousand comments. It was the fastest-growing video on this list: about one hundred and seventy thousand views per hour. And get this: it's a channel with about twenty-five thousand subscribers, playing in the big leagues this week."
+      "texto": "Number four, Unhinged Moments TV, with “She Had Every Right to Scream”. Over three thousand, five hundred comments. Our most viewed video is also among the most talked about. And it was the fastest-growing video on this list: about one hundred and seventy thousand views per hour."
     },
     {
       "id": "c03",
@@ -240,7 +240,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, لانا و رورو, with a video posted four days ago. Over four thousand comments. A video over twenty-five minutes long, and people still stayed to watch. It also has over three point two million views."
+      "texto": "The podium of the conversation. Bronze medal, لانا و رورو, with an Arabic-language video over twenty-five minutes long. Over four thousand, six hundred comments and over three point two million views."
     },
     {
       "id": "c02",
@@ -248,7 +248,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Kalau Boleh Tau, with a video posted five days ago. Over five thousand comments. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. It also has over twenty-one million views."
+      "texto": "Silver medal, Kalau Boleh Tau, back again. Over five thousand, two hundred comments, on the same video with over twenty-one million views. Only a few hundred comments away from the top."
     },
     {
       "id": "c01",
@@ -256,7 +256,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most commented, Ali w rehab علي و رحاب, with a video posted six days ago. Over five thousand comments. It also has over eight point two million views."
+      "texto": "Drum roll, please. Number one most commented in Africa, Ali w rehab علي و رحاب, with an Arabic-language video posted six days ago. Over five thousand, six hundred comments, and over eight point two million views. The conversation of the week had their name on it."
     },
     {
       "id": "l10",
@@ -264,7 +264,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. At number ten, سوالف إيمان, with a video posted six days ago. Over eighty-five thousand likes. It also has over nine point two million views.",
+      "texto": "And the last list, the one that measures love: the ten most liked videos. At number ten, سوالف إيمان, with an Arabic-language video posted six days ago. Over eighty-five thousand likes and over nine point two million views.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -273,7 +273,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number nine, Bedah Sesuatu, with a video posted three days ago. Over eighty-nine thousand likes. And get this: it's a channel with about twenty-six thousand subscribers, playing in the big leagues this week. It also has over five point seven million views."
+      "texto": "Number nine, Bedah Sesuatu, with an Indonesian-language video posted three days ago. Over eighty-nine thousand likes and over five point seven million views, from a channel with about twenty-six thousand subscribers."
     },
     {
       "id": "l08",
@@ -281,7 +281,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number eight, Valeria Kokur, with a video posted five days ago. Over ninety-one thousand likes. And get this: it's a channel with about nine thousand, eight hundred subscribers, playing in the big leagues this week. A Short of just fifteen seconds."
+      "texto": "At number eight, Valeria Kokur, back on the board. Over ninety-one thousand likes for her fifteen-second Short."
     },
     {
       "id": "l07",
@@ -289,7 +289,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number seven, معلومات طبية, with a video posted five days ago. Over one hundred and twelve thousand likes. It was the fastest-growing video on this list: about one hundred and eighty thousand views per hour. And get this: it's a channel with about thirty-five thousand subscribers, playing in the big leagues this week."
+      "texto": "Number seven, معلومات طبية, our silver medal in views. Over one hundred and twelve thousand likes."
     },
     {
       "id": "l06",
@@ -297,7 +297,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number six, BuiltWild, with “The Fish That Keeps Its Babies Dry”. Over one hundred and thirty-seven thousand likes. And get this: it's a channel with about seventeen thousand subscribers, playing in the big leagues this week. It also has over eight point five million views."
+      "texto": "Number six, BuiltWild, with “The Fish That Keeps Its Babies Dry”. Over one hundred and thirty-seven thousand likes and over eight point five million views, from a channel with about seventeen thousand subscribers."
     },
     {
       "id": "l05",
@@ -305,7 +305,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number five, Ali w rehab علي و رحاب, with a video posted six days ago. Over two hundred and twenty-six thousand likes. It also has over eight point two million views."
+      "texto": "At number five, Ali w rehab علي و رحاب, the king of comments, now with over two hundred and twenty-six thousand likes."
     },
     {
       "id": "l04",
@@ -313,7 +313,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number four, Joe Smith, with “How many bounces on the Trampoline?”. Over two hundred and twenty-nine thousand likes. It also has over twenty-one million views."
+      "texto": "Number four, Joe Smith, with “How many bounces on the Trampoline?”. Over two hundred and twenty-nine thousand likes. Just off the podium."
     },
     {
       "id": "l03",
@@ -321,7 +321,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Kalau Boleh Tau, with a video posted five days ago. Over two hundred and forty-three thousand likes. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. It also has over twenty-one million views."
+      "texto": "Last podium of the day. Bronze medal, Kalau Boleh Tau. Over two hundred and forty-three thousand likes. Three lists, three appearances."
     },
     {
       "id": "l02",
@@ -329,7 +329,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Jesse Moncur, with “POV: you’re a young dad trying to teach your baby to swim day 1”. Over two hundred and sixty-two thousand likes. A Short of just fifty-eight seconds. It also has over twelve million views."
+      "texto": "Silver medal, Jesse Moncur, with “POV: you’re a young dad trying to teach your baby to swim day 1”. Over two hundred and sixty-two thousand likes. He's also on all three lists. But is he number one?"
     },
     {
       "id": "l01",
@@ -337,13 +337,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And finally, number one most liked, Unhinged Moments TV, with “She Had Every Right to Scream”. Over eight hundred and thirty-six thousand likes. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. And get this: it's a channel with about twenty-five thousand subscribers, playing in the big leagues this week."
+      "texto": "No. Number one most liked in Africa, Unhinged Moments TV, with “She Had Every Right to Scream”. Over eight hundred and thirty-six thousand likes, more than three times the silver medal. Number one in views, number four in comments, number one in likes: the video of the week in Africa, from a channel with about twenty-five thousand subscribers."
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And the world tour isn't over. Next stop: Europe. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Africa every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "And the world tour isn't over. Next stop: Europe. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Africa every Sunday. And remember: the top three of each list move on to the global ranking. Next week, that video could be yours. One more question: do you want a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show. See you next Sunday. Hashtag Top10RS.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ Europe"
