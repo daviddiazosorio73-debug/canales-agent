@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-18 17:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-18 19:18 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 11 | [El sermón que se predica con la vida: Esdras, David y Nehemí](https://youtu.be/NrfPYubvdAI) | [fijar](https://studio.youtube.com/video/NrfPYubvdAI/comments) | [editar](https://studio.youtube.com/video/NrfPYubvdAI/edit) | [revisar](https://studio.youtube.com/video/NrfPYubvdAI/translations) | — |
-| lun 14 | [¿Quién sostiene la obra de Dios? El día que sobraron ofrenda](https://youtu.be/RpBt2eNj6Hw) | [fijar](https://studio.youtube.com/video/RpBt2eNj6Hw/comments) | [editar](https://studio.youtube.com/video/RpBt2eNj6Hw/edit) | — | — |
+| lun 14 | [¿Quién sostiene la obra de Dios? El día que sobraron ofrenda](https://youtu.be/RpBt2eNj6Hw) | [fijar](https://studio.youtube.com/video/RpBt2eNj6Hw/comments) | [editar](https://studio.youtube.com/video/RpBt2eNj6Hw/edit) | [revisar](https://studio.youtube.com/video/RpBt2eNj6Hw/translations) | — |
 | mar 15 | [¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) | [fijar](https://studio.youtube.com/video/5OM-caMycSA/comments) | [editar](https://studio.youtube.com/video/5OM-caMycSA/edit) | — | sí |
 | mié 16 | [El cofre de Joás: cómo dar y administrar la ofrenda con fide](https://youtu.be/6_gzO7l9ajM) | [fijar](https://studio.youtube.com/video/6_gzO7l9ajM/comments) | [editar](https://studio.youtube.com/video/6_gzO7l9ajM/edit) | — | — |
 | jue 17 | [«Daré cuando me sobre»: ¿qué dice la Biblia sobre ofrendar c](https://youtu.be/QuW_bn_DkUM) | [fijar](https://studio.youtube.com/video/QuW_bn_DkUM/comments) | [editar](https://studio.youtube.com/video/QuW_bn_DkUM/edit) | — | — |
+| vie 18 | [Socios del evangelio: Filipenses 4:19 en su contexto | Mayor](https://youtu.be/ar2Ls1nvi54) | [fijar](https://studio.youtube.com/video/ar2Ls1nvi54/comments) | [editar](https://studio.youtube.com/video/ar2Ls1nvi54/edit) | — | — |
 
 **Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: Así describe la Biblia una ofrenda que llega a Dios 🌿 #short](https://youtube.com/shorts/2XTzQLZhEHk)
 
@@ -32,11 +32,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 11 | [Espirulina en un postre para la presión: ¿qué pasó en 8 sema](https://youtu.be/vUOGYsU8Wr0) | [fijar](https://studio.youtube.com/video/vUOGYsU8Wr0/comments) | [editar](https://studio.youtube.com/video/vUOGYsU8Wr0/edit) | [revisar](https://studio.youtube.com/video/vUOGYsU8Wr0/translations) | sí |
-| dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | — | sí |
+| dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | [revisar](https://studio.youtube.com/video/zXXmB7p_-r4/translations) | sí |
 | mar 15 | [Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) | [fijar](https://studio.youtube.com/video/YjGL5F8BwIM/comments) | [editar](https://studio.youtube.com/video/YjGL5F8BwIM/edit) | — | sí |
+| vie 18 | [Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) | [fijar](https://studio.youtube.com/video/JMGsNpg4q1E/comments) | [editar](https://studio.youtube.com/video/JMGsNpg4q1E/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) · [Short: Beta-glucano: la fibra que sí se estudió para el colesterol ](https://youtube.com/shorts/2TJo-m6QaU8)
+**Escuchar:** [largo: Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) · [Short: Beta-glucano: la fibra que sí se estudió para el colesterol ](https://youtube.com/shorts/2TJo-m6QaU8)
 
 ## Salud por el buen comer
 
