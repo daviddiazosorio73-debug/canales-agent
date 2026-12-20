@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-20T11:30:00Z",
   "siguiente_parada": "",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-20T06:48:44Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -79,7 +79,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "We toured Oceania, Asia, Africa, Europe and the Americas. Now, the ranking that brings it all together: this week's global Top 10. This week in the World, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over nine hundred and twenty-one million views. But only one took number one. Welcome to Top 10 Social Media, the World edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Five continents. One world tour. And tonight, one global champion. Good morning, and welcome to Top 10 Social Media, the World edition, week fifty-one. We have toured Oceania, Asia, Africa, Europe and the Americas, and now the best of each continent meet in one ranking. Thirty videos, more than nine hundred and twenty-one million views combined. Today: the ten most viewed, the ten most commented and the ten most liked videos on the planet this week. There are tiny channels beating giants, a creator who appears on all three lists, and a number one so far ahead that it changes the whole race. Stay with us until the end.",
       "tarjeta": {
         "titulo": "TOP 10 · THE WORLD",
         "sub": "Week 51"
@@ -89,7 +89,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The world rules: the top three of every list from every continent compete here, the same videos and the same numbers from this Sunday's world tour. One video per creator on each list. Every number comes from the official YouTube API. Let's go.",
+      "texto": "First, the rules. No separate research here: the top three of every list from every continent compete in this world ranking, with the same videos and the same numbers from this Sunday's world tour. One video per creator on each list. Every number comes from the official YouTube API, with a weekly cutoff: every Saturday at eleven fifty-nine at night, local time on each continent. Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -101,7 +101,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. Next up, number ten, Joe Smith, with “How many bounces on the Trampoline?”. Over twenty-one million views. It also has three hundred and twenty-nine comments.",
+      "texto": "We open with the ten most viewed videos on the planet. At number ten, Joe Smith, with “How many bounces on the Trampoline?”. More than twenty-one million views and three hundred and twenty-nine comments. A simple question, a global audience.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -110,7 +110,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number nine, from Mexico, Fede Vigevani, with a video posted three days ago. Over twenty-three million views. It also has over fifty thousand comments."
+      "texto": "Number nine, from Mexico, Fede Vigevani, with a video posted three days ago. More than twenty-three million views and more than fifty thousand comments. Remember that number: fifty thousand. It will matter later."
     },
     {
       "id": "v08",
@@ -118,7 +118,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number eight, معلومات طبية, with a video posted five days ago. Over twenty-three million views. And get this: it's a channel with about thirty-five thousand subscribers, playing in the big leagues this week. It also has four hundred and sixty-two comments."
+      "texto": "At number eight, an Arabic-language medical explainer channel with about thirty-five thousand subscribers. Its video, posted five days ago, has more than twenty-three million views. A small channel, on the world stage."
     },
     {
       "id": "v07",
@@ -126,7 +126,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number seven, Unhinged Moments TV, with “She Had Every Right to Scream”. Over twenty-nine million views. And get this: it's a channel with about twenty-five thousand subscribers, playing in the big leagues this week. A Short of just forty-five seconds."
+      "texto": "Number seven, Unhinged Moments TV, with “She Had Every Right to Scream”. A Short of just forty-five seconds, more than twenty-nine million views, from a channel of about twenty-five thousand subscribers. Keep an eye on this one."
     },
     {
       "id": "v06",
@@ -134,7 +134,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number six, from United States, SelfBuilt, with “Why do people build stone circles in the ocean?”. Over thirty million views. And get this: it's a channel with about one hundred and eighty thousand subscribers, playing in the big leagues this week. It also has over one thousand comments."
+      "texto": "Number six, from the United States, SelfBuilt, with “Why do people build stone circles in the ocean?”. More than thirty million views. The number one of the Americas, and here it only reaches sixth place. That tells you how strong this world list is."
     },
     {
       "id": "v05",
@@ -142,7 +142,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number five, Coco Cat, with “I Think I Picked the WRONG Friend for My Cat”. Over thirty-one million views. A Short of just forty-eight seconds. It also has sixty-six comments."
+      "texto": "At number five, Coco Cat, with “I Think I Picked the WRONG Friend for My Cat”. A forty-eight-second Short with more than thirty-one million views."
     },
     {
       "id": "v04",
@@ -150,7 +150,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number four, from Australia, Double Trouble Squad, with “Christmas is coming”. Over thirty-five million views. A Short of just six seconds. It also has three hundred and one comments."
+      "texto": "Number four, from Australia, Double Trouble Squad, with “Christmas is coming”. A Short of just six seconds. Six seconds, and more than thirty-five million views. And now, the podium."
     },
     {
       "id": "v03",
@@ -158,7 +158,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, from United Kingdom, Kevlar, with “Chipotle Bowl Ordering Hack”. Over thirty-seven million views. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. It also has over three thousand comments.",
+      "texto": "Bronze medal, from the United Kingdom, Kevlar, with “Chipotle Bowl Ordering Hack”. More than thirty-seven million views, more than three thousand comments, and the best engagement on this list: three out of every hundred viewers liked or commented. Remember this name.",
       "capitulo": "The podium"
     },
     {
@@ -167,7 +167,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, from India, Ruhi Creates, with “I Made a LUXURY Chocolate Rose Tower for My Best Friend’s Birthday!”. Over forty-three million views. And get this: it's a channel with about forty-nine thousand subscribers, playing in the big leagues this week. A Short of just thirty-nine seconds."
+      "texto": "Silver medal, from India, Ruhi Creates, with “I Made a LUXURY Chocolate Rose Tower for My Best Friend’s Birthday!”. A thirty-nine-second Short with more than forty-three million views, from a channel of about forty-nine thousand subscribers. A huge result. But the gold is in another league."
     },
     {
       "id": "v01",
@@ -175,7 +175,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "And finally, number one most viewed, from India, Red Chillies Entertainment, with a video posted four days ago. Over one hundred and eighteen million views. It was the fastest-growing video on this list: about one million views per hour. It also has over eighty-nine thousand comments."
+      "texto": "Drum roll. The most viewed video in the world this week is… from India, Red Chillies Entertainment, with a video posted four days ago. More than one hundred and eighteen million views. The fastest-growing video on the list, about one million views per hour. Almost three times the silver medal. Total domination."
     },
     {
       "id": "c10",
@@ -183,7 +183,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. Number ten, from India, PVR, with a video posted one day ago. Over fourteen thousand comments. It got there in just one day. It also has over twelve million views.",
+      "texto": "Now, the conversation: the ten most commented videos in the world. At number ten, from India, PVR, with a video posted just one day ago. More than fourteen thousand comments and more than twelve million views in a single day.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -192,7 +192,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number nine, from Australia, GLITCH, with “Pomni hasnt been doing well since the last adventure”. Over fifteen thousand comments. It also has over six point three million views."
+      "texto": "Number nine, from Australia, GLITCH, with “Pomni hasnt been doing well since the last adventure”. More than fifteen thousand comments and more than six point three million views."
     },
     {
       "id": "c08",
@@ -200,7 +200,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number eight, Mike Ritland Shorts, with “The WILDEST Story From The Seal Team.”. Over seventeen thousand comments. And get this: it's a channel with about ninety thousand subscribers, playing in the big leagues this week. It also has over fifteen million views."
+      "texto": "At number eight, Mike Ritland Shorts, with “The WILDEST Story From The Seal Team.”. More than seventeen thousand comments and more than fifteen million views, from a channel of about ninety thousand subscribers."
     },
     {
       "id": "c07",
@@ -208,7 +208,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number seven, from United States, skibidi, with “skibidi toilet 83 full episode”. Over twenty-one thousand comments. It got there in just one day. It also has over five point two million views."
+      "texto": "Number seven, from the United States, skibidi, with “skibidi toilet 83 full episode”. More than twenty-one thousand comments and more than five point two million views, in just one day."
     },
     {
       "id": "c06",
@@ -216,7 +216,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number six, from United States, Warner Bros., with “The Lord of the Rings: The Hunt for Gollum Official Teaser Trailer”. Over twenty-three thousand comments. It also has over eighteen million views."
+      "texto": "At number six, from the United States, Warner Bros., with “The Lord of the Rings: The Hunt for Gollum Official Teaser Trailer”. More than twenty-three thousand comments and more than eighteen million views."
     },
     {
       "id": "c05",
@@ -224,7 +224,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number five, from United Kingdom, The Diary Of A CEO, with a video posted five days ago. Over twenty-six thousand comments. A video over one hundred and thirty-six minutes long, and people still stayed to watch. It also has over seven million views."
+      "texto": "Number five, from the United Kingdom, The Diary Of A CEO. A video more than one hundred and thirty-six minutes long, and people still stayed to watch and to talk: more than twenty-six thousand comments and more than seven million views."
     },
     {
       "id": "c04",
@@ -232,7 +232,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number four, Rai Star, with “I'm Back to FF”. Over forty-one thousand comments. It has the best engagement rate on this list: sixteen out of every hundred viewers liked or commented. It got there in just one day."
+      "texto": "At number four, Rai Star, with “I'm Back to FF”. More than forty-one thousand comments in just one day, and the best engagement on this list: sixteen out of every hundred viewers liked or commented. The podium is next."
     },
     {
       "id": "c03",
@@ -240,7 +240,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, from Mexico, Fede Vigevani, with a video posted three days ago. Over fifty thousand comments. It also has over twenty-three million views."
+      "texto": "Bronze medal, from Mexico, and here is that number I asked you to remember: Fede Vigevani, with more than fifty thousand comments and more than twenty-three million views."
     },
     {
       "id": "c02",
@@ -248,7 +248,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, from Norway, Dani, with “I Secretly Made a Viral Game”. Over sixty-six thousand comments. A video over forty-one minutes long, and people still stayed to watch. It got there in just one day."
+      "texto": "Silver medal, from Norway, Dani, with “I Secretly Made a Viral Game”. A video more than forty-one minutes long that drew more than sixty-six thousand comments in just one day. Impressive. But not enough for gold."
     },
     {
       "id": "c01",
@@ -256,7 +256,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most commented, from India, Red Chillies Entertainment, with a video posted four days ago. Over eighty-nine thousand comments. It was the fastest-growing video on this list: about one million views per hour. It also has over one hundred and eighteen million views."
+      "texto": "And here it is. The most commented video in the world is… again from India, Red Chillies Entertainment. More than eighty-nine thousand comments, and more than one hundred and eighteen million views. Two lists, two gold medals."
     },
     {
       "id": "l10",
@@ -264,7 +264,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. Next up, number ten, from United States, HTX Studio, with “We Made a Flying Hammer...”. Over four hundred and forty-nine thousand likes. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. It also has over seven point three million views.",
+      "texto": "And the final list: the ten most liked videos in the world. At number ten, from the United States, HTX Studio, with “We Made a Flying Hammer...”. More than four hundred and forty-nine thousand likes and the best engagement on this list: six out of every hundred viewers liked or commented.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -273,7 +273,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number nine, Mike Ritland Shorts, with “The WILDEST Story From The Seal Team.”. Over five hundred and ninety-one thousand likes. And get this: it's a channel with about ninety thousand subscribers, playing in the big leagues this week. It also has over fifteen million views."
+      "texto": "Number nine, Mike Ritland Shorts, with “The WILDEST Story From The Seal Team.”. More than five hundred and ninety-one thousand likes, from a channel of about ninety thousand subscribers."
     },
     {
       "id": "l08",
@@ -281,7 +281,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number eight, from Mexico, Fede Vigevani, with a video posted three days ago. Over six hundred and thirty-three thousand likes. It also has over twenty-three million views."
+      "texto": "At number eight, from Mexico, Fede Vigevani. More than six hundred and thirty-three thousand likes. That makes it three lists out of three for the Mexican creator."
     },
     {
       "id": "l07",
@@ -289,7 +289,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number seven, from Australia, GLITCH, with “Priorities.”. Over six hundred and forty-six thousand likes. A Short of just thirty-seven seconds. It also has over ten million views."
+      "texto": "Number seven, from Australia, GLITCH, with “Priorities.”. A thirty-seven-second Short with more than six hundred and forty-six thousand likes and more than ten million views."
     },
     {
       "id": "l06",
@@ -297,7 +297,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number six, from United States, SelfBuilt, with “Why do people build stone circles in the ocean?”. Over six hundred and fifty-six thousand likes. And get this: it's a channel with about one hundred and eighty thousand subscribers, playing in the big leagues this week. It also has over thirty million views."
+      "texto": "At number six, from the United States, SelfBuilt, with “Why do people build stone circles in the ocean?”. More than six hundred and fifty-six thousand likes and more than thirty million views."
     },
     {
       "id": "l05",
@@ -305,7 +305,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number five, from Norway, Who Built It?, with “You Can't Build This Animal”. Over six hundred and eighty-eight thousand likes. And get this: it's a channel with about forty-seven thousand subscribers, playing in the big leagues this week. It also has over nineteen million views."
+      "texto": "Number five, from Norway, Who Built It?, with “You Can't Build This Animal”. More than six hundred and eighty-eight thousand likes and more than nineteen million views, from a channel of about forty-seven thousand subscribers."
     },
     {
       "id": "l04",
@@ -313,7 +313,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number four, from India, Red Chillies Entertainment, with a video posted four days ago. Over eight hundred and four thousand likes. It was the fastest-growing video on this list: about one million views per hour. It also has over one hundred and eighteen million views."
+      "texto": "At number four, from India, Red Chillies Entertainment. More than eight hundred and four thousand likes. Gold in views, gold in comments… but not in likes. So who beat them? The podium will tell."
     },
     {
       "id": "l03",
@@ -321,7 +321,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Unhinged Moments TV, with “She Had Every Right to Scream”. Over eight hundred and thirty-six thousand likes. And get this: it's a channel with about twenty-five thousand subscribers, playing in the big leagues this week. A Short of just forty-five seconds."
+      "texto": "Bronze medal, Unhinged Moments TV, with “She Had Every Right to Scream”. More than eight hundred and thirty-six thousand likes, from a channel of about twenty-five thousand subscribers. A small channel on the world podium."
     },
     {
       "id": "l02",
@@ -329,7 +329,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, JLaservideo, with “Everything I Made In 2026”. Over one million likes. It also has over twenty million views."
+      "texto": "Silver medal, JLaservideo, with “Everything I Made In 2026”. More than one million likes and more than twenty million views. One million likes, and still not number one."
     },
     {
       "id": "l01",
@@ -337,13 +337,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most liked, from United Kingdom, Kevlar, with “Chipotle Bowl Ordering Hack”. Over one point one million likes. It also has over thirty-seven million views."
+      "texto": "Drum roll, please. The most liked video in the world this week is… from the United Kingdom, Kevlar, with “Chipotle Bowl Ordering Hack”. More than one point one million likes and more than thirty-seven million views. Bronze in views, gold in the hearts of the audience."
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And that wraps up this week's world tour. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell. A new Top 10 every Sunday. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "And that completes this week's world tour. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go and support the creators. Subscribe and hit the bell: a new Top 10 every Sunday. And a question for you: do you want a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show. Hashtag Top10RS. See you next Sunday.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": ""
