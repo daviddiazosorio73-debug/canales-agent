@@ -1,12 +1,12 @@
 # Metas de la premiación en vivo · Top 10 Redes Sociales
 
-Actualizado: 2026-12-19T15:24:27Z (UTC)
+Actualizado: 2026-12-20T01:24:24Z (UTC)
 
 | Meta | Hoy | Objetivo | Avance |
 |---|---|---|---|
 | Suscriptores (YouTube) | 10 | 1 000 000 | 0% |
-| Likes | 74 | 50 000 | 0% |
-| Comentarios | 23 | 500 000 | 0% |
+| Likes | 76 | 50 000 | 0% |
+| Comentarios | 26 | 500 000 | 0% |
 | #Top10RS en comentarios | 3 | 50 000 | 0% |
 | #PremiosTop10RS en comentarios | 8 | 50 000 | 0% |
 
