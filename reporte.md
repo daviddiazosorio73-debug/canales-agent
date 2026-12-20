@@ -1,7 +1,8 @@
-# Último reporte (2026-12-20 01:19 UTC)
+# Último reporte (2026-12-20 01:27 UTC)
 
 ## Subidos
-- top10-redes: 2026-12-20-en-short-top10-africa-views → https://youtu.be/5qOH7eFflZw
+- mayordom: 2026-12-20-es-short1-no-te-necesito: pistas de idioma listas para Studio → release «audios-extra-2026-S51»
+- mayordom: 2026-12-20-es-short1-no-te-necesito → https://youtu.be/kG2mpG7fnbo
 
 ## Fallos
 

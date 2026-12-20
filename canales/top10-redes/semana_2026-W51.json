@@ -10,12 +10,15 @@
  "en_lista": [
   "62nIOomNNNk",
   "t9WDN20MATw",
-  "T9V80mzj85w"
+  "T9V80mzj85w",
+  "jeGxtDwPlmQ"
  ],
  "enlazados": [
   "62nIOomNNNk>t9WDN20MATw",
   "t9WDN20MATw>fin",
   "t9WDN20MATw>T9V80mzj85w",
-  "T9V80mzj85w>fin"
+  "T9V80mzj85w>fin",
+  "T9V80mzj85w>jeGxtDwPlmQ",
+  "jeGxtDwPlmQ>fin"
  ]
 }
