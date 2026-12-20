@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "africa",
+  "fecha": "2026-12-20",
+  "tema": "Top 10 Africa · 2026-W51 · COMMENTS",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 COMMENTS",
+    "linea2": "AFRICA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "Who got 5K comments in 7 days? The most commented #1 in Africa 🏆 #shorts",
+    "descripcion": "The podium of the most commented videos in Africa this week.\n\nFull countdown, from 10 to 1: https://youtu.be/T9V80mzj85w\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T18:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Who got over 5 thousand comments in just seven days? The most commented video in Africa this week. Watch the podium until the end.",
+      "emocion": "gancho",
+      "texto_pantalla": "5K COMMENTS IN 7 DAYS?",
+      "video_id": "XJ9AgSGWLz8",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, روبلوكس حفلة بجامة في بيت صديقنا الجديد😰ولكن اللي صار…, by لانا و رورو, with over 4 thousand comments.",
+      "emocion": "agil",
+      "video_id": "TXoy9NSeQgc",
+      "puesto": 3,
+      "creador": "لانا و رورو",
+      "cifra": 4632,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, Papan, Jadi Mobil Sport? Begini Nasibnya Saat…, by Kalau Boleh Tau, with over 5 thousand comments.",
+      "emocion": "agil",
+      "video_id": "85BQI8WRayQ",
+      "puesto": 2,
+      "creador": "Kalau Boleh Tau",
+      "cifra": 5297,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: تحدي قلب فيلم كوميدي حرفياً😂🤦🏻‍♀️, by Ali w rehab علي و رحاب, with over 5 thousand comments.",
+      "emocion": "enfasis",
+      "video_id": "XJ9AgSGWLz8",
+      "puesto": 1,
+      "creador": "Ali w rehab علي و رحاب",
+      "cifra": 5619,
+      "categoria": "COMMENTS"
+    },
+    {
+      "id": "cierre",
+      "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "XJ9AgSGWLz8",
+      "solo_fondo": true
+    }
+  ]
+}
