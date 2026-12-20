@@ -13,7 +13,8 @@
   "62nIOomNNNk",
   "t9WDN20MATw",
   "T9V80mzj85w",
-  "jeGxtDwPlmQ"
+  "jeGxtDwPlmQ",
+  "nfQRBrke8IA"
  ],
  "enlazados": [
   "62nIOomNNNk>t9WDN20MATw",
@@ -21,6 +22,8 @@
   "t9WDN20MATw>T9V80mzj85w",
   "T9V80mzj85w>fin",
   "T9V80mzj85w>jeGxtDwPlmQ",
-  "jeGxtDwPlmQ>fin"
+  "jeGxtDwPlmQ>fin",
+  "jeGxtDwPlmQ>nfQRBrke8IA",
+  "nfQRBrke8IA>fin"
  ]
 }
