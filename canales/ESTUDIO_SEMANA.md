@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-20 17:59 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-20 18:02 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -32,11 +32,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| dom 13 | [Colesterol y espirulina: ¿qué tiene que ver tu análisis de s](https://youtu.be/zXXmB7p_-r4) | [fijar](https://studio.youtube.com/video/zXXmB7p_-r4/comments) | [editar](https://studio.youtube.com/video/zXXmB7p_-r4/edit) | [revisar](https://studio.youtube.com/video/zXXmB7p_-r4/translations) | sí |
-| mar 15 | [Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) | [fijar](https://studio.youtube.com/video/YjGL5F8BwIM/comments) | [editar](https://studio.youtube.com/video/YjGL5F8BwIM/edit) | — | sí |
+| mar 15 | [Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) | [fijar](https://studio.youtube.com/video/YjGL5F8BwIM/comments) | [editar](https://studio.youtube.com/video/YjGL5F8BwIM/edit) | [revisar](https://studio.youtube.com/video/YjGL5F8BwIM/translations) | sí |
 | vie 18 | [Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) | [fijar](https://studio.youtube.com/video/JMGsNpg4q1E/comments) | [editar](https://studio.youtube.com/video/JMGsNpg4q1E/edit) | — | sí |
+| dom 20 | [Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) | [fijar](https://studio.youtube.com/video/YJGfhIiKM6I/comments) | [editar](https://studio.youtube.com/video/YJGfhIiKM6I/edit) | — | sí |
 
-**Escuchar:** [largo: Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) · [Short: Espirulina y glucosa: lo que encontraron 35 ensayos #shorts](https://youtube.com/shorts/9PSYrcDkqBU)
+**Escuchar:** [largo: Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) · [Short: Espirulina y glucosa: lo que encontraron 35 ensayos #shorts](https://youtube.com/shorts/9PSYrcDkqBU)
 
 ## Salud por el buen comer
 
