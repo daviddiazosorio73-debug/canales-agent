@@ -1,8 +1,6 @@
-# Último reporte (2026-12-20 07:03 UTC)
+# Último reporte (2026-12-20 07:05 UTC)
 
 ## Subidos
+- parachique (espejo de escuela-sabatica-es): 2026-12-20-es-short1-jesus-en-toda-la-escritura → https://youtu.be/1qWhkEBCjWc
 
 ## Fallos
-
-## En pausa
-- Cuota diaria de YouTube agotada (cuota_B): espera hasta las 02:05 de Lima y sigue solo.
