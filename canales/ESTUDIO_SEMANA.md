@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-20 06:57 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-20 07:00 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,7 +13,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | jue 17 | [«Daré cuando me sobre»: ¿qué dice la Biblia sobre ofrendar c](https://youtu.be/QuW_bn_DkUM) | [fijar](https://studio.youtube.com/video/QuW_bn_DkUM/comments) | [editar](https://studio.youtube.com/video/QuW_bn_DkUM/edit) | — | — |
 | vie 18 | [Socios del evangelio: Filipenses 4:19 en su contexto | Mayor](https://youtu.be/ar2Ls1nvi54) | [fijar](https://studio.youtube.com/video/ar2Ls1nvi54/comments) | [editar](https://studio.youtube.com/video/ar2Ls1nvi54/edit) | — | — |
 
-**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: Jesús dijo qué tiene que pasar antes del fin. Tú puedes ser ](https://youtube.com/shorts/kJ2TNa7EYFg)
+**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: «No te necesito»: la frase que Pablo prohibió en la iglesia ](https://youtube.com/shorts/kG2mpG7fnbo)
 
 ## Top 10 Redes Sociales
 
@@ -31,7 +31,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 20 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/soUaPgFYDak) | [fijar](https://studio.youtube.com/video/soUaPgFYDak/comments) | [editar](https://studio.youtube.com/video/soUaPgFYDak/edit) | — | sí |
 | dom 20 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) | [fijar](https://studio.youtube.com/video/nfQRBrke8IA/comments) | [editar](https://studio.youtube.com/video/nfQRBrke8IA/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) · [Short: Who got 29M views in 7 days? The most viewed #1 in Africa 🏆 ](https://youtube.com/shorts/5qOH7eFflZw)
+**Escuchar:** [largo: Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) · [Short: Who got 37M views in 7 days? The most viewed #1 in Europe 🏆 ](https://youtube.com/shorts/yBAAq09PN_U)
 
 ## Cryptuline · Salud con ciencia
 
@@ -41,7 +41,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 15 | [Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) | [fijar](https://studio.youtube.com/video/YjGL5F8BwIM/comments) | [editar](https://studio.youtube.com/video/YjGL5F8BwIM/edit) | — | sí |
 | vie 18 | [Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) | [fijar](https://studio.youtube.com/video/JMGsNpg4q1E/comments) | [editar](https://studio.youtube.com/video/JMGsNpg4q1E/edit) | — | sí |
 
-**Escuchar:** [largo: Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) · [Short: Antes de probar espirulina: 3 preguntas para tu médico #shor](https://youtube.com/shorts/iZEm5v3uFkY)
+**Escuchar:** [largo: Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) · [Short: Dominio propio: ¿se compra en un frasco de espirulina? #shor](https://youtube.com/shorts/CZzKV1GruCU)
 
 ## Salud por el buen comer
 
@@ -76,7 +76,7 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | lun 14 | [¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) | [fijar](https://studio.youtube.com/video/ETLXhjUTee8/comments) | [editar](https://studio.youtube.com/video/ETLXhjUTee8/edit) | [revisar](https://studio.youtube.com/video/ETLXhjUTee8/translations) | — |
 
-**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: ¿Bitcoin es dinero? Lo que escribió el Banco Central del Per](https://youtube.com/shorts/6fU1x0tZSuI)
+**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: ¿Cuánto se perdió en estafas por internet en un año? 16 600 ](https://youtube.com/shorts/DUzTdK0azRk)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -84,5 +84,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 17 | [Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) | [fijar](https://studio.youtube.com/video/bWDhY8ToKzI/comments) | [editar](https://studio.youtube.com/video/bWDhY8ToKzI/edit) | [revisar](https://studio.youtube.com/video/bWDhY8ToKzI/translations) | — |
 
-**Escuchar:** [largo: Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) · [Short: Camión minero: la berma a media rueda y el cinturón que salv](https://youtube.com/shorts/QkLVbtRAy5I)
+**Escuchar:** [largo: Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) · [Short: ¿El operador del camión minero te ve? Puntos ciegos, según l](https://youtube.com/shorts/TjYa1GpZgII)
 
