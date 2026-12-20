@@ -35,7 +35,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-20T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Can the mining truck operator see you? Blind spots, according to MSHA #shorts",
+        "description": "In short: The MSHA recommends staying away from the blind spots of mobile equipment, knowing where others are, and communicating with them. Can the mining truck operator see you? Blind spots, according to MSHA 📚 Official sources:\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert Educational content: does not replace mandatory training or your company's procedures. Narration with synthesized voice. D. E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "O operador do caminhão de mineração consegue ver você? Pontos cegos, de acordo com a MSHA #shorts",
+        "description": "Resumindo: A MSHA recomenda ficar longe dos pontos cegos dos equipamentos móveis, saber onde as outras pessoas estão e se comunicar com elas. O operador do caminhão de mineração consegue ver você? Pontos cegos, de acordo com a MSHA 📚 Fontes oficiais:\n• MSHA, Alerta de Segurança para Acidentes com Veículos Motorizados de Transporte: https://www.msha.gov/powered-haulage-accidents-safety-alert Conteúdo educativo: não substitui os treinamentos obrigatórios nem os procedimentos da sua empresa. Narração com voz sintética. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "هل يراك سائق شاحنة التعدين؟ النقاط العمياء، وفقًا لإدارة السلامة والصحة في المناجم (MSHA) #shorts",
+        "description": "باختصار: توصي إدارة السلامة والصحة في المناجم (MSHA) بالابتعاد عن النقاط العمياء للمعدات المتنقلة ومعرفة أماكن وجود الآخرين والتواصل معهم. هل يراك سائق شاحنة التعدين؟ النقاط العمياء، وفقًا لإدارة السلامة والصحة في المناجم 📚 المصادر الرسمية:\n• إدارة السلامة والصحة في المناجم، تنبيه السلامة بشأن حوادث النقل الآلي: https://www.msha.gov/powered-haulage-accidents-safety-alert المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو المساهمة"
+      },
+      "zh-Hans": {
+        "title": "矿用卡车驾驶员能看到你吗？根据美国矿山安全与健康管理局（MSHA）的规定，盲区包括： #shorts",
+        "description": "总之：美国矿山安全与健康管理局 (MSHA) 建议远离移动设备的盲区，了解他人的位置并与他们进行沟通。矿用卡车驾驶员能看到您吗？根据美国矿山安全与健康管理局 (MSHA) 的规定，盲区📚 官方来源：\n• 美国矿山安全与健康管理局 (MSHA)，“动力运输事故安全警示”：https://www.msha.gov/powered-haulage-accidents-safety-alert 培训内容：不替代您所在公司的强制性培训或规程。 合成语音旁白。D. E. 五角大楼股份有限公司"
+      },
+      "ko": {
+        "title": "광산 트럭 운전자가 당신을 볼 수 있나요? MSHA에 따른 사각지대 #shorts",
+        "description": "요약: MSHA는 이동 장비의 사각지대에서 멀리 떨어져 있고 다른 사람들이 어디에 있는지 파악하고 그들과 소통할 것을 권장합니다. 광산 트럭 운전자가 당신을 볼 수 있나요? MSHA에 따른 사각지대 📚 공식 출처:\n• MSHA, 동력 운반 사고 안전 경보: https://www.msha.gov/powered-haulage-accidents-safety-alert 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다. 합성 음성 내레이션. D. E. 펜타곤 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "giant mining haul truck close up"
-      }
+      },
+      "texto_en": "You are a few meters away from a mining truck. Can the operator see you? Probably not.",
+      "texto_pt": "Você está a poucos metros de um caminhão de mineração. O operador está vendo você? Provavelmente não.",
+      "texto_ar": "أنت على بعد بضعة أمتار من شاحنة تعدين. هل يراك المشغل؟ على الأرجح لا.",
+      "texto_zh": "您距离一辆矿用卡车仅有几米远。操作员能看到你吗？可能看不到。",
+      "texto_ko": "귀하는 광산 트럭에서 몇 미터 거리에 있습니다. 운전자가 당신을 보고 있나요? 아마 아닐 것입니다."
     },
     {
       "id": "mensaje",
@@ -55,12 +82,24 @@
       "emocion": "agil",
       "visual": {
         "query": "open pit mine aerial view"
-      }
+      },
+      "texto_en": "In its alert on accidents involving haulage equipment, the MSHA, the U.S. Mine Safety and Health Administration, gives a clear instruction: Stay away from the blind spots of mobile equipment. And it adds: You must know where others are in the workplace and communicate with them. Large equipment has areas where a person or a truck simply disappears from the mirror. If you do not have visual or radio contact with the operator, do not approach. Educational content: this does not replace your company's mandatory training or procedures.",
+      "texto_pt": "A MSHA, agência de segurança em mineração dos Estados Unidos, em seu alerta sobre acidentes com equipamentos de transporte, dá uma instrução clara: fique longe dos pontos cegos dos equipamentos móveis. E acrescenta: você deve saber onde as outras pessoas estão no local de trabalho e se comunicar com elas. Um equipamento grande tem áreas onde uma pessoa ou um caminhão simplesmente desaparecem do espelho. Se você não tiver contato visual ou por rádio com o operador, não se aproxime. Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "تقدم إدارة السلامة والصحة في المناجم (MSHA)، وهي وكالة السلامة في المناجم في الولايات المتحدة، في تنبيهها بشأن الحوادث المتعلقة بمعدات النقل، تعليمة واضحة: ابتعد عن النقاط العمياء للمعدات المتنقلة. وتضيف: يجب أن تعرف أين يوجد الآخرون في مكان العمل وأن تتواصل معهم. تحتوي المعدات الكبيرة على مناطق تختفي فيها شخص أو شاحنة ببساطة من المرآة. إذا لم يكن لديك اتصال بصري أو عبر الراديو مع المشغل، فلا تقترب. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "美国矿山安全与健康管理局（MSHA）在其关于运输设备事故的警示中给出了明确的指示：远离移动设备的盲区。该机构还补充道：您必须知道工作场所中其他人的位置，并与他们进行沟通。大型设备存在一些区域，在这些区域，人员或卡车会从后视镜中消失。 如果您无法与操作员进行眼神或无线电联系，请勿靠近。培训内容：不能替代您所在公司的强制性培训或程序。",
+      "texto_ko": "미국 광산 안전청인 MSHA는 운반 장비 관련 사고에 대한 경고에서 명확한 지침을 제시합니다. 이동 장비의 사각지대에서 멀리 떨어져 있으라는 것입니다. 그리고 다음과 같이 덧붙입니다. 작업장에서 다른 사람들이 어디에 있는지 파악하고 그들과 소통해야 합니다. 대형 장비에는 사람이나 트럭이 거울에서 그냥 사라지는 사각지대가 있습니다. 작업자와 눈으로 또는 무전을 통해 연락이 닿지 않는 경우, 가까이 가지 마십시오. 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다."
     }
   ],
   "color_marca": [
     230,
     120,
     20
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
