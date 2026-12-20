@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "mundial",
+  "fecha": "2026-12-21",
+  "tema": "Top 10 the World · 2026-W51 · LIKES",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 LIKES",
+    "linea2": "THE WORLD",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "Who got 1M likes in 7 days? The most liked #1 in the world 🏆 #shorts",
+    "descripcion": "The podium of the most liked videos in the world this week.\n\nFull countdown, from 10 to 1: https://youtu.be/nfQRBrke8IA\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T12:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Who got over 1 million likes in just seven days? The most liked video in the world this week. Watch the podium until the end.",
+      "emocion": "gancho",
+      "texto_pantalla": "1M LIKES IN 7 DAYS?",
+      "video_id": "jbpvjzYxqO0",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, She Had Every Right to Scream 😭, by Unhinged Moments TV, with over 836 thousand likes.",
+      "emocion": "agil",
+      "video_id": "HBCfWLFE36A",
+      "puesto": 3,
+      "creador": "Unhinged Moments TV",
+      "cifra": 836121,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, Everything I Made In 2026, by JLaservideo, with over 1 million likes.",
+      "emocion": "agil",
+      "video_id": "79MN901IlXk",
+      "puesto": 2,
+      "creador": "JLaservideo",
+      "cifra": 1070592,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: Chipotle Bowl Ordering Hack 😳 @zackdfilms, by Kevlar, with over 1 million likes.",
+      "emocion": "enfasis",
+      "video_id": "jbpvjzYxqO0",
+      "puesto": 1,
+      "creador": "Kevlar",
+      "cifra": 1113871,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "cierre",
+      "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "jbpvjzYxqO0",
+      "solo_fondo": true
+    }
+  ]
+}

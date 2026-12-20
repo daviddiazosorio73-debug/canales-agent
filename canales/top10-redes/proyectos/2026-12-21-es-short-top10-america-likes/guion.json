@@ -1,0 +1,88 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "america",
+  "fecha": "2026-12-21",
+  "tema": "Top 10 América · 2026-W51 · LIKES",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 LIKES",
+    "linea2": "AMÉRICA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "¿Quién logró 656K likes en 7 días? El #1 con más likes de América 🏆 #shorts",
+    "descripcion": "El podio de los videos con más likes de América esta semana.\n\nConteo completo, del 10 al 1: https://youtu.be/soUaPgFYDak\n\nDatos de la API oficial de YouTube. Narración con voz sintética. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "videos virales",
+      "tendencias youtube",
+      "shorts",
+      "top 10 redes sociales"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Quién consiguió más de 656 mil likes en solo siete días? El video con más likes de América esta semana. Mira el podio hasta el final.",
+      "emocion": "gancho",
+      "texto_pantalla": "¿656K LIKES EN 7 DÍAS?",
+      "video_id": "IMxztbEh8dk",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "En el tercer lugar, We Made a Flying Hammer..., de HTX Studio, con más de 449 mil likes.",
+      "emocion": "agil",
+      "video_id": "-sM4f4-KDZ0",
+      "puesto": 3,
+      "creador": "HTX Studio",
+      "cifra": 449765,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p2",
+      "texto": "En el segundo lugar, JUGAMOS EL PRIMER JUEGO DE ROXY, de Fede Vigevani, con más de 633 mil likes.",
+      "emocion": "agil",
+      "video_id": "BTKSfwDOd0A",
+      "puesto": 2,
+      "creador": "Fede Vigevani",
+      "cifra": 633910,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p1",
+      "texto": "Y el número uno: Why do people build stone circles in the ocean?, de SelfBuilt, con más de 656 mil likes.",
+      "emocion": "enfasis",
+      "video_id": "IMxztbEh8dk",
+      "puesto": 1,
+      "creador": "SelfBuilt",
+      "cifra": 656249,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "cierre",
+      "texto": "¿Merecía ganar? Comenta quién debió ser el número uno. El conteo completo, del diez al uno, está en la descripción. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "IMxztbEh8dk",
+      "solo_fondo": true
+    }
+  ]
+}

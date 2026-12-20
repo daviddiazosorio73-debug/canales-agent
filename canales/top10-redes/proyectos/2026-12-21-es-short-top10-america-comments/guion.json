@@ -1,0 +1,88 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "america",
+  "fecha": "2026-12-21",
+  "tema": "Top 10 América · 2026-W51 · COMENTARIOS",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 COMENTARIOS",
+    "linea2": "AMÉRICA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "¿Quién logró 50K comentarios en 7 días? El #1 más comentado de América 🏆 #shorts",
+    "descripcion": "El podio de los videos más comentado de América esta semana.\n\nConteo completo, del 10 al 1: https://youtu.be/soUaPgFYDak\n\nDatos de la API oficial de YouTube. Narración con voz sintética. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "videos virales",
+      "tendencias youtube",
+      "shorts",
+      "top 10 redes sociales"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Quién consiguió más de 50 mil comentarios en solo siete días? El video más comentado de América esta semana. Mira el podio hasta el final.",
+      "emocion": "gancho",
+      "texto_pantalla": "¿50K COMENTARIOS EN 7 DÍAS?",
+      "video_id": "BTKSfwDOd0A",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "En el tercer lugar, skibidi toilet 83 (full episode), de skibidi, con más de 21 mil comentarios.",
+      "emocion": "agil",
+      "video_id": "VPlMOXbyJ5c",
+      "puesto": 3,
+      "creador": "skibidi",
+      "cifra": 21093,
+      "categoria": "COMENTARIOS"
+    },
+    {
+      "id": "p2",
+      "texto": "En el segundo lugar, The Lord of the Rings: The Hunt for Gollum | Official…, de Warner Bros., con más de 23 mil comentarios.",
+      "emocion": "agil",
+      "video_id": "xzusELQ8lJU",
+      "puesto": 2,
+      "creador": "Warner Bros.",
+      "cifra": 23719,
+      "categoria": "COMENTARIOS"
+    },
+    {
+      "id": "p1",
+      "texto": "Y el número uno: JUGAMOS EL PRIMER JUEGO DE ROXY, de Fede Vigevani, con más de 50 mil comentarios.",
+      "emocion": "enfasis",
+      "video_id": "BTKSfwDOd0A",
+      "puesto": 1,
+      "creador": "Fede Vigevani",
+      "cifra": 50668,
+      "categoria": "COMENTARIOS"
+    },
+    {
+      "id": "cierre",
+      "texto": "¿Merecía ganar? Comenta quién debió ser el número uno. El conteo completo, del diez al uno, está en la descripción. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "BTKSfwDOd0A",
+      "solo_fondo": true
+    }
+  ]
+}
