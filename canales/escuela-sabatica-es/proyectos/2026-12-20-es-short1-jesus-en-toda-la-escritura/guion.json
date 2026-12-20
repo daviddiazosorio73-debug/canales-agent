@@ -49,7 +49,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-20T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Where does Jesus appear in the Old Testament? 📜 #shorts",
+        "description": "In Luke 24:27, Jesus, beginning with Moses and all the Prophets, explained to them what was said in all the Scriptures concerning himself: Biblical prophecy exalts Christ. Luke 24:27, 32; Genesis 3:15; Isaiah 53 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Onde Jesus aparece no Antigo Testamento? 📜 #shorts",
+        "description": "Em Lucas 24:27, Jesus, começando por Moisés e por todos os profetas, explicou em todas as Escrituras o que se referia a Ele: a profecia bíblica exalta a Cristo. Lucas 24:27, 32; Gênesis 3:15; Isaías 53 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "أين يظهر يسوع في العهد القديم؟ 📜 #shorts",
+        "description": "في إنجيل لوقا 24: 27، بدأ يسوع من موسى وجميع الأنبياء، وشرح لهم في جميع الكتب ما يشير إليه: النبوءة الكتابية تمجّد المسيح. لوقا 24: 27، 32؛ سفر التكوين 3: 15؛ إشعياء 53 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "耶稣在旧约中在哪里出现？📜 #shorts",
+        "description": "在《路加福音》24:27中，耶稣从摩西和众先知开始，向他们讲解了所有经文中与他有关的内容：圣经的预言尊崇基督。路加福音 24:27、32；创世记 3:15；以赛亚书 53 章。订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "예수님은 구약성경에 어디에 등장하시나요? 📜 #shorts",
+        "description": "누가복음 24장 27절에서 예수님께서는 모세와 모든 선지자로부터 시작하여 모든 성경에서 그분에 관한 말씀을 설명하셨습니다. 성경의 예언은 그리스도를 높입니다. 누가복음 24:27, 32; 창세기 3:15; 이사야 53장 1분 안식일학교를 더 보려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient dirt road at sunset"
-      }
+      },
+      "texto_en": "Jesus said that the entire Old Testament spoke of him. Where?",
+      "texto_pt": "Jesus disse que todo o Antigo Testamento falava sobre Ele. Onde?",
+      "texto_ar": "قال يسوع إن العهد القديم كله يتحدث عنه. أين؟",
+      "texto_zh": "耶稣说，整本旧约都在谈论他。在哪里？",
+      "texto_ko": "예수님께서는 구약 전체가 자신에 대해 말하고 있다고 하셨습니다. 어디에서요?"
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "open old scroll candlelight"
-      }
+      },
+      "texto_en": "Today, Lesson 13 says: Prophecy exalts Christ. In Luke 24, the risen Jesus walks with two sad disciples on the road to Emmaus. And beginning with Moses and all the Prophets, he interpreted to them in all the Scriptures the things concerning himself. The promise of Genesis 3, the Passover lamb, the suffering servant of Isaiah 53: everything pointed to him. Afterward, the two said that their hearts burned within them as he opened the Scriptures to them. Prophecy is not a riddle about the future: it is a portrait of Jesus. Comment on “Emmaus.”",
+      "texto_pt": "Hoje, a lição treze diz: a profecia exalta a Cristo. Em Lucas 24, Jesus ressuscitado caminha com dois discípulos tristes em direção a Emaús. E, começando por Moisés e seguindo por todos os profetas, Ele lhes explicou em todas as Escrituras o que se referia a Ele. A promessa de Gênesis 3, o cordeiro pascal, o servo sofredor de Isaías 53: tudo apontava para Ele. Depois, os dois disseram que seus corações ardiam enquanto Ele lhes explicava as Escrituras. A profecia não é um enigma do futuro: é um retrato de Jesus. Comente \"Emaús\".",
+      "texto_ar": "يقول الدرس الثالث عشر اليوم: النبوءة تمجد المسيح. في إنجيل لوقا الإصحاح الرابع والعشرين، يسير يسوع القائم من الأموات مع اثنين من التلاميذ الحزينين متجهًا إلى عمواس. وابتدأ من موسى ومن جميع الأنبياء فسرّ لهم في جميع الكتب الأمور المختصة به. وعد سفر التكوين الإصحاح الثالث، وحمل الفصح، والعبد المتألم في سفر إشعياء الإصحاح الثالث والخمسين: كل شيء كان يشير إليه. بعد ذلك، قال الاثنان إن قلوبهما كانت تحترق بينما كان يفسر لهما الكتب المقدسة. النبوءة ليست لغزًا عن المستقبل: إنها صورة ليسوع. علّق على \"عمواس\".",
+      "texto_zh": "今天的第十三课说：预言尊崇基督。在路加福音第二十四章中，复活的耶稣与两位忧郁的门徒一同走向以马忤斯。于是，祂从摩西和众先知起，凡经上所指着祂的话都给他们讲解了。创世记第三章的应许、逾越节的羔羊、以赛亚书第五十三章受苦的仆人：这一切都指向祂。 后来，他们两人都说，当祂向他们讲解圣经时，他们的心火热起来。预言不是对未来的谜语：它是耶稣的肖像。请评论“以马忤斯”。",
+      "texto_ko": "오늘 열세 번째 수업의 주제는 '예언은 그리스도를 높인다'입니다. 누가복음 24장에서는 부활하신 예수님께서 슬퍼하는 두 제자와 함께 엠마오로 가십니다. 그리고 모세와 모든 선지자로부터 시작하여 모든 성경에서 그분에 대해 언급된 것을 그들에게 설명하셨습니다. 창세기 3장의 약속, 유월절 어린양, 이사야 53장의 고난받는 종: 모든 것이 그분을 가리켰습니다. 그 후 두 사람은 그분이 성경을 열어 주실 때 그들의 마음이 불탔다고 말했습니다. 예언은 미래에 대한 수수께끼가 아니라 예수님의 초상화입니다. \"엠마오\"에 대해 이야기해 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
