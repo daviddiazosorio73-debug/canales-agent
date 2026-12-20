@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-20T11:00:00Z",
   "siguiente_parada": "el mundo",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-20T06:48:44Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -79,7 +79,7 @@
       "id": "apertura",
       "capitulo": "Apertura",
       "emocion": "gancho",
-      "texto": "Esta semana, en América, millones de personas vieron, comentaron y compartieron sin parar. Entre los treinta videos de este conteo suman más de cuatrocientos treinta y nueve millones de vistas. Pero solo uno se quedó con el número uno. Bienvenidos a Top 10 Redes Sociales, edición América. Hoy, los diez videos más vistos, los diez más comentados y los diez con más likes de la semana. Quédate hasta el final, porque el número uno no lo vas a adivinar.",
+      "texto": "Treinta videos, más de cuatrocientos treinta y nueve millones de vistas, y una sola pregunta: ¿quién se quedó con el número uno de América esta semana? Muy buenos días. Esto es Top 10 Redes Sociales, edición América, semana cincuenta y uno. Hoy repasamos los diez videos más vistos, los diez más comentados y los diez con más likes del continente. Hay sorpresas: canales pequeños que jugaron en las grandes ligas, un creador mexicano que aparece una y otra vez, y un número uno que nadie vio venir. Quédate hasta el final.",
       "tarjeta": {
         "titulo": "TOP 10 · AMÉRICA",
         "sub": "Semana 51"
@@ -89,7 +89,7 @@
       "id": "reglas",
       "capitulo": "Cómo contamos",
       "emocion": "agil",
-      "texto": "Las reglas, rápido y claro. Solo entran videos publicados en los últimos siete días que fueron tendencia en América. Un solo video por creador en cada lista. La música y las noticias tienen su propio espacio. Todas las cifras salen de la API oficial de YouTube, con corte cada sábado a las once y cincuenta y nueve de la noche, hora local de cada continente. Empecemos.",
+      "texto": "Primero, las reglas del juego. Solo entran videos publicados en los últimos siete días que fueron tendencia en América. Un solo video por creador en cada lista. La música y las noticias tienen su propio espacio. Todas las cifras salen de la API oficial de YouTube, y el corte es semanal: cada sábado a las once y cincuenta y nueve de la noche, hora local de cada continente. Con eso claro, arrancamos.",
       "tarjeta": {
         "titulo": "LAS REGLAS",
         "sub": "YouTube API · 7 días"
@@ -101,7 +101,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Empezamos con los diez videos más vistos. En el puesto diez, Daniel in Seoul, con un video publicado hace tres días. Más de catorce millones de vistas. Y ojo: es un canal de unos once mil suscriptores que esta semana jugó en las grandes ligas. Un Short de apenas diecinueve segundos.",
+      "texto": "Abrimos con los diez videos más vistos. En el puesto diez, Daniel in Seoul. Un Short de apenas diecinueve segundos, publicado hace tres días, que ya pasa los catorce millones de vistas. Y atención: es un canal de unos once mil suscriptores. Esta semana jugó en las grandes ligas.",
       "capitulo": "Top 10 más vistos"
     },
     {
@@ -110,7 +110,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "En la posición número nueve, Valeria Kokur, con un video publicado hace cinco días. Más de catorce millones de vistas. Y ojo: es un canal de unos diez mil suscriptores que esta semana jugó en las grandes ligas. Un Short de apenas quince segundos."
+      "texto": "Puesto nueve: Valeria Kokur. Otro Short, de quince segundos, publicado hace cinco días. Más de catorce millones de vistas para un canal de apenas diez mil suscriptores. La historia de los pequeños gigantes sigue."
     },
     {
       "id": "v08",
@@ -118,7 +118,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Puesto ocho, Sumaya Ghibli , con un video publicado hace cuatro días. Más de quince millones de vistas. Y ojo: es un canal de unos trece mil suscriptores que esta semana jugó en las grandes ligas. Un Short de apenas veintidós segundos."
+      "texto": "En el puesto ocho, Sumaya Ghibli. Veintidós segundos, cuatro días en línea y más de quince millones de vistas. Un canal de unos trece mil suscriptores. Tres pequeños, tres golpes de autoridad."
     },
     {
       "id": "v07",
@@ -126,7 +126,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Llegamos al puesto siete, desde Estados Unidos, History Seeker, con un video publicado hace tres días. Más de quince millones de vistas. Un Short de apenas ocho segundos. Además suma más de cuatro mil comentarios."
+      "texto": "Subimos al puesto siete, y viajamos a Estados Unidos. History Seeker, con un Short de solo ocho segundos. Ocho segundos que suman más de quince millones de vistas y más de cuatro mil comentarios en tres días."
     },
     {
       "id": "v06",
@@ -134,7 +134,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Ahora, el número seis, desde Estados Unidos, Warner Bros., con un video publicado hace cinco días. Más de dieciocho millones de vistas. Además suma más de veintitrés mil comentarios."
+      "texto": "Puesto seis, y llega un peso pesado de Hollywood. Desde Estados Unidos, Warner Bros., con el avance oficial de una nueva película de El Señor de los Anillos. Más de dieciocho millones de vistas y más de veintitrés mil comentarios en cinco días. Guarden ese nombre: lo vamos a volver a escuchar."
     },
     {
       "id": "v05",
@@ -142,7 +142,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Puesto cinco, desde Estados Unidos, Speed McQueen, con un video publicado hace cinco días. Más de veinte millones de vistas. Además suma más de mil comentarios."
+      "texto": "En el puesto cinco, desde Estados Unidos, Speed McQueen. Un video publicado hace cinco días que ya supera los veinte millones de vistas y los mil comentarios."
     },
     {
       "id": "v04",
@@ -150,7 +150,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Llegamos al puesto cuatro, Kalau Boleh Tau, con un video publicado hace cinco días. Más de veintiuno millones de vistas. Y ojo: es un canal de unos ciento treinta mil suscriptores que esta semana jugó en las grandes ligas. Además suma más de cinco mil comentarios."
+      "texto": "Entramos a la zona caliente. Puesto cuatro: Kalau Boleh Tau, un canal de unos ciento treinta mil suscriptores. Su video, publicado hace cinco días, pasa los veintiún millones de vistas y los cinco mil comentarios. Y ahora sí, se viene el podio."
     },
     {
       "id": "v03",
@@ -158,7 +158,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Medalla de bronce, desde México, Fede Vigevani, con «Jugamos el primer juego de roxy». Más de veintitrés millones de vistas. Fue el que más rápido creció de esta lista: cerca de trescientos diez mil vistas por hora. Tiene la mejor tasa de interacción de esta lista: tres de cada cien personas dieron like o comentaron.",
+      "texto": "Medalla de bronce, desde México: Fede Vigevani, con «Jugamos el primer juego de roxy». Más de veintitrés millones de vistas. Fue el que más rápido creció de toda la lista: cerca de trescientas diez mil vistas por hora. Y tiene la mejor interacción: tres de cada cien personas dieron like o comentaron. Atentos a este nombre.",
       "capitulo": "El podio"
     },
     {
@@ -167,7 +167,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Medalla de plata, معلومات طبية, con un video publicado hace cinco días. Más de veintitrés millones de vistas. Y ojo: es un canal de unos treinta y cinco mil suscriptores que esta semana jugó en las grandes ligas. Además suma cuatrocientos sesenta y dos comentarios."
+      "texto": "Medalla de plata, y aquí la diferencia con el bronce es mínima. Un canal en árabe de divulgación médica, de unos treinta y cinco mil suscriptores, con un video publicado hace cinco días. Más de veintitrés millones de vistas. Un canal pequeño, a un paso de la cima."
     },
     {
       "id": "v01",
@@ -175,7 +175,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "Redoble de tambores. El número uno de los más vistos, desde Estados Unidos, SelfBuilt, con un video publicado hace seis días. Más de treinta millones de vistas. Y ojo: es un canal de unos ciento ochenta mil suscriptores que esta semana jugó en las grandes ligas. Además suma más de mil comentarios."
+      "texto": "Redoble de tambores. El número uno de los más vistos en América es… desde Estados Unidos, SelfBuilt. Un canal de unos ciento ochenta mil suscriptores, con un video publicado hace seis días que supera los treinta millones de vistas. Siete millones por encima de la plata. Un dominio total."
     },
     {
       "id": "c10",
@@ -183,7 +183,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Pasamos a la conversación: los diez videos más comentados. Llegamos al puesto diez, Kalau Boleh Tau, con un video publicado hace cinco días. Más de cinco mil comentarios. Y ojo: es un canal de unos ciento treinta mil suscriptores que esta semana jugó en las grandes ligas. Además suma más de veintiuno millones de vistas.",
+      "texto": "Cambiamos de lista. Ahora, la conversación: los diez videos más comentados. En el puesto diez repite Kalau Boleh Tau, con más de cinco mil comentarios y más de veintiún millones de vistas. Un canal de unos ciento treinta mil suscriptores que también hizo hablar a su audiencia.",
       "capitulo": "Top 10 más comentados"
     },
     {
@@ -192,7 +192,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En el puesto nueve, desde Estados Unidos, Genshin Impact, con un video publicado hace seis días. Más de cinco mil comentarios. Tiene la mejor tasa de interacción de esta lista: siete de cada cien personas dieron like o comentaron. Además suma más de uno coma cuatro millones de vistas."
+      "texto": "Puesto nueve, desde Estados Unidos, Genshin Impact. Un video publicado hace seis días con más de cinco mil comentarios y más de un millón cuatrocientas mil vistas. Ojo a este dato: tiene la mejor interacción de la lista, siete de cada cien personas dieron like o comentaron."
     },
     {
       "id": "c08",
@@ -200,7 +200,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En el puesto ocho, desde Estados Unidos, Marvel Entertainment, con un video publicado hace cinco días. Más de seis mil comentarios. Además suma más de cuatro coma cuatro millones de vistas."
+      "texto": "En el puesto ocho, desde Estados Unidos, Marvel Entertainment. Más de seis mil comentarios y más de cuatro millones cuatrocientas mil vistas en cinco días."
     },
     {
       "id": "c07",
@@ -208,7 +208,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Llegamos al puesto siete, desde Estados Unidos, GothamChess, con un video publicado hace seis días. Más de siete mil comentarios. Un video de más de treinta minutos, y aun así la gente se quedó a verlo. Además suma más de cuatro coma ocho millones de vistas."
+      "texto": "Puesto siete, desde Estados Unidos, GothamChess. Un video de más de treinta minutos, y aun así la gente se quedó a verlo y a opinar: más de siete mil comentarios y más de cuatro millones ochocientas mil vistas en seis días."
     },
     {
       "id": "c06",
@@ -216,7 +216,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Puesto seis, desde México, FedeGames, con «Buscando a los payasos en mi casa!». Más de ocho mil comentarios. Lo logró en apenas dos días. Además suma más de diez millones de vistas."
+      "texto": "En el puesto seis, desde México, FedeGames, con «Buscando a los payasos en mi casa!». Más de ocho mil comentarios y más de diez millones de vistas, en apenas dos días."
     },
     {
       "id": "c05",
@@ -224,7 +224,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Llegamos al puesto cinco, desde Estados Unidos, High Speed Dining, con un video publicado hace cuatro días. Más de once mil comentarios. Y ojo: es un canal de unos ciento ochenta mil suscriptores que esta semana jugó en las grandes ligas. Un Short de apenas treinta y ocho segundos."
+      "texto": "Puesto cinco, desde Estados Unidos, High Speed Dining. Un Short de treinta y ocho segundos que generó más de once mil comentarios. Un canal de unos ciento ochenta mil suscriptores que puso a debatir a miles."
     },
     {
       "id": "c04",
@@ -232,7 +232,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En la posición número cuatro, desde Estados Unidos, The Navage Patch, con un video publicado hace cinco días. Más de quince mil comentarios. Además suma más de siete coma cinco millones de vistas."
+      "texto": "En el puesto cuatro, desde Estados Unidos, The Navage Patch. Más de quince mil comentarios y más de siete millones quinientas mil vistas en cinco días. Y se acerca el podio de la conversación."
     },
     {
       "id": "c03",
@@ -240,7 +240,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Medalla de bronce, desde Estados Unidos, skibidi, con un video publicado hace un día. Más de veintiuno mil comentarios. Lo logró en apenas un día. Además suma más de cinco coma dos millones de vistas."
+      "texto": "Medalla de bronce, desde Estados Unidos, skibidi. Más de veintiún mil comentarios y más de cinco millones doscientas mil vistas… en apenas un día. Velocidad pura."
     },
     {
       "id": "c02",
@@ -248,7 +248,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Medalla de plata, desde Estados Unidos, Warner Bros., con un video publicado hace cinco días. Más de veintitrés mil comentarios. Además suma más de dieciocho millones de vistas."
+      "texto": "Medalla de plata, y vuelve ese nombre que les pedí guardar: Warner Bros., desde Estados Unidos, con más de veintitrés mil comentarios y más de dieciocho millones de vistas. Pero alguien los superó, y por mucho."
     },
     {
       "id": "c01",
@@ -256,7 +256,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Redoble de tambores. El número uno de los más comentados, desde México, Fede Vigevani, con «Jugamos el primer juego de roxy». Más de cincuenta mil comentarios. Fue el que más rápido creció de esta lista: cerca de trescientos diez mil vistas por hora. Además suma más de veintitrés millones de vistas."
+      "texto": "Redoble de tambores. El número uno de los más comentados es… desde México, Fede Vigevani, con «Jugamos el primer juego de roxy». Más de cincuenta mil comentarios. Más del doble que la plata. Bronce en vistas, oro en conversación."
     },
     {
       "id": "l10",
@@ -264,7 +264,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Y la última lista: los diez videos con más likes. Llegamos al puesto diez, Jesse Moncur, con un video publicado hace cinco días. Más de doscientos sesenta y ocho mil likes. Un Short de apenas cincuenta y ocho segundos. Además suma más de doce millones de vistas.",
+      "texto": "Y llegamos a la última lista: los diez videos con más likes. En el puesto diez, Jesse Moncur. Un Short de cincuenta y ocho segundos con más de doscientos sesenta y ocho mil likes y más de doce millones de vistas en cinco días.",
       "capitulo": "Top 10 con más likes"
     },
     {
@@ -273,7 +273,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Ahora, el número nueve, desde Brasil, Enaldinho, con un video publicado hace tres días. Más de doscientos noventa y tres mil likes. Un Short de apenas veintiséis segundos. Además suma más de nueve coma tres millones de vistas."
+      "texto": "Puesto nueve, desde Brasil, Enaldinho. Un Short de veintiséis segundos, publicado hace tres días: más de doscientos noventa y tres mil likes y más de nueve millones trescientas mil vistas."
     },
     {
       "id": "l08",
@@ -281,7 +281,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En la posición número ocho, desde Ecuador, shirusekaii, con un video publicado hace dos días. Más de trescientos treinta y ocho mil likes. Y ojo: es un canal de unos sesenta y seis mil suscriptores que esta semana jugó en las grandes ligas. Lo logró en apenas dos días."
+      "texto": "En el puesto ocho, desde Ecuador, shirusekaii. Un canal de unos sesenta y seis mil suscriptores que en apenas dos días reunió más de trescientos treinta y ocho mil likes."
     },
     {
       "id": "l07",
@@ -289,7 +289,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En la posición número siete, desde Estados Unidos, Fineas Jackson, con un video publicado hace cinco días. Más de trescientos cuarenta y tres mil likes. Además suma más de siete coma uno millones de vistas."
+      "texto": "Puesto siete, desde Estados Unidos, Fineas Jackson. Más de trescientos cuarenta y tres mil likes y más de siete millones cien mil vistas en cinco días."
     },
     {
       "id": "l06",
@@ -297,7 +297,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Puesto seis, desde Brasil, MAT, con un video publicado hace seis días. Más de trescientos cuarenta y tres mil likes. Un Short de apenas cincuenta y cuatro segundos. Además suma más de seis millones de vistas."
+      "texto": "En el puesto seis, desde Brasil, MAT. Un Short de cincuenta y cuatro segundos con más de trescientos cuarenta y tres mil likes y más de seis millones de vistas. Empate técnico con el siete."
     },
     {
       "id": "l05",
@@ -305,7 +305,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Puesto cinco, desde Estados Unidos, Warner Bros., con un video publicado hace cinco días. Más de trescientos cuarenta y nueve mil likes. Además suma más de dieciocho millones de vistas."
+      "texto": "Puesto cinco, desde Estados Unidos, Warner Bros., presente en las tres listas de esta semana. Más de trescientos cuarenta y nueve mil likes."
     },
     {
       "id": "l04",
@@ -313,7 +313,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "En la posición número cuatro, desde Estados Unidos, The Navage Patch, con un video publicado hace cinco días. Más de trescientos ochenta y siete mil likes. Además suma más de siete coma cinco millones de vistas."
+      "texto": "En el puesto cuatro, también en las tres listas, The Navage Patch, desde Estados Unidos. Más de trescientos ochenta y siete mil likes. Y ahora, el último podio de la semana."
     },
     {
       "id": "l03",
@@ -321,7 +321,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Medalla de bronce, desde Estados Unidos, HTX Studio, con un video publicado hace tres días. Más de cuatrocientos cuarenta y nueve mil likes. Tiene la mejor tasa de interacción de esta lista: seis de cada cien personas dieron like o comentaron. Además suma más de siete coma tres millones de vistas."
+      "texto": "Medalla de bronce, desde Estados Unidos, HTX Studio. Más de cuatrocientos cuarenta y nueve mil likes y más de siete millones trescientas mil vistas en tres días. Y la mejor interacción de la lista: seis de cada cien personas dieron like o comentaron."
     },
     {
       "id": "l02",
@@ -329,7 +329,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Medalla de plata, desde México, Fede Vigevani, con «Jugamos el primer juego de roxy». Más de seiscientos treinta y tres mil likes. Fue el que más rápido creció de esta lista: cerca de trescientos diez mil vistas por hora. Además suma más de veintitrés millones de vistas."
+      "texto": "Medalla de plata, desde México, Fede Vigevani, con «Jugamos el primer juego de roxy». Más de seiscientos treinta y tres mil likes. Bronce, oro y ahora plata: el creador de la semana en América. Pero el oro se le escapó por muy poco."
     },
     {
       "id": "l01",
@@ -337,13 +337,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Y ahora sí, el número uno en likes, desde Estados Unidos, SelfBuilt, con un video publicado hace seis días. Más de seiscientos cincuenta y seis mil likes. Y ojo: es un canal de unos ciento ochenta mil suscriptores que esta semana jugó en las grandes ligas. Además suma más de treinta millones de vistas."
+      "texto": "Y ahora sí. El número uno en likes de América es… desde Estados Unidos, SelfBuilt. Más de seiscientos cincuenta y seis mil likes, y más de treinta millones de vistas. Doble corona: el más visto y el más querido de la semana."
     },
     {
       "id": "cierre",
       "capitulo": "Cierre",
       "emocion": "calido",
-      "texto": "Y aquí no termina la vuelta al mundo. La siguiente parada es el mundo: el enlace está en la descripción y en la lista de reproducción. Ahora te toca a ti: ¿qué video debió estar en este conteo? Escríbelo en los comentarios con el hashtag Top10RS. Todos los enlaces a los videos originales están en la descripción: ve y apoya a los creadores. Suscríbete y activa la campana: así te enteras primero de los ganadores de América cada domingo. Y atento, porque los tres primeros de cada lista pasan al ranking mundial. La próxima semana, ese video podría ser el tuyo. Y una pregunta para ti: ¿quieres que hagamos una premiación real para los ganadores del Top 10? Si la quieres, escribe en los comentarios el hashtag Premios Top 10 RS, todo junto. Al llegar a mil suscriptores, o a cincuenta mil votos con ese hashtag, lo que llegue primero, iniciamos la premiación en vivo: un programa especial de premiación.",
+      "texto": "Así cerramos la edición América. Pero la vuelta al mundo no termina aquí: la siguiente parada es el mundo. El enlace está en la descripción y en la lista de reproducción. Ahora te toca a ti: ¿qué video debió estar en este conteo? Escríbelo en los comentarios con el hashtag Top10RS. Todos los enlaces a los videos originales están en la descripción: ve y apoya a los creadores. Suscríbete y activa la campana para conocer primero a los ganadores de América cada domingo. Y recuerda: los tres primeros de cada lista pasan al ranking mundial. La próxima semana, ese video podría ser el tuyo. Y una pregunta para ti: ¿quieres una premiación real para los ganadores del Top 10? Si la quieres, escribe en los comentarios el hashtag Premios Top 10 RS, todo junto. Al llegar a mil suscriptores, o a cincuenta mil votos con ese hashtag, lo que llegue primero, iniciamos la premiación en vivo: un programa especial de premiación. Hashtag Top10RS. Nos vemos el próximo domingo.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ el mundo"
