@@ -39,7 +39,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-20T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "How much was lost to online scams in one year? $16.6 billion #shorts",
+        "description": "In summary: The FBI's 2024 IC3 report recorded 859,532 complaints and $16.6 billion in losses (33% more than in 2023); complaints involving cryptocurrencies totaled more than $9.3 billion. How much was lost to internet scams in one year? $16.6 billion 📚 Official sources:\n• FBI, IC3, Internet Crime Report 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• FBI, press release of April 23, 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report Educational content; not financial or legal advice. Narration with synthetic voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "Quanto foi perdido em golpes na Internet em um ano? US$ 16,6 bilhões #shorts",
+        "description": "Resumindo: O relatório IC3 2024 do FBI registrou 859.532 denúncias e US$ 16,6 bilhões em perdas (33% a mais do que em 2023); as denúncias envolvendo criptomoedas totalizaram mais de US$ 9,3 bilhões. Quanto foi perdido em golpes na Internet em um ano? US$ 16,6 bilhões 📚 Fontes oficiais:\n• FBI, IC3, Relatório de Crimes na Internet de 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• FBI, comunicado de imprensa de 23 de abril de 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report Conteúdo educativo; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com lei e sem fumaça."
+      },
+      "ar": {
+        "title": "كم تم خسارته في عمليات الاحتيال عبر الإنترنت خلال عام واحد؟ 16.6 مليار دولار #shorts",
+        "description": "باختصار: سجل تقرير مركز شكاوى الجرائم عبر الإنترنت (IC3) لعام 2024 الصادر عن مكتب التحقيقات الفيدرالي (FBI) 859,532 بلاغًا وخسائر بقيمة 16.6 مليار دولار (بزيادة 33% عن عام 2023)؛ وبلغت البلاغات المتعلقة بالعملات المشفرة أكثر من 9.3 مليار دولار. كم تم خسارته في عمليات الاحتيال عبر الإنترنت خلال عام واحد؟ 16.6 مليار دولار 📚 المصادر الرسمية:\n• مكتب التحقيقات الفيدرالي، مركز شكاوى جرائم الإنترنت، تقرير جرائم الإنترنت لعام 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• مكتب التحقيقات الفيدرالي، بيان صحفي بتاريخ 23 أبريل 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report محتوى تثقيفي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · العملات المشفرة وفقًا للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "一年内因网络诈骗损失了多少钱？166 亿美元 #shorts",
+        "description": "综上所述：美国联邦调查局 (FBI) 的 2024 年 IC3 报告记录了 859,532 起举报和 166 亿美元的损失（比 2023 年增加 33%）；涉及加密货币的举报总额超过 93 亿美元。一年内因网络诈骗损失了多少钱？166 亿美元 📚 官方来源：\n• 美国联邦调查局、互联网犯罪投诉中心（IC3）、2024 年互联网犯罪报告：https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• 美国联邦调查局，2025 年 4 月 23 日新闻稿：https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report 教育性内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "1년 동안 인터넷 사기로 인해 얼마의 손실이 발생했나요? 166억 달러 #shorts",
+        "description": "요약: FBI의 2024년 IC3 보고서에 따르면 859,532건의 신고가 접수되었으며 166억 달러의 손실이 발생했습니다(2023년 대비 33% 증가). 가상화폐 관련 신고는 93억 달러를 초과했습니다. 1년 동안 인터넷 사기로 인해 얼마의 손실이 발생했나요? 166억 달러 📚 공식 출처:\n• FBI, IC3, 2024년 인터넷 범죄 보고서: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• FBI, 2025년 4월 23일자 보도자료: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report 교육용 콘텐츠이며, 재정적 또는 법적 자문이 아닙니다. 인공 음성으로 내레이션. BRYCTO · 법을 준수하고 투명한 가상화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -50,7 +72,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "money falling dark background"
-      }
+      },
+      "texto_en": "Sixteen billion six hundred million dollars lost in a single year?",
+      "texto_pt": "Dezesseis bilhões e seiscentos milhões de dólares perdidos em um único ano?",
+      "texto_ar": "ستة عشر ألف وستمائة مليون دولار ضاعت في عام واحد؟",
+      "texto_zh": "一年内损失了一百六十六亿美元？",
+      "texto_ko": "1년 만에 166억 달러를 잃었다고요?"
     },
     {
       "id": "mensaje",
@@ -59,7 +86,19 @@
       "emocion": "agil",
       "visual": {
         "query": "smartphone scam warning screen"
-      }
+      },
+      "texto_en": "These are the figures from the 2024 report of the FBI's Internet Crime Complaint Center, the IC3: eight hundred and fifty-nine thousand five hundred and thirty-two complaints and sixteen billion six hundred million dollars in losses, thirty-three percent more than in 2023. And in the reports that mention cryptocurrencies, losses exceeded nine billion three hundred million. These are figures from the United States, but the same scams arrive via WhatsApp in any country. The question is not whether they will write to you, but whether you will recognize the scam. Educational content; not financial or legal advice.",
+      "texto_pt": "Este é o número do relatório de 2024 do Centro de Denúncias de Crimes na Internet do FBI, o IC3: 859.532 denúncias e US$ 16,6 bilhões em prejuízos, 33% a mais do que em 2023. E, nas denúncias que mencionam criptomoedas, as perdas ultrapassaram os nove bilhões e trezentos milhões. Esses são números dos Estados Unidos, mas os mesmos golpes chegam pelo WhatsApp a qualquer país. A questão não é se vão escrever para você, mas se você vai reconhecer a armadilha. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "هذا هو الرقم الوارد في تقرير عام ألفين وأربعة وعشرين الصادر عن مركز الإبلاغ عن جرائم الإنترنت التابع لمكتب التحقيقات الفيدرالي، IC3: ثمانمائة وتسعة وخمسون ألفًا وخمسمائة واثنان وثلاثون بلاغًا وخسائر بقيمة ستة عشر مليارًا وستمائة مليون دولار، بزيادة قدرها ثلاثة وثلاثون بالمائة عن عام ألفين وثلاثة وعشرين. وفي البلاغات التي ذكرت العملات المشفرة، تجاوزت الخسائر تسعة آلاف وثلاثمائة مليون. هذه أرقام من الولايات المتحدة، ولكن عمليات الاحتيال نفسها تصل عبر تطبيق واتساب إلى أي بلد. السؤال ليس ما إذا كانوا سيكتبون إليك، بل ما إذا كنت ستتعرف على الفخ. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "这是联邦调查局互联网犯罪投诉中心（IC3）2024年报告中的数据：859,532起投诉，损失金额达166亿美元，比2023年增加了33%。而在提及加密货币的举报中，损失额超过了 93 亿美元。 这些数据来自美国，但同样的诈骗也会通过 WhatsApp 传播到任何国家。问题不在于他们是否会给您发消息，而在于您是否能识破骗局。教育内容；不构成财务或法律建议。",
+      "texto_ko": "이는 FBI 인터넷 범죄 신고 센터(IC3)의 2024년 보고서에 나온 수치입니다. 신고 건수는 859,532건, 피해액은 166억 달러로, 2023년보다 33% 증가했습니다. 그리고 가상화폐를 언급한 신고의 경우, 피해액은 93억 달러를 넘어섰습니다. 이 수치는 미국을 기준으로 한 것이지만, 동일한 사기 행위가 WhatsApp을 통해 모든 국가에서 발생하고 있습니다. 문제는 사기범이 귀하에게 메시지를 보낼지 여부가 아니라 귀하가 사기를 알아볼 수 있을지 여부입니다. 교육용 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
