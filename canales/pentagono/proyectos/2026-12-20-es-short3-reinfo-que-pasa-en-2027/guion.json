@@ -1,0 +1,70 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "REINFO: ¿qué pasa en 2027?",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/MNAP1n2kQhI",
+  "miniatura": {
+    "linea1": "REINFO 2027",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · MINERÍA"
+  },
+  "seo": {
+    "titulo": "REINFO cierra el 31 de diciembre: ¿qué pasa en 2027? #shorts",
+    "descripcion": "En resumen: Según El Peruano, el 12 de diciembre de 2026 el pleno del Senado aprobó la Ley MAPE (40 votos a favor, 13 en contra y 2 abstenciones): el REINFO cierra el 31 de diciembre de 2026 y en 2027 habrá un plazo de adecuación improrrogable y de acceso cerrado.\n\n📚 Fuentes oficiales:\n• El Peruano, 12-dic-2026: https://elperuano.pe/noticia/310885-senado-aprueba-ley-mape-y-reafirma-el-cierre-definitivo-del-reinfo-al-31-de-diciembre-de-este-ano\n• El Peruano, 13-dic-2026: https://elperuano.pe/noticia/310893-congreso-aprueba-cierre-definitivo-del-reinfo\n\nContenido informativo y neutral: verifica la norma publicada en El Peruano. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según El Peruano, el 12 de diciembre de 2026 el pleno del Senado aprobó la Ley MAPE (40 votos a favor, 13 en contra y 2 abstenciones): el REINFO cierra el 31 de diciembre de 2026 y en 2027 habrá un plazo de adecuación improrrogable y de acceso cerrado.",
+    "preguntas": [
+      "¿Cuándo cierra el REINFO?",
+      "¿Qué es la Ley MAPE?",
+      "¿Qué pasa con los mineros del REINFO en 2027?",
+      "¿Pueden volver al REINFO los excluidos?"
+    ],
+    "tags": [
+      "REINFO",
+      "Ley MAPE",
+      "minería artesanal",
+      "pequeña minería",
+      "formalización minera",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "REINFO",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "REINFO: ¿QUÉ PASA EN 2027?",
+      "texto": "El REINFO cierra el treinta y uno de diciembre. ¿Qué pasa con los mineros en dos mil veintisiete?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "small scale gold miner andes mountains"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el diario oficial El Peruano, el doce de diciembre el pleno del Senado aprobó la Ley de la Pequeña Minería y Minería Artesanal, la Ley MAPE, con cuarenta votos a favor, trece en contra y dos abstenciones. El texto aprobado fija el cierre definitivo del REINFO el treinta y uno de diciembre de dos mil veintiséis. Para dos mil veintisiete, un plazo de adecuación improrrogable y de acceso cerrado, solo para quienes cumplan las condiciones y la depuración. Y no procede reincorporar a quienes fueron excluidos. ¿Qué pasa en dos mil veintisiete? Un solo año para formalizarse. Verifica siempre la norma publicada en El Peruano.",
+      "referencia": "El Peruano, 12 y 13 de diciembre de 2026",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "government building peru congress exterior"
+      }
+    }
+  ],
+  "color_marca": [
+    230,
+    120,
+    20
+  ]
+}

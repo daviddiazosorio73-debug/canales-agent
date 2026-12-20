@@ -1,0 +1,69 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "¿El token del videojuego que aún no sale? Así funciona la estafa del hype",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/lY5sjT6cmV0",
+  "miniatura": {
+    "linea1": "¿TOKEN OFICIAL?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿El token del videojuego que aún no sale? La estafa del hype #shorts",
+    "descripcion": "En resumen: Las estafas que usan el furor de un lanzamiento (como un videojuego muy esperado) ofrecen tokens o premios falsos; antes de conectar tu billetera, busca el anuncio en la web oficial de la empresa. El IC3 del FBI registró más de 9300 millones de dólares en pérdidas en denuncias con criptomonedas en 2024.\n\n📚 Fuentes oficiales:\n• FBI, IC3, Internet Crime Report 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Las estafas que usan el furor de un lanzamiento (como un videojuego muy esperado) ofrecen tokens o premios falsos; antes de conectar tu billetera, busca el anuncio en la web oficial de la empresa. El IC3 del FBI registró más de 9300 millones de dólares en pérdidas en denuncias con criptomonedas en 2024.",
+    "preguntas": [
+      "¿Cómo funcionan las estafas cripto con videojuegos?",
+      "¿Cómo saber si un token es oficial?",
+      "¿Es seguro conectar mi billetera a una web de premios?",
+      "¿Cuánto se pierde en estafas con criptomonedas?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "token falso",
+      "seguridad wallet",
+      "fraude",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TOKEN OFICIAL?",
+      "texto": "¿El token oficial de un videojuego que todavía ni sale? Ojo con ese enlace.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "gamer controller neon dark room phone notification"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Cada vez que se acerca un lanzamiento muy esperado, aparece el mismo truco: un token, una preventa o un premio exclusivo con el nombre del juego. Te piden conectar tu billetera o firmar una transacción, y en un clic pierdes el control de tus fondos. La regla es simple: si la empresa no lo anuncia en su web oficial, para ti no existe. No sigas enlaces de anuncios ni mensajes privados, y nunca compartas tu frase semilla. El informe dos mil veinticuatro del IC3 del FBI registró más de nueve mil trescientos millones de dólares en pérdidas en denuncias con criptomonedas. ¿Token oficial? Primero, la web oficial. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "FBI IC3, Internet Crime Report 2024",
+      "emocion": "agil",
+      "visual": {
+        "query": "crypto wallet phone screen warning red"
+      }
+    }
+  ]
+}
