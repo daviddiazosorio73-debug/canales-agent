@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "Estudiaban la Biblia todo el día… y no reconocieron a Jesús 🔎",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2026T4",
+    "leccion": 13,
+    "dia": "La profecía exalta a Cristo"
+  },
+  "miniatura": {
+    "linea1": "¿Dónde buscarlo?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Estudiaban la Biblia todo el día… y no reconocieron a Jesús 🔎 #shorts",
+    "descripcion": "En Juan 5:39-40 Jesús enseña que las Escrituras dan testimonio de él, y que estudiarlas sin venir a él no da vida.\n\nJuan 5:39-40\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En Juan 5:39-40 Jesús enseña que las Escrituras dan testimonio de él, y que estudiarlas sin venir a él no da vida.",
+    "preguntas": [
+      "¿Qué dice Juan 5:39?",
+      "¿Para qué sirve estudiar la Biblia?",
+      "¿Las Escrituras hablan de Jesús?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "reflexión cristiana",
+      "shorts",
+      "lección 13",
+      "palabra profética",
+      "juan 5 39",
+      "escudriñad las escrituras",
+      "estudio de la biblia"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-21T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Ellos estudiaban la Biblia todo el día. Y aun así no reconocieron a Jesús.",
+      "texto_pantalla": "¿Dónde buscarlo?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "stack of old books library dim light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Juan cinco, Jesús habla con líderes que conocían las Escrituras de memoria. Les dice: ustedes escudriñan las Escrituras porque piensan que en ellas tienen la vida eterna, y ellas son las que dan testimonio de mí; pero no quieren venir a mí para tener vida. Se puede leer mucho la Biblia y no encontrar a Cristo. La meta del estudio no es acumular datos, sino conocerlo a él. Antes de abrir la Biblia mañana, pide: Señor, muéstrame a Jesús en este texto. Comenta «Muéstrame».",
+      "texto_pantalla": "¿Dónde buscarlo?",
+      "referencia": "Juan 5:39-40",
+      "emocion": "agil",
+      "visual": {
+        "query": "person reading bible by window morning"
+      }
+    }
+  ]
+}
