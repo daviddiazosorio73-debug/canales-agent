@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-20 14:31 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-20 14:33 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -19,8 +19,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| dom 13 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/oZus3l5Jv8g) | [fijar](https://studio.youtube.com/video/oZus3l5Jv8g/comments) | [editar](https://studio.youtube.com/video/oZus3l5Jv8g/edit) | [revisar](https://studio.youtube.com/video/oZus3l5Jv8g/translations) | sí |
-| dom 13 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/oDsCMqv4Gdw) | [fijar](https://studio.youtube.com/video/oDsCMqv4Gdw/comments) | [editar](https://studio.youtube.com/video/oDsCMqv4Gdw/edit) | — | sí |
+| dom 13 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/oDsCMqv4Gdw) | [fijar](https://studio.youtube.com/video/oDsCMqv4Gdw/comments) | [editar](https://studio.youtube.com/video/oDsCMqv4Gdw/edit) | [revisar](https://studio.youtube.com/video/oDsCMqv4Gdw/translations) | sí |
 | sáb 19 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/62nIOomNNNk) | [fijar](https://studio.youtube.com/video/62nIOomNNNk/comments) | [editar](https://studio.youtube.com/video/62nIOomNNNk/edit) | — | sí |
 | sáb 19 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/t9WDN20MATw) | [fijar](https://studio.youtube.com/video/t9WDN20MATw/comments) | [editar](https://studio.youtube.com/video/t9WDN20MATw/edit) | — | sí |
 | sáb 19 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/T9V80mzj85w) | [fijar](https://studio.youtube.com/video/T9V80mzj85w/comments) | [editar](https://studio.youtube.com/video/T9V80mzj85w/edit) | — | sí |
