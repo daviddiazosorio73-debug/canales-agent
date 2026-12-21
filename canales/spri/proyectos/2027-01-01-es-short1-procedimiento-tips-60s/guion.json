@@ -1,0 +1,85 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "serie": "Shorts · SPRI",
+  "tema": "El procedimiento en 60 segundos: TIPS, derivación portosistémica intrahepática transyugular",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "TIPS",
+    "linea2": "EN 60 s",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "TIPS en 60 segundos: un puente dentro del hígado #shorts",
+    "descripcion": "El procedimiento en 60 segundos: TIPS, derivación portosistémica intrahepática transyugular.\n\nEn resumen: El TIPS es un stent recubierto que la radiología intervencionista coloca por la vena yugular entre una vena del hígado y la vena porta para bajar la presión portal; en pacientes de alto riesgo con sangrado por várices, colocado en 72 horas, mejoró la supervivencia en el ensayo de García-Pagán (NEJM 2010).\n\n📚 Fuentes (PubMed):\n• García-Pagán JC, Caca K, Bureau C, Laleman W, Appenrodt B, Luca A, Abraldes JG, Nevens F, Vinel JP, Mössner J, Bosch J; Early TIPS Cooperative Study Group. Early use of TIPS in patients with cirrhosis and variceal bleeding. N Engl J Med. 2010;362(25):2370-9. https://pubmed.ncbi.nlm.nih.gov/20573925/ · https://doi.org/10.1056/NEJMoa0910102\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "El TIPS es un stent recubierto que la radiología intervencionista coloca por la vena yugular entre una vena del hígado y la vena porta para bajar la presión portal; en pacientes de alto riesgo con sangrado por várices, colocado en 72 horas, mejoró la supervivencia en el ensayo de García-Pagán (NEJM 2010).",
+    "preguntas": [
+      "¿Cómo se coloca un TIPS?",
+      "¿Para qué sirve un TIPS?",
+      "¿Por dónde entra el catéter en un TIPS?"
+    ],
+    "tags": [
+      "TIPS",
+      "procedimiento",
+      "hipertensión portal",
+      "cirrosis",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "TIPS in 60 seconds: a bridge inside the liver #shorts",
+        "description": "TIPS is a covered stent that interventional radiology places through the jugular vein between a hepatic vein and the portal vein to lower portal pressure; in high-risk patients with variceal bleeding, placed within 72 hours, it improved survival in the García-Pagán trial (NEJM 2010).\n\n📚 Sources (PubMed):\n• García-Pagán JC, Caca K, Bureau C, Laleman W, Appenrodt B, Luca A, Abraldes JG, Nevens F, Vinel JP, Mössner J, Bosch J; Early TIPS Cooperative Study Group. Early use of TIPS in patients with cirrhosis and variceal bleeding. N Engl J Med. 2010;362(25):2370-9. https://pubmed.ncbi.nlm.nih.gov/20573925/ · https://doi.org/10.1056/NEJMoa0910102\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "TIPS em 60 segundos: uma ponte dentro do fígado #shorts",
+        "description": "O TIPS é um stent recoberto que a radiologia intervencionista coloca pela veia jugular entre uma veia do fígado e a veia porta para baixar a pressão portal; em pacientes de alto risco com sangramento por varizes, colocado em 72 horas, melhorou a sobrevida no ensaio de García-Pagán (NEJM 2010).\n\n📚 Fontes (PubMed):\n• García-Pagán JC, Caca K, Bureau C, Laleman W, Appenrodt B, Luca A, Abraldes JG, Nevens F, Vinel JP, Mössner J, Bosch J; Early TIPS Cooperative Study Group. Early use of TIPS in patients with cirrhosis and variceal bleeding. N Engl J Med. 2010;362(25):2370-9. https://pubmed.ncbi.nlm.nih.gov/20573925/ · https://doi.org/10.1056/NEJMoa0910102\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "60 SEGUNDOS",
+      "emocion": "gancho",
+      "visual": {
+        "query": "3D anatomy render liver portal vein blood vessels"
+      },
+      "texto": "Un puente dentro del hígado, sin abrir el abdomen. El TIPS en sesenta segundos.",
+      "texto_en": "A bridge inside the liver, without opening the abdomen. TIPS in sixty seconds.",
+      "texto_pt": "Uma ponte dentro do fígado, sem abrir o abdômen. O TIPS em sessenta segundos."
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "García-Pagán JC, N Engl J Med, 2010",
+      "visual": {
+        "query": "interventional radiologist hands sterile gloves guidewire angiography table"
+      },
+      "texto": "Para quién: personas con cirrosis e hipertensión portal, por ejemplo con várices que sangran, elegidas en equipo. Cómo: el radiólogo intervencionista entra por la vena yugular del cuello, baja hasta una vena del hígado y, guiado por rayos X, cruza el hígado hasta la vena porta. Ahí coloca un stent recubierto que deja pasar la sangre y baja la presión que alimenta las várices. En el ensayo de García-Pagán, en pacientes de alto riesgo, colocarlo en las primeras setenta y dos horas mejoró la supervivencia a un año. No es para todos y tiene riesgos, como la encefalopatía. Consulta a tu médico.",
+      "texto_en": "Who for: people with cirrhosis and portal hypertension, for example with bleeding varices, selected as a team. How: the interventional radiologist enters through the jugular vein in the neck, goes down to a hepatic vein and, guided by X-rays, crosses the liver to the portal vein. There a covered stent is placed that lets blood through and lowers the pressure feeding the varices. In the García-Pagán trial, in high-risk patients, placing it within the first seventy-two hours improved one-year survival. It is not for everyone and it has risks, such as encephalopathy. Consult your doctor.",
+      "texto_pt": "Para quem: pessoas com cirrose e hipertensão portal, por exemplo com varizes que sangram, escolhidas em equipe. Como: o radiologista intervencionista entra pela veia jugular do pescoço, desce até uma veia do fígado e, guiado por raios X, atravessa o fígado até a veia porta. Ali coloca um stent recoberto que deixa o sangue passar e baixa a pressão que alimenta as varizes. No ensaio de García-Pagán, em pacientes de alto risco, colocá-lo nas primeiras setenta e duas horas melhorou a sobrevida em um ano. Não é para todos e tem riscos, como a encefalopatia. Consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

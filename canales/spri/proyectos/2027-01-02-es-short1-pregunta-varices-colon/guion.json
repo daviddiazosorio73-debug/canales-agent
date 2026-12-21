@@ -1,0 +1,85 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "serie": "Shorts · SPRI",
+  "tema": "La pregunta del paciente: ¿puede haber várices en el colon?",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿VÁRICES",
+    "linea2": "EN EL COLON?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "¿Puede haber várices en el colon? La respuesta corta #shorts",
+    "descripcion": "La pregunta del paciente: ¿puede haber várices en el colon?.\n\nEn resumen: Sí: en la cirrosis pueden formarse várices fuera del esófago y del estómago (várices ectópicas), incluso en el colon, aunque son raras; Liu y colaboradores (CVIR Endovasc 2020) citan una encuesta japonesa con 173 casos en cinco años, solo 6 en el colon.\n\n📚 Fuentes (PubMed):\n• Liu C, Srinivasan S, Babu SB, Chung R. Balloon-occluded retrograde transvenous obliteration of colonic varices: a case report. CVIR Endovasc. 2020;3(1):17. Licencia CC BY 4.0. https://pubmed.ncbi.nlm.nih.gov/32173771/ · https://doi.org/10.1186/s42155-020-00108-3\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "Sí: en la cirrosis pueden formarse várices fuera del esófago y del estómago (várices ectópicas), incluso en el colon, aunque son raras; Liu y colaboradores (CVIR Endovasc 2020) citan una encuesta japonesa con 173 casos en cinco años, solo 6 en el colon.",
+    "preguntas": [
+      "¿Puede haber várices en el colon?",
+      "¿Qué son las várices ectópicas?",
+      "¿Por qué sangra el recto en la cirrosis?"
+    ],
+    "tags": [
+      "várices ectópicas",
+      "várices colónicas",
+      "sangrado rectal",
+      "cirrosis",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Can there be varices in the colon? The short answer #shorts",
+        "description": "Yes: in cirrhosis, varices can form outside the esophagus and stomach (ectopic varices), even in the colon, although they are rare; Liu and colleagues (CVIR Endovasc 2020) cite a Japanese survey with 173 cases over five years, only 6 in the colon.\n\n📚 Sources (PubMed):\n• Liu C, Srinivasan S, Babu SB, Chung R. Balloon-occluded retrograde transvenous obliteration of colonic varices: a case report. CVIR Endovasc. 2020;3(1):17. License CC BY 4.0. https://pubmed.ncbi.nlm.nih.gov/32173771/ · https://doi.org/10.1186/s42155-020-00108-3\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Pode haver varizes no cólon? A resposta curta #shorts",
+        "description": "Sim: na cirrose podem se formar varizes fora do esôfago e do estômago (varizes ectópicas), até no cólon, embora sejam raras; Liu e colaboradores (CVIR Endovasc 2020) citam uma pesquisa japonesa com 173 casos em cinco anos, só 6 no cólon.\n\n📚 Fontes (PubMed):\n• Liu C, Srinivasan S, Babu SB, Chung R. Balloon-occluded retrograde transvenous obliteration of colonic varices: a case report. CVIR Endovasc. 2020;3(1):17. Licença CC BY 4.0. https://pubmed.ncbi.nlm.nih.gov/32173771/ · https://doi.org/10.1186/s42155-020-00108-3\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿EN EL COLON?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "3D anatomy render abdomen colon blood vessels"
+      },
+      "texto": "Tengo cirrosis. ¿Las várices solo salen en el esófago, o pueden salir en el colon?",
+      "texto_en": "I have cirrhosis. Do varices only appear in the esophagus, or can they appear in the colon?",
+      "texto_pt": "Tenho cirrose. As varizes só aparecem no esôfago, ou podem aparecer no cólon?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Liu C, CVIR Endovasc, 2020",
+      "visual": {
+        "query": "doctor explaining anatomy model to patient hands close up"
+      },
+      "texto": "Respuesta corta: sí pueden, aunque es raro. En la cirrosis, la presión alta en la vena porta abre caminos alternativos para la sangre. Casi siempre son el esófago y el estómago, pero también pueden aparecer en el duodeno, el intestino, el colon o el recto: se llaman várices ectópicas. Liu y colaboradores citan una encuesta de Japón con ciento setenta y tres casos en cinco años; solo seis estaban en el colon. Si tienes cirrosis y sangras por el recto, es una emergencia: acude de inmediato. Consulta a tu médico.",
+      "texto_en": "Short answer: yes they can, although it is rare. In cirrhosis, high pressure in the portal vein opens alternative routes for blood. Almost always these are the esophagus and stomach, but they can also appear in the duodenum, intestine, colon or rectum: they are called ectopic varices. Liu and colleagues cite a survey from Japan with one hundred seventy-three cases over five years; only six were in the colon. If you have cirrhosis and bleed from the rectum, it is an emergency: seek care immediately. Consult your doctor.",
+      "texto_pt": "Resposta curta: sim, podem, embora seja raro. Na cirrose, a pressão alta na veia porta abre caminhos alternativos para o sangue. Quase sempre são o esôfago e o estômago, mas também podem aparecer no duodeno, no intestino, no cólon ou no reto: chamam-se varizes ectópicas. Liu e colaboradores citam uma pesquisa do Japão com cento e setenta e três casos em cinco anos; só seis estavam no cólon. Se você tem cirrose e sangra pelo reto, é uma emergência: procure atendimento imediato. Consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

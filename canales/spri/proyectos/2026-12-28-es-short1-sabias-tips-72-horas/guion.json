@@ -1,0 +1,85 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-28",
+  "serie": "Shorts · SPRI",
+  "tema": "¿Sabías que…? El TIPS en las primeras 72 horas tras un sangrado por várices",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿72",
+    "linea2": "HORAS?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "Várices que sangran: ¿por qué importan las primeras 72 horas? #shorts",
+    "descripcion": "¿Sabías que…? El TIPS en las primeras 72 horas tras un sangrado por várices.\n\nEn resumen: En pacientes con cirrosis de alto riesgo y sangrado por várices, colocar un TIPS en las primeras 72 horas elevó la supervivencia a un año de 61 % a 86 % frente al tratamiento estándar en el ensayo de García-Pagán (NEJM 2010; 63 pacientes).\n\n📚 Fuentes (PubMed):\n• García-Pagán JC, Caca K, Bureau C, Laleman W, Appenrodt B, Luca A, Abraldes JG, Nevens F, Vinel JP, Mössner J, Bosch J; Early TIPS Cooperative Study Group. Early use of TIPS in patients with cirrhosis and variceal bleeding. N Engl J Med. 2010;362(25):2370-9. https://pubmed.ncbi.nlm.nih.gov/20573925/ · https://doi.org/10.1056/NEJMoa0910102\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "En pacientes con cirrosis de alto riesgo y sangrado por várices, colocar un TIPS en las primeras 72 horas elevó la supervivencia a un año de 61 % a 86 % frente al tratamiento estándar en el ensayo de García-Pagán (NEJM 2010; 63 pacientes).",
+    "preguntas": [
+      "¿Qué es el TIPS precoz?",
+      "¿Por qué se coloca el TIPS en las primeras 72 horas?",
+      "¿El TIPS mejora la supervivencia en la cirrosis?"
+    ],
+    "tags": [
+      "TIPS precoz",
+      "várices esofágicas",
+      "cirrosis",
+      "sangrado por várices",
+      "radiología intervencionista",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-28T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Bleeding varices: why do the first 72 hours matter? #shorts",
+        "description": "In high-risk patients with cirrhosis and variceal bleeding, placing a TIPS within the first 72 hours raised one-year survival from 61% to 86% compared with standard treatment in the García-Pagán trial (NEJM 2010; 63 patients).\n\n📚 Sources (PubMed):\n• García-Pagán JC, Caca K, Bureau C, Laleman W, Appenrodt B, Luca A, Abraldes JG, Nevens F, Vinel JP, Mössner J, Bosch J; Early TIPS Cooperative Study Group. Early use of TIPS in patients with cirrhosis and variceal bleeding. N Engl J Med. 2010;362(25):2370-9. https://pubmed.ncbi.nlm.nih.gov/20573925/ · https://doi.org/10.1056/NEJMoa0910102\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Varizes que sangram: por que importam as primeiras 72 horas? #shorts",
+        "description": "Em pacientes com cirrose de alto risco e sangramento por varizes, colocar um TIPS nas primeiras 72 horas elevou a sobrevida em um ano de 61 % para 86 % frente ao tratamento padrão no ensaio de García-Pagán (NEJM 2010; 63 pacientes).\n\n📚 Fontes (PubMed):\n• García-Pagán JC, Caca K, Bureau C, Laleman W, Appenrodt B, Luca A, Abraldes JG, Nevens F, Vinel JP, Mössner J, Bosch J; Early TIPS Cooperative Study Group. Early use of TIPS in patients with cirrhosis and variceal bleeding. N Engl J Med. 2010;362(25):2370-9. https://pubmed.ncbi.nlm.nih.gov/20573925/ · https://doi.org/10.1056/NEJMoa0910102\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "72 HORAS",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hospital wall clock emergency room blurred"
+      },
+      "texto": "¿Sabías que, tras un sangrado por várices en la cirrosis, lo que se hace en las siguientes setenta y dos horas puede cambiar quién sigue vivo al año?",
+      "texto_en": "Did you know that, after variceal bleeding in cirrhosis, what is done in the next seventy-two hours can change who is still alive a year later?",
+      "texto_pt": "Você sabia que, após um sangramento por varizes na cirrose, o que se faz nas próximas setenta e duas horas pode mudar quem continua vivo após um ano?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "García-Pagán JC, N Engl J Med, 2010",
+      "visual": {
+        "query": "interventional radiologist hands sterile gloves catheter close up"
+      },
+      "texto": "En el ensayo de García-Pagán, publicado en el New England Journal of Medicine en 2010, sesenta y tres pacientes de alto riesgo, ya tratados con medicamentos y endoscopia, fueron sorteados: unos recibieron un TIPS, un puente dentro del hígado colocado por radiología intervencionista, en las primeras setenta y dos horas; otros siguieron con el tratamiento estándar. La supervivencia a un año fue de ochenta y seis por ciento con TIPS precoz frente a sesenta y uno por ciento sin él. Es un ensayo pequeño y solo en pacientes de alto riesgo. Por eso, en estos pacientes, el tiempo sí importa. Consulta a tu médico.",
+      "texto_en": "In the García-Pagán trial, published in the New England Journal of Medicine in 2010, sixty-three high-risk patients, already treated with drugs and endoscopy, were randomized: some received a TIPS, a bridge inside the liver placed by interventional radiology, within the first seventy-two hours; others continued standard treatment. One-year survival was eighty-six percent with early TIPS versus sixty-one percent without it. It is a small trial and only in high-risk patients. That is why, in these patients, time does matter. Consult your doctor.",
+      "texto_pt": "No ensaio de García-Pagán, publicado no New England Journal of Medicine em 2010, sessenta e três pacientes de alto risco, já tratados com medicamentos e endoscopia, foram sorteados: uns receberam um TIPS, uma ponte dentro do fígado colocada pela radiologia intervencionista, nas primeiras setenta e duas horas; outros seguiram com o tratamento padrão. A sobrevida em um ano foi de oitenta e seis por cento com TIPS precoce contra sessenta e um por cento sem ele. É um ensaio pequeno e só em pacientes de alto risco. Por isso, nesses pacientes, o tempo importa. Consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}
