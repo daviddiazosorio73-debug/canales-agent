@@ -308,7 +308,9 @@ def main():
                     # Solo si el canal fuente está inactivo (p. ej. SPRI → DaDios7). Si el fuente está activo pero en pausa
                     # de cuota, NO: su publicado.json quedaría con el video del espejo y el fuente nunca se subiría
                     # (bug visto el 14-dic-2026: Shorts 1 de ES, MayorDom y Cryptuline solo salieron en Parachique).
-                    if not cfg.get("activo"):
+                    # Con varios espejos (SPRI → DaDios7 y Parachique) se marca solo cuando TODOS lo subieron.
+                    if not cfg.get("activo") and all((proj / f"publicado_{x}.json").exists()
+                                                     for x in espejos.get(canal, []) if espejo_vale(canales[x], proj)):
                         shutil.copy(proj / "salida" / "publicado.json", proj / "publicado.json")
                     guardar_ya(proj, m)
                     hechos.append(f"{m} (espejo de {canal}): {proj.name} → {json.loads((proj / f'publicado_{m}.json').read_text())['url']}")
