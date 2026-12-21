@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-20 20:29 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-20 21:16 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -26,7 +26,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 20 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/soUaPgFYDak) | [fijar](https://studio.youtube.com/video/soUaPgFYDak/comments) | [editar](https://studio.youtube.com/video/soUaPgFYDak/edit) | — | sí |
 | dom 20 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) | [fijar](https://studio.youtube.com/video/nfQRBrke8IA/comments) | [editar](https://studio.youtube.com/video/nfQRBrke8IA/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) · [Short: Who got 1M likes in 7 days? The most liked #1 in Oceania 🏆 #](https://youtube.com/shorts/weHdr7DpfJ0)
+**Escuchar:** [largo: Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) · [Short: Who got 1M likes in 7 days? The most liked #1 in Asia 🏆 #sho](https://youtube.com/shorts/a5L7VCQ8C-s)
 
 ## Cryptuline · Salud con ciencia
 
@@ -36,7 +36,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 18 | [Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) | [fijar](https://studio.youtube.com/video/JMGsNpg4q1E/comments) | [editar](https://studio.youtube.com/video/JMGsNpg4q1E/edit) | — | sí |
 | dom 20 | [Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) | [fijar](https://studio.youtube.com/video/YJGfhIiKM6I/comments) | [editar](https://studio.youtube.com/video/YJGfhIiKM6I/edit) | — | sí |
 
-**Escuchar:** [largo: Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) · [Short: Espirulina y glucosa: lo que encontraron 35 ensayos #shorts](https://youtube.com/shorts/9PSYrcDkqBU)
+**Escuchar:** [largo: Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) · [Short: Fiestas y glucosa: decide antes de sentarte a la mesa #short](https://youtube.com/shorts/A1aCDppjySo)
 
 ## Salud por el buen comer
 
