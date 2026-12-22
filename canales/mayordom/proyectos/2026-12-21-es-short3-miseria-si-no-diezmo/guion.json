@@ -42,9 +42,10 @@
       "diezmo",
       "shorts"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-22T01:30:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {}
   },
   "audios_extra": {
     "en": "en-US-AndrewNeural",
