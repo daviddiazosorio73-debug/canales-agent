@@ -212,6 +212,19 @@ def main():
             if colas[k]:
                 resto.append(colas[k].pop(0))
     pendientes = urgentes + resto
+    # Solo lo que esta corrida puede subir ocupa turno (orden del Fundador, 22-dic-2026): un proyecto de un canal
+    # apagado o con la cuota en pausa, y sin espejo disponible, ya no gasta los MAX_POR_CORRIDA turnos.
+    def _subible(x):
+        _, c, cf, pj, _g = x
+        if cf.get("activo") and cuota_f(cf).name not in pausados:
+            return True
+        return any(espejo_vale(canales[m], pj) and cuota_f(canales[m]).name not in pausados
+                   and not (pj / f"publicado_{m}.json").exists() for m in espejos.get(c, []))
+    saltados = len(pendientes)
+    pendientes = [x for x in pendientes if _subible(x)]
+    saltados -= len(pendientes)
+    if saltados:
+        print(f"Sin turno en esta corrida (canal apagado o cuota en pausa): {saltados}")
     tocados = set()
     hechos, fallos, avisos = [], [], []
     pausa = None
