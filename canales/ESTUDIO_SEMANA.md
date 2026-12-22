@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-22 11:35 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-22 12:00 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -41,10 +41,10 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 15 | [HUMMUS VERDE alla SPIRULINA in 5 minuti: abbassa la pression](https://youtu.be/YiZEhcU5P6c) | [fijar](https://studio.youtube.com/video/YiZEhcU5P6c/comments) | [editar](https://studio.youtube.com/video/YiZEhcU5P6c/edit) | [revisar](https://studio.youtube.com/video/YiZEhcU5P6c/translations) | — |
-| vie 18 | [ZUPPA DI LENTICCHIE alla SPIRULINA: ferro e anemia, cosa dic](https://youtu.be/c5l8pJvDr7E) | [fijar](https://studio.youtube.com/video/c5l8pJvDr7E/comments) | [editar](https://studio.youtube.com/video/c5l8pJvDr7E/edit) | — | — |
+| vie 18 | [ZUPPA DI LENTICCHIE alla SPIRULINA: ferro e anemia, cosa dic](https://youtu.be/c5l8pJvDr7E) | [fijar](https://studio.youtube.com/video/c5l8pJvDr7E/comments) | [editar](https://studio.youtube.com/video/c5l8pJvDr7E/edit) | [revisar](https://studio.youtube.com/video/c5l8pJvDr7E/translations) | — |
+| mar 22 | [PORRIDGE D'AVENA alla SPIRULINA in 10 minuti: abbassa la gli](https://youtu.be/fUvGjUaZIEE) | [fijar](https://studio.youtube.com/video/fUvGjUaZIEE/comments) | [editar](https://studio.youtube.com/video/fUvGjUaZIEE/edit) | — | — |
 
-**Escuchar:** [largo: ZUPPA DI LENTICCHIE alla SPIRULINA: ferro e anemia, cosa dic](https://youtu.be/c5l8pJvDr7E)
+**Escuchar:** [largo: PORRIDGE D'AVENA alla SPIRULINA in 10 minuti: abbassa la gli](https://youtu.be/fUvGjUaZIEE)
 
 ## DaDios7 · Radiología e Intervencionismo
 
