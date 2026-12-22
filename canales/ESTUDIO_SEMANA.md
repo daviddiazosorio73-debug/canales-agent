@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-21 20:29 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-21 20:32 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -35,7 +35,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 18 | [Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) | [fijar](https://studio.youtube.com/video/JMGsNpg4q1E/comments) | [editar](https://studio.youtube.com/video/JMGsNpg4q1E/edit) | — | sí |
 | dom 20 | [Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) | [fijar](https://studio.youtube.com/video/YJGfhIiKM6I/comments) | [editar](https://studio.youtube.com/video/YJGfhIiKM6I/edit) | — | sí |
 
-**Escuchar:** [largo: Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) · [Short: Espirulina: en ratas bajó la HbA1c. ¿Y en personas? #shorts](https://youtube.com/shorts/R6S38A6AHno)
+**Escuchar:** [largo: Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) · [Short: Ficocianina de la espirulina: ¿hay estudios en personas? #sh](https://youtube.com/shorts/tBLvJnpkRMg)
 
 ## Salud por el buen comer
 
