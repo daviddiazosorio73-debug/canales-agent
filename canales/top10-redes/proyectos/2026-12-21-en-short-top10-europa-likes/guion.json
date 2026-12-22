@@ -33,9 +33,27 @@
       "shorts"
     ],
     "categoria_id": "24",
-    "privacidad": "private",
-    "publicar_en": "2026-12-21T06:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "Quem conseguiu 1 milhão de curtidas em 7 dias? O nº 1 mais curtido da Europa 🏆 #shorts",
+        "description": "O pódio dos vídeos mais curtidos na Europa esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/jeGxtDwPlmQ Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "من حصل على مليون إعجاب في 7 أيام؟ المرتبة الأولى من حيث الإعجابات في أوروبا 🏆 #shorts",
+        "description": "منصة مقاطع الفيديو الأكثر إعجابًا في أوروبا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/jeGxtDwPlmQ البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "谁在7天内获得了100万个赞？欧洲点赞数最多的网红排名第一🏆 #shorts",
+        "description": "本周欧洲点赞数最多的视频榜单。完整倒数，从第 10 名到第 1 名：https://youtu.be/jeGxtDwPlmQ数据来自官方 YouTube API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "7일 만에 좋아요 100만 개를 받은 사람은 누구일까요? 유럽에서 가장 많은 '좋아요'를 받은 1위 🏆 #shorts",
+        "description": "이번 주 유럽에서 가장 많은 '좋아요'를 받은 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/jeGxtDwPlmQ 공식 YouTube API에서 제공하는 데이터입니다. 합성 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -45,7 +63,11 @@
       "emocion": "gancho",
       "texto_pantalla": "1M LIKES IN 7 DAYS?",
       "video_id": "jbpvjzYxqO0",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Quem conseguiu mais de 1 milhão de curtidas em apenas sete dias? O vídeo mais curtido na Europa esta semana. Assista ao pódio até o final.",
+      "texto_ar": "من حصل على أكثر من مليون إعجاب في سبعة أيام فقط؟ الفيديو الأكثر إعجابًا في أوروبا هذا الأسبوع. شاهد المنصة حتى النهاية.",
+      "texto_zh": "谁在短短七天内获得了超过 100 万个赞？本周欧洲点赞数最多的视频。请一直看到榜单的最后。",
+      "texto_ko": "단 7일 만에 100만 개 이상의 '좋아요'를 받은 사람은 누구일까요? 이번 주 유럽에서 가장 많은 '좋아요'를 받은 동영상입니다. 끝까지 포디움을 지켜보세요."
     },
     {
       "id": "p3",
@@ -55,7 +77,11 @@
       "puesto": 3,
       "creador": "Mike Ritland Shorts",
       "cifra": 591795,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "Em terceiro lugar, The WILDEST Story From The Seal Team., de Mike Ritland Shorts, com mais de 591 mil curtidas.",
+      "texto_ar": "في المرتبة الثالثة، \"أكثر قصة مثيرة من فريق الكوماندوز\"، بقلم مايك ريتلاند شورتس، مع أكثر من 591 ألف إعجاب.",
+      "texto_zh": "排名第三的是Mike Ritland Shorts的《海豹突击队最疯狂的故事》，获得了超过59.1万个赞。",
+      "texto_ko": "3위는 마이크 리틀랜드 쇼츠의 '네이비 실에서 들은 가장 황당한 이야기'로, 59만 1천 개 이상의 '좋아요'를 받았습니다."
     },
     {
       "id": "p2",
@@ -65,7 +91,11 @@
       "puesto": 2,
       "creador": "Who Built It?",
       "cifra": 688182,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "Em segundo lugar, You Can't Build This Animal, de Who Built It?, com mais de 688 mil curtidas.",
+      "texto_ar": "في المركز الثاني، \"لا يمكنك بناء هذا الحيوان\"، من \"من بناه؟\"، مع أكثر من 688 ألف إعجاب.",
+      "texto_zh": "排名第二的是《Who Built It?》的《You Can't Build This Animal》，获得了超过68.8万个赞。",
+      "texto_ko": "2위는 'Who Built It?'의 'You Can't Build This Animal'로, 68만 8천 개 이상의 '좋아요'를 받았습니다."
     },
     {
       "id": "p1",
@@ -75,14 +105,28 @@
       "puesto": 1,
       "creador": "Kevlar",
       "cifra": 1113871,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "E o número um: Truque para pedir uma tigela no Chipotle 😳 @zackdfilms, por Kevlar, com mais de 1 milhão de curtidas.",
+      "texto_ar": "والحيلة الأولى: حيلة طلب طبق شيبوتل 😳 @zackdfilms، بواسطة كيفلار، مع أكثر من مليون إعجاب.",
+      "texto_zh": "第一名：Chipotle Bowl点餐窍门😳 @zackdfilms，由Kevlar发布，获赞超过100万次。",
+      "texto_ko": "그리고 1위: Chipotle Bowl Ordering Hack 😳 @zackdfilms, Kevlar 제작, 좋아요 100만 개 이상."
     },
     {
       "id": "cierre",
       "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "jbpvjzYxqO0",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Merecia vencer? Comentem quem deveria ter sido o número um. A contagem regressiva completa, de dez a um, está na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "هل استحق الفوز؟ علّقوا من كان يجب أن يكون في المرتبة الأولى. العد التنازلي الكامل، من عشرة إلى واحد، موجود في الوصف. هاشتاغ أفضل 10 RS.",
+      "texto_zh": "它配得上获胜吗？请在评论区写下您认为谁本应位列第一。从十到一的完整倒数排名在描述中。话题标签：Top 10 RS。",
+      "texto_ko": "우승할 자격이 있었나요? 1위가 되어야 했던 곡이 무엇인지 댓글로 알려주세요. 10위부터 1위까지의 전체 순위는 설명란에 있습니다. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
