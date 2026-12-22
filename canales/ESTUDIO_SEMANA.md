@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-22 15:30 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-22 18:28 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,12 +7,12 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 15 | [¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) | [fijar](https://studio.youtube.com/video/5OM-caMycSA/comments) | [editar](https://studio.youtube.com/video/5OM-caMycSA/edit) | [revisar](https://studio.youtube.com/video/5OM-caMycSA/translations) | sí |
-| mié 16 | [El cofre de Joás: cómo dar y administrar la ofrenda con fide](https://youtu.be/6_gzO7l9ajM) | [fijar](https://studio.youtube.com/video/6_gzO7l9ajM/comments) | [editar](https://studio.youtube.com/video/6_gzO7l9ajM/edit) | — | — |
+| mié 16 | [El cofre de Joás: cómo dar y administrar la ofrenda con fide](https://youtu.be/6_gzO7l9ajM) | [fijar](https://studio.youtube.com/video/6_gzO7l9ajM/comments) | [editar](https://studio.youtube.com/video/6_gzO7l9ajM/edit) | [revisar](https://studio.youtube.com/video/6_gzO7l9ajM/translations) | — |
 | jue 17 | [«Daré cuando me sobre»: ¿qué dice la Biblia sobre ofrendar c](https://youtu.be/QuW_bn_DkUM) | [fijar](https://studio.youtube.com/video/QuW_bn_DkUM/comments) | [editar](https://studio.youtube.com/video/QuW_bn_DkUM/edit) | — | — |
 | vie 18 | [Socios del evangelio: Filipenses 4:19 en su contexto | Mayor](https://youtu.be/ar2Ls1nvi54) | [fijar](https://studio.youtube.com/video/ar2Ls1nvi54/comments) | [editar](https://studio.youtube.com/video/ar2Ls1nvi54/edit) | — | — |
+| mar 22 | [«Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) | [fijar](https://studio.youtube.com/video/gtw_V8xJCNQ/comments) | [editar](https://studio.youtube.com/video/gtw_V8xJCNQ/edit) | — | sí |
 
-**Escuchar:** [largo: ¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo qu](https://youtu.be/5OM-caMycSA) · [Short: ¿Espectador o miembro? Lo que veremos esta semana 🔥 #shorts](https://youtube.com/shorts/21Mve3KIxc0)
+**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: ¿Espectador o miembro? Lo que veremos esta semana 🔥 #shorts](https://youtube.com/shorts/21Mve3KIxc0)
 
 ## Top 10 Redes Sociales
 
@@ -31,11 +31,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 15 | [Espirulina y colesterol: dos metaanálisis, dos respuestas. ¿](https://youtu.be/YjGL5F8BwIM) | [fijar](https://studio.youtube.com/video/YjGL5F8BwIM/comments) | [editar](https://studio.youtube.com/video/YjGL5F8BwIM/edit) | [revisar](https://studio.youtube.com/video/YjGL5F8BwIM/translations) | sí |
-| vie 18 | [Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) | [fijar](https://studio.youtube.com/video/JMGsNpg4q1E/comments) | [editar](https://studio.youtube.com/video/JMGsNpg4q1E/edit) | — | sí |
+| vie 18 | [Desayunos con espirulina y fibra: ¿la combinación que tu col](https://youtu.be/JMGsNpg4q1E) | [fijar](https://studio.youtube.com/video/JMGsNpg4q1E/comments) | [editar](https://studio.youtube.com/video/JMGsNpg4q1E/edit) | [revisar](https://studio.youtube.com/video/JMGsNpg4q1E/translations) | sí |
 | dom 20 | [Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) | [fijar](https://studio.youtube.com/video/YJGfhIiKM6I/comments) | [editar](https://studio.youtube.com/video/YJGfhIiKM6I/edit) | — | sí |
+| mar 22 | [Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) | [fijar](https://studio.youtube.com/video/BFaOYyqsuCA/comments) | [editar](https://studio.youtube.com/video/BFaOYyqsuCA/edit) | — | sí |
 
-**Escuchar:** [largo: Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) · [Short: Espirulina y glucosa: ¿qué significa «certeza baja»? #shorts](https://youtube.com/shorts/mmCpBQT2Xhc)
+**Escuchar:** [largo: Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) · [Short: Espirulina y glucosa: ¿qué significa «certeza baja»? #shorts](https://youtube.com/shorts/mmCpBQT2Xhc)
 
 ## Salud por el buen comer
 

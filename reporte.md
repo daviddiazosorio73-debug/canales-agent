@@ -1,22 +1,22 @@
-# Último reporte (2026-12-22 19:22 UTC)
+# Último reporte (2026-12-22 20:41 UTC)
 
 ## Subidos
-- top10-redes: 2026-12-21-en-short-top10-europa-likes: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- top10-redes: 2026-12-21-en-short-top10-europa-likes → https://youtu.be/TKj0YhjWs3Q
-- mayordom: 2026-12-21-es-short1-la-brasa-fuera-del-fuego: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- mayordom: 2026-12-21-es-short1-la-brasa-fuera-del-fuego → https://youtu.be/C4b-0-E9tYg
-- top10-redes: 2026-12-21-es-short-top10-america-likes: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- top10-redes: 2026-12-21-es-short-top10-america-likes → https://youtu.be/GIh37dS564Y
-- top10-redes: 2026-12-21-en-short-top10-mundial-likes: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- top10-redes: 2026-12-21-en-short-top10-mundial-likes → https://youtu.be/spubn_I4pxI
-- mayordom: 2026-12-21-es-short2-perseveraban-en-cuatro-cosas: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- mayordom: 2026-12-21-es-short2-perseveraban-en-cuatro-cosas → https://youtu.be/HcdqBUcxp_4
-- mayordom: 2026-12-21-es-short4-gracias-100-suscriptores: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- mayordom: 2026-12-21-es-short4-gracias-100-suscriptores → https://youtu.be/rfgBNWNr8Wc
-- mayordom: 2026-12-21-es-sermon-no-eres-espectador: pistas de idioma listas para Studio → release «audios-extra-2026-S52» (sin: en)
-- mayordom: 2026-12-21-es-sermon-no-eres-espectador → https://youtu.be/k0Hoi1hR9Ls
-- mayordom: 2026-12-21-es-short3-miseria-si-no-diezmo: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- mayordom: 2026-12-21-es-short3-miseria-si-no-diezmo → https://youtu.be/dDlJP0kNL-4
+- mayordom: 2026-12-22-es-short1-conforme-a-su-costumbre: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- mayordom: 2026-12-22-es-short1-conforme-a-su-costumbre → https://youtu.be/psMnvUOVrIk
+- mayordom: 2026-12-22-es-short2-la-iglesia-mas-problematica: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- mayordom: 2026-12-22-es-short2-la-iglesia-mas-problematica → https://youtu.be/Td6nF2mkN3U
+- mayordom: 2026-12-22-es-analisis-creo-en-dios-no-en-la-iglesia: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- mayordom: 2026-12-22-es-analisis-creo-en-dios-no-en-la-iglesia → https://youtu.be/gtw_V8xJCNQ
+- mayordom: 2026-12-22-es-short3-el-diezmo-nunca-fue-dinero: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- mayordom: 2026-12-22-es-short3-el-diezmo-nunca-fue-dinero → https://youtu.be/gyVRixbxQWI
+- mayordom: 2026-12-23-es-short1-hijo-de-consolacion: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- mayordom: 2026-12-23-es-short1-hijo-de-consolacion → https://youtu.be/T40cI_9-5n0
+- mayordom: 2026-12-23-es-short2-nadie-lo-obligo: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- mayordom: 2026-12-23-es-short2-nadie-lo-obligo → https://youtu.be/IfmlFCd-CUA
+- mayordom: 2026-12-23-es-sermon-bernabe-y-ananias: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- mayordom: 2026-12-23-es-sermon-bernabe-y-ananias → https://youtu.be/rfY21BexvfM
+- mayordom: 2026-12-24-es-short1-todo-sin-amor: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- mayordom: 2026-12-24-es-short1-todo-sin-amor → https://youtu.be/2rU-jTpMvho
 
 ## Fallos
 
