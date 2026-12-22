@@ -33,9 +33,31 @@
       "shorts"
     ],
     "categoria_id": "24",
-    "privacidad": "private",
-    "publicar_en": "2026-12-21T12:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Who got 656K likes in 7 days? The #1 with the most likes in America 🏆 #shorts",
+        "description": "The podium of the most-liked videos in America this week. Full countdown, from 10 to 1: https://youtu.be/soUaPgFYDak Data from the official YouTube API. Narration with synthetic voice. #Top10RS #shorts"
+      },
+      "pt": {
+        "title": "Quem conseguiu 656 mil curtidas em 7 dias? O número 1 com mais curtidas da América 🏆 #shorts",
+        "description": "O pódio dos vídeos com mais curtidas da América esta semana. Contagem completa, do 10º ao 1º: https://youtu.be/soUaPgFYDak Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "من حصل على 656 ألف إعجاب في 7 أيام؟ المرتبة الأولى من حيث عدد الإعجابات في أمريكا 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر إعجابًا في أمريكا هذا الأسبوع. الترتيب الكامل، من 10 إلى 1: https://youtu.be/soUaPgFYDak بيانات من واجهة برمجة التطبيقات الرسمية لمنصة يوتيوب. سرد بصوت اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "谁在 7 天内获得了 65.6 万个赞？美洲点赞数排名第一🏆 #shorts",
+        "description": "本周美国点赞数最多的视频榜单。完整排名，从第 10 名到第 1 名：https://youtu.be/soUaPgFYDak数据来自 YouTube 官方 API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "7일 만에 좋아요 65만 6천 개를 받은 사람은 누구일까요? 미국에서 좋아요를 가장 많이 받은 1위 🏆 #shorts",
+        "description": "이번 주 미국에서 가장 많은 '좋아요'를 받은 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/soUaPgFYDak 공식 YouTube API 데이터. 인공 음성으로 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -45,7 +67,12 @@
       "emocion": "gancho",
       "texto_pantalla": "¿656K LIKES EN 7 DÍAS?",
       "video_id": "IMxztbEh8dk",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_en": "Who got over 656,000 likes in just seven days? The video with the most likes in America this week. Check out the podium to the end.",
+      "texto_pt": "Quem conseguiu mais de 656 mil curtidas em apenas sete dias? O vídeo com mais curtidas da América esta semana. Veja o pódio até o final.",
+      "texto_ar": "من حصل على أكثر من 656 ألف إعجاب في سبعة أيام فقط؟ الفيديو الأكثر إعجابًا في أمريكا هذا الأسبوع. شاهد المنصة حتى النهاية.",
+      "texto_zh": "谁在短短七天内获得了超过 65.6 万个赞？本周获得最多点赞的美国视频。请看到最后，了解排名情况。",
+      "texto_ko": "단 7일 만에 65만 6천 개 이상의 '좋아요'를 받은 사람은 누구일까요? 이번 주 미국에서 가장 많은 '좋아요'를 받은 동영상. 끝까지 순위를 확인해 보세요."
     },
     {
       "id": "p3",
@@ -55,7 +82,12 @@
       "puesto": 3,
       "creador": "HTX Studio",
       "cifra": 449765,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_en": "In third place is We Made a Flying Hammer..., by HTX Studio, with over 449,000 likes.",
+      "texto_pt": "Em terceiro lugar, We Made a Flying Hammer..., do HTX Studio, com mais de 449 mil curtidas.",
+      "texto_ar": "في المركز الثالث، We Made a Flying Hammer...، من HTX Studio، مع أكثر من 449 ألف إعجاب.",
+      "texto_zh": "第三名是 HTX Studio 的《我们造了一把会飞的锤子……》，获得了超过 44.9 万个赞。",
+      "texto_ko": "3위는 HTX 스튜디오의 'We Made a Flying Hammer...'로, 44만 9천 개 이상의 '좋아요'를 받았습니다."
     },
     {
       "id": "p2",
@@ -65,7 +97,12 @@
       "puesto": 2,
       "creador": "Fede Vigevani",
       "cifra": 633910,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_en": "In second place, WE PLAY ROXY'S FIRST GAME, by Fede Vigevani, with over 633,000 likes.",
+      "texto_pt": "Em segundo lugar, temos JOGAMOS O PRIMEIRO JOGO DA ROXY, de Fede Vigevani, com mais de 633 mil curtidas.",
+      "texto_ar": "في المركز الثاني، لدينا لعبة روكسي الأولى، من فيد فيجيفاني، مع أكثر من 633 ألف إعجاب.",
+      "texto_zh": "其次，费德·维赫瓦尼（Fede Vigevani）的《我们玩了ROXY的第一款游戏》（JUGAMOS EL PRIMER JUEGO DE ROXY）获得了超过 63.3 万个赞。",
+      "texto_ko": "두 번째로, 63만 3천 개 이상의 '좋아요'를 받은 페데 비헤바니(Fede Vigevani)의 '로키의 첫 번째 게임을 해보자(JUGAMOS EL PRIMER JUEGO DE ROXY)'가 차지했습니다."
     },
     {
       "id": "p1",
@@ -75,14 +112,31 @@
       "puesto": 1,
       "creador": "SelfBuilt",
       "cifra": 656249,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_en": "And number one: Why do people build stone circles in the ocean?, by SelfBuilt, with over 656,000 likes.",
+      "texto_pt": "E o número um: \"Why do people build stone circles in the ocean?\", do SelfBuilt, com mais de 656 mil curtidas.",
+      "texto_ar": "والفيديو الأول: لماذا يبني الناس دوائر حجرية في المحيط؟، من SelfBuilt، والذي حصد أكثر من 656 ألف إعجاب.",
+      "texto_zh": "排名第一的是来自 SelfBuilt 的《人们为什么在海里建造石阵？》，获得了超过 65.6 万个赞。",
+      "texto_ko": "그리고 1위는 SelfBuilt의 'Why do people build stone circles in the ocean?'(사람들은 왜 바다에 돌을 쌓아 원을 만들까요?)으로, 65만 6천 개 이상의 '좋아요'를 받았습니다."
     },
     {
       "id": "cierre",
       "texto": "¿Merecía ganar? Comenta quién debió ser el número uno. El conteo completo, del diez al uno, está en la descripción. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "IMxztbEh8dk",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_en": "Did they deserve to win? Comment on who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "texto_pt": "Merecia ganhar? Comente quem deveria ter sido o número um. A contagem completa, do décimo ao primeiro lugar, está na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "هل كان يستحق الفوز؟ علّق على من كان يجب أن يكون في المرتبة الأولى. الترتيب الكامل، من العاشر إلى الأول، موجود في الوصف. هاشتاغ أفضل 10 في شبكات التواصل الاجتماعي.",
+      "texto_zh": "他/她应该获胜吗？请在评论区说说谁应该成为第一名。完整排名，从第十名到第一名，请见描述。话题标签：RS 前 10 名。",
+      "texto_ko": "우승할 자격이 있었나요? 누가 1위가 되었어야 하는지 댓글로 알려주세요. 10위부터 1위까지의 전체 순위는 설명란에 있습니다. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
