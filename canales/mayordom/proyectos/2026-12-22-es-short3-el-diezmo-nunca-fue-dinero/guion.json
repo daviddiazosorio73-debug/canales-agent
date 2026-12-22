@@ -43,7 +43,8 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-23T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {}
   },
   "audios_extra": {
     "en": "en-US-AndrewNeural",
@@ -61,7 +62,8 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient coins and wheat sheaf on rustic table"
-      }
+      },
+      "texto_en": "They say that tithing was never money, that it was only food. Is that true?"
     },
     {
       "id": "mensaje",
