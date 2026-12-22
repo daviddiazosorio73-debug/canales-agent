@@ -1,0 +1,69 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "tema": "¿Te ofrecen recuperar la cripto que te robaron? Puede ser la segunda estafa",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/Yll4lTW7Vps",
+  "miniatura": {
+    "linea1": "¿RECUPERAR TU CRIPTO?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Te ofrecen recuperar la cripto que te robaron? Ojo #shorts",
+    "descripcion": "En resumen: Si perdiste criptomonedas en una estafa y alguien te ofrece recuperarlas cobrando por adelantado, el FBI advierte que puede ser una segunda estafa: su alerta I-081123-PSA (11 de agosto de 2023) señala tarifas por adelantado, contacto por redes y falsa afiliación a la policía o a abogados, y recuerda que la policía no cobra por investigar.\n\n📚 Fuentes oficiales:\n• FBI, IC3, alerta I-081123-PSA (11-ago-2023): https://www.ic3.gov/PSA/2023/PSA230811\n• FBI, IC3, alerta I-082423-PSA (24-ago-2023): https://www.ic3.gov/PSA/2023/PSA230824\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Si perdiste criptomonedas en una estafa y alguien te ofrece recuperarlas cobrando por adelantado, el FBI advierte que puede ser una segunda estafa: su alerta I-081123-PSA (11 de agosto de 2023) señala tarifas por adelantado, contacto por redes y falsa afiliación a la policía o a abogados, y recuerda que la policía no cobra por investigar.",
+    "preguntas": [
+      "¿Se puede recuperar la cripto robada pagando a una empresa?",
+      "¿Qué es una estafa de recuperación de criptomonedas?",
+      "¿La policía cobra por recuperar fondos robados?",
+      "¿Dónde denunciar una estafa con criptomonedas?"
+    ],
+    "tags": [
+      "estafa de recuperación",
+      "recuperar cripto robada",
+      "estafas cripto",
+      "FBI IC3",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿RECUPERAR TU CRIPTO?",
+      "texto": "Te robaron tus criptomonedas y ahora alguien jura que puede recuperarlas. ¿Ayuda o segunda estafa?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "worried person looking at phone screen at night"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El FBI lo advirtió en su alerta del once de agosto de dos mil veintitrés: crecen las falsas empresas de recuperación que buscan justo a quienes ya perdieron dinero. Te escriben por redes o mensajería, o aparecen como anuncios en comentarios y buscadores. Prometen rastrear tus fondos, te cobran una tarifa por adelantado y luego piden más, o desaparecen. Algunas dicen trabajar con la policía o con abogados. El FBI recuerda que la policía no cobra por investigar un delito, y que una empresa privada no puede ordenar el embargo de fondos. Si te estafaron, denuncia con los datos de cada transacción y no le des dinero ni datos a quien te escribe primero. ¿Te ofrecen recuperar tu cripto si pagas antes? Así empieza la segunda estafa. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "FBI IC3, alertas I-081123-PSA e I-082423-PSA (2023)",
+      "emocion": "agil",
+      "visual": {
+        "query": "hand refusing money envelope close up"
+      }
+    }
+  ]
+}
