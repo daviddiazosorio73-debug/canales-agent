@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-21 18:58 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-21 19:00 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -66,11 +66,9 @@ Sin videos largos publicados esta semana.
 
 ## BRYCTO · Cripto con ley y sin humo
 
-| Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
-|---|---|---|---|---|---|
-| lun 14 | [¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) | [fijar](https://studio.youtube.com/video/ETLXhjUTee8/comments) | [editar](https://studio.youtube.com/video/ETLXhjUTee8/edit) | [revisar](https://studio.youtube.com/video/ETLXhjUTee8/translations) | — |
+Sin videos largos publicados esta semana.
 
-**Escuchar:** [largo: ¿Las criptomonedas son legales en el Perú? Lo que dicen la U](https://youtu.be/ETLXhjUTee8) · [Short: ¿Cuánto se perdió en estafas por internet en un año? 16 600 ](https://youtube.com/shorts/DUzTdK0azRk)
+**Escuchar:** [Short: ¿Cuánto se perdió en estafas por internet en un año? 16 600 ](https://youtube.com/shorts/DUzTdK0azRk)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
