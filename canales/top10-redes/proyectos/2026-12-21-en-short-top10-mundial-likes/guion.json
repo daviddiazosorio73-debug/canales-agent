@@ -33,9 +33,27 @@
       "shorts"
     ],
     "categoria_id": "24",
-    "privacidad": "private",
-    "publicar_en": "2026-12-21T12:30:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "Quem conseguiu 1 milhão de curtidas em 7 dias? O número 1 mais curtido do mundo 🏆 #shorts",
+        "description": "O pódio dos vídeos mais curtidos do mundo esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/nfQRBrke8IA Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "من حصل على مليون إعجاب في 7 أيام؟ المرتبة الأولى في العالم من حيث الإعجابات 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر إعجابًا في العالم هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/nfQRBrke8IA البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "谁在7天内获得了100万个赞？全球点赞数最多的第一名🏆 #shorts",
+        "description": "本周全球点赞数最多的视频排行榜。完整倒数，从第 10 名到第 1 名：https://youtu.be/nfQRBrke8IA数据来自官方 YouTube API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "7일 만에 좋아요 100만 개를 받은 사람은 누구일까요? 전 세계에서 가장 많은 '좋아요'를 받은 #1 🏆 #shorts",
+        "description": "이번 주 전 세계에서 가장 많은 '좋아요'를 받은 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/nfQRBrke8IA 공식 YouTube API에서 제공한 데이터입니다. 합성 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -45,7 +63,11 @@
       "emocion": "gancho",
       "texto_pantalla": "1M LIKES IN 7 DAYS?",
       "video_id": "jbpvjzYxqO0",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Quem conseguiu mais de 1 milhão de curtidas em apenas sete dias? O vídeo mais curtido do mundo esta semana. Assista ao pódio até o final.",
+      "texto_ar": "من حصل على أكثر من مليون إعجاب في سبعة أيام فقط؟ الفيديو الأكثر إعجابًا في العالم هذا الأسبوع. شاهد المنصة حتى النهاية.",
+      "texto_zh": "谁在短短七天内获得了超过100万个赞？本周全球点赞数最多的视频。请一直看到最后。",
+      "texto_ko": "단 7일 만에 100만 개 이상의 '좋아요'를 받은 사람은 누구일까요? 이번 주 전 세계에서 가장 많은 '좋아요'를 받은 동영상입니다. 끝까지 포디움을 지켜보세요."
     },
     {
       "id": "p3",
@@ -55,7 +77,11 @@
       "puesto": 3,
       "creador": "Unhinged Moments TV",
       "cifra": 836121,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "Em terceiro lugar, She Had Every Right to Scream 😭, da Unhinged Moments TV, com mais de 836 mil curtidas.",
+      "texto_ar": "في المركز الثالث، She Had Every Right to Scream 😭، من Unhinged Moments TV، مع أكثر من 836 ألف إعجاب.",
+      "texto_zh": "排名第三的是Unhinged Moments TV的《她有权尖叫😭》，获得了超过83.6万个赞。",
+      "texto_ko": "3위는 Unhinged Moments TV의 'She Had Every Right to Scream 😭'으로, 83만 6천 개 이상의 '좋아요'를 받았습니다."
     },
     {
       "id": "p2",
@@ -65,7 +91,11 @@
       "puesto": 2,
       "creador": "JLaservideo",
       "cifra": 1070592,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "Em segundo lugar, Everything I Made In 2026, de JLaservideo, com mais de 1 milhão de curtidas.",
+      "texto_ar": "في المرتبة الثانية، Everything I Made In 2026، من إنتاج JLaservideo، مع أكثر من مليون إعجاب.",
+      "texto_zh": "排名第二的是JLaservideo的《我在2026年所做的一切》，获得了超过100万个赞。",
+      "texto_ko": "2위는 JLaservideo의 '2026년에 제가 만든 모든 것'으로, 좋아요 수가 100만 개를 넘었습니다."
     },
     {
       "id": "p1",
@@ -75,14 +105,28 @@
       "puesto": 1,
       "creador": "Kevlar",
       "cifra": 1113871,
-      "categoria": "LIKES"
+      "categoria": "LIKES",
+      "texto_pt": "E o número um: Truque para pedir uma tigela no Chipotle 😳 @zackdfilms, por Kevlar, com mais de 1 milhão de curtidas.",
+      "texto_ar": "والحيلة الأولى: حيلة طلب طبق شيبوتل 😳 @zackdfilms، بواسطة Kevlar، مع أكثر من مليون إعجاب.",
+      "texto_zh": "第一名：Chipotle Bowl点餐窍门😳 @zackdfilms，由Kevlar发布，获赞超过100万次。",
+      "texto_ko": "그리고 1위: Chipotle Bowl Ordering Hack 😳 @zackdfilms, Kevlar 제작, 좋아요 100만 개 이상."
     },
     {
       "id": "cierre",
       "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "jbpvjzYxqO0",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Merecia vencer? Comente quem deveria ter sido o número um. A contagem regressiva completa, de dez a um, está na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "هل استحق الفوز؟ علّقوا من كان يجب أن يكون في المرتبة الأولى. العد التنازلي الكامل، من عشرة إلى واحد، موجود في الوصف. هاشتاغ أفضل 10 RS.",
+      "texto_zh": "它配得上胜利吗？请在评论区说说谁本该是第一名。从第十名到第一名的完整倒数排名列于描述中。话题标签：Top 10 RS。",
+      "texto_ko": "우승할 자격이 있었나요? 1위가 되어야 했던 곡이 무엇인지 댓글로 알려주세요. 10위부터 1위까지의 전체 순위는 설명란에 있습니다. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
