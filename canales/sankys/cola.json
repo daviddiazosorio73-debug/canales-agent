@@ -6024,7 +6024,11 @@
       "ids": []
     },
     "youtube_id": "-Wdq8sFsmqc",
-    "youtube_url": "https://youtube.com/shorts/-Wdq8sFsmqc"
+    "youtube_url": "https://youtube.com/shorts/-Wdq8sFsmqc",
+    "extra_fb": {
+      "iasd": "https://www.facebook.com/reel/1164385442897329",
+      "club": "https://www.facebook.com/reel/2582935255563146"
+    }
   },
   {
     "clave": "sk-20261222T1300-producto",
@@ -6602,6 +6606,33 @@
       "tipo": "producto",
       "ids": [
         "DK-A22"
+      ],
+      "col": null
+    }
+  },
+  {
+    "clave": "sk-20261223T1800-producto",
+    "archivo": "gen/sk-20261223T1800-producto.mp4",
+    "titulo": "Freidora alta prod · S/ 3,749.00 | Sankys Perú #Shorts",
+    "descripcion": "En resumen: Freidora alta prod de Ventus cuesta S/ 3,749.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Freidoras y planchas. Ideal para: Sangucherías, hamburgueserías, snacks y fast food.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta freidora alta prod en Perú?\n• ¿Dónde comprar freidoras y planchas con envío a todo el Perú?\n• ¿Qué freidoras y planchas me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=VFP-18L2&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #FreidorasYPlanchas #Sankys #Peru #Shorts",
+    "tags": [
+      "freidoras y planchas",
+      "freidoras y planchas perú",
+      "freidoras y planchas precio",
+      "ventus",
+      "VFP-18L2",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-23T18:00:00Z",
+    "texto_reel": "En resumen: Freidora alta prod de Ventus cuesta S/ 3,749.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Freidoras y planchas. Ideal para: Sangucherías, hamburgueserías, snacks y fast food.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta freidora alta prod en Perú?\n• ¿Dónde comprar freidoras y planchas con envío a todo el Perú?\n• ¿Qué freidoras y planchas me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=VFP-18L2&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #FreidorasYPlanchas #Sankys #Peru",
+    "gen": {
+      "tipo": "producto",
+      "ids": [
+        "VFP-18L2"
       ],
       "col": null
     }
