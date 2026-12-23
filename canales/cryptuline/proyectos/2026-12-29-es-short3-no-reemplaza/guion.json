@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-30T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulina and inflammation: What you should never do #shorts",
+        "description": "Spirulina and inflammation: What you should never do In summary: Calella 2022 (18 studies on different diseases) noted that there are very few controlled trials by condition; spirulina does not replace treatments. 📚 Sources (PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. Antioxidant, immunomodulatory, and anti-inflammatory effects of Spirulina in disease conditions: a systematic review. Int J Food Sci Nutr. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 Educational content for people over 18 years of age. It is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthetic voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Espirulina e inflamação: o que você nunca deve fazer #shorts",
+        "description": "Espirulina e inflamação: o que você nunca deve fazer Resumindo: Calella 2022 (18 estudos sobre diferentes doenças) apontou que há muito poucos ensaios controlados por condição; a espirulina não substitui tratamentos. 📚 Fontes (PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. Antioxidant, immunomodulatory, and anti-inflammatory effects of Spirulina in disease conditions: a systematic review. Int J Food Sci Nutr. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintetizada. Cryptuline."
+      },
+      "ar": {
+        "title": "السبيرولينا والالتهابات: ما يجب عليك عدم فعله أبدًا #shorts",
+        "description": "السبيرولينا والالتهابات: ما يجب عليك عدم فعله أبدًا باختصار: أشارت كاليلا 2022 (18 دراسة حول أمراض مختلفة) إلى أن هناك عددًا قليلاً جدًا من التجارب الخاضعة للرقابة حسب الحالة؛ ولا تحل السبيرولينا محل العلاجات. 📚 المصادر (PubMed):\n• كاليلا ب، دي ديو م، سيرولو ج، دي أونوفريو ف، غالي ف، ليغوري ج. الآثار المضادة للأكسدة والمعدلة للمناعة والمضادة للالتهابات للسبيرولينا في حالات المرض: مراجعة منهجية. المجلة الدولية لعلوم الأغذية والتغذية. 2022؛73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشر طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "螺旋藻与炎症：您绝不应该做的事情 #shorts",
+        "description": "螺旋藻与炎症：您绝不应该做的事情简而言之：Calella 2022（18 项针对不同疾病的研究）指出，针对特定疾病的对照试验非常少；螺旋藻不能替代治疗。📚 来源（PubMed）：\n• Calella P、Di Dio M、Cerullo G、Di Onofrio V、Gallé F、Liguori G。《螺旋藻在疾病状态下的抗氧化、免疫调节和抗炎作用：系统综述》。《国际食品科学与营养学杂志》。 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 适合 18 岁以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育锻炼或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "스피룰리나와 염증: 절대 해서는 안 되는 것 #shorts",
+        "description": "스피룰리나와 염증: 절대 해서는 안 되는 것 요약: Calella 2022(다양한 질환에 대한 18건의 연구)는 질환별로 통제된 임상시험이 매우 적다는 점을 지적했습니다. 스피룰리나는 치료제를 대체하지 않습니다. 📚 출처(PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. 질병 상태에서 스피룰리나의 항산화, 면역 조절 및 항염증 효과: 체계적 검토. 국제 식품 과학 영양학 저널. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이요법, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "pills and glass of water on table"
-      }
+      },
+      "texto_en": "If you have an inflammatory disease, there is one thing you should never do with spirulina.",
+      "texto_pt": "Se você tem uma doença inflamatória, há algo que nunca deve fazer com a espirulina.",
+      "texto_ar": "إذا كنت تعاني من مرض التهابي، فهناك شيء يجب عليك ألا تفعله أبدًا مع الإسبيرولينا.",
+      "texto_zh": "如果您患有炎症性疾病，那么有一件事您绝对不应该用螺旋藻来做。",
+      "texto_ko": "염증성 질환이 있는 경우, 스피룰리나로 절대 해서는 안 되는 일이 있습니다."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "doctor consultation desk hands"
-      }
+      },
+      "texto_en": "Never replace your treatment with a supplement. The 2022 systematic review by Calella, which looked at eighteen studies on various diseases, concluded that the number of controlled trials by condition is still very low, and some are of average quality. If you have arthritis, colitis, or another autoimmune disease, ask your doctor before taking spirulina. Today's full video is now available on Cryptuline. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "Nunca substitua seu tratamento por um suplemento. A revisão sistemática de Calella, de 2022, que analisou dezoito estudos sobre diferentes doenças, concluiu que o número de ensaios controlados por doença ainda é muito baixo e alguns são de qualidade mediana. Se você tem artrite, colite ou outra doença autoimune, consulte o seu médico antes de tomar espirulina. O vídeo completo de hoje já está disponível no Cryptuline. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "لا تستبدل علاجك أبدًا بمكمل غذائي. خلصت المراجعة المنهجية التي أجرتها كاليلا في عام ألفين واثنين وعشرين، والتي نظرت في ثمانية عشر دراسة حول أمراض مختلفة، إلى أن عدد التجارب الخاضعة للرقابة حسب المرض لا يزال منخفضًا للغاية وأن بعضها متوسط الجودة. إذا كنت تعاني من التهاب المفاصل أو التهاب القولون أو أي مرض مناعي ذاتي آخر، فاستشر طبيبك قبل تناول سبيرولينا. فيديو اليوم الكامل متاح الآن على Cryptuline. استشيري طبيبك قبل إجراء أي تغييرات. تابعنا على Cryptuline للحصول على المزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "切勿用保健品替代您的治疗方案。2022 年的卡莱利亚系统性综述研究了针对不同疾病的十八项研究，得出的结论是，针对每种疾病的对照试验数量仍然很少，且其中一些试验的质量一般。如果您患有关节炎、结肠炎或其他自身免疫性疾病，请在服用螺旋藻前咨询您的医生。今天的完整视频已上传至 Cryptuline。 在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "절대 치료제를 보충제로 대체하지 마십시오. 다양한 질환에 대한 18건의 연구를 살펴본 2022년 칼레야의 체계적 검토는 질환별로 통제된 시험의 수가 여전히 매우 적고 일부는 품질이 중간 수준이라고 결론지었습니다. 관절염, 대장염 또는 기타 자가면역질환이 있는 경우, 스피룰리나를 복용하기 전에 의사와 상의하세요. 오늘의 전체 동영상은 이미 Cryptuline에 올라와 있습니다. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
