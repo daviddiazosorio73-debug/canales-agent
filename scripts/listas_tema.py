@@ -50,18 +50,22 @@ def main():
         sys.exit("La llave no es del canal MayorDom")
     ids = [i["contentDetails"]["videoId"] for i in
            paginas(yt.playlistItems(), part="contentDetails", playlistId=canal["contentDetails"]["relatedPlaylists"]["uploads"])]
-    vids = []
+    vids, vistas = [], {}
     for i in range(0, len(ids), 50):
-        for v in yt.videos().list(part="snippet,status,contentDetails", id=",".join(ids[i:i + 50])).execute()["items"]:
+        for v in yt.videos().list(part="snippet,status,contentDetails,statistics", id=",".join(ids[i:i + 50])).execute()["items"]:
             if v["status"]["privacyStatus"] == "public" and "#short" not in v["snippet"]["title"].lower() \
                     and segundos(v["contentDetails"].get("duration")) > 180:
                 vids.append((v["id"], v["snippet"]["title"]))
+                vistas[v["id"]] = int(v.get("statistics", {}).get("viewCount", 0))
     rep = {}
     plan = []
     for l in cfg["listas"]:
         filas, orden = [], []
         for frag in l["videos"]:
             c = [(i, t) for i, t in vids if norm(frag) in norm(t)]
+            if len(c) > 1 and len({t for _, t in c}) == 1:  # copias con el mismo título: la más vista
+                est.setdefault("copias", {})[frag] = {i: vistas[i] for i, _ in c}
+                c = [max(c, key=lambda x: vistas[x[0]])]
             filas.append({"busca": frag, "hallados": [f"{i} {t}" for i, t in c]})
             if len(c) == 1:
                 orden.append(c[0][0])
