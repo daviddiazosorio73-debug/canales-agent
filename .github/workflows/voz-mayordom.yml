@@ -1,0 +1,32 @@
+name: Voz del Fundador para motor-mayordom (clave nueva)
+# Un solo uso: descifra la voz con VOICE_KEY y la vuelve a cifrar con VOICE_KEY_MAYORDOM. Nunca publica el audio sin cifrar.
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  recifrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          VOICE_KEY: ${{ secrets.VOICE_KEY }}
+          VOICE_KEY_MAYORDOM: ${{ secrets.VOICE_KEY_MAYORDOM }}
+        run: |
+          set -euo pipefail
+          [ -n "$VOICE_KEY" ] || { echo "Falta VOICE_KEY"; exit 1; }
+          [ "${#VOICE_KEY_MAYORDOM}" -ge 24 ] || { echo "Falta VOICE_KEY_MAYORDOM o tiene menos de 24 caracteres"; exit 1; }
+          T="$RUNNER_TEMP/voz"; mkdir -p "$T" voz_mayordom
+          for f in voces_ref/*.wav.enc; do
+            b=$(basename "$f" .enc)
+            openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "$T/$b" -pass env:VOICE_KEY
+            [ "$(head -c 4 "$T/$b")" = "RIFF" ] || { echo "La voz no se descifró bien"; exit 1; }
+            openssl enc -aes-256-cbc -pbkdf2 -salt -in "$T/$b" -out "voz_mayordom/$b.enc" -pass env:VOICE_KEY_MAYORDOM
+            openssl enc -d -aes-256-cbc -pbkdf2 -in "voz_mayordom/$b.enc" -out "$T/prueba" -pass env:VOICE_KEY_MAYORDOM
+            cmp "$T/$b" "$T/prueba"
+          done
+          rm -rf "$T"
+          git config user.name "canales-bot"
+          git config user.email "canales-bot@users.noreply.github.com"
+          git add voz_mayordom && git commit -m "Voz cifrada para motor-mayordom" && git pull --rebase -q && git push -q
