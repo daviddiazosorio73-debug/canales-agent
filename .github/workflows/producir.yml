@@ -81,8 +81,8 @@ jobs:
           print("argos:", sorted((x.from_code, x.to_code) for x in p.get_installed_packages()))
           PY
 
-      - name: Traer lo publicado por los motores externos
-        run: python scripts/traer_publicados.py || echo "motores externos con aviso"
+      - name: Traer de los motores externos los guiones que van a un espejo
+        run: python scripts/traer_espejos.py || echo "motores externos con aviso"
 
       - name: Producir y subir
         env:
