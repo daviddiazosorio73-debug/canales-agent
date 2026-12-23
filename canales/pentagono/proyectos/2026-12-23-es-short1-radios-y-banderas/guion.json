@@ -35,7 +35,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-23T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Radios, horns and flags: How to communicate with mining crews #shorts",
+        "description": "In summary: MSHA recommends communicating with others in the mine using radios, mirrors, cameras, headlights, strobe lights, horns and whip flags. Radios, horns and flags: how to communicate with mining equipment 📚 Official sources:\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert Educational content: This does not replace your company's mandatory training or procedures. Narration with synthesized voice. D. E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "Rádios, buzinas e bandeiras: como se comunicar com as equipes de mineração #shorts",
+        "description": "Resumindo: A MSHA recomenda se comunicar com outras pessoas na mina usando rádios, espelhos, câmeras, faróis, luzes estroboscópicas, buzinas e bandeiras de sinalização. Rádios, buzinas e bandeiras: como se comunicar com equipamentos de mineração 📚 Fontes oficiais:\n• MSHA, Alerta de Segurança para Acidentes com Veículos Motorizados de Transporte: https://www.msha.gov/powered-haulage-accidents-safety-alert Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintetizada. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "أجهزة الراديو وأجهزة الإنذار والأعلام: كيفية التواصل مع فرق التعدين #shorts",
+        "description": "باختصار: توصي إدارة السلامة والصحة في المناجم (MSHA) بالتواصل مع الآخرين في المنجم باستخدام أجهزة اللاسلكي والمرايا والكاميرات والمصابيح الأمامية والأضواء الوماضة وأجهزة التنبيه والأعلام الطويلة. أجهزة اللاسلكي وأجهزة التنبيه والأعلام: كيفية التواصل مع معدات التعدين 📚 المصادر الرسمية:\n• إدارة السلامة والصحة في المناجم، تنبيه السلامة بشأن حوادث النقل الآلي: https://www.msha.gov/powered-haulage-accidents-safety-alert المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م."
+      },
+      "zh-Hans": {
+        "title": "对讲机、喇叭和旗帜：如何与采矿设备进行沟通 #shorts",
+        "description": "总结：美国矿山安全与健康管理局 (MSHA) 建议使用对讲机、后视镜、摄像头、车头灯、频闪灯、喇叭和旗帜与矿山中的其他人进行沟通。对讲机、喇叭和旗帜：如何与采矿设备进行沟通 📚 官方来源：\n• 美国矿山安全与健康管理局 (MSHA)“动力运输事故安全警示”：https://www.msha.gov/powered-haulage-accidents-safety-alert 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A."
+      },
+      "ko": {
+        "title": "무전기, 경적 및 깃발: 광산 장비와 소통하는 방법 #shorts",
+        "description": "요약: MSHA는 무전기, 거울, 카메라, 헤드라이트, 스트로브등, 경적 및 깃발을 사용하여 광산 내 다른 사람들과 소통할 것을 권장합니다. 무전기, 경적 및 깃발: 광산 장비와 소통하는 방법 📚 공식 출처:\n• MSHA, 동력 운반 사고 안전 경보: https://www.msha.gov/powered-haulage-accidents-safety-alert 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다. 합성 음성 내레이션. D. E. 펜타고노 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "strobe warning light on vehicle night"
-      }
+      },
+      "texto_en": "At the mine, how does the operator know that your truck is there?",
+      "texto_pt": "Na mina, como o operador sabe que o seu caminhão está lá?",
+      "texto_ar": "في المنجم، كيف يعرف المشغل أن شاحنتك موجودة هناك؟",
+      "texto_zh": "在矿场里，操作员如何知道您的卡车在那里？",
+      "texto_ko": "광산에서 작업자는 귀하의 픽업트럭이 거기에 있다는 것을 어떻게 알 수 있습니까?"
     },
     {
       "id": "mensaje",
@@ -55,12 +82,24 @@
       "emocion": "agil",
       "visual": {
         "query": "open pit mine aerial view"
-      }
+      },
+      "texto_en": "The MSHA alert on accidents involving haulage equipment explains it: You need to know where others are and communicate with them using radios, mirrors, cameras, headlights, strobe warning lights, horns, and whip flags – those tall flags on a flexible pole that make a small vehicle visible. None of these are effective on their own. Together, they make you seen and heard. Before entering a haul road, confirm your entry by radio. Educational content: This does not replace mandatory training or your company's procedures.",
+      "texto_pt": "O alerta da MSHA sobre acidentes com equipamentos de transporte explica: você deve saber onde estão as outras pessoas e se comunicar com elas usando rádios, espelhos, câmeras, faróis, luzes estroboscópicas de alerta, buzinas e bandeiras de sinalização, aquelas bandeiras altas em uma haste flexível que tornam um veículo pequeno visível. Nenhum deles funciona sozinho. Juntas, elas fazem com que você seja visto e ouvido. Antes de entrar em uma via de transporte, confirme sua entrada pelo rádio. Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "يشرح تنبيه إدارة السلامة والصحة في المناجم (MSHA) بشأن الحوادث المتعلقة بمعدات النقل ما يلي: يجب أن تعرف أين يوجد الآخرون وأن تتواصل معهم باستخدام أجهزة اللاسلكي والمرايا والكاميرات والمصابيح الأمامية وأضواء التحذير الوامضة وأجهزة التنبيه والأعلام الطويلة، وهي تلك الأعلام المرتفعة المثبتة على عصا مرنة والتي تجعل المركبة الصغيرة مرئية. لا يفيد أي منها بمفرده. معًا، تجعلك مرئيًا ومسموعًا. قبل الدخول إلى طريق النقل، أكد دخولك عبر جهاز اللاسلكي. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "美国矿山安全与健康管理局（MSHA）关于运输设备事故的警示对此进行了说明：您必须知道其他人在哪里，并使用对讲机、后视镜、摄像头、车头灯、闪光警示灯、喇叭和鞭旗（即插在柔性杆上的高旗，使小型车辆变得显眼）与他们进行沟通。这些措施单独使用都起不到作用。它们共同作用，让人们看到你并听到你。 在驶入运输车道之前，请通过无线电确认您的驶入。培训内容：不能替代强制性培训或您所在公司的规程。",
+      "texto_ko": "운반 장비 사고에 대한 MSHA의 경고는 다음과 같이 설명합니다. 다른 사람들이 어디에 있는지 알아야 하며 무전기, 거울, 카메라, 헤드라이트, 경고용 스트로브등, 경적 및 채찍 깃발, 즉 작은 차량을 눈에 띄게 하는 유연한 막대 위에 달린 높은 깃발을 사용하여 다른 사람들과 소통해야 합니다. 이러한 장치 중 어느 것도 단독으로는 효과가 없습니다. 이 모든 것을 함께 사용하면 다른 사람들이 여러분을 보고 들을 수 있습니다. 운반 도로에 진입하기 전에 무전을 통해 진입 사실을 확인하세요. 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다."
     }
   ],
   "color_marca": [
     230,
     120,
     20
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
