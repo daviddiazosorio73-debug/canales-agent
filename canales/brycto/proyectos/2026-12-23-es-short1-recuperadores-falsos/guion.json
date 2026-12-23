@@ -39,7 +39,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-23T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Are they offering to recover your lost crypto? Read this first. #shorts",
+        "description": "In short: The FBI's IC3 advises against paying for services that promise to recover funds lost in crypto scams; it recommends immediately notifying financial institutions and filing a report. Have you been offered the chance to recover your money lost in crypto? Read this first. 📚 Official sources:\n• IC3 and ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf\n• FBI, press release of April 23, 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report Educational content; not financial or legal advice. Narration with synthetic voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "Estão oferecendo a você a recuperação do seu dinheiro perdido em criptomoedas? Leia isto antes #shor",
+        "description": "Resumindo: O IC3 do FBI aconselha a não pagar por serviços que prometem recuperar fundos perdidos em golpes com criptomoedas; recomenda avisar imediatamente as instituições financeiras e fazer uma denúncia. Ofereceram a você a recuperação do seu dinheiro perdido em criptomoedas? Leia isto antes 📚 Fontes oficiais:\n• IC3 e ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf\n• FBI, comunicado de imprensa de 23 de abril de 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report Conteúdo educativo; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem subterfúgios."
+      },
+      "ar": {
+        "title": "هل يعرضون عليك استرداد أموالك المفقودة في العملات المشفرة؟ اقرأ هذا أولاً #shorts",
+        "description": "باختصار: ينصح مركز شكاوى جرائم الإنترنت التابع لمكتب التحقيقات الفيدرالي بعدم الدفع للخدمات التي تعد باسترداد الأموال المفقودة في عمليات الاحتيال المتعلقة بالعملات المشفرة؛ ويوصي بإبلاغ المؤسسات المالية على الفور والإبلاغ عن ذلك. هل يعرضون عليك استرداد أموالك المفقودة في العملات المشفرة؟ اقرأ هذا أولاً 📚 المصادر الرسمية:\n• مركز الشكاوى المتعلقة بالجرائم عبر الإنترنت (IC3) ومؤسسة جمعية المحامين الأمريكية (ABA)، عمليات الاحتيال في الاستثمار في العملات المشفرة (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf\n• مكتب التحقيقات الفيدرالي، بيان صحفي بتاريخ 23 أبريل 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report محتوى تثقيفي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · العملات المشفرة وفقًا للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "有人向您提出要帮您追回在加密货币交易中损失的资金吗？请先阅读本文。 #shorts",
+        "description": "简而言之：联邦调查局的互联网犯罪投诉中心（IC3）建议不要向承诺追回在加密货币诈骗中损失的资金的服务付费；建议立即通知金融机构并报案。有人向您提供追回加密货币损失的方案？请先阅读本文。 📚 官方来源：\n• IC3 和 ABA 基金会，《加密货币投资诈骗》（2024 年）：https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf\n• 美国联邦调查局，2025 年 4 月 23 日新闻稿：https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "가상화폐로 손실한 자금을 회수해 주겠다고 제안하나요? 먼저 이것을 읽어보세요. #shorts",
+        "description": "요약: FBI의 IC3는 가상화폐 사기로 손실된 자금을 회수하겠다고 약속하는 서비스에 돈을 지불하지 말 것을 권고하며, 즉시 금융 기관에 알리고 신고할 것을 권장합니다. 누군가 암호화폐로 손실된 자금을 돌려주겠다고 제안하나요? 먼저 이 글을 읽어보세요. 📚 공식 출처:\n• IC3 및 ABA Foundation, 가상자산 투자 사기(2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf\n• FBI, 2025년 4월 23일자 보도자료: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report 교육용 콘텐츠이며, 금융 또는 법률 자문이 아닙니다. 인공 음성으로 내레이션. BRYCTO · 법률을 준수하고 투명한 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -50,7 +72,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "broken piggy bank on table"
-      }
+      },
+      "texto_en": "You were scammed. And now someone is promising to get everything back… for a fee.",
+      "texto_pt": "Você foi vítima de um golpe. E agora alguém promete recuperar tudo... por uma comissão.",
+      "texto_ar": "لقد تعرضت للاحتيال. والآن هناك شخص يعدك باسترداد كل شيء... مقابل عمولة.",
+      "texto_zh": "您被骗了。现在有人承诺帮您追回所有损失……但要收取佣金。",
+      "texto_ko": "당신은 사기를 당했습니다. 그리고 이제 누군가가 수수료를 받고 모든 것을 돌려주겠다고 약속합니다."
     },
     {
       "id": "mensaje",
@@ -59,7 +86,19 @@
       "emocion": "agil",
       "visual": {
         "query": "smartphone scam warning screen"
-      }
+      },
+      "texto_en": "The FBI's IC3 material with the ABA Foundation on cryptocurrency investment scams has straightforward advice: Don't pay for services that claim they can recover lost funds. Why? Because the victim is already on a list: their data is circulating, and the second scam comes disguised as help. If you have lost money, the FBI recommends that you immediately notify your financial institutions and report it to the authorities. And be wary of anyone who contacts you first offering help. Educational content; not financial or legal advice.",
+      "texto_pt": "O material do IC3 do FBI em parceria com a ABA Foundation sobre golpes de investimento em criptomoedas dá um conselho direto: não pague por serviços que afirmam poder recuperar fundos perdidos. Por quê? Porque a vítima já está em uma lista: seus dados estão circulando, e o segundo golpe chega disfarçado de ajuda. Se você perdeu dinheiro, o FBI recomenda que avise imediatamente suas instituições financeiras e faça uma denúncia às autoridades. E desconfie de quem entra em contato com você primeiro oferecendo ajuda. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "تحتوي مواد مركز شكاوى الجرائم عبر الإنترنت التابع لمكتب التحقيقات الفيدرالي بالتعاون مع مؤسسة جمعية المحامين الأمريكية بشأن عمليات الاحتيال في الاستثمار بالعملات المشفرة على نصيحة مباشرة: لا تدفع مقابل الخدمات التي تدعي أنها قادرة على استرداد الأموال المفقودة. لماذا؟ لأن الضحية مدرج بالفعل في قائمة: بياناته متداولة، والاحتيال الثاني يأتي متنكرًا في شكل مساعدة. إذا فقدت أموالًا، يوصي مكتب التحقيقات الفيدرالي بإبلاغ المؤسسات المالية التي تتعامل معها على الفور والإبلاغ عن ذلك إلى السلطات. وكن حذرًا من الشخص الذي يتصل بك أولاً لعرض المساعدة. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "FBI 的 IC3 与 ABA 基金会合作发布的关于加密货币投资诈骗的材料中有一个直接的建议：不要为声称可以追回损失资金的服务付费。为什么？因为受害者已经上了名单：他们的个人信息正在流传，而第二波诈骗则以提供帮助的名义出现。如果您蒙受了金钱损失，FBI 建议您立即通知您的金融机构并向当局报案。 对于那些先与您联系并主动提供帮助的人，请保持警惕。教育内容；非金融或法律建议。",
+      "texto_ko": "FBI의 IC3와 ABA 재단이 공동으로 제작한 가상화폐 투자 사기 관련 자료에는 다음과 같은 명확한 조언이 담겨 있습니다. \"잃어버린 자금을 회수할 수 있다고 주장하는 서비스에 비용을 지불하지 마십시오.\" 왜냐고요? 피해자는 이미 명단에 올라 있기 때문입니다. 피해자의 정보가 유포되고, 두 번째 사기는 도움을 가장한 채 다가옵니다. 금전적 손실이 발생한 경우, FBI는 즉시 금융 기관에 알리고 당국에 신고할 것을 권고합니다. 그리고 먼저 연락하여 도움을 제안하는 사람을 경계하세요. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
