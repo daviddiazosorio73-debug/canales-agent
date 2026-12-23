@@ -39,7 +39,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-23T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A lot of testimonials about earnings? The SEC warns: They may be fake #shorts",
+        "description": "In short: The SEC and the CFTC warn about false testimonials in investment scams and remind us that promising high returns with little or no risk is a classic sign of fraud. Lots of testimonials about earnings? The SEC warns: They may be fake 📚 Official sources:\n• SEC, CFTC, FINRA and NASAA, Investor Alert: Relationship Investment Scams: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "Muitos depoimentos de ganhos? A SEC alerta: podem ser falsos #shorts",
+        "description": "Resumindo: A SEC e a CFTC alertam sobre depoimentos falsos em golpes de investimento e lembram que prometer altos retornos com pouco ou nenhum risco é um sinal clássico de fraude. Muitos depoimentos de ganhos? A SEC alerta: eles podem ser falsos 📚 Fontes oficiais:\n• SEC, CFTC, FINRA e NASAA, Alerta ao investidor: golpes de investimento por meio de relacionamentos: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html Conteúdo educativo. Não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem subterfúgios."
+      },
+      "ar": {
+        "title": "هل هناك العديد من الشهادات حول الأرباح؟ تحذر هيئة الأوراق المالية والبورصات: قد تكون مزيفة #shorts",
+        "description": "باختصار: تحذر هيئة الأوراق المالية والبورصات (SEC) ولجنة تداول السلع الآجلة (CFTC) من الشهادات المزيفة في عمليات الاحتيال المتعلقة بالاستثمار، وتذكران بأن الوعد بعوائد مرتفعة مع مخاطر ضئيلة أو معدومة هو علامة كلاسيكية على الاحتيال. هل هناك العديد من الشهادات حول الأرباح؟ تحذر هيئة الأوراق المالية والبورصات: قد تكون مزيفة 📚 المصادر الرسمية:\n• هيئة الأوراق المالية والبورصات (SEC) ولجنة تداول السلع الآجلة (CFTC) وهيئة تنظيم الصناعة المالية (FINRA) ورابطة مسؤولي الأوراق المالية في أمريكا الشمالية (NASAA)، تنبيه للمستثمرين: عمليات الاحتيال في الاستثمار القائمة على العلاقات: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html محتوى تعليمي؛ ليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · العملات المشفرة وفقًا للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "有很多盈利的见证吗？美国证券交易委员会（SEC）警告：这些可能都是假的 #shorts",
+        "description": "简而言之：美国证券交易委员会（SEC）和美国商品期货交易委员会（CFTC）警告投资诈骗中的虚假荐证，并提醒人们，承诺高回报且风险极低或无风险是欺诈的典型迹象。有很多盈利的客户评价？美国证交会警告：这些可能都是虚假的 📚 官方来源：\n• 美国证券交易委员会 (SEC)、美国商品期货交易委员会 (CFTC)、美国金融业监管局 (FINRA) 和北美州证券管理人协会 (NASAA)，投资者警示：关系投资诈骗：https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html 教育性内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "수익에 대한 후기가 많나요? SEC 경고: 허위일 수 있음 #shorts",
+        "description": "요약: SEC와 CFTC는 투자 사기에서 허위 후기에 대해 경고하며, 위험이 거의 없거나 전혀 없는 높은 수익률을 약속하는 것은 전형적인 사기 징후임을 상기시킵니다. 수익에 대한 많은 후기가 있나요? SEC 경고: 허위일 수 있습니다 📚 공식 출처:\n• SEC, CFTC, FINRA 및 NASAA, 투자자 경고: 관계 투자 사기: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html 교육용 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다. 합성 음성 내레이션. BRYCTO · 법률에 따라 투명하게 운영되는 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -50,7 +72,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "crowd of smartphones screens"
-      }
+      },
+      "texto_en": "Hundreds of people say they won? That doesn't prove anything.",
+      "texto_pt": "Centenas de pessoas dizem que ganharam? Isso não prova nada.",
+      "texto_ar": "هل يقول مئات الأشخاص إنهم فازوا؟ هذا لا يثبت شيئًا.",
+      "texto_zh": "有数百人说他们赢了？这并不能证明什么。",
+      "texto_ko": "수백 명의 사람들이 당첨되었다고 말하나요? 그건 아무것도 증명하지 못합니다."
     },
     {
       "id": "mensaje",
@@ -59,7 +86,19 @@
       "emocion": "agil",
       "visual": {
         "query": "smartphone scam warning screen"
-      }
+      },
+      "texto_en": "The SEC, CFTC, FINRA, and NASAA alert on relationship-based investment scams includes a simple warning: beware of fake testimonials. Screenshots of profits, excited audio clips, groups full of supposedly happy investors. All of that can be fabricated. The same alert reminds us that promises of high returns with little or no risk are classic signs of fraud. A testimonial does not replace verifying who is authorized. If no one can show you an official authorization, there is no investment to analyze. Educational content; not financial or legal advice.",
+      "texto_pt": "O alerta da SEC, da CFTC, da FINRA e da NASAA sobre golpes de investimento por afinidade inclui um aviso simples: cuidado com os depoimentos falsos. Capturas de tela de ganhos, áudios entusiasmados, grupos cheios de supostos investidores felizes. Tudo isso pode ser fabricado. O mesmo alerta lembra que as promessas de altos retornos com pouco ou nenhum risco são sinais clássicos de fraude. Um depoimento não substitui a verificação de quem está autorizado. Se ninguém puder mostrar a você uma autorização oficial, não há investimento para analisar. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "يتضمن تنبيه هيئة الأوراق المالية والبورصات (SEC) ولجنة تداول السلع الآجلة (CFTC) وهيئة تنظيم الصناعة المالية (FINRA) ورابطة مسؤولي الأوراق المالية في أمريكا الشمالية (NASAA) بشأن عمليات الاحتيال في الاستثمار القائمة على العلاقات تحذيرًا بسيطًا: احترس من الشهادات المزيفة. لقطات للأرباح، وتسجيلات صوتية متحمسة، ومجموعات مليئة بالمستثمرين المفترضين السعداء. كل ذلك يمكن تلفيقه. يذكر التحذير نفسه بأن الوعود بتحقيق عوائد مرتفعة مع مخاطر ضئيلة أو معدومة هي علامات كلاسيكية على الاحتيال. الشهادة لا تحل محل التحقق من الشخص المخول. إذا لم يتمكن أحد من إظهار تصريح رسمي لك، فلا يوجد استثمار يمكن تحليله. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "美国证券交易委员会（SEC）、商品期货交易委员会（CFTC）、金融业监管局（FINRA）和北美州证券管理人协会（NASAA）发布的关于关系投资诈骗的警示中包含一个简单的忠告：谨防虚假证言。盈利截图、兴奋的音频、一群所谓的幸福投资者。所有这些都可以是捏造的。该警示还提醒人们，承诺高回报且风险极低或无风险是典型的欺诈迹象。 证词不能替代对授权人员的核实。如果没人能向您出示正式授权，那就没有需要分析的投资。教育内容；非金融或法律建议。",
+      "texto_ko": "SEC, CFTC, FINRA 및 NASAA의 지인 추천 투자 사기 경고에는 간단한 주의 사항이 포함되어 있습니다. 바로 가짜 후기에 주의하라는 것입니다. 수익률 스크린샷, 흥분된 목소리의 오디오, 행복한 투자자로 보이는 사람들로 가득한 그룹. 이 모든 것은 조작될 수 있습니다. 동일한 경고에서 위험이 거의 없거나 전혀 없는 높은 수익률을 약속하는 것은 사기의 전형적인 징후임을 상기시킵니다. 추천사는 누가 권한을 가졌는지 확인하는 것을 대체하지 않습니다. 공식적인 승인서를 제시할 수 있는 사람이 없다면, 검토할 투자가 없는 것입니다. 교육 콘텐츠로, 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
