@@ -1,8 +1,6 @@
-# Último reporte (2026-12-23 18:19 UTC)
+# Último reporte (2026-12-23 19:37 UTC)
 
 ## Subidos
-- cryptuline: 2026-12-30-es-short2-dosis-uno-a-ocho: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- cryptuline: 2026-12-30-es-short2-dosis-uno-a-ocho → https://youtu.be/QA65Z1pUqPI
 
 ## Fallos
 
