@@ -5,7 +5,7 @@ description: "Laboratorio de la voz clonada del Fundador para todos sus canales:
 
 # Voz del Fundador · laboratorio de voz clonada
 
-> Versión 1.0 · 2026-12-14 · Orden del Fundador: grabar, editar, compilar, analizar y mejorar su registro para usarlo como voz clon en todos los canales, con discriminación por emociones, importancia, especialización y eventos.
+> Versión 1.1 · 2026-12-23 · Referencia A confirmada por el Fundador; corte automático del soplo final. v1.0 · 2026-12-14 · Orden del Fundador: grabar, editar, compilar, analizar y mejorar su registro para usarlo como voz clon en todos los canales, con discriminación por emociones, importancia, especialización y eventos.
 
 ## Qué existe ya
 - Voz clonada con Chatterbox (MIT, gratis) en `scripts/tts.py`; referencia cifrada `voces_ref/david.wav.enc` (se descifra con el secreto `VOICE_KEY` solo en el workflow).
@@ -27,6 +27,12 @@ description: "Laboratorio de la voz clonada del Fundador para todos sus canales:
 2. Prueba A/B con `probar-voz.yml`: la misma frase con la referencia actual y con la nueva.
 3. **El Fundador aprueba** cuál suena más a él. Solo entonces: `openssl enc -aes-256-cbc -pbkdf2 -in <clip>.wav -out voces_ref/<emocion>.wav.enc -pass env:VOICE_KEY` (en el workflow o en su PC; nunca escribir la clave).
 4. Anotar en `voz_lab` qué referencia rige por emoción y desde cuándo.
+
+## Decisiones del Fundador (23-dic-2026)
+- Rige la referencia **A** (`david.wav`, su grabación original). La versión con el ruido quitado (DeepFilterNet) la oyó y la descartó: no volver a proponerla igual.
+- El ruido que se oía al final de las frases era un soplo inventado por Chatterbox tras la última palabra, no su grabación. `corta_cola()` en `scripts/tts.py` lo quita (voz = grave + armónica; deja 0,24 s y funde). Muestras aprobadas: `motor-mayordom/muestras/A2_*.mp3`.
+- Al revisar una muestra, medir y escuchar siempre los últimos 2 s de cada frase.
+- Clave de la voz por motor: `VOICE_KEY` propia de cada repositorio. Para pasarla a otro motor, volver a cifrar con una clave nueva (ejemplo: workflow `voz-mayordom.yml`), con la MISMA clave en los dos secretos.
 
 ## 4. Mejorar con el tiempo
 - Si un video suena raro (otra persona, metálico, acelerado): repetir la emoción de esa escena con más energía o menos ruido.
