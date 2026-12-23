@@ -33,9 +33,31 @@
       "shorts"
     ],
     "categoria_id": "27",
-    "privacidad": "private",
-    "publicar_en": "2026-12-22T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What if your passenger isn't wearing a seat belt? MTC Violation G.28 #shorts",
+        "description": "In short: According to the MTC's manual of violations, not wearing a seat belt or allowing passengers not to wear one is serious violation G.28, with a fine of 8% of the UIT. What if your passenger isn't wearing a seat belt? MTC Violation G.28 📚 Official sources:\n• MTC, Manual of Violations, Supreme Decree 016-2009-MTC and amendments (Annex I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert Educational content: This does not replace mandatory training or your company's procedures. Narration with synthesized voice. D.E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "E se o seu acompanhante não usar cinto de segurança? Infração G.28 do MTC #shorts",
+        "description": "Em resumo: De acordo com o manual de infrações do MTC, não usar o cinto de segurança ou permitir que os ocupantes não o usem é a infração grave G.28, com multa de 8% da UIT. E se o seu acompanhante não usar o cinto de segurança? Infração G.28 do MTC 📚 Fontes oficiais:\n• MTC, Manual de Infrações, DS 016-2009-MTC e alterações (Anexo I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf\n• MSHA, Alerta de Segurança para Acidentes com Veículos Motorizados de Transporte: https://www.msha.gov/powered-haulage-accidents-safety-alert Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintética. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "ماذا لو لم يربط الراكب المرافق لك حزام الأمان؟ المخالفة G.28 الصادرة عن وزارة النقل والاتصالات #shor",
+        "description": "باختصار: وفقًا لدليل المخالفات الصادر عن وزارة النقل والاتصالات، فإن عدم ارتداء حزام الأمان أو السماح للركاب بعدم ارتدائه يعد مخالفة جسيمة رقم G.28، مع غرامة قدرها 8% من وحدة الضرائب. ماذا لو لم يربط الراكب المرافق لك حزام الأمان؟ المخالفة G.28 وفقًا لوزارة النقل والاتصالات 📚 المصادر الرسمية:\n• وزارة النقل والاتصالات، دليل المخالفات، المرسوم الأعلى رقم 016-2009-MTC وتعديلاته (الملحق الأول): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf\n• إدارة السلامة والصحة في المناجم (MSHA)، تنبيه السلامة بشأن حوادث النقل الآلي: https://www.msha.gov/powered-haulage-accidents-safety-alert المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م."
+      },
+      "zh-Hans": {
+        "title": "如果您的同乘者没有系安全带，该怎么办？违反交通和通信部（MTC）G.28 条款 #shorts",
+        "description": "总之：根据交通和通信部 (MTC) 的违章行为手册，不系安全带或允许乘员不系安全带属于严重违章行为 G.28，罚款金额为税收单位 (UIT) 的 8%。如果您的乘客没有系安全带，该怎么办？交通和通信部 G.28 违章行为 📚 官方资料来源：\n• 交通和通信部（MTC），违规行为手册，第 016-2009-MTC 号最高法令及其修订（附录 I）： https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf\n• 美国矿山安全与健康管理局 (MSHA)，动力运输事故安全警示：https://www.msha.gov/powered-haulage-accidents-safety-alert 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A."
+      },
+      "ko": {
+        "title": "동승자가 안전벨트를 착용하지 않으면 어떻게 되나요? MTC 위반 G.28 #shorts",
+        "description": "요약: MTC 위반 사항 매뉴얼에 따르면, 안전벨트를 착용하지 않거나 탑승자가 안전벨트를 착용하지 않도록 하는 것은 중대 위반 사항 G.28에 해당하며, UIT의 8%에 해당하는 벌금이 부과됩니다. 동승자가 안전벨트를 착용하지 않으면 어떻게 되나요? MTC 위반 G.28 📚 공식 출처:\n• MTC, 위반 사항 매뉴얼, DS 016-2009-MTC 및 개정안(부록 I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf\n• MSHA, 동력 운반 사고 안전 경보: https://www.msha.gov/powered-haulage-accidents-safety-alert 교육 콘텐츠: 필수 교육이나 귀사의 절차를 대체하지 않습니다. 합성 음성 내레이션. D. E. 펜타고노 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "seat belt buckle close up car"
-      }
+      },
+      "texto_en": "You're wearing a seat belt. Your passenger isn't. Is the fine only for him?",
+      "texto_pt": "Você está usando cinto de segurança. Seu acompanhante não. A multa é só para ele?",
+      "texto_ar": "أنت ترتدي حزام الأمان. أما مرافقك فلا يرتديه. هل الغرامة مخصصة له فقط؟",
+      "texto_zh": "您系了安全带，但您的同乘者没有。罚款只针对他吗？",
+      "texto_ko": "귀하는 안전벨트를 매셨지만, 동승자는 그렇지 않습니다. 벌금은 그분에게만 부과되나요?"
     },
     {
       "id": "mensaje",
@@ -55,12 +82,24 @@
       "emocion": "agil",
       "visual": {
         "query": "open pit mine aerial view"
-      }
+      },
+      "texto_en": "The MTC's manual of violations describes violation G, point twenty-eight, as follows: In vehicles of categories M and N, not wearing a seat belt and/or allowing the occupants of the vehicle not to wear one, in cases where there is such an obligation. This is a serious offense, with a fine of eight percent of the Tax Unit (UIT). As the driver, you are also responsible for your passengers. And in the mine, MSHA requires that belts be kept in good condition and worn at all times. The violations cited are from the MTC manual (Supreme Decree 016-2009-MTC and amendments). Check the current text and the value of the UIT (Tax Unit) for the year. Educational content: This does not replace your company's mandatory training or procedures.",
+      "texto_pt": "O manual de infrações do MTC descreve a infração G, ponto vinte e oito, da seguinte forma: em veículos das categorias M e N, não usar o cinto de segurança e/ou permitir que os ocupantes do veículo não o usem, nos casos em que exista essa obrigação. É uma infração grave, com multa de 8% da UIT. Como motorista, você também é responsável pelos seus ocupantes. E, na mina, a MSHA exige que os cintos sejam mantidos em boas condições e usados sempre. As infrações citadas são provenientes do manual do MTC (DS 016-2009-MTC e alterações). Consulte o texto em vigor e o valor da UIT do ano. Conteúdo educativo: não substitui os treinamentos obrigatórios nem os procedimentos da sua empresa.",
+      "texto_ar": "يصف دليل المخالفات الصادر عن وزارة النقل والاتصالات المخالفة (ز) النقطة الثامنة والعشرين على النحو التالي: في المركبات من الفئتين (م) و(ن)، عدم ارتداء حزام الأمان و/أو السماح لركاب المركبة بعدم استخدامه، في الحالات التي يكون فيها ذلك إلزاميًا. وهي مخالفة خطيرة، مع غرامة قدرها ثمانية بالمائة من وحدة الضرائب. بصفتك سائقًا، فأنت مسؤول أيضًا عن الركاب. وفي المنجم، تطلب إدارة السلامة والصحة في المناجم (MSHA) الحفاظ على الأحزمة في حالة جيدة واستخدامها دائمًا. المخالفات المذكورة مأخوذة من دليل وزارة النقل والاتصالات (المرسوم الأعلى رقم 016-2009-MTC وتعديلاته)؛ راجع النص المعمول به وقيمة وحدة الضرائب (UIT) للعام. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "交通和通信部（MTC）的违章行为手册对 G 类第二十八项违章行为的描述如下：在 M 类和 N 类车辆中，在有此义务的情况下，不系安全带和/或允许车内乘员不系安全带。这是一项严重违规行为，罚款金额为税收单位（UIT）的百分之八。作为驾驶员，您也对车内乘员负有责任。 在矿山，美国矿山安全与健康管理局（MSHA）要求安全带始终保持良好状态并始终佩戴。所列违规行为摘自交通和通信部（MTC）手册（DS 016-2009-MTC 及其修订版）；请查阅现行文本以及当年 UIT（税收单位）的价值。培训内容：不能替代您所在公司的强制性培训或程序。",
+      "texto_ko": "MTC 위반 매뉴얼은 G항 28호를 다음과 같이 설명합니다. M 및 N 카테고리의 차량에서 안전벨트를 착용하지 않거나, 안전벨트 착용 의무가 있는 경우 차량 탑승자가 안전벨트를 착용하지 않도록 허용하는 행위. 이는 심각한 위반 사항으로, UIT의 8%에 해당하는 벌금이 부과됩니다. 운전자로서 귀하는 탑승자들에 대해서도 책임이 있습니다. 그리고 광산에서 MSHA는 안전벨트를 양호한 상태로 유지하고 항상 착용할 것을 요구합니다. 인용된 위반 사항은 MTC 매뉴얼(DS 016-2009-MTC 및 개정안)에 따른 것입니다. 현재 시행 중인 조항과 해당 연도의 UIT(과세단위) 가액을 확인하시기 바랍니다. 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다."
     }
   ],
   "color_marca": [
     230,
     120,
     20
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
