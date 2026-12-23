@@ -25,7 +25,6 @@ jobs:
           GOOGLE_CLIENT_SECRET_B: ${{ secrets.GOOGLE_CLIENT_SECRET_B }}
           REFRESH_TOKEN_ES_SABATICA: ${{ secrets.REFRESH_TOKEN_ES_SABATICA }}
           REFRESH_TOKEN_PT_SABATINA: ${{ secrets.REFRESH_TOKEN_PT_SABATINA }}
-          REFRESH_TOKEN_MAYORDOM: ${{ secrets.REFRESH_TOKEN_MAYORDOM }}
           REFRESH_TOKEN_CRYPTULINE: ${{ secrets.REFRESH_TOKEN_CRYPTULINE }}
         run: python scripts/diagnostico_canal.py ${{ inputs.canales }}
       - name: Guardar

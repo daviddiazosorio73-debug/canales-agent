@@ -4,7 +4,7 @@
 
 ## Motor base (actual)
 - **Repo:** [`daviddiazosorio73-debug/canales-agent`](https://github.com/daviddiazosorio73-debug/canales-agent)
-- **Canales que sigue sirviendo** (`canales.json`): mayordom, top10-redes, cryptuline, nutricion-andreia, spri, dadios7, parachique, imex, brycto, pentagono, inicmes, inmodad, blueocean, llgo, metavirtualizer.
+- **Canales que sigue sirviendo** (`canales.json`): top10-redes, cryptuline, nutricion-andreia, spri, dadios7, parachique, imex, brycto, pentagono, inicmes, inmodad, blueocean, llgo, metavirtualizer.
 - **Prioridad de subida** (CLAUDE.md): 1 Escuela Sabática ES/PT · 2 Top 10 · 3 MayorDom · 4 Cryptuline · 5 SPRI · 6 Nutrición de Andreia.
 
 ## Motores separados
@@ -20,9 +20,15 @@
   4. ✅ **Corte hecho (14-dic-2026, autorizado por el Fundador):** `escuela-sabatica-es` y `escola-sabatina-pt` quedaron `activo: false` en `canales-agent/canales.json`; en `motor-escuela-sabatica/canales.json` ya estaban `activo: true` desde la separación. Los 7 workflows del repo nuevo están `active` en GitHub Actions (latido cada 20 min). Los dos canales publican desde `motor-escuela-sabatica` desde ahora.
   5. 🔄 **En curso:** vigilar 7 días con `diagnostico.yml` (hasta ~21-dic-2026) antes de separar el siguiente motor.
 
-### Resto (12 motores)
+### 2. Motor MayorDom — separado e independiente 23-dic-2026
+- **Repo:** [`daviddiazosorio73-debug/motor-mayordom`](https://github.com/daviddiazosorio73-debug/motor-mayordom), rama **master** (`main` sin uso).
+- ✅ Proyecto de Google Cloud `motor-mayordom` en producción; llaves de YouTube (canal correcto + Analytics) y Meta (MayorDom, San Luis, Club Josué) verificadas el 23-dic-2026.
+- ✅ Corte: apagado aquí, historial y 7 Reels pendientes trasladados, tareas programadas apuntando al motor nuevo.
+- ⬜ `VOICE_KEY` (voz clonada del video insignia): lo agrega el Fundador. ⬜ Vigilar 7 días (hasta el 30-dic-2026).
+
+### Resto (11 motores)
 Sin separar todavía; sin orden ni fecha decidida por el Fundador. Siguen activos en el motor base (`canales-agent`) con su prioridad normal.
 
 ## Decisiones pendientes del Fundador
-- Orden y agrupación de los 12 motores restantes.
+- Orden y agrupación de los 11 motores restantes.
 - Confirmar activación del Motor Escuela Sabática (pasos de arriba).

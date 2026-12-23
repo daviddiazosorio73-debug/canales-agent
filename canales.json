@@ -26,27 +26,6 @@
       "Análisis: aportes y correcciones · Mayordomía Bíblica": "Análisis de temas y videos de otros autores sobre mayordomía: aportes que enriquecen y correcciones a la luz de la Biblia.",
       "Shorts · Mayordomía Bíblica": "Ideas cortas de mayordomía bíblica para cada día."
     },
-    "meta": {
-      "secreto": "META_PAGE_TOKEN_MAYORDOM",
-      "tipos": [
-        "short"
-      ],
-      "extra": [
-        {
-          "clave": "META_PAGE_TOKEN_IASD_SANLUIS",
-          "secreto": "META_PAGE_TOKEN_MAYORDOM",
-          "pagina": "947670215326110",
-          "nombre": "Iglesia Adventista San Luis (solo Facebook)"
-        },
-        {
-          "clave": "CLUB_JOSUE",
-          "secreto": "META_PAGE_TOKEN_MAYORDOM",
-          "pagina": "595880837242385",
-          "nombre": "Club de Aventureros y Conquistadores Josué (solo Facebook)"
-        }
-      ],
-      "pagina": "1330374070168916"
-    },
     "prioridad": 3,
     "ventana_horas": 72
   },
