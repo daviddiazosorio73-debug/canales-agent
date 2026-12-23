@@ -1,5 +1,12 @@
 {
- "ids": {},
+ "ids": {
+  "Consejos sobre Mayordomía Cristiana (curso completo, en orden)": "PLXRV2OtjL5Go",
+  "Diezmo: las preguntas difíciles": "PLVplHesUeHK4",
+  "Ofrendas y generosidad según la Biblia": "PLb7pYRFmRq6A",
+  "Dinero, iglesia y pastores": "PLRO9W8xVBHEA",
+  "Semana de Mayordomía 2026": "PLDkaVf5f-P5E",
+  "Parábolas de Jesús sobre el dinero": "PLQ5YZuzQN-gY"
+ },
  "emparejamiento": {
   "Consejos sobre Mayordomía Cristiana (curso completo, en orden)": [
    {
@@ -17,8 +24,6 @@
    {
     "busca": "Ganar siempre o dar siempre",
     "hallados": [
-     "0arQoBewiJY Ganar siempre o dar siempre: los dos principios que dividen al mundo | Mayordomía · Cap. 1",
-     "B3rrN5HrtzI Ganar siempre o dar siempre: los dos principios que dividen al mundo | Mayordomía · Cap. 1",
      "3GkoGmb0hjc Ganar siempre o dar siempre: los dos principios que dividen al mundo | Mayordomía · Cap. 1"
     ]
    },
@@ -378,5 +383,38 @@
   "2_7kUbcWT7A OneVoice",
   "ePoJ_kWUW0U LAS 7 PALABRAS",
   "UhSEFJI8MSI EL SUPERPODER DE LA VISIÓN"
- ]
+ ],
+ "copias": {
+  "Ganar siempre o dar siempre": {
+   "0arQoBewiJY": 1,
+   "B3rrN5HrtzI": 0,
+   "3GkoGmb0hjc": 5
+  }
+ },
+ "verificado": {
+  "Consejos sobre Mayordomía Cristiana (curso completo, en orden)": {
+   "videos": 20,
+   "orden_ok": true
+  },
+  "Diezmo: las preguntas difíciles": {
+   "videos": 7,
+   "orden_ok": true
+  },
+  "Ofrendas y generosidad según la Biblia": {
+   "videos": 6,
+   "orden_ok": true
+  },
+  "Dinero, iglesia y pastores": {
+   "videos": 4,
+   "orden_ok": true
+  },
+  "Semana de Mayordomía 2026": {
+   "videos": 10,
+   "orden_ok": true
+  },
+  "Parábolas de Jesús sobre el dinero": {
+   "videos": 4,
+   "orden_ok": true
+  }
+ }
 }
