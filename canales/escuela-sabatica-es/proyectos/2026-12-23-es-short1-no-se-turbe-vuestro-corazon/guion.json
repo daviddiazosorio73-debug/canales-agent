@@ -49,7 +49,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-23T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The prophecy that Jesus gave to calm an anguished heart ❤️ #shorts",
+        "description": "In John 14:1–3, Jesus comforts his disciples with the prophetic promise of his return: He will prepare a place and come back to take them with him. John 14:1–3 Subscribe for more 1-Minute Sabbath School. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "A profecia que Jesus deu para acalmar um coração angustiado ❤️ #shorts",
+        "description": "Em João 14:1-3, Jesus consola Seus discípulos com a promessa profética de Seu retorno: Ele preparará um lugar e voltará para levá-los consigo. João 14:1-3 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "النبوءة التي أعلنها يسوع لتهدئة قلب حزين ❤️ #shorts",
+        "description": "في إنجيل يوحنا 14: 1-3، يواسِي يسوع تلاميذه بالوعد النبوي بعودته: سيُعِدُّ لهم مكانًا وسيعود ليأخذهم معه. يوحنا 14: 1-3 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "耶稣为安抚一颗忧虑的心而说的预言 ❤️ #shorts",
+        "description": "在约翰福音 14:1-3 中，耶稣以祂将再来的预言性应许安慰门徒：祂将为他们预备住处，然后回来带他们同去。约翰福音 14:1-3 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "예수님께서 괴로운 마음을 달래기 위해 주신 예언 ❤️ #shorts",
+        "description": "요한복음 14장 1~3절에서 예수님께서는 재림에 대한 예언적 약속으로 제자들을 위로하십니다. 곧 예수님께서 그들을 위해 처소를 준비하시고 그들을 데려가시기 위해 다시 오시겠다는 것입니다. 요한복음 14:1-3 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "calm lake at sunrise mist"
-      }
+      },
+      "texto_en": "On the most difficult night for His disciples, Jesus gave them a prophecy. Why?",
+      "texto_pt": "Na noite mais difícil de Seus discípulos, Jesus lhes deu uma profecia. Para quê?",
+      "texto_ar": "في أصعب ليلة لِتلاميذه، أعطاهم يسوع نبوءة. لماذا؟",
+      "texto_zh": "在门徒们最艰难的夜晚，耶稣向他们作了一个预言。为了什么？",
+      "texto_ko": "제자들에게 가장 힘든 밤에 예수님께서는 그들에게 예언을 하셨습니다. 왜 그랬을까요?"
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "open door with warm light inside"
-      }
+      },
+      "texto_en": "John 14. Jesus is about to go to the cross, and his disciples are confused. And he says to them: Do not let your hearts be troubled. You believe in God; believe also in me. In my Father's house there are many rooms. I am going there to prepare a place for you. And after I go and prepare a place for you, I will come back and take you to be with me, so that you also may be where I am. Today's lesson says that prophecy comforts God's people. It was not given to us just to know the future, but to have peace in the present. Comment: “He will come.”",
+      "texto_pt": "João 14. Jesus está prestes a ir para a cruz e seus discípulos estão confusos. E Ele lhes diz: \"Não se turbe o vosso coração; credes em Deus, crede também em mim.\" Na casa do meu Pai há muitas moradas. Vou preparar um lugar para vocês e voltarei para levá-los comigo, para que onde eu estiver, vocês também estejam. A lição de hoje diz que a profecia consola o povo de Deus. Não nos foi dado apenas para conhecermos o futuro, mas para termos paz no presente. Comente: \"Ele virá\".",
+      "texto_ar": "إنجيل يوحنا الإصحاح الرابع عشر. كان يسوع على وشك الذهاب إلى الصليب وكان تلاميذه مرتبكين. فقال لهم: لا تضطرب قلوبكم. آمنوا بالله، وآمنوا بي أيضًا. في بيت أبي منازل كثيرة. سأذهب لأُعِدَّ لكم مكانًا، وسأعود مرة أخرى لأصطحبكم معي، لكي حيث أكون أنا، تكونوا أنتم أيضًا. يقول درس اليوم إن النبوة تُعزي شعب الله. لم يُعطَ لنا فقط لمعرفة المستقبل، بل لنحظى بالسلام في الحاضر. علّق على \"سيأتي\".",
+      "texto_zh": "约翰福音第十四章。耶稣即将走向十字架，而祂的门徒们感到困惑。祂对他们说：“你们心里不要忧愁；你们信神，也信我。我父的家有许多住处。我去原是为你们预备地方去。我若去为你们预备了地方，就必再来接你们，叫你们在哪里，我也在那里。今天的教训告诉我们，预言能安慰上帝的子民。 它不仅是为了让我们知道未来，也是为了让我们在当下获得平安。请评论“祂将要来临”。",
+      "texto_ko": "요한복음 14장. 예수님께서는 십자가에 못 박히기 직전이시고 제자들은 혼란스러워합니다. 그리고 예수님께서 그들에게 말씀하십니다. 너희는 마음에 근심하지 말아라. 하느님을 믿으니 나도 믿어라. 내 아버지의 집에는 거할 곳이 많습니다. 내가 너희를 위하여 자리를 준비하러 가노니 내가 가서 너희를 위하여 자리를 준비하면 다시 와서 너희를 데려가리니 내가 있는 곳에 너희도 있게 하리라. 오늘의 말씀은 예언이 하나님의 백성에게 위로를 준다고 말합니다. 그것은 단지 미래를 알기 위해서가 아니라 현재에 평화를 누리기 위해 우리에게 주어졌습니다. \"그분이 오실 것입니다\"에 대해 의견을 남겨 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
