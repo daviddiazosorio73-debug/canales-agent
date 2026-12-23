@@ -1,0 +1,70 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-23",
+  "tema": "¿Plataforma cripto supervisada significa dinero protegido?",
+  "tendencia": true,
+  "tendencia_ref": "propio",
+  "miniatura": {
+    "linea1": "¿SUPERVISADA = SEGURA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Plataforma cripto «supervisada» = dinero seguro? Ojo #shorts",
+    "descripcion": "En resumen: En el Perú, que una plataforma cripto esté registrada como PSAV ante la UIF-Perú (DS 006-2023-JUS; Res. SBS 02648-2024) la obliga a prevenir el lavado de activos y reportar operaciones sospechosas, pero no garantiza tu dinero: el BCRP advierte fluctuaciones significativas y la SMV dice que no hay regulación específica que respalde la oferta de criptomonedas.\n\n📚 Fuentes oficiales:\n• Decreto Supremo N.° 006-2023-JUS (El Peruano, 27-jul-2023): https://busquedas.elperuano.pe/normaslegales/decreto-supremo-que-amplia-la-lista-de-los-sujetos-obligados-decreto-supremo-n-006-2023-jus-2200155-7/\n• Resolución SBS N.° 02648-2024 (El Peruano, 01-ago-2024): https://busquedas.elperuano.pe/api/archivo/file/Asx__fTUKw9ANSWRdZSP0x/*/2311275-1.pdf\n• BCRP, Reporte de Estabilidad Financiera, mayo 2025, Recuadro 3: https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Estabilidad-Financiera/2025/mayo/ref-mayo-2025-recuadro-3.pdf\n• SMV, alerta sobre fraudes con criptomonedas (El Peruano, 06-mar-2025): https://www.elperuano.pe/noticia/265609-criptomonedas-en-peru-smv-alerta-sobre-fraudes-y-estafas-en-ofertas-sin-regulacion\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "En el Perú, que una plataforma cripto esté registrada como PSAV ante la UIF-Perú (DS 006-2023-JUS; Res. SBS 02648-2024) la obliga a prevenir el lavado de activos y reportar operaciones sospechosas, pero no garantiza tu dinero: el BCRP advierte fluctuaciones significativas y la SMV dice que no hay regulación específica que respalde la oferta de criptomonedas.",
+    "preguntas": [
+      "¿Las plataformas de criptomonedas están reguladas en el Perú?",
+      "¿Qué es un PSAV y quién lo supervisa?",
+      "¿La UIF garantiza mi dinero en un exchange?",
+      "¿Qué dice la SMV sobre las criptomonedas?"
+    ],
+    "tags": [
+      "PSAV",
+      "UIF Perú",
+      "SBS criptomonedas",
+      "regulación cripto Perú",
+      "SMV",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-24T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SUPERVISADA = SEGURA?",
+      "texto": "¿Tu plataforma cripto dice estar supervisada en el Perú? Eso no significa lo que crees.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "smartphone crypto app with padlock icon close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Mira las normas. El Decreto Supremo cero cero seis de dos mil veintitrés hizo de los proveedores de servicios de activos virtuales sujetos obligados a informar a la UIF-Perú. Y la Resolución SBS cero dos seis cuatro ocho de dos mil veinticuatro les exige conocer a sus clientes, tener un oficial de cumplimiento y reportar operaciones sospechosas. El objetivo es prevenir el lavado de activos y el financiamiento del terrorismo, no proteger tu inversión. El Banco Central de Reserva advierte, en su reporte de mayo de dos mil veinticinco, que los criptoactivos sin respaldo tienen fluctuaciones significativas. Y la SMV alertó que en el Perú no existe una regulación específica que respalde la oferta de criptomonedas. ¿Supervisada significa segura? No: significa que debe reportar, no que garantiza tu dinero. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "DS 006-2023-JUS; Res. SBS 02648-2024; BCRP REF mayo 2025; SMV 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "magnifying glass over financial documents desk"
+      }
+    }
+  ]
+}
