@@ -3,6 +3,7 @@
   "mayordom": {
     "nombre": "MayorDom · Mayordomía Bíblica",
     "youtube_id": "UCxGgMCMbyiCvRo_T-haI_Ug",
+    "motor_externo": "daviddiazosorio73-debug/motor-mayordom",
     "secreto": "REFRESH_TOKEN_MAYORDOM",
     "tts": "piper",
     "voz": "vits-piper-es_MX-claude-high",

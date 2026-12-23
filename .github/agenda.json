@@ -33,12 +33,6 @@
    "recuperar_h": 1
   },
   {
-   "workflow": "recorrido.yml",
-   "cron": [
-    "41 3 * * *"
-   ]
-  },
-  {
    "workflow": "sankys.yml",
    "cron": [
     "53 * * * *"
