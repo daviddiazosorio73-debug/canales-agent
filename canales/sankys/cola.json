@@ -6431,7 +6431,8 @@
         "DK-330"
       ],
       "col": null
-    }
+    },
+    "saltado": "atrasado"
   },
   {
     "clave": "sk-20261223T0300-app",
@@ -6456,7 +6457,8 @@
       "tema": "repetir",
       "ids": []
     },
-    "extra_fb": {}
+    "extra_fb": {},
+    "saltado": "atrasado"
   },
   {
     "clave": "sk-20261223T1200-producto",
@@ -6483,7 +6485,9 @@
         "DK-40H"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "zw1qh-i1r_8",
+    "youtube_url": "https://youtube.com/shorts/zw1qh-i1r_8"
   },
   {
     "clave": "sk-20261223T1300-producto",
@@ -6510,7 +6514,9 @@
         "DK120-2"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "3jHlnGgnTa8",
+    "youtube_url": "https://youtube.com/shorts/3jHlnGgnTa8"
   },
   {
     "clave": "sk-20261223T1400-coleccion",
@@ -6537,7 +6543,9 @@
         "BC-9502FC"
       ],
       "col": "ano-nuevo"
-    }
+    },
+    "youtube_id": "08HiUAzJK8s",
+    "youtube_url": "https://youtube.com/shorts/08HiUAzJK8s"
   },
   {
     "clave": "sk-20261223T1500-producto",
@@ -6564,7 +6572,9 @@
         "LG-360 BLACK"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "Rr2iUEi3_-0",
+    "youtube_url": "https://youtube.com/shorts/Rr2iUEi3_-0"
   },
   {
     "clave": "sk-20261223T1600-app",
@@ -6588,7 +6598,9 @@
       "tipo": "app",
       "tema": "instala",
       "ids": []
-    }
+    },
+    "youtube_id": "clOn2KDR51Y",
+    "youtube_url": "https://youtube.com/shorts/clOn2KDR51Y"
   },
   {
     "clave": "sk-20261223T1700-producto",
@@ -6615,7 +6627,9 @@
         "DK-A22"
       ],
       "col": null
-    }
+    },
+    "youtube_id": "Iv5PzQW1siE",
+    "youtube_url": "https://youtube.com/shorts/Iv5PzQW1siE"
   },
   {
     "clave": "sk-20261223T1800-producto",
@@ -6907,6 +6921,33 @@
         "OST-NAV-03"
       ],
       "col": null
+    }
+  },
+  {
+    "clave": "sk-20261224T1300-coleccion",
+    "archivo": "gen/sk-20261224T1300-coleccion.mp4",
+    "titulo": "Carnicería y embutidos: 3 ideas con precio · Sankys Perú #Shorts",
+    "descripcion": "En resumen: Moledores, cortadores, embutidoras, empacadoras al vacío y frío. En este video: Cortadora de embutido 220 mm perilla metal (S/ 1,360.00); Cortadora de embutido 220 mm (S/ 1,430.00); Moledora de carne N° 32 nueva modelo 3 HP (S/ 2,820.00). Precios con IGV y envío a todo el Perú.\n\nPreguntas que responde este video:\n• ¿Qué comprar para carnicería y embutidos?\n• ¿Dónde comprar con envío a todo el Perú?\n• ¿Cuánto cuesta equipar mi casa o mi negocio?\n\n✨ Colección completa: https://sankys01.github.io/sankys/#col=carniceria-embutidos\n🛒 Cortadora de embutido 220 mm perilla metal: https://sankys01.github.io/sankys/?p=DK-220AL&d=yt\n🛒 Cortadora de embutido 220 mm: https://sankys01.github.io/sankys/?p=220DK-8&d=yt\n🛒 Moledora de carne N° 32 nueva modelo 3 HP: https://sankys01.github.io/sankys/?p=DK-A32&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#CarniceríaYEmbutidos #Sankys #Peru #Shorts",
+    "tags": [
+      "carnicería y embutidos",
+      "cortador de embutidos",
+      "moledor de carne",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-24T13:00:00Z",
+    "texto_reel": "En resumen: Moledores, cortadores, embutidoras, empacadoras al vacío y frío. En este video: Cortadora de embutido 220 mm perilla metal (S/ 1,360.00); Cortadora de embutido 220 mm (S/ 1,430.00); Moledora de carne N° 32 nueva modelo 3 HP (S/ 2,820.00). Precios con IGV y envío a todo el Perú.\n\nPreguntas que responde este video:\n• ¿Qué comprar para carnicería y embutidos?\n• ¿Dónde comprar con envío a todo el Perú?\n• ¿Cuánto cuesta equipar mi casa o mi negocio?\n\n✨ Colección completa: https://sankys01.github.io/sankys/#col=carniceria-embutidos\n🛒 Cortadora de embutido 220 mm perilla metal: https://sankys01.github.io/sankys/?p=DK-220AL&d=yt\n🛒 Cortadora de embutido 220 mm: https://sankys01.github.io/sankys/?p=220DK-8&d=yt\n🛒 Moledora de carne N° 32 nueva modelo 3 HP: https://sankys01.github.io/sankys/?p=DK-A32&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#CarniceríaYEmbutidos #Sankys #Peru",
+    "gen": {
+      "tipo": "coleccion",
+      "ids": [
+        "DK-220AL",
+        "220DK-8",
+        "DK-A32"
+      ],
+      "col": "carniceria-embutidos"
     }
   }
 ]
