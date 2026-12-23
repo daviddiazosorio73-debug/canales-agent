@@ -1,15 +1,18 @@
-# Último reporte (2026-12-23 07:20 UTC)
+# Último reporte (2026-12-23 07:35 UTC)
 
 ## Subidos
-- brycto: 2026-12-20-es-short2-que-es-pig-butchering → https://youtu.be/4x7yu-V_3Hc
-- pentagono: 2026-12-20-es-short2-freno-y-cunas → https://youtu.be/wn-gEfsnJho
-- brycto: 2026-12-20-es-short3-token-del-videojuego → https://youtu.be/-MfNE7rU-lc
-- pentagono: 2026-12-20-es-short3-reinfo-que-pasa-en-2027 → https://youtu.be/rQDf0Ek6PPs
-- parachique (espejo de escuela-sabatica-es): 2026-12-21-es-short1-el-fin-desde-el-principio → https://youtu.be/alYeSnsyCto
-- parachique (espejo de brycto): 2026-12-21-es-short1-76-por-ciento-no-sabia → https://youtu.be/qKIzPBtc95E
-- brycto: 2026-12-21-es-short1-76-por-ciento-no-sabia → https://youtu.be/WNrmHXykIgo
-- parachique (espejo de pentagono): 2026-12-21-es-short1-revisa-antes → https://youtu.be/FFza1kQcLSQ
-- pentagono: 2026-12-21-es-short1-revisa-antes → https://youtu.be/eFSr1vKyZJU
-- brycto: 2026-12-21-es-short2-te-dejan-retirar → https://youtu.be/6MW5Gi-dPHw
+- pentagono: 2026-12-21-es-short2-cansado-al-volante: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- pentagono: 2026-12-21-es-short2-cansado-al-volante → https://youtu.be/QP7wNblCqKU
+- brycto: 2026-12-21-es-divulgacion-estafas-cripto-senales: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- brycto: 2026-12-21-es-divulgacion-estafas-cripto-senales → https://youtu.be/SY2iZxN-ykM
+- brycto: 2026-12-21-es-short3-soporte-pide-tu-frase: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- brycto: 2026-12-21-es-short3-soporte-pide-tu-frase → https://youtu.be/SzHZTNjoliY
+- pentagono: 2026-12-21-es-short3-excluidos-del-reinfo → https://youtu.be/BrFdQklnxSQ
+- parachique (espejo de escuela-sabatica-es): 2026-12-22-es-short1-los-de-berea → https://youtu.be/pxB9OVELe-U
+- parachique (espejo de brycto): 2026-12-22-es-short1-pagar-impuestos-para-retirar → https://youtu.be/3SBmYZ5quek
+- brycto: 2026-12-22-es-short1-pagar-impuestos-para-retirar → https://youtu.be/79lSzDLloVU
+- parachique (espejo de pentagono): 2026-12-22-es-short1-celular-al-volante → https://youtu.be/IEG3ZwQANAw
+- pentagono: 2026-12-22-es-short1-celular-al-volante → https://youtu.be/timZhBEmVlw
+- brycto: 2026-12-22-es-short2-cajero-bitcoin → https://youtu.be/UcnOYp6U7P0
 
 ## Fallos
