@@ -51,8 +51,15 @@ def main():
     ids = [i["contentDetails"]["videoId"] for i in
            paginas(yt.playlistItems(), part="contentDetails", playlistId=canal["contentDetails"]["relatedPlaylists"]["uploads"])]
     vids, vistas = [], {}
+    est["cortos"], est["atascados"] = [], []
     for i in range(0, len(ids), 50):
         for v in yt.videos().list(part="snippet,status,contentDetails,statistics", id=",".join(ids[i:i + 50])).execute()["items"]:
+            seg, t = segundos(v["contentDetails"].get("duration")), v["snippet"]["title"]
+            if v["status"].get("uploadStatus") != "processed" or not seg:  # subidas que no terminaron de procesar
+                est["atascados"].append({"id": v["id"], "titulo": t, "seg": seg, "estado": v["status"].get("uploadStatus"),
+                                         "privacidad": v["status"]["privacyStatus"], "subido": v["snippet"]["publishedAt"]})
+            elif seg <= 180 and v["status"]["privacyStatus"] == "public":
+                est["cortos"].append([v["id"], int(v.get("statistics", {}).get("viewCount", 0)), t])
             if v["status"]["privacyStatus"] == "public" and "#short" not in v["snippet"]["title"].lower() \
                     and segundos(v["contentDetails"].get("duration")) > 180:
                 vids.append((v["id"], v["snippet"]["title"]))
@@ -71,6 +78,7 @@ def main():
                 orden.append(c[0][0])
         rep[l["nombre"]] = filas
         plan.append((l, orden))
+    est["cortos"].sort(key=lambda x: -x[1])
     est["emparejamiento"] = rep
     est["largos_publicos"] = [f"{i} {t}" for i, t in vids]
     try:
