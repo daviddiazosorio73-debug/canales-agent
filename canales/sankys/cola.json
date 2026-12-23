@@ -6604,7 +6604,11 @@
       "ids": []
     },
     "youtube_id": "clOn2KDR51Y",
-    "youtube_url": "https://youtube.com/shorts/clOn2KDR51Y"
+    "youtube_url": "https://youtube.com/shorts/clOn2KDR51Y",
+    "extra_fb": {
+      "iasd": "https://www.facebook.com/reel/1188215776958975",
+      "club": "https://www.facebook.com/reel/1783517206085885"
+    }
   },
   {
     "clave": "sk-20261223T1700-producto",
@@ -7172,6 +7176,33 @@
       "tipo": "producto",
       "ids": [
         "DK-340"
+      ],
+      "col": null
+    }
+  },
+  {
+    "clave": "sk-20261224T2200-producto",
+    "archivo": "gen/sk-20261224T2200-producto.mp4",
+    "titulo": "Freidora eléctrica 1 poza, 5.5 L incluye 1 canastilla · S/ 230.00 | Sankys Perú #Shorts",
+    "descripcion": "En resumen: Freidora eléctrica 1 poza, 5.5 L incluye 1 canastilla de Dakota cuesta S/ 230.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Freidoras sobre mesa. Ideal para: Snacks, sangucherías, salchipaperías y fast food con espacio reducido.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta freidora eléctrica 1 poza, 5.5 l incluye 1 canastilla en Perú?\n• ¿Dónde comprar freidoras sobre mesa con envío a todo el Perú?\n• ¿Qué freidoras sobre mesa me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=EF-551&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Dakota #FreidorasSobreMesa #Sankys #Peru #Shorts",
+    "tags": [
+      "freidoras sobre mesa",
+      "freidoras sobre mesa perú",
+      "freidoras sobre mesa precio",
+      "dakota",
+      "EF-551",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-24T22:00:00Z",
+    "texto_reel": "En resumen: Freidora eléctrica 1 poza, 5.5 L incluye 1 canastilla de Dakota cuesta S/ 230.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Freidoras sobre mesa. Ideal para: Snacks, sangucherías, salchipaperías y fast food con espacio reducido.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta freidora eléctrica 1 poza, 5.5 l incluye 1 canastilla en Perú?\n• ¿Dónde comprar freidoras sobre mesa con envío a todo el Perú?\n• ¿Qué freidoras sobre mesa me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=EF-551&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Dakota #FreidorasSobreMesa #Sankys #Peru",
+    "gen": {
+      "tipo": "producto",
+      "ids": [
+        "EF-551"
       ],
       "col": null
     }
