@@ -33,9 +33,31 @@
       "shorts"
     ],
     "categoria_id": "27",
-    "privacidad": "private",
-    "publicar_en": "2026-12-21T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Driving while tired in the mine? What MSHA says #shorts",
+        "description": "In summary: The MSHA identifies driving while tired, sleepy, or under the influence of drugs or alcohol as a hazard, and recommends getting enough rest before operating trucks. Driving while tired in the mine? What the MSHA says 📚 Official sources:\n• MSHA, Best Practices BP-42 Truck Haulage (Jan. 2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf Educational content: This does not replace mandatory training or your company's procedures. Narration with synthesized voice. D. E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "Dirigir cansado na mina? O que diz a MSHA #shorts",
+        "description": "Resumindo: A MSHA aponta como perigoso dirigir cansado, com sono ou sob o efeito de drogas ou álcool, e recomenda descansar o suficiente antes de operar caminhões. Dirigir cansado na mina? O que diz a MSHA 📚 Fontes oficiais:\n• MSHA, Best Practices BP-42 Truck Haulage (jan-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintetizada. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "هل تقود وأنت متعب في المنجم؟ ما تقوله إدارة السلامة والصحة في المناجم (MSHA) #shorts",
+        "description": "باختصار: تشير إدارة السلامة والصحة المهنية (MSHA) إلى أن القيادة وهي مرهقة أو نعسانة أو تحت تأثير المخدرات أو الكحول تشكل خطرًا، وتوصي بالحصول على قسط كافٍ من الراحة قبل قيادة الشاحنات. هل تقود وأنت متعب في المنجم؟ ما تقوله إدارة السلامة والصحة في المناجم 📚 المصادر الرسمية:\n• إدارة السلامة والصحة في المناجم، أفضل الممارسات BP-42 نقل الشاحنات (يناير 2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م."
+      },
+      "zh-Hans": {
+        "title": "在矿区疲劳驾驶？美国矿山安全与健康管理局（MSHA）的说法 #shorts",
+        "description": "总结：美国矿山安全与健康管理局 (MSHA) 指出，疲劳驾驶、困倦驾驶或在药物或酒精影响下驾驶都存在危险，并建议在驾驶卡车前充分休息。在矿区疲劳驾驶？MSHA 的说法 📚 官方来源：\n• 美国矿山安全与健康管理局 (MSHA)，最佳实践 BP-42 卡车运输（2009 年 1 月）：https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A.（五角大楼股份有限公司）"
+      },
+      "ko": {
+        "title": "광산에서 피곤한 상태로 운전하시나요? MSHA의 입장 #shorts",
+        "description": "요약: MSHA는 피곤하거나 졸리거나 약물 또는 알코올의 영향을 받은 상태에서 운전하는 것을 위험하다고 지적하며, 트럭을 운전하기 전에 충분한 휴식을 취할 것을 권장합니다. 광산에서 피곤한 상태로 운전하시나요? MSHA의 지침 📚 공식 출처:\n• MSHA, 모범 사례 BP-42 트럭 운송(2009년 1월): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다. 인공 음성 내레이션. D. E. 펜타곤 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "tired driver yawning night truck cabin"
-      }
+      },
+      "texto_en": "Double shifts, little sleep, and a heavy-duty truck. What could possibly go wrong?",
+      "texto_pt": "Turno duplo, pouco sono e um caminhão de muitas toneladas. O que poderia dar errado?",
+      "texto_ar": "مناوبة مزدوجة، ونوم قليل وشاحنة بوزن عدة أطنان. ما الذي يمكن أن يحدث خطأ؟",
+      "texto_zh": "双班工作，睡眠不足，还要驾驶一辆重型卡车。有什么可能出问题？",
+      "texto_ko": "이중 교대 근무, 부족한 수면, 그리고 수 톤에 달하는 트럭. 무슨 문제가 생길 수 있을까요?"
     },
     {
       "id": "mensaje",
@@ -55,12 +82,24 @@
       "emocion": "agil",
       "visual": {
         "query": "open pit mine aerial view"
-      }
+      },
+      "texto_en": "The MSHA Best Practices Card on Haul Truck Operations lists driving while tired or sleepy, or under the influence of drugs or alcohol, among the hazards. And its recommendation is straightforward: Get enough rest and never drive under the influence of drugs or alcohol. At the end of the year, shifts get longer, and so do celebrations. If you feel like you're falling asleep, notify your supervisor before getting into the vehicle. Educational content: Does not replace mandatory training or your company's procedures.",
+      "texto_pt": "O cartão de boas práticas da MSHA sobre transporte com caminhões inclui entre os perigos dirigir cansado ou com sono, ou sob a influência de drogas ou álcool. E sua recomendação é direta: descanse o suficiente e nunca dirija sob a influência de drogas ou álcool. No final do ano, os turnos ficam mais longos e as comemorações também. Se você sentir que está com sono, avise seu supervisor antes de entrar no equipamento. Conteúdo educacional: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "تذكر بطاقة الممارسات الجيدة الصادرة عن إدارة السلامة والصحة في المناجم (MSHA) بشأن النقل بالشاحنات أن من بين المخاطر القيادة وأنت متعب أو نعسان، أو تحت تأثير المخدرات أو الكحول. وتوصيتها مباشرة: احصل على قسط كافٍ من الراحة ولا تقود أبدًا تحت تأثير المخدرات أو الكحول. في نهاية العام، تطول مدد المناوبات وكذلك الاحتفالات. إذا شعرت بأنك تشعر بالنعاس، فأبلغ مشرفك قبل ركوب المعدة. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "美国矿山安全与健康管理局（MSHA）关于卡车运输的最佳做法卡片将疲劳或困倦驾驶，或在毒品或酒精影响下驾驶列为危险行为。其建议非常直接：要充分休息，切勿在受毒品或酒精影响的情况下驾驶。在年底，工作班次延长，庆祝活动也增多。如果您感到困倦，请在上车前告知您的主管。 教育内容：不替代强制性培训或您所在公司的程序。",
+      "texto_ko": "MSHA의 트럭 운행 모범 사례 카드에는 피곤하거나 졸린 상태 또는 약물이나 술에 취한 상태로 운전하는 것이 위험 요소로 포함되어 있습니다. 그리고 MSHA의 권고 사항은 명확합니다. 충분한 휴식을 취하고 약물이나 술에 취한 상태에서 절대 운전하지 마십시오. 연말에는 근무 시간이 길어지고 연말연시 행사도 많아집니다. 졸음을 느끼는 경우, 장비에 탑승하기 전에 감독자에게 알리십시오. 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다."
     }
   ],
   "color_marca": [
     230,
     120,
     20
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
