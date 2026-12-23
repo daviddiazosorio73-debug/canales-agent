@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-23 06:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-23 07:35 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -12,7 +12,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 18 | [Socios del evangelio: Filipenses 4:19 en su contexto | Mayor](https://youtu.be/ar2Ls1nvi54) | [fijar](https://studio.youtube.com/video/ar2Ls1nvi54/comments) | [editar](https://studio.youtube.com/video/ar2Ls1nvi54/edit) | — | — |
 | mar 22 | [«Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) | [fijar](https://studio.youtube.com/video/gtw_V8xJCNQ/comments) | [editar](https://studio.youtube.com/video/gtw_V8xJCNQ/edit) | — | sí |
 
-**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: ¿El diezmo nunca fue dinero? 🤔 Lo que dice la ley de Moisés ](https://youtube.com/shorts/gyVRixbxQWI)
+**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: No lo llamaron «el rico». Lo llamaron «hijo de consolación» ](https://youtube.com/shorts/T40cI_9-5n0)
 
 ## Top 10 Redes Sociales
 
@@ -35,7 +35,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 20 | [Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) | [fijar](https://studio.youtube.com/video/YJGfhIiKM6I/comments) | [editar](https://studio.youtube.com/video/YJGfhIiKM6I/edit) | — | sí |
 | mar 22 | [Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) | [fijar](https://studio.youtube.com/video/BFaOYyqsuCA/comments) | [editar](https://studio.youtube.com/video/BFaOYyqsuCA/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) · [Short: Espirulina y diabetes: el error que nunca debes cometer #sho](https://youtube.com/shorts/S3A17p_-8l0)
+**Escuchar:** [largo: Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) · [Short: Espirulina más ejercicio: un ensayo de 12 semanas #shorts](https://youtube.com/shorts/dGvgVP-QaxY)
 
 ## Salud por el buen comer
 
@@ -68,7 +68,7 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: ¿Cuánto se perdió en estafas por internet en un año? 16 600 ](https://youtube.com/shorts/DUzTdK0azRk)
+**Escuchar:** [Short: ¿Te ofrecen recuperar tu dinero perdido en cripto? Lee esto ](https://youtube.com/shorts/073Fa2GDKIA)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -76,5 +76,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 17 | [Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) | [fijar](https://studio.youtube.com/video/bWDhY8ToKzI/comments) | [editar](https://studio.youtube.com/video/bWDhY8ToKzI/edit) | [revisar](https://studio.youtube.com/video/bWDhY8ToKzI/translations) | — |
 
-**Escuchar:** [largo: Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) · [Short: ¿El operador del camión minero te ve? Puntos ciegos, según l](https://youtube.com/shorts/TjYa1GpZgII)
+**Escuchar:** [largo: Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) · [Short: Radios, bocinas y banderas: cómo comunicarse con equipos min](https://youtube.com/shorts/N-ckTXbHZWM)
 
