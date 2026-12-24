@@ -46,6 +46,18 @@
       "pt": {
         "title": "46 % menos próstata em 3 meses: o que esse número significa #shorts",
         "description": "No caso de Villard (Front Urol 2024), a próstata passou de 265 para 142 mL (−46 %) três meses após a embolização, o fluxo de urina chegou a 34 mL/s e a pontuação de sintomas caiu para 1; é um único caso.\n\n📚 Fontes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "انكماش البروستاتا بنسبة 46% في 3 أشهر: ماذا يعني هذا الرقم؟ #shorts",
+        "description": "الرقم المهم: انخفاض حجم البروستاتا بنسبة 46% بعد 3 أشهر. باختصار: في حالة فيلار (Front Urol 2024)، انخفض حجم البروستاتا من 265 إلى 142 مل (-46%) بعد 3 أشهر من الانصمام، ووصل تدفق البول إلى 34 مل/ثانية وانخفضت درجة الأعراض إلى 1؛ وهي حالة واحدة فقط. 📚 المصادر (PubMed):\n• فيلار ن، تسوماكيدو ج، مولدوفان ب ك، روسيه ر، روفيير أ، فاسي-فِهري ح، باغنو ج. تضخم البروستاتا العملاق لدى مريض يبلغ من العمر 54 عامًا عُولج عن طريق انصمام الشريان البروستاتي: تقرير حالة. مجلة فرونت أورول. 2024؛4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "3 个月内前列腺缩小 46%：这个数字意味着什么 #shorts",
+        "description": "关键数字：3 个月后前列腺体积缩小 46%。综上所述：在 Villard 的病例中（Front Urol 2024），栓塞术后 3 个月，前列腺体积从 265 mL 降至 142 mL（-46%），尿流率达到 34 mL/s，症状评分降至 1；这只是一个病例。📚 资料来源（PubMed）：\n• Villard N、Tsoumakidou G、Moldovan PC、Rosset R、Rouvière O、Fassi-Fehri H、Pagnoux G。 前列腺动脉栓塞术治疗一名54岁巨型前列腺增生患者：病例报告。《泌尿学前沿》。2024 年；4：1446650。https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 教育性内容；不能替代就医。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "3개월 만에 전립선 크기가 46% 감소: 이 수치가 의미하는 바는 무엇인가요? #shorts",
+        "description": "중요한 수치: 3개월 후 전립선 용적 46% 감소. 요약: 빌라르의 경우(Front Urol 2024), 전립선은 색전술 3개월 후 265mL에서 142mL로 감소(−46%)했으며, 소변 유량은 34mL/s에 도달했고 증상 점수는 1로 낮아졌습니다. 이는 단일 사례입니다. 📚 출처(PubMed):\n• 빌라르 N, 추마키두 G, 몰도반 PC, 로세 R, 루비에르 O, 파시-페리 H, 파뉴 G. 전립선 동맥 색전술로 치료받은 54세 환자의 거대 전립선 비대증: 증례 보고. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성으로 내레이션."
       }
     }
   },
@@ -60,7 +72,10 @@
       },
       "texto": "Cuarenta y seis por ciento menos de próstata en tres meses. Sin cortarla.",
       "texto_en": "Forty-six percent less prostate in three months. Without cutting it.",
-      "texto_pt": "Quarenta e seis por cento menos de próstata em três meses. Sem cortá-la."
+      "texto_pt": "Quarenta e seis por cento menos de próstata em três meses. Sem cortá-la.",
+      "texto_ar": "انكماش البروستاتا بنسبة ستة وأربعين بالمائة في ثلاثة أشهر. دون استئصالها.",
+      "texto_zh": "三个月内前列腺缩小了百分之四十六。无需切除。",
+      "texto_ko": "3개월 만에 전립선이 46% 줄었습니다. 절제하지 않고 말이죠."
     },
     {
       "id": "mensaje",
@@ -71,12 +86,18 @@
       },
       "texto": "Es el caso publicado por Villard y colaboradores en Frontiers in Urology, en 2024. Tras la embolización de las arterias prostáticas, la próstata pasó de doscientos sesenta y cinco a ciento cuarenta y dos mililitros a los tres meses: cuarenta y seis por ciento menos. El flujo de orina llegó a treinta y cuatro mililitros por segundo y el puntaje de síntomas bajó a uno. Recuerda: es un solo paciente y no se puede generalizar. Consulta a tu médico.",
       "texto_en": "It is the case published by Villard and colleagues in Frontiers in Urology in 2024. After prostatic artery embolization, the prostate went from two hundred sixty-five to one hundred forty-two milliliters at three months: forty-six percent less. Urine flow reached thirty-four milliliters per second and the symptom score dropped to one. Remember: it is a single patient and cannot be generalized. Consult your doctor.",
-      "texto_pt": "É o caso publicado por Villard e colaboradores na Frontiers in Urology, em 2024. Após a embolização das artérias prostáticas, a próstata passou de duzentos e sessenta e cinco para cento e quarenta e dois mililitros aos três meses: quarenta e seis por cento a menos. O fluxo de urina chegou a trinta e quatro mililitros por segundo e a pontuação de sintomas caiu para um. Lembre-se: é um único paciente e não se pode generalizar. Consulte o seu médico."
+      "texto_pt": "É o caso publicado por Villard e colaboradores na Frontiers in Urology, em 2024. Após a embolização das artérias prostáticas, a próstata passou de duzentos e sessenta e cinco para cento e quarenta e dois mililitros aos três meses: quarenta e seis por cento a menos. O fluxo de urina chegou a trinta e quatro mililitros por segundo e a pontuação de sintomas caiu para um. Lembre-se: é um único paciente e não se pode generalizar. Consulte o seu médico.",
+      "texto_ar": "هذه هي الحالة التي نشرها فيلار وزملاؤه في مجلة \"فرونتيرز إن يورولوجي\"، في عام 2024. بعد انصمام الشرايين البروستاتية، تقلص حجم البروستاتا من مائتين وخمسة وستين إلى مائة واثنين وأربعين ملليترًا بعد ثلاثة أشهر: أي أقل بنسبة ستة وأربعين بالمائة. وصل تدفق البول إلى أربعة وثلاثين مللي لترًا في الثانية وانخفضت درجة الأعراض إلى واحد. تذكر: إنه مريض واحد فقط ولا يمكن التعميم. استشر طبيبك.",
+      "texto_zh": "这是 Villard 及其合作者于 2024 年在《泌尿学前沿》上发表的病例。在前列腺动脉栓塞术后三个月，前列腺体积从 265 毫升降至 142 毫升，缩小了 46%。尿流率达到每秒三十四毫升，症状评分降至一分。请记住：这只是一名患者，不能一概而论。请咨询您的医生。",
+      "texto_ko": "이는 2024년 Frontiers in Urology에 Villard와 공동 연구자들이 발표한 사례입니다. 전립선 동맥 색전술 후, 전립선은 3개월 만에 265밀리리터에서 142밀리리터로 줄었습니다. 즉, 46% 감소한 것입니다. 소변 유량은 초당 34밀리리터에 도달했고, 증상 점수는 1점으로 감소했습니다. 기억하세요. 이는 단 한 명의 환자에 대한 사례이며 일반화할 수 없습니다. 담당 의사와 상의하세요."
     }
   ],
   "res_4k": true,
   "audios_extra": {
     "en": "en-US-AndrewNeural",
-    "pt": "pt-BR-AntonioNeural"
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
