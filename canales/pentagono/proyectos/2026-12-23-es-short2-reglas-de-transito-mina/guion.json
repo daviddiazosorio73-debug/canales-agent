@@ -33,9 +33,31 @@
       "shorts"
     ],
     "categoria_id": "27",
-    "privacidad": "private",
-    "publicar_en": "2026-12-23T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Are there traffic rules inside a mine? MSHA says yes #shorts",
+        "description": "In summary: MSHA recommends traffic rules in mines: signage, speed limits, caution at intersections, and reducing speed when conditions require it. Are there traffic rules inside a mine? MSHA says yes 📚 Official sources:\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert\n• MSHA, Best Practices BP-42 Truck Haulage (Jan-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf Educational content: does not replace mandatory training or your company's procedures. Narration with synthesized voice. D.E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "Existem regras de trânsito dentro de uma mina? A MSHA diz que sim #shorts",
+        "description": "Em resumo: A MSHA recomenda regras de trânsito na mina: sinalização, limites de velocidade, precaução nos cruzamentos e redução da velocidade quando as condições exigirem. Existem regras de trânsito dentro de uma mina? A MSHA diz que sim 📚 Fontes oficiais:\n• MSHA, Alerta de Segurança para Acidentes com Veículos de Transporte Motorizados: https://www.msha.gov/powered-haulage-accidents-safety-alert\n• MSHA, Best Practices BP-42 Truck Haulage (jan-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf Conteúdo educacional: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintetizada. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "هل توجد قواعد للمرور داخل المنجم؟ تقول إدارة السلامة والصحة في المناجم (MSHA) نعم #shorts",
+        "description": "باختصار: توصي إدارة السلامة والصحة المهنية في المناجم (MSHA) بقواعد المرور في المنجم: الإشارات وحدود السرعة والحذر عند التقاطعات وخفض السرعة عندما تقتضي الظروف ذلك. هل توجد قواعد مرورية داخل المنجم؟ تقول إدارة السلامة والصحة في المناجم (MSHA) نعم 📚 المصادر الرسمية:\n• إدارة السلامة والصحة في المناجم (MSHA)، تنبيه السلامة بشأن حوادث النقل الآلي: https://www.msha.gov/powered-haulage-accidents-safety-alert\n• إدارة السلامة والصحة في المناجم (MSHA)، أفضل الممارسات BP-42 لنقل الشاحنات (يناير 2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م."
+      },
+      "zh-Hans": {
+        "title": "矿山内部是否有交通规则？美国矿山安全与健康管理局（MSHA）的答案是肯定的。 #shorts",
+        "description": "总之：MSHA 建议在矿山内实施交通规则：设置标志、限速、在交叉路口谨慎驾驶，并在条件需要时减速。矿山内部是否有交通规则？MSHA 的回答是肯定的。 📚 官方资料来源：\n• 美国矿山安全与健康管理局（MSHA），动力运输事故安全警示：https://www.msha.gov/powered-haulage-accidents-safety-alert\n• 美国矿山安全与健康管理局 (MSHA)，最佳实践 BP-42 卡车运输（2009 年 1 月）： https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A."
+      },
+      "ko": {
+        "title": "광산 내에도 교통 규칙이 있나요? MSHA는 그렇다고 합니다. #shorts",
+        "description": "요약: MSHA는 광산 내 교통 규칙을 권장합니다. 여기에는 표지판, 제한 속도, 교차로에서의 주의, 조건이 요구될 때 속도 저감이 포함됩니다. 광산 내에도 교통 규칙이 있나요? MSHA는 그렇다고 합니다. 📚 공식 출처:\n• MSHA, 동력 운반 사고 안전 경보: https://www.msha.gov/powered-haulage-accidents-safety-alert\n• MSHA, 모범 사례 BP-42 트럭 운송(2009년 1월): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf 교육 콘텐츠: 필수 교육이나 귀사의 절차를 대체하지 않습니다. 인공 음성 내레이션. D. E. 펜타곤 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "mining haul road dust truck"
-      }
+      },
+      "texto_en": "Inside the mine, can you do whatever you want? No.",
+      "texto_pt": "Dentro da mina, as coisas funcionam como cada um quer? Não.",
+      "texto_ar": "هل يتم التعامل داخل المنجم كما يريد المرء؟ لا.",
+      "texto_zh": "在矿井里是否可以为所欲为？不。",
+      "texto_ko": "광산 내부에서는 마음대로 행동할 수 있나요? 아니요."
     },
     {
       "id": "mensaje",
@@ -55,12 +82,24 @@
       "emocion": "agil",
       "visual": {
         "query": "open pit mine aerial view"
-      }
+      },
+      "texto_en": "MSHA calls for the establishment of safe traffic patterns and rules: put up signs, ensure that the rules are followed, observe speed limits, and approach intersections with caution. And its card on truck hauling adds: Follow traffic rules and signs, know the traffic patterns in use, and slow down where conditions require it. Rain, dust or fog are such conditions. Educational content: Does not replace mandatory training or your company's procedures.",
+      "texto_pt": "A MSHA pede que sejam estabelecidos padrões e regras de trânsito seguros: colocar sinalização, garantir que as regras sejam cumpridas, respeitar os limites de velocidade e se aproximar dos cruzamentos com cautela. E seu cartão sobre o transporte com caminhões acrescenta: siga as regras de trânsito e as sinalizações, conheça os padrões de trânsito em uso e reduza a velocidade quando as condições exigirem. Chuva, poeira ou neblina são essas condições. Conteúdo educacional: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "تطلب إدارة السلامة والصحة في المناجم (MSHA) وضع أنماط وقواعد مرور آمنة: وضع الإشارات، والتأكد من الامتثال للقواعد، واحترام حدود السرعة، والاقتراب من التقاطعات بحذر. وتضيف بطاقتها الخاصة بالنقل بالشاحنات: اتبع قواعد المرور والإشارات، واعرف أنماط المرور المعمول بها وقم بتقليل السرعة عندما تتطلب الظروف ذلك. المطر أو الغبار أو الضباب هي هذه الظروف. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "美国矿山安全与健康管理局（MSHA）要求制定安全的交通模式和规则：设置标志，确保遵守规则，遵守限速规定，并谨慎驶近交叉路口。其关于卡车运输的卡片还补充道：遵守交通规则和标志，了解当前适用的交通模式，并在条件需要时减速。雨、尘土或雾就是这些条件。 教育内容：不替代您所在公司的强制性培训或程序。",
+      "texto_ko": "MSHA는 안전한 교통 패턴과 규칙을 수립할 것을 요구합니다. 즉, 표지판을 설치하고, 규칙이 준수되도록 하며, 제한 속도를 준수하고, 교차로에 접근할 때는 주의를 기울여야 합니다. 그리고 트럭 운송에 관한 MSHA의 카드는 다음과 같이 덧붙입니다. 교통 규칙과 신호를 준수하고, 현재 사용 중인 교통 패턴을 숙지하며, 상황이 요구하는 경우 속도를 줄이십시오. 비, 먼지 또는 안개가 그러한 조건에 해당합니다. 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다."
     }
   ],
   "color_marca": [
     230,
     120,
     20
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
