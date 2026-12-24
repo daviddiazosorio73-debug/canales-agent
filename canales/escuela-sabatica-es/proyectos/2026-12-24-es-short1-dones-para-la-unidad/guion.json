@@ -49,7 +49,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-24T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Why did God give prophets to the church? Ephesians 4 answers 🤝 #shorts",
+        "description": "Ephesians 4:11–13 teaches that Christ gave the church apostles, prophets, evangelists, pastors, and teachers to build up the body of Christ until we all reach unity in the faith. Ephesians 4:11–13 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Por que Deus deu profetas à Igreja? Efésios 4 responde 🤝 #shorts",
+        "description": "Efésios 4:11-13 ensina que Cristo deu à Igreja apóstolos, profetas, evangelistas, pastores e mestres para edificar o corpo de Cristo até a unidade da fé. Efésios 4:11-13 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لماذا أعطى الله الأنبياء للكنيسة؟ أفسس 4 يجيب 🤝 #shorts",
+        "description": "يعلمنا سفر أفسس 4: 11-13 أن المسيح أعطى الكنيسة رسلًا وأنبياء ومبشرين ورعاة ومعلمين لبناء جسد المسيح حتى وحدة الإيمان. أفسس 4: 11-13 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "神为什么要赐先知给教会？《以弗所书》第 4 章给出了答案 🤝 #shorts",
+        "description": "以弗所书 4:11-13 教导说，基督赐给教会使徒、先知、传福音的、牧师和教师，以建造基督的身体，直到达到信仰的合一。以弗所书 4:11-13 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께서는 왜 교회에 선지자들을 주셨을까요? 에베소서 4장이 답해 줍니다 🤝 #shorts",
+        "description": "에베소서 4장 11~13절은 그리스도께서 교회를 위해 사도들과 선지자들과 복음 전도자들과 목사와 교사들을 주셔서 그리스도의 몸을 믿음의 일치에 이르도록 세우셨다고 가르칩니다. 에베소서 4:11-13 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성으로 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "many hands joined together"
-      }
+      },
+      "texto_en": "God gave prophets to the church. But not for what many think.",
+      "texto_pt": "Deus deu profetas à Igreja. Mas não para o que muitos pensam.",
+      "texto_ar": "أعطى الله الأنبياء للكنيسة. لكن ليس للغرض الذي يعتقده الكثيرون.",
+      "texto_zh": "神赐予教会先知。但并不是为了许多人所想的目的。",
+      "texto_ko": "하나님께서는 교회에 선지자들을 주셨습니다. 하지만 많은 사람들이 생각하는 것과는 다릅니다."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "puzzle pieces fitting together"
-      }
+      },
+      "texto_en": "Ephesians 4. Paul says that Christ appointed some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers. For what purpose? To equip the saints for the work of ministry, for building up the body of Christ, until we all reach unity in the faith and in the knowledge of the Son of God. The gift of prophecy is not for dividing or for boasting, but for uniting and building up the church in Christ. Today's lesson sums it up: Prophecy unites the body of the church in Christ. Discuss “Unity.”",
+      "texto_pt": "Efésios 4. Paulo diz que Cristo constituiu alguns apóstolos, outros profetas, outros evangelistas, outros pastores e mestres. Para quê? Para aperfeiçoar os santos para a obra do ministério, para a edificação do corpo de Cristo, até que todos alcancemos a unidade da fé e do conhecimento do Filho de Deus. O dom da profecia não é para dividir nem para se gabar, mas para unir e fazer crescer a Igreja em Cristo. A lição de hoje resume tudo: a profecia une o corpo da igreja em Cristo. Comente sobre \"Unidade\".",
+      "texto_ar": "أفسس الأصحاح الرابع. يقول بولس إن المسيح عين بعضًا رسلًا، وبعضًا أنبياء، وبعضًا مبشرين، وبعضًا رعاة ومعلمين. لأي غرض؟ لإعداد القديسين لعمل الخدمة، لبناء جسد المسيح، حتى نبلغ جميعًا إلى وحدة الإيمان ومعرفة ابن الله. موهبة النبوة ليست للفرقة أو للتباهي، بل للاتحاد وبناء الكنيسة في المسيح. يلخص درس اليوم ما يلي: النبوة توحد جسد الكنيسة في المسيح. علق على \"الوحدة\".",
+      "texto_zh": "以弗所书第四章。保罗说，基督设立了一些人作使徒，另一些人作先知，另一些人作传福音的，另一些人作牧师和教师。为了什么？为了成全圣徒，各尽其职，建立基督的身体，直到我们众人都达到信仰和认识神儿子的合一。先知恩赐不是为了分裂或炫耀，而是为了使基督的教会合一并成长。 今天的课程总结如下：预言将基督的教会肢体联合起来。请评论“合一”。",
+      "texto_ko": "에베소서 4장. 바울은 그리스도께서 어떤 이들을 사도로, 어떤 이들을 선지자로, 어떤 이들을 복음 전하는 자로, 어떤 이들을 목사와 교사로 세우셨다고 말합니다. 무엇을 위해서입니까? 성도들이 봉사의 일을 행함으로 그리스도의 몸을 세워, 우리 모두가 믿음의 일치와 하나님의 아들을 아는 일에 이르기까지 완전하게 되도록 하기 위함입니다. 예언의 은사는 분열시키거나 자랑하기 위한 것이 아니라, 그리스도 안에서 교회를 하나로 묶고 성장시키기 위한 것입니다. 오늘의 말씀이 이를 요약합니다. 예언은 그리스도 안에서 교회의 몸을 하나로 묶습니다. '연합'에 대해 논평해 주십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
