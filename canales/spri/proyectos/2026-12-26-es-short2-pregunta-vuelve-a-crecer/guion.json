@@ -46,6 +46,18 @@
       "pt": {
         "title": "A próstata volta a crescer depois da embolização? #shorts",
         "description": "Pode acontecer: no caso de Villard (Front Urol 2024), a próstata embolizada caiu para 142 mL e voltou a crescer até 205 mL aos 4,5 anos, sem que os sintomas voltassem; se voltarem, pode-se repetir a embolização ou operar.\n\n📚 Fontes (PubMed):\n• Villard N, Tsoumakidou G, Moldovan PC, Rosset R, Rouvière O, Fassi-Fehri H, Pagnoux G. Giant prostatic hyperplasia in a 54-years old patient treated by prostate artery embolization: case report. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "هل تنمو البروستاتا مرة أخرى بعد الانصمام؟ #shorts",
+        "description": "سؤال المريض: هل تنمو البروستاتا مرة أخرى بعد إجراء عملية انسدادها؟ باختصار: قد يحدث ذلك: في حالة فيلار (Front Urol 2024)، انخفض حجم البروستاتا التي خضعت للانسداد إلى 142 مل وعادت للنمو إلى 205 مل بعد 4.5 سنوات، دون عودة الأعراض؛ وإذا عادت الأعراض، يمكن تكرار إجراء الانسداد أو إجراء عملية جراحية. 📚 المصادر (PubMed):\n• فيلار ن، تسوماكيدو ج، مولدوفان ب ك، روسيه ر، روفيير أ، فاسي-فِهري ح، باغنو ج. تضخم البروستاتا العملاق لدى مريض يبلغ من العمر 54 عامًا عولج عن طريق انصمام الشريان البروستاتي: تقرير حالة. مجلة فرونت أورول. 2024؛4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "前列腺栓塞术后会再生长吗？ #shorts",
+        "description": "患者提问：栓塞术后前列腺还会再次增大吗？简而言之：这种情况可能会发生：在Villard的病例中（Front Urol 2024），栓塞治疗后的前列腺缩小至142 mL，并在4.5年后再次增大至205 mL，但症状未复发；如果症状复发，可以再次进行栓塞治疗或手术。📚 参考资料（PubMed）：\n• Villard N、Tsoumakidou G、Moldovan PC、Rosset R、Rouvière O、Fassi-Fehri H、Pagnoux G。 经前列腺动脉栓塞术治疗的 54 岁患者的巨型前列腺增生：病例报告。《泌尿学前沿》。2024 年；4：1446650。https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 教育性内容；不能替代就医。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "색전술 후 전립선이 다시 자라나요? #shorts",
+        "description": "환자의 질문: 전립선 색전술 후 전립선이 다시 자라나요? 요약: 이런 일이 발생할 수 있습니다. 빌라르(Villard)의 사례(Front Urol 2024)에서 색전술을 받은 전립선은 142mL로 축소되었고 4.5년 후 205mL로 다시 커졌지만 증상은 재발하지 않았습니다. 증상이 재발하는 경우, 색전술을 다시 시행하거나 수술을 할 수 있습니다. 📚 출처(PubMed):\n• 빌라르 N, 추마키두 G, 몰도반 PC, 로세 R, 루비에르 O, 파시-페리 H, 파뉴 G. 전립선 동맥색전술로 치료받은 54세 환자의 거대 전립선 비대증: 증례 보고. Front Urol. 2024;4:1446650. https://pubmed.ncbi.nlm.nih.gov/40777098/ · https://doi.org/10.3389/fruro.2024.1446650 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성으로 내레이션."
       }
     }
   },
@@ -60,7 +72,10 @@
       },
       "texto": "«Doctor, si me embolizan la próstata, ¿puede volver a crecer?»",
       "texto_en": "\"Doctor, if my prostate is embolized, can it grow back?\"",
-      "texto_pt": "«Doutor, se embolizarem a minha próstata, ela pode voltar a crescer?»"
+      "texto_pt": "«Doutor, se embolizarem a minha próstata, ela pode voltar a crescer?»",
+      "texto_ar": "\"يا دكتور، إذا أجريت عملية انسداد البروستاتا، فهل يمكن أن تنمو مرة أخرى؟\"",
+      "texto_zh": "“医生，如果我做了前列腺栓塞术，前列腺还会再长出来吗？”",
+      "texto_ko": "\"선생님, 전립선을 색전술하면 다시 자랄 수 있나요?\""
     },
     {
       "id": "mensaje",
@@ -71,12 +86,18 @@
       },
       "texto": "Puede pasar. En el caso publicado por Villard y colaboradores en 2024, la próstata bajó a ciento cuarenta y dos mililitros a los tres meses y luego volvió a crecer poco a poco, hasta doscientos cinco a los cuatro años y medio. Aun así, el paciente siguió sin síntomas y sin medicamentos. Si los síntomas regresan, se puede repetir la embolización u optar por cirugía. Por eso importa el seguimiento. Es un solo caso; pregunta a tu urólogo y consulta a tu médico.",
       "texto_en": "It can happen. In the case published by Villard and colleagues in 2024, the prostate fell to one hundred forty-two milliliters at three months and then slowly grew back, to two hundred five at four and a half years. Even so, the patient remained symptom-free and off medication. If symptoms return, embolization can be repeated or surgery chosen. That is why follow-up matters. It is a single case; ask your urologist and consult your doctor.",
-      "texto_pt": "Pode acontecer. No caso publicado por Villard e colaboradores em 2024, a próstata caiu para cento e quarenta e dois mililitros aos três meses e depois voltou a crescer pouco a pouco, até duzentos e cinco aos quatro anos e meio. Mesmo assim, o paciente continuou sem sintomas e sem medicamentos. Se os sintomas voltarem, pode-se repetir a embolização ou optar pela cirurgia. Por isso o seguimento importa. É um único caso; pergunte ao seu urologista e consulte o seu médico."
+      "texto_pt": "Pode acontecer. No caso publicado por Villard e colaboradores em 2024, a próstata caiu para cento e quarenta e dois mililitros aos três meses e depois voltou a crescer pouco a pouco, até duzentos e cinco aos quatro anos e meio. Mesmo assim, o paciente continuou sem sintomas e sem medicamentos. Se os sintomas voltarem, pode-se repetir a embolização ou optar pela cirurgia. Por isso o seguimento importa. É um único caso; pergunte ao seu urologista e consulte o seu médico.",
+      "texto_ar": "قد يحدث ذلك. في الحالة التي نشرها فيلار وزملاؤه في عام 2024، انخفض حجم البروستاتا إلى مائة واثنتين وأربعين مليلترًا بعد ثلاثة أشهر ثم عاد للنمو تدريجيًا، ليصل إلى مائتين وخمسة مليلترات بعد أربع سنوات ونصف. ومع ذلك، ظل المريض بدون أعراض وبدون أدوية. إذا عادت الأعراض، يمكن تكرار الانصمام أو اختيار الجراحة. لهذا السبب تعتبر المتابعة مهمة. هذه حالة واحدة فقط؛ اسأل طبيب المسالك البولية واستشر طبيبك.",
+      "texto_zh": "这种情况可能会发生。在 Villard 及其合作者于 2024 年发表的病例中，前列腺在三个月时缩小到 142 毫升，然后逐渐再次增大，在四年半时达到 205 毫升。尽管如此，患者仍然没有出现症状，也无需服用药物。如果症状复发，可以再次进行栓塞术或选择手术。这就是为什么随访很重要。 这只是一个个案；请咨询您的泌尿科医生并就医。",
+      "texto_ko": "그런 일이 일어날 수 있습니다. 2024년 빌라르(Villard)와 공동 연구자들이 발표한 사례에서 전립선은 3개월 만에 142밀리리터로 줄어들었다가 이후 서서히 다시 커져 4년 반 만에 205밀리리터에 이르렀습니다. 그럼에도 불구하고 환자는 여전히 증상이 없었고 약물 치료도 받지 않았습니다. 증상이 재발하는 경우, 색전술을 다시 시행하거나 수술을 선택할 수 있습니다. 그렇기 때문에 추적 관찰이 중요합니다. 이것은 단 한 가지 경우일 뿐입니다. 비뇨기과 전문의에게 문의하고 의사와 상의하세요."
     }
   ],
   "res_4k": true,
   "audios_extra": {
     "en": "en-US-AndrewNeural",
-    "pt": "pt-BR-AntonioNeural"
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
