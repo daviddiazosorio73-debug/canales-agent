@@ -39,7 +39,17 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-25T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Over 60: The group that lost the most to internet scams, according to the FBI #shorts",
+        "description": "In summary: According to the FBI's IC3 (2024 report), people over 60 filed 147,127 complaints and lost $4.8 billion, making them the group with the most losses. Over 60s: The group that lost the most to internet scams, according to the FBI 📚 Official sources:\n• FBI, IC3, Internet Crime Report 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• FBI, press release of April 23, 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report Educational content; not financial or legal advice. Narration with synthetic voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "Pessoas com mais de 60 anos: o grupo que mais perdeu em golpes na Internet, segundo o FBI #shorts",
+        "description": "Em resumo: Segundo o IC3 do FBI (relatório de 2024), as pessoas com mais de 60 anos fizeram 147.127 denúncias e perderam US$ 4,8 bilhões, sendo o grupo com mais perdas. Pessoas com mais de 60 anos: o grupo que mais perdeu em golpes na Internet, segundo o FBI 📚 Fontes oficiais:\n• FBI, IC3, Relatório de Crimes na Internet de 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• FBI, comunicado de imprensa de 23 de abril de 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report Conteúdo educativo; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com lei e sem fumaça."
+      }
+    }
   },
   "escenas": [
     {
@@ -50,7 +60,10 @@
       "emocion": "gancho",
       "visual": {
         "query": "elderly hands holding smartphone"
-      }
+      },
+      "texto_en": "Who lost the most money to online scams? It wasn't young people.",
+      "texto_pt": "Quem perdeu mais dinheiro em golpes na Internet? Não foram os jovens.",
+      "texto_ar": "من خسر أكبر قدر من المال بسبب عمليات الاحتيال عبر الإنترنت؟ لم يكن الشباب."
     },
     {
       "id": "mensaje",
@@ -59,7 +72,14 @@
       "emocion": "agil",
       "visual": {
         "query": "smartphone scam warning screen"
-      }
+      },
+      "texto_en": "According to the FBI's IC3 2024 report, people over the age of 60 suffered the greatest losses and filed the most complaints: 147,127 complaints and $4.8 billion in losses. During the holidays, when you visit your parents or grandparents, talk to them: no reputable person will ask them to invest via WhatsApp, pay to make withdrawals, or keep it secret from the bank. Educational content; not financial or legal advice.",
+      "texto_pt": "De acordo com o relatório de 2024 do IC3 do FBI, as pessoas com mais de 60 anos sofreram as maiores perdas e registraram o maior número de denúncias: 147.127 denúncias e US$ 4,8 bilhões em perdas. Nestas festas de fim de ano, quando for visitar seus pais ou avós, converse com eles: nenhuma pessoa séria vai pedir que eles invistam pelo WhatsApp, nem que paguem para fazer saques, nem que mantenham segredo do banco. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural"
+  }
 }
