@@ -39,7 +39,25 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-24T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "“Only today, act now”: Urgency is a sign of a scam, according to the FBI #shorts",
+        "description": "In short: The FBI's IC3 warns that pressure to “act fast” and offers of a “sure bet” are signs of a scam; all investments involve risk. “Today only, act now”: Urgency is a sign of a scam, according to the FBI 📚 Official sources:\n• IC3 and ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "\"Apenas hoje, aja agora\": a pressa é um sinal de golpe, segundo o FBI #shorts",
+        "description": "Resumindo: O IC3 do FBI alerta que a pressão para \"agir rápido\" e as ofertas de uma \"aposta segura\" são sinais de golpe; todos os investimentos envolvem riscos. \"Apenas hoje, aja agora\": a pressa é um sinal de golpe, de acordo com o FBI 📚 Fontes oficiais:\n• IC3 e ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf Conteúdo educativo. Não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem subterfúgios."
+      },
+      "ar": {
+        "title": "\"اليوم فقط، تصرف الآن\": العجلة علامة على الاحتيال، وفقًا لمكتب التحقيقات الفيدرالي #shorts",
+        "description": "باختصار: يحذر مركز الشكاوى المتعلقة بالجرائم الإنترنتية التابع لمكتب التحقيقات الفيدرالي من أن الضغط \"للتصرف بسرعة\" والعروض التي تقدم \"استثمارًا مضمونًا\" هي علامات على الاحتيال؛ فجميع الاستثمارات تنطوي على مخاطر. \"اليوم فقط، تصرف الآن\": الاستعجال علامة على الاحتيال، وفقًا لمكتب التحقيقات الفيدرالي 📚 المصادر الرسمية:\n• مركز الشكاوى المتعلقة بالجرائم عبر الإنترنت (IC3) ومؤسسة جمعية المحامين الأمريكية (ABA)، عمليات الاحتيال في الاستثمار في العملات المشفرة (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf محتوى تعليمي؛ ليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. برايكتو · العملات المشفرة وفقًا للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "“仅限今日，立即行动”：根据联邦调查局的说法，催促是诈骗的迹象 #shorts",
+        "description": "简而言之：联邦调查局的IC3警告称，“迅速行动”的压力和“稳赚不赔”的承诺都是诈骗的迹象；所有投资都存在风险。“仅限今日，立即行动”：根据联邦调查局的说法，催促行动是诈骗的迹象📚官方来源：\n• IC3 和 ABA 基金会，《加密货币投资骗局》（2024 年）：https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf 教育性内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      }
+    }
   },
   "escenas": [
     {
@@ -50,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "hourglass sand close up"
-      }
+      },
+      "texto_en": "Only today? Last spots? Decide now?",
+      "texto_pt": "Só hoje? Últimas vagas? Vai decidir agora?",
+      "texto_ar": "اليوم فقط؟ الأماكن الأخيرة؟ هل قررت الآن؟",
+      "texto_zh": "仅限今日？最后名额？立即决定？",
+      "texto_ko": "오늘만? 마지막 남은 자리? 지금 결정하세요?"
     },
     {
       "id": "mensaje",
@@ -59,7 +82,18 @@
       "emocion": "agil",
       "visual": {
         "query": "smartphone scam warning screen"
-      }
+      },
+      "texto_en": "The FBI's IC3, together with the ABA Foundation, lists urgency as one of the red flags: a sense of urgency to invest more money or pay fees. And it offers this advice: Recognize that pressure to act quickly can be a sign of a scam. It also warns: Don't trust anyone who offers a sure bet; all investments involve risk. The rush is there so that you don't consult with anyone. Take the time that the scammer doesn't want you to have. Educational content; not financial or legal advice.",
+      "texto_pt": "O IC3 do FBI, em conjunto com a ABA Foundation, coloca a pressa entre os sinais de alerta: sensação de urgência para investir mais dinheiro ou pagar comissões. E dá o seguinte conselho: reconheça que a pressão para agir rapidamente pode ser um sinal de golpe. Ele também alerta: não confie em ninguém que ofereça uma aposta certa; todos os investimentos envolvem riscos. A pressa existe para que você não consulte ninguém. Dedique o tempo que o golpista não quer que você tenha. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "يضع مركز شكاوى الجرائم عبر الإنترنت التابع لمكتب التحقيقات الفيدرالي، بالتعاون مع مؤسسة جمعية المحامين الأمريكية، الإلحاح من بين علامات التحذير: الشعور بالحاجة الملحة لاستثمار المزيد من الأموال أو دفع العمولات. ويقدم النصيحة التالية: اعترف بأن الضغط للتصرف بسرعة قد يكون علامة على الاحتيال. كما يحذر: لا تثق بأي شخص يقدم لك استثمارًا مضمونًا؛ فجميع الاستثمارات تنطوي على مخاطر. التعجيل موجود حتى لا تستشير أي شخص. خذ الوقت الذي لا يريد المحتال أن يكون لديك. محتوى تعليمي؛ ليس استشارة مالية أو قانونية.",
+      "texto_zh": "联邦调查局的 IC3 与美国律师协会基金会 (ABA Foundation) 一起将“催促”列为警示信号之一：催促您投入更多资金或支付佣金的紧迫感。它还给出建议：要认识到，催促您快速行动可能是诈骗的迹象。它还警告说：不要相信任何声称稳赚不赔的人；所有投资都存在风险。催促是为了让你不与任何人商量。花点时间，这是骗子不希望您拥有的。 教育性内容；不构成财务或法律建议。"
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
