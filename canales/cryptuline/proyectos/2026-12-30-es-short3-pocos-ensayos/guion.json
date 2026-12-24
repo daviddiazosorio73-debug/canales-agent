@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-31T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulina in diseases: How many trials are there really? #shorts",
+        "description": "Spirulina in diseases: How many trials are there really? In summary: Out of 1,621 records, only 18 studies were included in the Calella 2022 review; there are very few disease-controlled trials. 📚 Sources (PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. Antioxidant, immunomodulatory, and anti-inflammatory effects of Spirulina in disease conditions: a systematic review. Int J Food Sci Nutr. 2022;73(8):1047–1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 Educational content for people over 18 years of age. It does not replace medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthetic voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Espirulina em doenças: quantos estudos existem de fato? #shorts",
+        "description": "Espirulina em doenças: quantos estudos existem de fato? Em resumo: de 1.621 registros, apenas 18 estudos foram incluídos na revisão de Calella 2022; há muito poucos ensaios controlados por doença. 📚 Fontes (PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. Antioxidant, immunomodulatory, and anti-inflammatory effects of Spirulina in disease conditions: a systematic review. Int J Food Sci Nutr. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "السبيرولينا في الأمراض: كم عدد التجارب الفعلية؟ #shorts",
+        "description": "السبيرولينا في الأمراض: كم عدد التجارب الموجودة بالفعل؟ باختصار: من بين 1621 سجلًا، دخلت 18 دراسة فقط في مراجعة كاليلا 2022؛ وهناك عدد قليل جدًا من التجارب الخاضعة للرقابة حسب المرض. 📚 المصادر (PubMed):\n• كاليلا ب، دي ديو م، سيرولو ج، دي أونوفريو ف، غالي ف، ليغوري ج. الآثار المضادة للأكسدة والمناعية والمضادة للالتهابات للسبيرولينا في حالات المرض: مراجعة منهجية. المجلة الدولية لعلوم وتغذية الأغذية. 2022؛73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 محتوى تعليمي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشر طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتيولين."
+      },
+      "zh-Hans": {
+        "title": "螺旋藻与疾病：究竟有多少项试验？ #shorts",
+        "description": "螺旋藻与疾病：实际有多少项试验？综上所述：在 1621 项记录中，仅有 18 项研究被纳入 2022 年卡莱利亚综述；针对疾病的对照试验非常少。📚 来源（PubMed）：\n• Calella P、Di Dio M、Cerullo G、Di Onofrio V、Gallé F、Liguori G。《螺旋藻在疾病状态下的抗氧化、免疫调节和抗炎作用：一项系统综述》。《国际食品科学与营养学杂志》。2022 年；73(8)：1047-1056。 https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 适合 18 岁及以上人士的教育内容。本内容不能替代医生建议：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "질병에 대한 스피룰리나: 실제로 몇 건의 임상시험이 있습니까? #shorts",
+        "description": "질병에 대한 스피룰리나: 실제로 몇 건의 임상시험이 있습니까? 요약: 1,621건의 기록 중 2022년 칼레야 검토에 포함된 연구는 18건에 불과하며, 질병에 대한 대조군 시험은 매우 적습니다. 📚 출처(PubMed):\n• Calella P, Di Dio M, Cerullo G, Di Onofrio V, Gallé F, Liguori G. 질병 상태에서 스피룰리나의 항산화, 면역 조절 및 항염증 효과: 체계적 검토. 국제 식품 과학 영양학 저널. 2022;73(8):1047-1056. https://pubmed.ncbi.nlm.nih.gov/36273817/ · https://doi.org/10.1080/09637486.2022.2137785 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "library shelves research papers"
-      }
+      },
+      "texto_en": "Spirulina is talked about in relation to many diseases. How many controlled trials are there per disease?",
+      "texto_pt": "Fala-se da espirulina para muitas doenças. Quantos ensaios controlados existem para cada doença?",
+      "texto_ar": "يُذكر اسم الإسبيرولينا في علاج العديد من الأمراض. كم عدد التجارب الخاضعة للرقابة لكل مرض؟",
+      "texto_zh": "人们谈论螺旋藻对许多疾病的功效。每种疾病有多少项对照试验？",
+      "texto_ko": "많은 질병에 대해 스피룰리나가 언급됩니다. 질병별로 몇 건의 대조군 시험이 있습니까?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "person reading research on tablet"
-      }
+      },
+      "texto_en": "The 2022 Calella systematic review examined 1,621 records, and only 18 studies met the criteria. The authors found improvements in almost all the conditions studied, except for male infertility, but they noted that the number of disease-controlled trials is still very low. Many topics, few studies per topic. On Friday at 6:00 p.m. Lima time, the full video will be available on Cryptuline. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "A revisão sistemática de Calella, de 2022, analisou mil seiscentos e vinte e um registros, e apenas dezoito estudos atenderam aos critérios. Os autores observaram melhorias em quase todas as condições estudadas, exceto na infertilidade masculina, mas alertaram que o número de ensaios controlados por doença ainda é muito baixo. Muitos temas, poucos estudos por tema. Na sexta-feira, às 18h, horário de Lima, o vídeo completo estará disponível no Cryptuline. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "استعرضت المراجعة المنهجية التي أجرتها كاليلا، في عام ألفين واثنين وعشرين، ألفًا وستمائة وواحد وعشرين سجلًا، ولم يستوفِ سوى ثمانية عشر دراسة المعايير. وجد المؤلفون تحسنًا في جميع الحالات التي تمت دراستها تقريبًا، باستثناء العقم عند الرجال، لكنهم حذروا من أن عدد التجارب الخاضعة للرقابة حسب المرض لا يزال منخفضًا للغاية. مواضيع كثيرة، ودراسات قليلة لكل موضوع. يوم الجمعة الساعة السادسة مساءً بتوقيت ليما، الفيديو الكامل على Cryptuline. استشر طبيبك قبل إجراء أي تغييرات. تابعونا على Cryptuline لمزيد من العلوم الصحية.",
+      "texto_zh": "2022 年的卡莱利亚系统综述审查了 1621 项记录，其中仅有 18 项研究符合标准。作者发现，除男性不育外，几乎所有研究的疾病状况都有所改善，但他们也警告说，针对每种疾病的对照试验数量仍然很少。主题众多，但每个主题的研究却很少。 周五下午 6 点（利马时间），完整视频将在 Cryptuline 上发布。在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学资讯。",
+      "texto_ko": "2022년 칼레야의 체계적 검토에서는 1,621건의 기록을 검토했으며, 그중 18건의 연구만이 기준을 충족했습니다. 저자들은 남성 불임을 제외한 거의 모든 연구 대상 질환에서 개선이 있음을 발견했지만, 질환별 대조 시험의 수가 여전히 매우 적다는 점을 지적했습니다. 주제는 많지만 주제별 연구는 적습니다. 리마 시간으로 금요일 오후 6시에 Cryptuline에서 전체 동영상을 시청하실 수 있습니다. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
