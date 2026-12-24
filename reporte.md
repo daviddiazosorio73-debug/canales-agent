@@ -1,18 +1,18 @@
-# Último reporte (2026-12-24 08:57 UTC)
+# Último reporte (2026-12-24 10:13 UTC)
 
 ## Subidos
-- pentagono: 2026-12-24-es-short2-alcohol-sin-accidente: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- pentagono: 2026-12-24-es-short2-alcohol-sin-accidente → https://youtu.be/_tHACA5YaOI
-- parachique (espejo de spri): 2026-12-26-es-short1-numero-46-por-ciento → https://youtu.be/tK3T7n8_nIo
-- dadios7 (espejo de spri): 2026-12-26-es-short1-numero-46-por-ciento → https://youtu.be/u-OPJJxanOQ
-- parachique (espejo de escuela-sabatica-es): 2026-12-25-es-short1-por-segunda-vez-a-jonas → https://youtu.be/yT9cULK2pqg
-- dadios7 (espejo de spri): 2026-12-26-es-short2-pregunta-vuelve-a-crecer → https://youtu.be/bBLh6s2Obfk
-- parachique (espejo de spri): 2026-12-28-es-short1-sabias-tips-72-horas → https://youtu.be/44pvZcR7Q_w
-- dadios7 (espejo de spri): 2026-12-28-es-short1-sabias-tips-72-horas → https://youtu.be/tkSOYAZWrnc
-- parachique (espejo de spri): 2026-12-29-es-short1-numero-14-frente-a-1 → https://youtu.be/qsIAzaLV0RM
-- dadios7 (espejo de spri): 2026-12-29-es-short1-numero-14-frente-a-1 → https://youtu.be/AI2r8IgrXm4
-- dadios7 (espejo de spri): 2026-12-29-es-divulgacion-tips-precoz-varices → https://youtu.be/RsmUcaE_V5A
-- parachique (espejo de spri): 2026-12-30-es-short1-mito-tips-encefalopatia → https://youtu.be/HqzFvheB4SQ
-- dadios7 (espejo de spri): 2026-12-30-es-short1-mito-tips-encefalopatia → https://youtu.be/rOGNloDN5ZI
+- nutricion-andreia: 2026-12-29-it-divulgacion-barrette-avena-spirulina: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- nutricion-andreia: 2026-12-29-it-divulgacion-barrette-avena-spirulina → https://youtu.be/7H83tCy-iMo
+- brycto: 2026-12-24-es-short3-actualizacion-cuantica-falsa: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- brycto: 2026-12-24-es-short3-actualizacion-cuantica-falsa → https://youtu.be/AP1gq7CQTAA
+- parachique (espejo de brycto): 2026-12-25-es-short1-mayores-de-60 → https://youtu.be/JVwP0O6l7Ac
+- brycto: 2026-12-25-es-short1-mayores-de-60: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- brycto: 2026-12-25-es-short1-mayores-de-60 → https://youtu.be/0UP8wnlp5Mo
+- brycto: 2026-12-25-es-short2-quien-puede-publicitar → https://youtu.be/SxdOuDLclKc
+- pentagono: 2026-12-24-es-divulgacion-fin-de-ano-mina-carretera → https://youtu.be/c9iULGzYHso
+- pentagono: 2026-12-24-es-short3-tc-tumbo-el-reinfo → https://youtu.be/Au0YapUNaCw
+- parachique (espejo de pentagono): 2026-12-25-es-short1-cinturon-siempre → https://youtu.be/cyxhQ8JXp54
+- pentagono: 2026-12-25-es-short1-cinturon-siempre → https://youtu.be/0uBX320cuKA
+- pentagono: 2026-12-25-es-short2-deteccion-proximidad → https://youtu.be/zzXpJeHYwfw
 
 ## Fallos
