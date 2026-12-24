@@ -35,7 +35,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-24T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What if you didn't crash? Driving under the influence: MTC violation M.2 #shorts",
+        "description": "In summary: According to the MTC's manual of offenses, driving with a blood alcohol level above the limit set by the Criminal Code, even if there is no accident, is the very serious offense M.2: a fine of 50% of the Tax Unit (UIT) and suspension of the driver's license for three years. What if you didn't crash? Driving under the influence: MTC violation M.2 📚 Official sources:\n• MTC, Manual of Violations, Supreme Decree 016-2009-MTC and amendments (Annex I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf Educational content: This does not replace mandatory training or your company's procedures. Narration with synthesized voice. D.E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "E se você não bateu? Dirigir sob efeito de álcool: infração M.2 do MTC #shorts",
+        "description": "Em resumo: De acordo com o manual de infrações do MTC, dirigir com teor alcoólico acima do limite estabelecido pelo Código Penal, mesmo que não haja acidente, é uma infração muito grave M.2: multa de 50% da UIT e suspensão da carteira de habilitação por três anos. E se você não bateu? Dirigir sob efeito de álcool: infração M.2 do MTC 📚 Fontes oficiais:\n• MTC, Manual de infrações, DS 016-2009-MTC e alterações (Anexo I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintética. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "ماذا لو لم تصطدم؟ القيادة تحت تأثير الكحول: مخالفة M.2 الصادرة عن وزارة النقل والاتصالات #shorts",
+        "description": "باختصار: وفقًا لدليل المخالفات الصادر عن وزارة النقل والاتصالات، فإن القيادة تحت تأثير الكحول بما يتجاوز الحد المنصوص عليه في قانون العقوبات، حتى في حالة عدم وقوع حادث، تُعد مخالفة بالغة الخطورة من الفئة M.2: وهي عقوبة غرامة قدرها 50% من وحدة الضرائب (UIT) وإيقاف رخصة القيادة لمدة ثلاث سنوات. وماذا لو لم تصطدم؟ القيادة تحت تأثير الكحول: المخالفة م.2 وفقًا لوزارة النقل والاتصالات 📚 المصادر الرسمية:\n• وزارة النقل والاتصالات، دليل المخالفات، المرسوم الأعلى رقم 016-2009-MTC وتعديلاته (الملحق الأول): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م."
+      },
+      "zh-Hans": {
+        "title": "如果您没有发生碰撞，该怎么办？酒后驾驶：违反交通和通信部（MTC）M.2 条款 #shorts",
+        "description": "总之：根据交通和通信部 (MTC) 的违章行为手册，即使没有发生事故，酒驾酒精含量超过《刑法》规定的限值，也属于非常严重的违章行为 M.2：罚款金额为税收单位 (UIT) 的 50%，并吊销驾照三年。如果没有发生碰撞呢？酒后驾驶：交通和通信部（MTC）M.2 类违章行为 📚 官方来源：\n• 交通和通信部 (MTC)《违规行为手册》、第 016-2009-MTC 号最高法令及其修订（附录 I）：https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A."
+      },
+      "ko": {
+        "title": "만약 충돌하지 않았다면? 음주 운전: MTC의 M.2 위반 #shorts",
+        "description": "요약: MTC의 위반 행위 매뉴얼에 따르면, 사고가 발생하지 않았더라도 형법상 한도를 초과한 음주 운전은 매우 중대한 위반 행위인 M.2에 해당합니다. 이는 UIT의 50%에 해당하는 벌금과 3년간의 면허 정지 처분을 받게 됩니다. 만약 충돌하지 않았다면요? 음주 운전: MTC의 M.2 위반 📚 공식 출처:\n• MTC, 위반 사항 매뉴얼, DS 016-2009-MTC 및 개정안(부록 I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf 교육 콘텐츠: 필수 교육이나 귀사의 절차를 대체하지 않습니다. 합성 음성 내레이션. D. E. 펜타고노 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "police checkpoint night road lights"
-      }
+      },
+      "texto_en": "You didn't crash. You were just stopped at a checkpoint. Are you okay?",
+      "texto_pt": "Você não bateu. Só te pararam em uma blitz. Você se safou?",
+      "texto_ar": "لم تصطدم. لقد أوقفوك فقط في نقطة تفتيش. هل نجوت؟",
+      "texto_zh": "您没有发生碰撞。只是在检查站被拦下。您没事吧？",
+      "texto_ko": "사고가 난 것이 아니라 단지 검문소에서 정차한 것뿐입니다. 괜찮으신가요?"
     },
     {
       "id": "mensaje",
@@ -55,12 +82,24 @@
       "emocion": "agil",
       "visual": {
         "query": "open pit mine aerial view"
-      }
+      },
+      "texto_en": "No. The MTC's manual of violations describes the very serious violation M point two: driving with a blood alcohol level higher than that provided for in the Criminal Code, or under the influence of narcotic drugs. Penalty: A fine of fifty percent of the Tax Unit (UIT) and suspension of the driver's license for three years. Three years without a license, for someone who makes a living driving, means losing their job. The violations cited are from the MTC manual (Supreme Decree 016-2009-MTC and amendments); check the current text and the value of the UIT (Tax Unit) for the year. Educational content: This does not replace mandatory training or your company's procedures.",
+      "texto_pt": "Não. O manual de infrações do MTC descreve a infração gravíssima M ponto dois: dirigir com a presença de álcool no sangue em proporção superior à prevista no Código Penal, ou sob o efeito de entorpecentes. Penalidade: multa de cinquenta por cento da UIT e suspensão da carteira de habilitação por três anos. Três anos sem carteira de habilitação, para quem vive de dirigir, é perder o emprego. As infrações mencionadas são do manual do MTC (DS 016-2009-MTC e alterações); consulte o texto em vigor e o valor da UIT do ano. Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "لا. يصف دليل المخالفات الصادر عن وزارة النقل والاتصالات المخالفة الخطيرة جدًا م النقطة الثانية: القيادة مع وجود نسبة كحول في الدم أعلى من النسبة المنصوص عليها في قانون العقوبات، أو تحت تأثير المخدرات. العقوبة: غرامة قدرها خمسون بالمائة من وحدة الضرائب وتعليق رخصة القيادة لمدة ثلاث سنوات. ثلاث سنوات بدون رخصة قيادة، بالنسبة لمن يعيش من القيادة، يعني ذلك فقدان وظيفته. المخالفات المذكورة مأخوذة من دليل وزارة النقل والاتصالات (المرسوم الأعلى رقم 016-2009-MTC وتعديلاته)؛ راجع النص المعمول به وقيمة وحدة الضرائب (UIT) للعام. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "不。交通和通信部（MTC）的违章行为手册中描述了非常严重的违章行为 M.2：血液中酒精含量超过《刑法》规定的比例，或在麻醉品的影响下驾驶。处罚：处以相当于税收单位（UIT）百分之五十的罚款，并吊销驾驶执照三年。对于以驾驶为生的人来说，三年没有驾照就意味着失去工作。 所列违章行为摘自交通和通信部 (MTC) 手册（DS 016-2009-MTC 及修订版）；请查阅现行文本以及当年的 UIT（税收单位）价值。教育内容：不替代您所在公司的强制性培训或程序。",
+      "texto_ko": "아닙니다. MTC 위반 행위 매뉴얼은 매우 중대한 위반 행위 M 2항을 다음과 같이 설명하고 있습니다. 혈중 알코올 농도가 형법에 규정된 수치보다 높거나 마약의 영향 하에 운전하는 행위. 처벌: UIT(과세단위)의 50%에 해당하는 벌금 및 3년간 운전면허 정지. 운전으로 생계를 유지하는 사람에게 면허 없이 3년을 보내는 것은 직장을 잃는 것과 같습니다. 인용된 위반 사항은 MTC 매뉴얼(DS 016-2009-MTC 및 개정안)에 따른 것입니다. 현재 시행 중인 조항과 해당 연도의 UIT(과세단위) 가치를 확인하시기 바랍니다. 교육 콘텐츠: 필수 교육이나 귀사의 절차를 대체하지 않습니다."
     }
   ],
   "color_marca": [
     230,
     120,
     20
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
