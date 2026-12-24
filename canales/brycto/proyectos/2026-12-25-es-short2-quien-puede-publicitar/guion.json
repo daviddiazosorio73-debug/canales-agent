@@ -40,7 +40,24 @@
     "privacidad": "private",
     "publicar_en": "2026-12-25T18:00:00Z",
     "lista_id": null,
-    "localizaciones": {}
+    "localizaciones": {
+      "en": {
+        "title": "Who can offer you investments in Peru? What the SMV reminds us #shorts",
+        "description": "In summary: The SMV reminded (Mar. 6, 2025) that advertising financial assets to raise money from the public can only be done by entities authorized by the SMV or the SBS, and that there is no specific regulation that supports the offering of cryptocurrencies. Who can offer you investments in Peru? What the SMV reminds us of 📚 Official sources:\n• SMV, warning about cryptocurrencies (El Peruano, March 6, 2025): https://www.elperuano.pe/noticia/265609-criptomonedas-en-peru-smv-alerta-sobre-fraudes-y-estafas-en-ofertas-sin-regulacion Educational content; not financial or legal advice. Narration with synthetic voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "Quem pode oferecer investimentos no Peru? O que a SMV lembra #shorts",
+        "description": "Resumindo: A SMV lembrou (6 de março de 2025) que a publicidade de ativos financeiros para captar dinheiro do público só pode ser feita por entidades autorizadas pela SMV ou pela SBS, e que não há regulamentação específica que respalde a oferta de criptomoedas. Quem pode oferecer investimentos a você no Peru? O que a SMV lembra 📚 Fontes oficiais:\n• SMV, alerta sobre criptomoedas (El Peruano, 6 de março de 2025): https://www.elperuano.pe/noticia/265609-criptomonedas-en-peru-smv-alerta-sobre-fraudes-y-estafas-en-ofertas-sin-regulacion Conteúdo educativo; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem subterfúgios."
+      },
+      "ar": {
+        "title": "من يمكنه أن يعرض عليك استثمارات في بيرو؟ ما تذكره هيئة الرقابة على السوق المالية (SMV) #shorts",
+        "description": "باختصار: أشارت هيئة السوق للأوراق المالية (SMV) (في 6 مارس 2025) إلى أن الإعلان عن الأصول المالية لجمع الأموال من الجمهور لا يمكن أن تقوم به إلا الكيانات المرخصة من قبل هيئة السوق للأوراق المالية (SMV) أو هيئة الرقابة المصرفية (SBS)، وأنه لا توجد لوائح محددة تدعم عرض العملات المشفرة. من يمكنه أن يعرض عليك الاستثمار في بيرو؟ ما تذكره هيئة السوق للأوراق المالية 📚 المصادر الرسمية:\n• هيئة السوق للأوراق المالية، تنبيه بشأن العملات المشفرة (صحيفة إل بيروانو، 6 مارس 2025): https://www.elperuano.pe/noticia/265609-criptomonedas-en-peru-smv-alerta-sobre-fraudes-y-estafas-en-ofertas-sin-regulacion محتوى تثقيفي؛ ليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · عملات مشفرة خاضعة للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "谁可以向您提供秘鲁的投资机会？秘鲁证券市场监管机构（SMV）的提醒 #shorts",
+        "description": "简而言之：秘鲁证券监管机构（SMV）于 2025 年 3 月 6 日提醒称，只有经 SMV 或秘鲁中央储备银行（SBS）授权的实体才能为吸引公众资金而宣传金融资产，且目前尚无支持加密货币发行的具体监管规定。在秘鲁，谁可以向您提供投资机会？秘鲁证券监管机构（SMV）的提醒 📚 官方来源：\n• 秘鲁证券市场监管局（SMV）关于加密货币的警示（《秘鲁人报》，2025年3月6日）：https://www.elperuano.pe/noticia/265609-criptomonedas-en-peru-smv-alerta-sobre-fraudes-y-estafas-en-ofertas-sin-regulacion 本内容仅供教育用途，不构成财务或法律建议。合成语音旁白。BRYCTO · 合法且透明的加密货币。"
+      }
+    }
   },
   "escenas": [
     {
@@ -51,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "official government building columns"
-      }
+      },
+      "texto_en": "In Peru, can anyone advertise investments to attract your money? No.",
+      "texto_pt": "No Peru, qualquer pessoa pode anunciar investimentos para captar seu dinheiro? Não.",
+      "texto_ar": "في بيرو، هل يمكن لأي شخص الإعلان عن استثمارات لجذب أموالك؟ لا.",
+      "texto_zh": "在秘鲁，任何人都可以发布投资广告来吸引您的资金吗？不可以。",
+      "texto_ko": "페루에서는 누구나 투자 광고를 통해 귀하의 자금을 유치할 수 있나요? 아닙니다."
     },
     {
       "id": "mensaje",
@@ -60,7 +82,19 @@
       "emocion": "agil",
       "visual": {
         "query": "smartphone scam warning screen"
-      }
+      },
+      "texto_en": "In its March 2025 alert, published in El Peruano, the SMV reminded readers that, according to Law 30,050, as amended by Emergency Decree 013 of 2020, the advertising of financial assets to attract funds from the public may only be carried out by entities authorized by the SMV or the SBS. He also said that in Peru, there is no specific regulation that supports the offering and promotion of cryptocurrencies or tokens. Before investing, check the legality of the offer. Educational content; not financial or legal advice.",
+      "texto_pt": "Em seu alerta de março de dois mil e vinte e cinco, publicado no El Peruano, a SMV lembrou que, de acordo com a Lei número trinta mil e cinquenta, alterada pelo Decreto de Urgência número zero treze de dois mil e vinte, a publicidade de ativos financeiros para captação de recursos do público só pode ser feita por entidades autorizadas pela SMV ou pela SBS. Ele também afirmou que, no Peru, não existe uma regulamentação específica que respalde a oferta e a promoção de criptomoedas ou tokens. Antes de investir, verifique a legalidade da oferta. Conteúdo educativo; não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "في تنبيهها الصادر في مارس عام ألفين وخمسة وعشرين، والذي نُشر في صحيفة \"إل بيروانو\"، ذكّرت هيئة السوق والأوراق المالية (SMV) بأنه وفقًا للقانون رقم ثلاثة آلاف وخمسة، المعدل بموجب المرسوم العاجل رقم ثلاثة عشر في عام ألفين وعشرين، لا يجوز الإعلان عن الأصول المالية لجمع الأموال من الجمهور إلا من قبل الكيانات المرخصة من قبل هيئة السوق والأوراق المالية (SMV) أو هيئة الرقابة المصرفية (SBS). وقال أيضًا إنه لا توجد في بيرو لوائح محددة تدعم عرض العملات المشفرة أو التوكنات والترويج لها. قبل الاستثمار، تحقق من قانونية العرض. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "在2025年3月发布的《秘鲁官方公报》警示中，秘鲁证券监管机构（SMV）提醒称，根据经2020年第013号紧急法令修订的第30050号法律，只有经SMV或秘鲁银行监管机构（SBS）授权的实体方可发布金融资产广告，以从公众处筹集资金。 他还表示，秘鲁没有专门的法规来支持加密货币或代币的发行和推广。在投资前，请核实该产品的合法性。教育内容；不构成财务或法律建议。",
+      "texto_ko": "2025년 3월 엘 페루아노(El Peruano)에 게시된 경고에서 SMV는 2020년 긴급령 제013호에 의해 개정된 제3050호 법률에 따라 대중으로부터 자금을 조달하기 위한 금융 자산 광고는 SMV 또는 SBS의 인가를 받은 기관만 할 수 있다고 상기시켰습니다. 또한 페루에는 암호화폐 또는 토큰의 제공 및 홍보를 뒷받침하는 구체적인 규정이 없다고 말했습니다. 투자하기 전에 해당 상품의 합법성을 확인하세요. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
