@@ -48,6 +48,18 @@
       "pt": {
         "title": "Pessoas com mais de 60 anos: o grupo que mais perdeu em golpes na Internet, segundo o FBI #shorts",
         "description": "Em resumo: Segundo o IC3 do FBI (relatório de 2024), as pessoas com mais de 60 anos fizeram 147.127 denúncias e perderam US$ 4,8 bilhões, sendo o grupo com mais perdas. Pessoas com mais de 60 anos: o grupo que mais perdeu em golpes na Internet, segundo o FBI 📚 Fontes oficiais:\n• FBI, IC3, Relatório de Crimes na Internet de 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• FBI, comunicado de imprensa de 23 de abril de 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report Conteúdo educativo; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com lei e sem fumaça."
+      },
+      "ar": {
+        "title": "الأشخاص الذين تزيد أعمارهم عن 60 عامًا: المجموعة التي خسرت أكثر من غيرها في عمليات الاحتيال عبر الإن",
+        "description": "باختصار: وفقًا لمركز شكاوى الجرائم عبر الإنترنت التابع لمكتب التحقيقات الفيدرالي (تقرير 2024)، قدم الأشخاص الذين تزيد أعمارهم عن 60 عامًا 147,127 شكوى وخسروا 4.8 مليار دولار، وهم المجموعة التي سجلت أكبر الخسائر. الأشخاص الذين تزيد أعمارهم عن 60 عامًا: المجموعة التي خسرت أكثر من غيرها في عمليات الاحتيال عبر الإنترنت وفقًا لمكتب التحقيقات الفيدرالي 📚 المصادر الرسمية:\n• مكتب التحقيقات الفيدرالي، مركز شكاوى جرائم الإنترنت، تقرير جرائم الإنترنت لعام 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• مكتب التحقيقات الفيدرالي، بيان صحفي بتاريخ 23 أبريل 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report محتوى تثقيفي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · العملات المشفرة وفقًا للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "60 岁以上人群：根据联邦调查局的数据，该群体在网络诈骗中损失最大 #shorts",
+        "description": "简而言之：根据联邦调查局的互联网犯罪投诉中心（IC3）（2024 年报告），60 岁以上的人士共提交了 147,127 起投诉，损失了 48 亿美元，是损失最惨重的群体。60 岁以上人群：根据联邦调查局的数据，该群体在互联网诈骗中损失最大 📚 官方来源：\n• 美国联邦调查局、互联网犯罪投诉中心（IC3）、2024 年互联网犯罪报告：https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• 美国联邦调查局，2025 年 4 月 23 日新闻稿：https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report 教育性内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "60세 이상: FBI에 따르면 인터넷 사기로 가장 큰 피해를 입은 연령대 #shorts",
+        "description": "요약: FBI의 IC3(2024년 보고서)에 따르면, 60세 이상 연령층은 147,127건의 신고를 제출했으며 48억 달러의 손실을 입어 가장 큰 피해를 입은 그룹으로 나타났습니다. 60세 이상: FBI에 따르면 인터넷 사기로 가장 많은 피해를 입은 연령대 📚 공식 출처:\n• FBI, IC3, 2024년 인터넷 범죄 보고서: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• FBI, 2025년 4월 23일자 보도자료: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report 교육용 콘텐츠이며, 재정적 또는 법적 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률을 준수하고 투명한 크립토."
       }
     }
   },
@@ -63,7 +75,9 @@
       },
       "texto_en": "Who lost the most money to online scams? It wasn't young people.",
       "texto_pt": "Quem perdeu mais dinheiro em golpes na Internet? Não foram os jovens.",
-      "texto_ar": "من خسر أكبر قدر من المال بسبب عمليات الاحتيال عبر الإنترنت؟ لم يكن الشباب."
+      "texto_ar": "من خسر أكبر قدر من المال بسبب عمليات الاحتيال عبر الإنترنت؟ لم يكن الشباب.",
+      "texto_zh": "谁在网络诈骗中损失的钱最多？不是年轻人。",
+      "texto_ko": "인터넷 사기로 가장 많은 돈을 잃은 사람은 누구일까요? 청소년들이 아니었습니다."
     },
     {
       "id": "mensaje",
@@ -74,12 +88,17 @@
         "query": "smartphone scam warning screen"
       },
       "texto_en": "According to the FBI's IC3 2024 report, people over the age of 60 suffered the greatest losses and filed the most complaints: 147,127 complaints and $4.8 billion in losses. During the holidays, when you visit your parents or grandparents, talk to them: no reputable person will ask them to invest via WhatsApp, pay to make withdrawals, or keep it secret from the bank. Educational content; not financial or legal advice.",
-      "texto_pt": "De acordo com o relatório de 2024 do IC3 do FBI, as pessoas com mais de 60 anos sofreram as maiores perdas e registraram o maior número de denúncias: 147.127 denúncias e US$ 4,8 bilhões em perdas. Nestas festas de fim de ano, quando for visitar seus pais ou avós, converse com eles: nenhuma pessoa séria vai pedir que eles invistam pelo WhatsApp, nem que paguem para fazer saques, nem que mantenham segredo do banco. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico."
+      "texto_pt": "De acordo com o relatório de 2024 do IC3 do FBI, as pessoas com mais de 60 anos sofreram as maiores perdas e registraram o maior número de denúncias: 147.127 denúncias e US$ 4,8 bilhões em perdas. Nestas festas de fim de ano, quando for visitar seus pais ou avós, converse com eles: nenhuma pessoa séria vai pedir que eles invistam pelo WhatsApp, nem que paguem para fazer saques, nem que mantenham segredo do banco. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "وفقًا لتقرير مركز شكاوى الجرائم الإلكترونية التابع لمكتب التحقيقات الفيدرالي لعام ألفين وأربعة وعشرين، تكبد كبار السن الذين تزيد أعمارهم عن ستين عامًا أكبر الخسائر وقدموا أكبر عدد من الشكاوى: مائة وسبعة وأربعون ألفًا ومائة وسبعة وعشرون شكوى وأربعة آلاف وثمانمائة مليون دولار من الخسائر. في هذه الأعياد، عندما تزور والديك أو أجدادك، تحدث معهم: لن يطلب منهم أي شخص جاد الاستثمار عبر تطبيق واتساب، أو الدفع من أجل السحب، أو إخفاء الأمر عن البنك. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "根据联邦调查局网络犯罪投诉中心（IC3）的 2024 年报告，60 岁以上的老年人遭受的损失最大，且投诉数量最多：共计 147,127 起投诉，损失金额达 48 亿美元。 在即将到来的节日里，当您探望父母或祖父母时，请与他们聊聊：任何正当人士都不会要求他们在 WhatsApp 上投资，也不会要求他们支付提款费用，更不会要求他们对银行保密。本内容仅供教育用途；不构成财务或法律建议。",
+      "texto_ko": "FBI IC3의 2024년 보고서에 따르면, 60세 이상의 고령자들이 가장 큰 피해를 입었고 가장 많은 신고를 했습니다. 147,127건의 신고가 접수되었으며, 피해액은 48억 달러에 달했습니다. 이번 연말연시에 부모님이나 조부모님을 뵙게 되면 그분들과 대화를 나눠보세요. 진지한 사람은 WhatsApp을 통해 투자하라고 하거나, 인출을 위해 돈을 내라고 하거나, 은행에 비밀을 지키라고 하지 않습니다. 교육용 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
   ],
   "audios_extra": {
     "en": "en-US-AndrewNeural",
     "pt": "pt-BR-AntonioNeural",
-    "ar": "ar-SA-HamedNeural"
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
