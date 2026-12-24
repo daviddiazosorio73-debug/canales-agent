@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-31T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Phycocyanin: 45 degrees that change your recipe #shorts",
+        "description": "Phycocyanin: 45 degrees that change your recipe In short: Phycocyanin from spirulina is stable below 45°C and at pH 5.5–6.0, and sensitive to heat and light (Yu 2024). 📚 Sources (PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. Phycocyanin from microalgae: A comprehensive review covering microalgal culture, phycocyanin sources, and stability. Food Res Int. 2024; 186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 Educational content for people over 18 years of age. This is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthetic voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Ficocianina: 45 graus que transformam sua receita #shorts",
+        "description": "Ficocianina: 45 graus que mudam sua receita Resumindo: A ficocianina da espirulina é estável abaixo de 45 °C e em um pH de 5,5-6,0, e é sensível ao calor e à luz (Yu 2024). 📚 Fontes (PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. Phycocyanin from microalgae: A comprehensive review covering microalgal culture, phycocyanin sources and stability. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "الفي कोशيانين: 45 درجة تغير وصفتك #shorts",
+        "description": "الفي कोशियाينين: 45 درجة تغير وصفتك الغذائية باختصار: الفي कोशियाينين المستخلص من سبيرولينا مستقر عند درجة حرارة أقل من 45 درجة مئوية وعند درجة حموضة تتراوح بين 5.5 و6.0، وهو حساس للحرارة والضوء (يو 2024). 📚 المصادر (PubMed):\n• يو ز، تشاو و، صن ه، مو ه، ليو ج، يو ه، داي ل، كونغ ك، يانغ س. الفيكوسيانين من الطحالب الدقيقة: مراجعة شاملة تغطي زراعة الطحالب الدقيقة ومصادر الفيكوسيانين واستقراره. مجلة البحوث الغذائية الدولية. 2024؛186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 محتوى تعليمي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشر طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتيولين."
+      },
+      "zh-Hans": {
+        "title": "藻蓝蛋白：改变您食谱的 45 度 #shorts",
+        "description": "藻蓝蛋白：45 度改变您的食谱简而言之：螺旋藻藻蓝蛋白在 45 °C 以下和 pH 5.5-6.0 时稳定，对热和光敏感（Yu 2024）。📚 来源（PubMed）：\n• Yu Z、Zhao W、Sun H、Mou H、Liu J、Yu H、Dai L、Kong Q、Yang S。《微藻中的藻蓝蛋白：涵盖微藻培养、藻蓝蛋白来源和稳定性的综合综述》。《国际食品研究》。2024 年；186：114362。 https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 适合 18 岁及以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "피코시아닌: 레시피를 변화시키는 45도 #shorts",
+        "description": "피코시아닌: 레시피를 바꾸는 45도 요약: 스피룰리나 피코시아닌은 45°C 미만 및 pH 5.5~6.0에서 안정적이며, 열과 빛에 민감합니다(Yu 2024). 📚 출처(PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. 미세조류 유래 피코시아닌: 미세조류 배양, 피코시아닌 공급원 및 안정성을 다루는 포괄적 검토. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이요법, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "thermometer in warm soup kitchen"
-      }
+      },
+      "texto_en": "Forty-five degrees. That number changes how you use spirulina in your cooking.",
+      "texto_pt": "Quarenta e cinco graus. Esse número muda a forma de usar a espirulina na sua cozinha.",
+      "texto_ar": "خمسة وأربعون درجة. هذا الرقم يغير طريقة استخدامك للسبيرولينا في مطبخك.",
+      "texto_zh": "四十五度。这个数字将改变您在烹饪中使用螺旋藻的方式。",
+      "texto_ko": "45도. 이 수치는 주방에서 스피룰리나를 사용하는 방식을 바꿉니다."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "cold breakfast bowl with fruits"
-      }
+      },
+      "texto_en": "According to Yu's 2024 review, spirulina phycocyanin is very stable below forty-five degrees Celsius and at a pH between five point five and six. Above that, and with light, it degrades and loses its blue color. Practical tip: Use it in cold dishes or add it at the end, off the heat. Tomorrow at 6:00 p.m. Lima time, the full video will be available on Cryptuline. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "De acordo com a revisão de Yu, de 2024, a ficocianina da espirulina é muito estável abaixo de 45 °C e com um pH entre 5,5 e 6. Acima disso, e com a luz, ela se degrada e perde sua cor azul. Ideia prática: use-a em pratos frios ou adicione-a no final, fora do fogo. Amanhã, às 18h, horário de Lima, o vídeo completo estará disponível no Cryptuline. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "وفقًا لمراجعة يو، لعام ألفين وأربعة وعشرين، فإن الفيكوسيانين الموجود في سبيرولينا مستقر للغاية عند درجة حرارة أقل من خمسة وأربعين درجة مئوية ومع درجة حموضة تتراوح بين خمسة فاصلة خمسة وستة. فوق هذه الدرجة، ومع التعرض للضوء، تتحلل وتفقد لونها الأزرق. فكرة عملية: استخدمها في الأطباق الباردة أو أضفها في النهاية، بعد إبعادها عن النار. غدًا الساعة السادسة مساءً بتوقيت ليما، الفيديو الكامل على كريبتيولين. استشر طبيبك قبل إجراء أي تغييرات. تابعونا على Cryptuline لمزيد من العلوم الصحية.",
+      "texto_zh": "根据 Yu 在 2024 年的综述，螺旋藻中的藻蓝蛋白在低于 45 摄氏度且 pH 值介于 5.5 至 6 之间时非常稳定。超过这个温度，或者在光照下，它会降解并失去蓝色。实用建议：将其用于冷菜中，或在最后关火后添加。明天下午 6 点（利马时间），完整视频将在 Cryptuline 上发布。在做出任何改变之前，请咨询您的医生。 在 Cryptuline 上关注我们，了解更多健康科学资讯。",
+      "texto_ko": "2024년 유(Yu)의 연구에 따르면, 스피룰리나의 피코시아닌은 45°C 이하의 온도와 pH 5.5~6 사이에서 매우 안정적입니다. 이 범위를 넘어서거나 빛에 노출되면 분해되어 푸른색을 잃습니다. 실용적인 팁: 차가운 요리에 사용하거나, 불을 끈 후 마지막에 첨가하세요. 내일 오후 6시(리마 시간)에 Cryptuline에서 전체 동영상을 확인하실 수 있습니다. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
