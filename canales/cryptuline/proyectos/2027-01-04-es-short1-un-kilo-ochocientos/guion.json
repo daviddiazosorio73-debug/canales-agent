@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "Espirulina y peso: ¿cuántos kilos en promedio?",
+  "miniatura": {
+    "linea1": "¿CUÁNTOS KILOS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y peso: ¿cuántos kilos en promedio? #shorts",
+    "descripcion": "Espirulina y peso: ¿cuántos kilos en promedio?\n\nEn resumen: Con espirulina, el peso fue 1,85 kg menor en promedio y la cintura 1,09 cm menor que con placebo o sin tratamiento, en un metaanálisis de ensayos controlados (Zarezadeh 2020).\n\n📚 Fuentes (PubMed):\n• Zarezadeh M, Faghfouri AH, Radkhah N, Foroumandi E, Khorshidi M, Rasouli A, Zarei M, Mohammadzadeh Honarvar N, Hazhir Karzar N, Ebrahimi Mamaghani M. Spirulina supplementation and anthropometric indices: A systematic review and meta-analysis of controlled clinical trials. Phytother Res. 2021;35(2):577-586 (en línea 2020). https://pubmed.ncbi.nlm.nih.gov/32967062/ · https://doi.org/10.1002/ptr.6834\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Con espirulina, el peso fue 1,85 kg menor en promedio y la cintura 1,09 cm menor que con placebo o sin tratamiento, en un metaanálisis de ensayos controlados (Zarezadeh 2020).",
+    "preguntas": [
+      "¿Cuántos kilos se bajan con espirulina?",
+      "¿La espirulina reduce la cintura?",
+      "¿La espirulina adelgaza?"
+    ],
+    "tags": [
+      "bajar de peso",
+      "cintura",
+      "metaanálisis",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CUÁNTOS KILOS?",
+      "texto": "¿Cuántos kilos menos se asociaron con la espirulina en los ensayos clínicos?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bathroom scale on wooden floor"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el metaanálisis de Zarezadeh, de dos mil veinte, que juntó ensayos controlados en humanos, el peso fue un kilo y ochocientos gramos menor en promedio con espirulina que con placebo o sin tratamiento, y la cintura, un centímetro menor. Suena bien, pero es un promedio: algunos bajaron más y otros nada, y los resultados variaron mucho entre estudios. Además, el índice de masa corporal no cambió de forma significativa en el conjunto. Entonces, ¿cuántos kilos? Menos de dos, en promedio, y sin garantía para ti. El martes, video completo en Cryptuline. Consulta a tu médico.",
+      "referencia": "Zarezadeh M, 2020",
+      "emocion": "agil",
+      "visual": {
+        "query": "measuring tape on table"
+      }
+    }
+  ]
+}

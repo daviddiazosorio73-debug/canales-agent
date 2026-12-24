@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-08",
+  "tema": "¿Toda la espirulina es igual de segura?",
+  "miniatura": {
+    "linea1": "¿TODA ES SEGURA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿Toda la espirulina es igual de segura? #shorts",
+    "descripcion": "¿Toda la espirulina es igual de segura?\n\nEn resumen: Una revisión advierte que se sabe poco sobre la contaminación de la espirulina con cianotoxinas, metales pesados, pesticidas o HAP, y que algunos estudios reportaron niveles altos (Grosshagauer 2020).\n\n📚 Fuentes (PubMed):\n• Grosshagauer S, Kraemer K, Somoza V. The True Value of Spirulina. J Agric Food Chem. 2020;68(14):4109-4115. https://pubmed.ncbi.nlm.nih.gov/32133854/ · https://doi.org/10.1021/acs.jafc.9b08251\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Una revisión advierte que se sabe poco sobre la contaminación de la espirulina con cianotoxinas, metales pesados, pesticidas o HAP, y que algunos estudios reportaron niveles altos (Grosshagauer 2020).",
+    "preguntas": [
+      "¿La espirulina puede tener metales pesados?",
+      "¿Es segura la espirulina?",
+      "¿Qué contaminantes puede tener la espirulina?"
+    ],
+    "tags": [
+      "seguridad alimentaria",
+      "metales pesados",
+      "calidad",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-08T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TODA ES SEGURA?",
+      "texto": "Natural no siempre significa seguro. ¿Qué puede venir dentro de un frasco de espirulina?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "jar of green powder on kitchen shelf"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La revisión de Grosshagauer y colaboradores, de dos mil veinte, en el Journal of Agricultural and Food Chemistry, advierte que se sabe poco sobre la contaminación de los productos de espirulina con cianotoxinas, metales pesados, pesticidas o hidrocarburos aromáticos policíclicos, y que algunos estudios reportaron niveles altos. Por eso pide vigilarlos más de cerca. Entonces, ¿toda es igual de segura? No: la calidad depende del cultivo y del control. A fines de enero, semana completa sobre seguridad. Consulta a tu médico.",
+      "referencia": "Grosshagauer S, 2020",
+      "emocion": "agil",
+      "visual": {
+        "query": "laboratory scientist testing samples"
+      }
+    }
+  ]
+}

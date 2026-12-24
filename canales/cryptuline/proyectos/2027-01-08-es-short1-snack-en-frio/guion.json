@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-08",
+  "tema": "¿Por qué la espirulina va en snacks fríos?",
+  "miniatura": {
+    "linea1": "¿POR QUÉ EN FRÍO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿Por qué la espirulina va en snacks fríos? #shorts",
+    "descripcion": "¿Por qué la espirulina va en snacks fríos?\n\nEn resumen: La ficocianina, el pigmento azul de la espirulina, es estable por debajo de 45 °C y sensible al calor y la luz (Yu 2024); por eso conviene usarla en preparaciones frías.\n\n📚 Fuentes (PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. Phycocyanin from microalgae: A comprehensive review covering microalgal culture, phycocyanin sources and stability. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La ficocianina, el pigmento azul de la espirulina, es estable por debajo de 45 °C y sensible al calor y la luz (Yu 2024); por eso conviene usarla en preparaciones frías.",
+    "preguntas": [
+      "¿Se puede cocinar la espirulina?",
+      "¿Cómo usar espirulina en snacks?",
+      "¿La espirulina pierde propiedades con el calor?"
+    ],
+    "tags": [
+      "snacks",
+      "recetas con espirulina",
+      "ficocianina",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-08T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿POR QUÉ EN FRÍO?",
+      "texto": "Tus bolitas energéticas con espirulina van al horno… y ese es el error.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "green smoothie in glass close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según la revisión de Yu y colaboradores, de dos mil veinticuatro, la ficocianina, el pigmento azul de la espirulina, es muy estable por debajo de cuarenta y cinco grados, pero es sensible al calor y a la luz. Por eso, para tus snacks, mejor en frío: bolitas de avena y dátiles sin hornear, hummus de garbanzo o yogur con fruta, con la espirulina al final. Y guárdala en un frasco opaco. Entonces, ¿por qué en frío? Para no degradar su pigmento. Hoy a las seis de la tarde, más ideas en Cryptuline. Consulta a tu médico.",
+      "referencia": "Yu Z, 2024",
+      "emocion": "agil",
+      "visual": {
+        "query": "energy balls with oats and dates"
+      }
+    }
+  ]
+}

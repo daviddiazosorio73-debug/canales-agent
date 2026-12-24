@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-05",
+  "tema": "61 ensayos sobre algas y peso: ¿qué encontraron?",
+  "miniatura": {
+    "linea1": "¿61 ENSAYOS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "61 ensayos sobre algas y peso: ¿qué encontraron? #shorts",
+    "descripcion": "61 ensayos sobre algas y peso: ¿qué encontraron?\n\nEn resumen: En 61 ensayos en adultos, las algas como la espirulina se asociaron con 0,78 kg menos de peso que el placebo o un grupo control, con certeza de evidencia baja (Kazeminejad 2025).\n\n📚 Fuentes (PubMed):\n• Kazeminejad S, Arzhang P, Baniasadi MM, Hatami A, Azadbakht L. The Effect of Algae Supplementation on Anthropometric Indices in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nutr Rev. 2025;83(3):405-421. https://pubmed.ncbi.nlm.nih.gov/39461896/ · https://doi.org/10.1093/nutrit/nuae151\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 61 ensayos en adultos, las algas como la espirulina se asociaron con 0,78 kg menos de peso que el placebo o un grupo control, con certeza de evidencia baja (Kazeminejad 2025).",
+    "preguntas": [
+      "¿La espirulina ayuda a bajar de peso?",
+      "¿Qué dicen los ensayos sobre espirulina y peso?",
+      "¿Las algas adelgazan?"
+    ],
+    "tags": [
+      "bajar de peso",
+      "algas",
+      "ensayos clínicos",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿61 ENSAYOS?",
+      "texto": "Sesenta y un ensayos clínicos sobre algas y peso. ¿El resultado? Menos de un kilo.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "stack of scientific papers on desk"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Kazeminejad y colaboradores, en dos mil veinticinco, en Nutrition Reviews, juntaron sesenta y un ensayos aleatorizados en adultos con algas, como la espirulina y la chlorella. El peso fue setecientos ochenta gramos menor que con placebo o un grupo control, y el índice de masa corporal, cero coma dos puntos menor. Pero la certeza de la evidencia fue baja, y los autores pidieron interpretar los resultados con cautela. Entonces, ¿adelgazan? Hay un efecto pequeño en promedio, no una solución. Hoy a las seis de la tarde, el video completo en Cryptuline. Consulta a tu médico.",
+      "referencia": "Kazeminejad S, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "bathroom scale close up"
+      }
+    }
+  ]
+}

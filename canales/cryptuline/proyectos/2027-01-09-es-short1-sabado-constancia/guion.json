@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-09",
+  "tema": "Sábado: descanso, constancia y salud",
+  "miniatura": {
+    "linea1": "¿DESCANSO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Sábado: descanso, constancia y salud #shorts",
+    "descripcion": "Sábado: descanso, constancia y salud\n\nEn resumen: En el metaanálisis de Zarezadeh (2020), el cambio del IMC con espirulina solo apareció en estudios de al menos 12 semanas: la constancia importa; el descanso semanal ayuda a sostener los hábitos.\n\n📚 Fuentes (PubMed):\n• Zarezadeh M, Faghfouri AH, Radkhah N, Foroumandi E, Khorshidi M, Rasouli A, Zarei M, Mohammadzadeh Honarvar N, Hazhir Karzar N, Ebrahimi Mamaghani M. Spirulina supplementation and anthropometric indices: A systematic review and meta-analysis of controlled clinical trials. Phytother Res. 2021;35(2):577-586 (en línea 2020). https://pubmed.ncbi.nlm.nih.gov/32967062/ · https://doi.org/10.1002/ptr.6834\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En el metaanálisis de Zarezadeh (2020), el cambio del IMC con espirulina solo apareció en estudios de al menos 12 semanas: la constancia importa; el descanso semanal ayuda a sostener los hábitos.",
+    "preguntas": [
+      "¿Qué dice la Biblia sobre el descanso?",
+      "¿La constancia importa más que la intensidad?",
+      "¿Cuánto tiempo tarda en verse un cambio de hábito?"
+    ],
+    "tags": [
+      "sábado",
+      "descanso",
+      "constancia",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-09T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿DESCANSAR AYUDA?",
+      "texto": "Hoy es sábado. ¿Descansar también es parte de un hábito saludable?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "peaceful sunrise over calm lake"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Éxodo veinte, versículos ocho al diez, Dios invita, en paráfrasis, a trabajar seis días y a reposar el séptimo. El descanso no rompe el progreso: lo sostiene. Y esta semana vimos algo parecido en la ciencia. En el metaanálisis de Zarezadeh, de dos mil veinte, el índice de masa corporal con espirulina solo cambió en los estudios de doce semanas o más. Lo que sostienes en el tiempo pesa más que el esfuerzo de un día. Entonces, ¿descansar ayuda? Sí: es parte del ritmo que hace durar un hábito. Feliz sábado, y consulta a tu médico.",
+      "referencia": "Zarezadeh M, 2020",
+      "emocion": "agil",
+      "visual": {
+        "query": "open bible near window soft light"
+      }
+    }
+  ]
+}

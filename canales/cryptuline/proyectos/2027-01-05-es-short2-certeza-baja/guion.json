@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-05",
+  "tema": "¿Qué significa «certeza baja» en un estudio de espirulina?",
+  "miniatura": {
+    "linea1": "¿CERTEZA BAJA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿Qué significa «certeza baja» en un estudio de espirulina? #shorts",
+    "descripcion": "¿Qué significa «certeza baja» en un estudio de espirulina?\n\nEn resumen: En el metaanálisis de Kazeminejad (2025), los efectos de las algas como la espirulina sobre el peso, el IMC y la grasa tuvieron certeza GRADE baja, y sobre la cintura, muy baja.\n\n📚 Fuentes (PubMed):\n• Kazeminejad S, Arzhang P, Baniasadi MM, Hatami A, Azadbakht L. The Effect of Algae Supplementation on Anthropometric Indices in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nutr Rev. 2025;83(3):405-421. https://pubmed.ncbi.nlm.nih.gov/39461896/ · https://doi.org/10.1093/nutrit/nuae151\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En el metaanálisis de Kazeminejad (2025), los efectos de las algas como la espirulina sobre el peso, el IMC y la grasa tuvieron certeza GRADE baja, y sobre la cintura, muy baja.",
+    "preguntas": [
+      "¿Qué es la certeza GRADE?",
+      "¿Qué significa evidencia de baja calidad?",
+      "¿Son confiables los estudios de espirulina y peso?"
+    ],
+    "tags": [
+      "GRADE",
+      "evidencia",
+      "cómo leer un estudio",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CERTEZA BAJA?",
+      "texto": "El estudio dice que funciona… con certeza baja. ¿Qué significa eso?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "magnifying glass over research paper"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Los científicos usan un sistema llamado GRADE para medir cuánta confianza merece un resultado. En el metaanálisis de Kazeminejad, de dos mil veinticinco, el efecto de las algas, como la espirulina, sobre el peso, el índice de masa corporal y la grasa tuvo certeza baja, y sobre la cintura, muy baja. Eso no significa que sea falso: significa que nuevos estudios podrían cambiar el número. Entonces, cuando leas «certeza baja», piensa: es una pista prometedora, no un hecho firme. Consulta a tu médico.",
+      "referencia": "Kazeminejad S, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "question mark sticky note on desk"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "Espirulina y cintura: ¿seis milímetros importan?",
+  "miniatura": {
+    "linea1": "¿6 MILÍMETROS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y cintura: ¿seis milímetros importan? #shorts",
+    "descripcion": "Espirulina y cintura: ¿seis milímetros importan?\n\nEn resumen: En 61 ensayos con algas como la espirulina, la cintura fue 0,68 cm menor y la grasa corporal 0,65 kg menor, sin cambio en la masa magra; certeza baja a muy baja (Kazeminejad 2025).\n\n📚 Fuentes (PubMed):\n• Kazeminejad S, Arzhang P, Baniasadi MM, Hatami A, Azadbakht L. The Effect of Algae Supplementation on Anthropometric Indices in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nutr Rev. 2025;83(3):405-421. https://pubmed.ncbi.nlm.nih.gov/39461896/ · https://doi.org/10.1093/nutrit/nuae151\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 61 ensayos con algas como la espirulina, la cintura fue 0,68 cm menor y la grasa corporal 0,65 kg menor, sin cambio en la masa magra; certeza baja a muy baja (Kazeminejad 2025).",
+    "preguntas": [
+      "¿La espirulina reduce la grasa abdominal?",
+      "¿La espirulina hace perder músculo?",
+      "¿Qué encontró Kazeminejad 2025?"
+    ],
+    "tags": [
+      "cintura",
+      "grasa corporal",
+      "masa magra",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿6 MILÍMETROS?",
+      "texto": "Seis milímetros de cintura. ¿Eso es todo lo que hacen las algas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "measuring tape around waist close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El metaanálisis de Kazeminejad, de dos mil veinticinco, juntó sesenta y un ensayos con algas, como la espirulina y la chlorella. La cintura fue seis milímetros menor y la grasa corporal, seiscientos cincuenta gramos menor, mientras que la masa magra no cambió de forma clara. Pero la certeza de la evidencia fue baja, y para la cintura, muy baja. Entonces, ¿importan seis milímetros? Para la ciencia es una señal; para tu salud, cuentan mucho más la comida, el movimiento y el sueño. Consulta a tu médico.",
+      "referencia": "Kazeminejad S, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "ruler millimeters close up"
+      }
+    }
+  ]
+}

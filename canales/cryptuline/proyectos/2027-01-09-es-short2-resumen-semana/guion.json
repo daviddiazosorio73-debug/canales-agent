@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-09",
+  "tema": "Espirulina y peso: resumen de la semana en 60 segundos",
+  "miniatura": {
+    "linea1": "¿EN RESUMEN?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y peso: resumen de la semana en 60 segundos #shorts",
+    "descripcion": "Espirulina y peso: resumen de la semana en 60 segundos\n\nEn resumen: Tres metaanálisis (Zarezadeh 2020, Kazeminejad 2025, Fu 2025) asocian la espirulina con bajas de peso pequeñas, de menos de 2 kg en promedio (certeza baja en Kazeminejad 2025) y efecto limitado en la composición corporal.\n\n📚 Fuentes (PubMed):\n• Zarezadeh M, Faghfouri AH, Radkhah N, Foroumandi E, Khorshidi M, Rasouli A, Zarei M, Mohammadzadeh Honarvar N, Hazhir Karzar N, Ebrahimi Mamaghani M. Spirulina supplementation and anthropometric indices: A systematic review and meta-analysis of controlled clinical trials. Phytother Res. 2021;35(2):577-586 (en línea 2020). https://pubmed.ncbi.nlm.nih.gov/32967062/ · https://doi.org/10.1002/ptr.6834\n• Kazeminejad S, Arzhang P, Baniasadi MM, Hatami A, Azadbakht L. The Effect of Algae Supplementation on Anthropometric Indices in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nutr Rev. 2025;83(3):405-421. https://pubmed.ncbi.nlm.nih.gov/39461896/ · https://doi.org/10.1093/nutrit/nuae151\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiometabolic health in overweight and obese adults: a systematic review and meta-analysis. Front Nutr. 2025;12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Tres metaanálisis (Zarezadeh 2020, Kazeminejad 2025, Fu 2025) asocian la espirulina con bajas de peso pequeñas, de menos de 2 kg en promedio (certeza baja en Kazeminejad 2025) y efecto limitado en la composición corporal.",
+    "preguntas": [
+      "¿La espirulina ayuda a bajar de peso?",
+      "¿Qué dicen los metaanálisis sobre espirulina y peso?",
+      "¿Cuánto peso se baja con espirulina?"
+    ],
+    "tags": [
+      "resumen",
+      "bajar de peso",
+      "metaanálisis",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-09T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿EN RESUMEN?",
+      "texto": "Una semana entera estudiando espirulina y peso. ¿La conclusión en una frase?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "notebook summary with pen on desk"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Resumen de la semana. Zarezadeh, en dos mil veinte: un kilo y ochocientos gramos menos de peso en promedio, y cambio en el índice de masa corporal solo en estudios de doce semanas o más. Kazeminejad, en dos mil veinticinco, con sesenta y un ensayos de algas: setecientos ochenta gramos menos, con certeza baja. Fu, en dos mil veinticinco: baja pequeña de peso y efecto limitado en la composición corporal. ¿La conclusión en una frase? La espirulina no es un atajo: los hábitos sostenidos mandan. La próxima semana: espirulina y hierro. Consulta a tu médico.",
+      "referencia": "Fu Z, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "green spirulina smoothie on table"
+      }
+    }
+  ]
+}

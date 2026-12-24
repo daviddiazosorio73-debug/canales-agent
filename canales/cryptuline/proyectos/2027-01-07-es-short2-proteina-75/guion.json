@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-07",
+  "tema": "Proteína de la espirulina: ¿qué significa «valor biológico 75»?",
+  "miniatura": {
+    "linea1": "¿VALOR 75?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Proteína de la espirulina: ¿qué significa «valor biológico 75»? #shorts",
+    "descripcion": "Proteína de la espirulina: ¿qué significa «valor biológico 75»?\n\nEn resumen: La revisión de Gogna (2023) cita para la proteína de la espirulina un valor biológico de 75 y una utilización proteica neta de 62; en un snack se usa poca cantidad.\n\n📚 Fuentes (PubMed):\n• Gogna S, Kaur J, Sharma K, Prasad R, Singh J, Bhadariya V, Kumar P, Jarial S. Spirulina- An Edible Cyanobacterium with Potential Therapeutic Health Benefits and Toxicological Consequences. J Am Nutr Assoc. 2023;42(6):559-572. https://pubmed.ncbi.nlm.nih.gov/35916491/ · https://doi.org/10.1080/27697061.2022.2103852\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La revisión de Gogna (2023) cita para la proteína de la espirulina un valor biológico de 75 y una utilización proteica neta de 62; en un snack se usa poca cantidad.",
+    "preguntas": [
+      "¿Cuánta proteína tiene la espirulina?",
+      "¿Qué es el valor biológico de una proteína?",
+      "¿La espirulina es buena fuente de proteína?"
+    ],
+    "tags": [
+      "proteína vegetal",
+      "valor biológico",
+      "nutrición",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-07T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿VALOR 75?",
+      "texto": "Valor biológico setenta y cinco. ¿Es buena la proteína de la espirulina?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "spirulina powder and chickpeas on table"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según la revisión de Gogna y colaboradores, de dos mil veintitrés, la espirulina se cultiva sobre todo por su alto contenido de proteína, y cita un valor biológico de setenta y cinco y una utilización proteica neta de sesenta y dos. Esos números indican qué parte de la proteína el cuerpo puede aprovechar. Pero hay un detalle: en un snack o un batido se usa una pizca o una cucharadita, así que el aporte depende de la porción. Entonces, ¿es buena? Su calidad es interesante, pero no reemplaza a las legumbres de tu plato. Consulta a tu médico.",
+      "referencia": "Gogna S, 2023",
+      "emocion": "agil",
+      "visual": {
+        "query": "plant based protein foods on table"
+      }
+    }
+  ]
+}

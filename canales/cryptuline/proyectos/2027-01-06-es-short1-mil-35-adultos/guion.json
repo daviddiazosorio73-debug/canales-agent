@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-06",
+  "tema": "Espirulina en 1 035 adultos con sobrepeso: ¿qué cambió y qué no?",
+  "miniatura": {
+    "linea1": "¿QUÉ NO CAMBIÓ?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina en 1 035 adultos con sobrepeso: ¿qué cambió y qué no? #shorts",
+    "descripcion": "Espirulina en 1 035 adultos con sobrepeso: ¿qué cambió y qué no?\n\nEn resumen: En 23 estudios con 1 035 adultos con sobrepeso u obesidad, la espirulina se asoció con una baja pequeña de peso y mejores lípidos, pero un efecto limitado en la composición corporal y la glucosa (Fu 2025).\n\n📚 Fuentes (PubMed):\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiometabolic health in overweight and obese adults: a systematic review and meta-analysis. Front Nutr. 2025;12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 23 estudios con 1 035 adultos con sobrepeso u obesidad, la espirulina se asoció con una baja pequeña de peso y mejores lípidos, pero un efecto limitado en la composición corporal y la glucosa (Fu 2025).",
+    "preguntas": [
+      "¿La espirulina mejora el colesterol?",
+      "¿La espirulina controla la glucosa?",
+      "¿La espirulina cambia la composición corporal?"
+    ],
+    "tags": [
+      "sobrepeso",
+      "colesterol",
+      "glucosa",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-06T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUÉ NO CAMBIÓ?",
+      "texto": "Veintitrés estudios con mil treinta y cinco adultos con sobrepeso y espirulina. Algo no cambió.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "group of adults walking outdoors"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Fu y colaboradores, en dos mil veinticinco, en Frontiers in Nutrition, revisaron veintitrés estudios con mil treinta y cinco adultos con sobrepeso u obesidad. La espirulina se asoció con una baja pequeña del peso y con mejoras en el colesterol, los triglicéridos y la presión diastólica. ¿Lo que casi no cambió? La composición corporal y el control de la glucosa: los autores lo describen como limitado. La lección: un suplemento puede mover algunos números, pero no todos. Consulta a tu médico.",
+      "referencia": "Fu Z, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "blood test tubes laboratory"
+      }
+    }
+  ]
+}

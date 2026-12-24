@@ -1,0 +1,156 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "divulgacion",
+  "fecha": "2027-01-05",
+  "serie": "Salud con ciencia · Cryptuline",
+  "tema": "Peso, cintura e IMC: efectos pequeños y cómo leerlos",
+  "titulos_alternativos": [
+    "Espirulina y peso: qué dicen 61 ensayos y cómo leer un efecto pequeño",
+    "¿La espirulina ayuda a bajar de peso? Lo que dicen tres metaanálisis",
+    "Espirulina, cintura e IMC: los números explicados"
+  ],
+  "miniatura": {
+    "linea1": "¿MUCHO",
+    "linea2": "O POCO?",
+    "etiqueta": "CRYPTULINE · CIENCIA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿La espirulina ayuda a bajar de peso? Lo que dicen 3 metaanálisis (y cómo leerlos)",
+    "descripcion": "¿La espirulina (Arthrospira platensis) ayuda a bajar de peso? Revisamos tres metaanálisis de ensayos en adultos: Kazeminejad 2025 (Nutrition Reviews; 61 ensayos con algas como espirulina y chlorella: −0,78 kg de peso, −0,68 cm de cintura, −0,27 kg/m² de IMC y −0,65 kg de grasa corporal; certeza GRADE baja a muy baja; sin efecto en cadera, relación cintura-cadera ni masa magra), Zarezadeh 2020 (Phytotherapy Research; solo espirulina: −1,85 kg y −1,09 cm, IMC sin cambio significativo salvo en estudios de 12 semanas o más) y Fu 2025 (Frontiers in Nutrition; 23 estudios, 1 035 adultos con sobrepeso u obesidad; efecto limitado en la composición corporal). Explicamos diferencia media, intervalo de confianza, GRADE y heterogeneidad. Sin promesas: consulta a tu médico antes de tomar suplementos.\n\n💬 ¿Qué número de un estudio te gustaría que expliquemos? Cuéntanos en los comentarios.\n\n📚 Fuentes (PubMed):\n• Kazeminejad S, Arzhang P, Baniasadi MM, Hatami A, Azadbakht L. The Effect of Algae Supplementation on Anthropometric Indices in Adults: A GRADE-Assessed Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nutr Rev. 2025;83(3):405-421. https://pubmed.ncbi.nlm.nih.gov/39461896/ · https://doi.org/10.1093/nutrit/nuae151\n• Zarezadeh M, Faghfouri AH, Radkhah N, Foroumandi E, Khorshidi M, Rasouli A, Zarei M, Mohammadzadeh Honarvar N, Hazhir Karzar N, Ebrahimi Mamaghani M. Spirulina supplementation and anthropometric indices: A systematic review and meta-analysis of controlled clinical trials. Phytother Res. 2021;35(2):577-586 (en línea 2020). https://pubmed.ncbi.nlm.nih.gov/32967062/ · https://doi.org/10.1002/ptr.6834\n• Fu Z, Zhou S, Gu X. Effects of spirulina supplementation alone or with exercise on cardiometabolic health in overweight and obese adults: a systematic review and meta-analysis. Front Nutr. 2025;12:1624982. https://pubmed.ncbi.nlm.nih.gov/40655486/ · https://doi.org/10.3389/fnut.2025.1624982\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 61 ensayos en adultos, las algas como la espirulina se asociaron con 0,78 kg menos de peso y 0,68 cm menos de cintura, con certeza de evidencia baja a muy baja (Kazeminejad 2025). Es un efecto pequeño y no reemplaza la alimentación, la actividad física ni el control médico.",
+    "preguntas": [
+      "¿La espirulina ayuda a bajar de peso?",
+      "¿Cuántos kilos se bajan con espirulina según los estudios?",
+      "¿La espirulina reduce la cintura?",
+      "¿Qué significa certeza GRADE baja?",
+      "¿Cómo se lee un metaanálisis?"
+    ],
+    "tags": [
+      "espirulina para bajar de peso",
+      "espirulina y peso",
+      "IMC",
+      "circunferencia de cintura",
+      "metaanálisis",
+      "chlorella",
+      "grasa corporal",
+      "Arthrospira platensis",
+      "salud con ciencia",
+      "Cryptuline"
+    ],
+    "hashtags": [
+      "SaludConCiencia",
+      "Espirulina",
+      "Cryptuline"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T23:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Introducción",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bathroom scale feet close up"
+      },
+      "texto": "Setecientos ochenta gramos. Esa fue la diferencia promedio de peso en el metaanálisis con más ensayos que revisamos sobre algas como la espirulina: sesenta y un ensayos clínicos en adultos. ¿Es mucho o es poco? ¿Y por qué otro metaanálisis encontró más del doble? Hoy en Cryptuline vamos a leer los números del peso, la cintura y el índice de masa corporal como los lee un científico, sin exagerar y sin despreciar. Al final te digo cuándo un efecto pequeño te importa a ti. Quédate."
+    },
+    {
+      "id": "que_es",
+      "capitulo": "Tres medidas",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "measuring tape around waist close up"
+      },
+      "texto": "Primero, tres medidas. El peso, en kilos, incluye todo: grasa, músculo, agua y hueso. La circunferencia de la cintura, en centímetros, se usa como una señal de la grasa abdominal. Y el índice de masa corporal, o IMC, es el peso en kilos dividido entre la talla en metros elevada al cuadrado. El IMC sirve para comparar grupos de personas, pero no distingue la grasa del músculo. Por eso un buen estudio mira varias medidas a la vez. Y recuerda: la espirulina es una cianobacteria del género Arthrospira; en algunos estudios se analiza junto con otras algas, como la chlorella."
+    },
+    {
+      "id": "estudio1",
+      "capitulo": "61 ensayos",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "scientist reviewing papers on desk"
+      },
+      "texto": "El estudio principal de hoy. Kazeminejad y colaboradores publicaron en dos mil veinticinco, en la revista Nutrition Reviews, una revisión sistemática con metaanálisis de ensayos aleatorizados en adultos. Incluyeron sesenta y un ensayos clínicos con algas, como la espirulina y la chlorella, comparadas con un placebo o un grupo control. Encontraron un peso menor en setecientos ochenta gramos, una cintura menor en seis milímetros, un índice de masa corporal menor en cero coma dos puntos y seiscientos cincuenta gramos menos de grasa corporal. En cambio, no vieron un efecto claro en la circunferencia de la cadera, en la relación cintura cadera ni en la masa magra.",
+      "referencia": "Kazeminejad S, 2025 · Nutr Rev"
+    },
+    {
+      "id": "estudio2",
+      "capitulo": "Otros dos metaanálisis",
+      "emocion": "narrativo",
+      "visual": {
+        "query": "two documents side by side comparison"
+      },
+      "texto": "Ahora comparemos. Zarezadeh y colaboradores, en dos mil veinte, en Phytotherapy Research, analizaron solo ensayos con espirulina. Hallaron un peso menor en un kilo y ochocientos gramos y una cintura un centímetro menor, pero sin cambio significativo del índice de masa corporal al juntar todos los estudios; solo bajó en los que duraron doce semanas o más. Y Fu y colaboradores, en dos mil veinticinco, en Frontiers in Nutrition, con veintitrés estudios y mil treinta y cinco adultos con sobrepeso u obesidad, encontraron una baja de peso pequeña con la espirulina sola, y concluyeron que su impacto general sobre la composición corporal parece limitado.",
+      "referencia": "Zarezadeh M, 2020 · Phytother Res"
+    },
+    {
+      "id": "ensenanza",
+      "capitulo": "Cómo leer un metaanálisis",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "graph chart on laptop screen"
+      },
+      "texto": "La enseñanza de hoy: cómo leer un metaanálisis. Primero, la diferencia media es un promedio: algunas personas bajaron más y otras nada. Segundo, el intervalo de confianza: en Kazeminejad, la diferencia real de peso podría estar entre trescientos ochenta gramos y un kilo ciento ochenta gramos. Si ese rango incluyera el cero, no habría un efecto claro. Tercero, la certeza de la evidencia, que se evalúa con el sistema GRADE: para el peso, el IMC y la grasa corporal fue baja, y para la cintura, muy baja. Eso significa que estudios futuros podrían cambiar estos números. Y cuarto, la heterogeneidad: cuando los estudios se parecen poco entre sí, el promedio pierde fuerza. Por eso los autores pidieron interpretar los resultados con cautela.",
+      "referencia": "Kazeminejad S, 2025 · Nutr Rev"
+    },
+    {
+      "id": "diferencias",
+      "capitulo": "¿Por qué no coinciden?",
+      "emocion": "narrativo",
+      "visual": {
+        "query": "puzzle pieces on table"
+      },
+      "texto": "¿Por qué uno encontró setecientos ochenta gramos y otro, un kilo ochocientos? Hay varias razones posibles. Kazeminejad incluyó distintas algas y buscó estudios hasta enero de dos mil veinticuatro, con muchos más ensayos. Zarezadeh incluyó solo espirulina, con una búsqueda hasta noviembre de dos mil diecinueve. Cambian las personas, las dosis, la duración y la calidad de los estudios. Cuando se suman más ensayos, el promedio puede cambiar. Por eso conviene mirar varios metaanálisis, fijarse en la fecha de la búsqueda y en cómo evaluaron la certeza de la evidencia."
+    },
+    {
+      "id": "mitos",
+      "capitulo": "Mitos vs evidencia",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "green powder spoon on white table"
+      },
+      "texto": "Mito uno: «la espirulina quema grasa». Los estudios encontraron diferencias pequeñas en promedio, no un efecto quemagrasa. Mito dos: «si no bajo de peso, no sirve de nada». Fu y colaboradores vieron cambios en el colesterol y los triglicéridos aunque el peso cambió poco; el peso no es la única medida de salud. Mito tres: «más dosis, más resultado». Fu reporta que la dosis, la forma y la duración influyeron en los resultados, pero eso no significa que más sea mejor; la seguridad y la calidad del producto también cuentan.",
+      "referencia": "Fu Z, 2025 · Front Nutr"
+    },
+    {
+      "id": "limites",
+      "capitulo": "Límites",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "notebook with question marks"
+      },
+      "texto": "Los límites. Son metaanálisis de ensayos en adultos; los resultados variaron mucho entre estudios, y en el trabajo de Kazeminejad se mezclan distintas algas, así que no todo el efecto se puede atribuir a la espirulina. No sabemos si los cambios se mantienen al dejar de consumirla. Y una diferencia de menos de un kilo puede ser difícil de notar en la balanza del día a día. Por eso, si tu meta es el peso, los pilares siguen siendo la alimentación, la actividad física, el sueño y el acompañamiento profesional. Mide tu progreso con más de una medida, por ejemplo la cintura además de la balanza. Y si tienes una enfermedad, estás embarazada, das de lactar o tomas medicamentos, consulta a tu médico antes de tomar cualquier suplemento."
+    },
+    {
+      "id": "aplicacion",
+      "capitulo": "Cómo usar estos números",
+      "emocion": "calido",
+      "visual": {
+        "query": "family dinner table with vegetables"
+      },
+      "texto": "¿Cómo usar estos números en tu vida? Tres ideas. Primero, desconfía de cualquier anuncio que prometa kilos rápidos con espirulina: los mejores resúmenes de la evidencia hablan de diferencias de menos de dos kilos en promedio, y con certeza baja. Segundo, si decides probarla, hazlo dentro de un plan completo: más verduras, frutas y legumbres, menos ultraprocesados, movimiento diario y buen descanso; recuerda que, en el trabajo de Fu, la combinación con ejercicio mejoró más el colesterol bueno. Tercero, conversa tu meta con tu médico o con un nutricionista, que pueden ver tu caso completo, tus análisis y tus medicamentos. Y antes de creer un número, haz siempre tres preguntas: ¿en quién se estudió, cuánto tiempo y con qué certeza?",
+      "referencia": "Fu Z, 2025 · Front Nutr"
+    },
+    {
+      "id": "respuesta",
+      "capitulo": "La respuesta",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "person writing in journal by window"
+      },
+      "texto": "Entonces, ¿setecientos ochenta gramos es mucho o poco? Es un efecto pequeño, con certeza baja, que puede ser interesante para la investigación, pero que difícilmente cambiará tu salud por sí solo. Un efecto pequeño te importa cuando se suma a otros cambios y se sostiene en el tiempo. El viernes, en Cryptuline, snacks con espirulina para empezar el año, con ciencia y sin promesas. Cuéntame en los comentarios: ¿qué número de un estudio te gustaría que expliquemos? Y consulta a tu médico antes de cambiar tu alimentación."
+    }
+  ]
+}

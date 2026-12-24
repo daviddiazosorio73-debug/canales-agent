@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-03",
+  "tema": "Espirulina e IMC: ¿por qué solo cambió en algunos estudios?",
+  "miniatura": {
+    "linea1": "¿12 SEMANAS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina e IMC: ¿por qué solo cambió en algunos estudios? #shorts",
+    "descripcion": "Espirulina e IMC: ¿por qué solo cambió en algunos estudios?\n\nEn resumen: En el metaanálisis de Zarezadeh (2020), la espirulina no cambió el IMC al juntar todos los ensayos, pero sí en los que duraron al menos 12 semanas.\n\n📚 Fuentes (PubMed):\n• Zarezadeh M, Faghfouri AH, Radkhah N, Foroumandi E, Khorshidi M, Rasouli A, Zarei M, Mohammadzadeh Honarvar N, Hazhir Karzar N, Ebrahimi Mamaghani M. Spirulina supplementation and anthropometric indices: A systematic review and meta-analysis of controlled clinical trials. Phytother Res. 2021;35(2):577-586 (en línea 2020). https://pubmed.ncbi.nlm.nih.gov/32967062/ · https://doi.org/10.1002/ptr.6834\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En el metaanálisis de Zarezadeh (2020), la espirulina no cambió el IMC al juntar todos los ensayos, pero sí en los que duraron al menos 12 semanas.",
+    "preguntas": [
+      "¿La espirulina baja el IMC?",
+      "¿Cuánto tiempo hay que esperar para ver cambios?",
+      "¿Qué dice el metaanálisis de Zarezadeh?"
+    ],
+    "tags": [
+      "IMC",
+      "propósitos",
+      "hábitos",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SOLO EN ALGUNOS?",
+      "texto": "La espirulina no cambió el índice de masa corporal… salvo en un grupo de estudios. ¿Cuál?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "calendar with weeks crossed out"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el metaanálisis de Zarezadeh, de dos mil veinte, con ensayos controlados en humanos, al juntar todos los estudios el índice de masa corporal no cambió de forma significativa. Pero en los estudios que duraron al menos doce semanas, sí bajó. El efecto fue pequeño y los estudios eran muy distintos entre sí, así que es una pista, no una regla. La lección para tus propósitos de Año Nuevo es clara: lo que cambia es lo que se sostiene. Hoy a las seis de la tarde, el video completo en Cryptuline: propósitos que duran, con ciencia y fe. Y consulta a tu médico antes de tomar suplementos.",
+      "referencia": "Zarezadeh M, 2020",
+      "emocion": "agil",
+      "visual": {
+        "query": "calendar pages flipping"
+      }
+    }
+  ]
+}

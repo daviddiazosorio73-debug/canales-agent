@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-07",
+  "tema": "¿La espirulina tiene vitamina B12 de verdad?",
+  "miniatura": {
+    "linea1": "¿B12 REAL?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿La espirulina tiene vitamina B12 de verdad? #shorts",
+    "descripcion": "¿La espirulina tiene vitamina B12 de verdad?\n\nEn resumen: En tabletas de espirulina analizadas, el 83 % de la B12 purificada era pseudovitamina B12 y solo el 17 % vitamina B12 (Watanabe 1999).\n\n📚 Fuentes (PubMed):\n• Watanabe F, Katsura H, Takenaka S, Fujita T, Abe K, Tamura Y, Nakatsuka T, Nakano Y. Pseudovitamin B(12) is the predominant cobamide of an algal health food, spirulina tablets. J Agric Food Chem. 1999;47(11):4736-41. https://pubmed.ncbi.nlm.nih.gov/10552882/ · https://doi.org/10.1021/jf990541b\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En tabletas de espirulina analizadas, el 83 % de la B12 purificada era pseudovitamina B12 y solo el 17 % vitamina B12 (Watanabe 1999).",
+    "preguntas": [
+      "¿La espirulina tiene vitamina B12?",
+      "¿Qué es la pseudovitamina B12?",
+      "¿Los vegetarianos pueden obtener B12 de la espirulina?"
+    ],
+    "tags": [
+      "vitamina B12",
+      "pseudovitamina B12",
+      "vegetariano",
+      "espirulina",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-07T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿B12 REAL?",
+      "texto": "La espirulina se vende como rica en B12. Un laboratorio miró de cerca.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "spirulina tablets in hand close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Watanabe y colaboradores, en mil novecientos noventa y nueve, analizaron tabletas de espirulina. Un método de laboratorio daba entre seis y nueve veces más B12 que otro método basado en el factor intrínseco, la proteína con la que el cuerpo absorbe esta vitamina. Al purificarla, el ochenta y tres por ciento era pseudovitamina B12, un compuesto parecido, y solo el diecisiete por ciento era vitamina B12. Es un estudio de laboratorio y antiguo, pero el mensaje es claro: no cuentes con la espirulina como tu fuente de B12. El viernes, video completo. Consulta a tu médico.",
+      "referencia": "Watanabe F, 1999",
+      "emocion": "agil",
+      "visual": {
+        "query": "laboratory chromatography equipment"
+      }
+    }
+  ]
+}
