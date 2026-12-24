@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-23 20:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-23 21:30 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -24,7 +24,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 20 | [Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) | [fijar](https://studio.youtube.com/video/YJGfhIiKM6I/comments) | [editar](https://studio.youtube.com/video/YJGfhIiKM6I/edit) | — | sí |
 | mar 22 | [Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) | [fijar](https://studio.youtube.com/video/BFaOYyqsuCA/comments) | [editar](https://studio.youtube.com/video/BFaOYyqsuCA/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) · [Short: Espirulina «en dosis bajas funciona mejor»: ¿cuidado? #short](https://youtube.com/shorts/SNUjYFH09PM)
+**Escuchar:** [largo: Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) · [Short: Espirulina y glucosa con sobrepeso: ¿qué dicen 23 estudios? ](https://youtube.com/shorts/FlhAXjnuxAA)
 
 ## Salud por el buen comer
 
