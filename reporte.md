@@ -1,22 +1,18 @@
-# Último reporte (2026-12-24 08:19 UTC)
+# Último reporte (2026-12-24 08:57 UTC)
 
 ## Subidos
-- brycto: 2026-12-23-es-short2-testimonios-falsos: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- brycto: 2026-12-23-es-short2-testimonios-falsos → https://youtu.be/DZcyWhNJ95A
-- pentagono: 2026-12-23-es-short2-reglas-de-transito-mina: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- pentagono: 2026-12-23-es-short2-reglas-de-transito-mina → https://youtu.be/WZm4KoIrYcE
-- brycto: 2026-12-23-es-short3-supervisada-no-es-garantia: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- brycto: 2026-12-23-es-short3-supervisada-no-es-garantia → https://youtu.be/wvmLUbTTWrU
-- pentagono: 2026-12-23-es-short3-ocho-dias-cierre-reinfo: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- pentagono: 2026-12-23-es-short3-ocho-dias-cierre-reinfo → https://youtu.be/B8J837piO6g
-- parachique (espejo de escuela-sabatica-es): 2026-12-24-es-short1-dones-para-la-unidad → https://youtu.be/IpPhNqIoDuU
-- parachique (espejo de brycto): 2026-12-24-es-short1-amigo-nuevo-navidad → https://youtu.be/0VVV9o9WiZE
-- brycto: 2026-12-24-es-short1-amigo-nuevo-navidad: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- brycto: 2026-12-24-es-short1-amigo-nuevo-navidad → https://youtu.be/aclv56iLDS8
-- parachique (espejo de pentagono): 2026-12-24-es-short1-alcohol-y-accidente → https://youtu.be/hgHszfNQhTg
-- pentagono: 2026-12-24-es-short1-alcohol-y-accidente: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- pentagono: 2026-12-24-es-short1-alcohol-y-accidente → https://youtu.be/23LpqRdIPVY
-- brycto: 2026-12-24-es-short2-actua-ya: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- brycto: 2026-12-24-es-short2-actua-ya → https://youtu.be/tP2kxNNeCAU
+- pentagono: 2026-12-24-es-short2-alcohol-sin-accidente: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- pentagono: 2026-12-24-es-short2-alcohol-sin-accidente → https://youtu.be/_tHACA5YaOI
+- parachique (espejo de spri): 2026-12-26-es-short1-numero-46-por-ciento → https://youtu.be/tK3T7n8_nIo
+- dadios7 (espejo de spri): 2026-12-26-es-short1-numero-46-por-ciento → https://youtu.be/u-OPJJxanOQ
+- parachique (espejo de escuela-sabatica-es): 2026-12-25-es-short1-por-segunda-vez-a-jonas → https://youtu.be/yT9cULK2pqg
+- dadios7 (espejo de spri): 2026-12-26-es-short2-pregunta-vuelve-a-crecer → https://youtu.be/bBLh6s2Obfk
+- parachique (espejo de spri): 2026-12-28-es-short1-sabias-tips-72-horas → https://youtu.be/44pvZcR7Q_w
+- dadios7 (espejo de spri): 2026-12-28-es-short1-sabias-tips-72-horas → https://youtu.be/tkSOYAZWrnc
+- parachique (espejo de spri): 2026-12-29-es-short1-numero-14-frente-a-1 → https://youtu.be/qsIAzaLV0RM
+- dadios7 (espejo de spri): 2026-12-29-es-short1-numero-14-frente-a-1 → https://youtu.be/AI2r8IgrXm4
+- dadios7 (espejo de spri): 2026-12-29-es-divulgacion-tips-precoz-varices → https://youtu.be/RsmUcaE_V5A
+- parachique (espejo de spri): 2026-12-30-es-short1-mito-tips-encefalopatia → https://youtu.be/HqzFvheB4SQ
+- dadios7 (espejo de spri): 2026-12-30-es-short1-mito-tips-encefalopatia → https://youtu.be/rOGNloDN5ZI
 
 ## Fallos
