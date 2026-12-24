@@ -35,7 +35,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-24T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Christmas Eve: Alcohol, Accident, and Permanent Disqualification (M.1 of the MTC) #shorts",
+        "description": "In summary: According to the MTC's manual of offenses, driving with a blood alcohol level above the limit set by the Criminal Code and being involved in an accident is the very serious offense M.1: a fine of 100% of the Tax Unit (UIT), cancellation of the driver's license, and permanent disqualification. Christmas Eve: alcohol, accident, and permanent disqualification (M.1 of the MTC) 📚 Official sources:\n• MTC, Manual of Violations, Supreme Decree 016-2009-MTC and amendments (Annex I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf Educational content: does not replace mandatory training or your company's procedures. Narration with synthesized voice. D.E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "Véspera de Natal: álcool, acidente e suspensão definitiva da habilitação (M.1 do MTC) #shorts",
+        "description": "Em resumo: de acordo com o manual de infrações do MTC, dirigir com teor alcoólico acima do limite estabelecido pelo Código Penal e se envolver em um acidente constitui a infração gravíssima M.1: multa de 100% da UIT, cassação da habilitação e inabilitação definitiva. Véspera de Natal: álcool, acidente e inabilitação permanente (M.1 do MTC) 📚 Fontes oficiais:\n• MTC, Manual de infrações, DS 016-2009-MTC e alterações (Anexo I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintética. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "ليلة عيد الميلاد: الكحول والحوادث والحرمان النهائي من القيادة (M.1 من وزارة النقل والاتصالات) #short",
+        "description": "باختصار: وفقًا لدليل المخالفات الصادر عن وزارة النقل والاتصالات، فإن القيادة تحت تأثير الكحول بما يتجاوز الحد المنصوص عليه في قانون العقوبات والتسبب في حادث يشكل مخالفة بالغة الخطورة من النوع م.1: غرامة قدرها 100% من وحدة الضرائب (UIT)، وإلغاء رخصة القيادة والحرمان الدائم من القيادة. ليلة عيد الميلاد: الكحول والحوادث والحرمان النهائي من القيادة (M.1 من وزارة النقل والاتصالات) 📚 المصادر الرسمية:\n• وزارة النقل والاتصالات، دليل المخالفات، المرسوم الأعلى رقم 016-2009-MTC وتعديلاته (الملحق الأول): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م."
+      },
+      "zh-Hans": {
+        "title": "平安夜：酒精、事故和永久吊销驾照（交通和通信部第 1 号法令） #shorts",
+        "description": "综上所述：根据交通和通信部（MTC）的违章行为手册，酒精含量超过《刑法》规定的限值并发生事故属于非常严重的违章行为 M.1：罚款金额为税收单位（UIT）的 100%，吊销驾照并永久禁止驾驶。平安夜：酒驾、事故和永久吊销驾照（交通和通信部 M.1） 📚 官方资料来源：\n• 交通和通信部 (MTC)，违规行为手册，第 016-2009-MTC 号最高法令及其修订（附录 I）：https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A."
+      },
+      "ko": {
+        "title": "크리스마스 이브: 음주, 사고 및 영구 면허 취소(MTC의 M.1) #shorts",
+        "description": "요약: MTC 위반 행위 매뉴얼에 따르면, 형법에서 정한 한도를 초과하는 음주 상태로 운전하고 사고에 연루되는 것은 매우 중대한 위반 행위인 M.1에 해당합니다. 이에 대한 처벌은 UIT(세금 기준 단위)의 100%에 해당하는 벌금, 면허 취소 및 영구적인 운전 자격 박탈입니다. 크리스마스 이브: 음주, 사고 및 영구 면허 취소(MTC의 M.1) 📚 공식 출처:\n• MTC, 위반 사항 매뉴얼, DS 016-2009-MTC 및 개정안(부록 I): https://www.mtc.gob.pe/cnsv/documentos/CARTILLA_INFRACCIONES.pdf 교육 콘텐츠: 필수 교육이나 귀사의 절차를 대체하지 않습니다. 합성 음성 내레이션. D. E. 펜타고노 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -46,7 +68,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "car keys and wine glass table"
-      }
+      },
+      "texto_en": "One drink, and then you drive home. What can you lose in one night?",
+      "texto_pt": "Um brinde e depois você dirige para casa. O que você pode perder em uma noite?",
+      "texto_ar": "نخب واحدة، ثم تقود عائدًا إلى المنزل. ما الذي يمكن أن تخسره في ليلة واحدة؟",
+      "texto_zh": "喝一杯，然后开车回家。一个晚上能失去什么？",
+      "texto_ko": "한 잔만 하고, 그다음에는 운전해서 집으로 가세요. 하룻밤 사이에 무엇을 잃을 수 있을까요?"
     },
     {
       "id": "mensaje",
@@ -55,12 +82,24 @@
       "emocion": "agil",
       "visual": {
         "query": "open pit mine aerial view"
-      }
+      },
+      "texto_en": "The MTC's manual of offenses describes the very serious offense M point one: driving with a blood alcohol level higher than that provided for in the Criminal Code and having been involved in a traffic accident. The penalty: a fine of one hundred percent of the Tax Unit (UIT), revocation of the driver's license, and permanent disqualification from obtaining a license, with impoundment of the vehicle. This Christmas Eve, if you drink, don't drive. The violations cited are from the MTC manual (Supreme Decree 016-2009-MTC and amendments); check the current text and the value of the UIT (Tax Unit) for the year. Educational content: This does not replace mandatory training or your company's procedures.",
+      "texto_pt": "O manual de infrações do MTC descreve a infração gravíssima M ponto um: dirigir com a presença de álcool no sangue em proporção superior à prevista no Código Penal e ter se envolvido em um acidente de trânsito. A penalidade: multa de cem por cento da UIT, cassação da carteira de habilitação e impedimento definitivo de obter uma carteira, com apreensão do veículo. Nesta véspera de Natal, se você beber, não dirija. As infrações mencionadas são do manual do MTC (DS 016-2009-MTC e alterações); consulte o texto em vigor e o valor da UIT do ano. Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "يصف دليل المخالفات الصادر عن وزارة النقل والاتصالات المخالفة بالغة الخطورة م نقطة أولى: القيادة مع وجود نسبة كحول في الدم أعلى من النسبة المنصوص عليها في قانون العقوبات والمشاركة في حادث مروري. العقوبة: غرامة قدرها مائة في المائة من وحدة الضرائب (UIT)، وإلغاء رخصة القيادة والحرمان النهائي من الحصول على رخصة، مع حجز المركبة. في ليلة عيد الميلاد هذه، إذا كنت ستشرب، فلا تقُد. المخالفات المذكورة مأخوذة من دليل وزارة النقل والاتصالات (المرسوم الأعلى رقم 016-2009-MTC وتعديلاته)؛ يُرجى مراجعة النص الساري وقيمة وحدة الضرائب (UIT) للعام. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "交通和通信部（MTC）的违章行为手册中描述了M点一项的非常严重违章行为：血液中酒精含量超过《刑法》规定的比例并发生交通事故。处罚：处以相当于一个税收单位（UIT）全额的罚款，吊销驾驶执照并永久禁止取得驾驶执照，同时扣留车辆。今年平安夜，如果您要喝酒，请勿驾车。 所列违章行为摘自交通和通信部 (MTC) 手册（DS 016-2009-MTC 及其修订版）；请查阅现行文本以及当年 UIT 的数值。教育内容：不替代您所在公司的强制性培训或程序。",
+      "texto_ko": "MTC 위반 매뉴얼은 매우 중대한 위반인 M 1항을 다음과 같이 설명합니다. 혈중 알코올 농도가 형법에 규정된 수치보다 높게 운전하고 교통사고에 연루된 경우. 처벌: UIT(과세단위)의 100%에 해당하는 벌금, 운전면허 취소 및 면허 취득 영구 결격, 차량 압수. 이번 성탄절 전날, 술을 마신다면 운전하지 마세요. 인용된 위반 사항은 MTC 매뉴얼(DS 016-2009-MTC 및 개정안)에 따른 것입니다. 현재 시행 중인 조항과 해당 연도의 UIT(과세단위) 가치를 확인하시기 바랍니다. 교육 콘텐츠: 필수 교육이나 귀사의 절차를 대체하지 않습니다."
     }
   ],
   "color_marca": [
     230,
     120,
     20
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
