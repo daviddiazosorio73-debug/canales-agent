@@ -40,7 +40,28 @@
     "privacidad": "private",
     "publicar_en": "2026-12-26T18:00:00Z",
     "lista_id": null,
-    "localizaciones": {}
+    "localizaciones": {
+      "en": {
+        "title": "Have you been scammed with cryptocurrencies? The first steps recommended by the FBI #shorts",
+        "description": "In short: The FBI recommends that victims of scams immediately notify their financial institutions, report the incident to the authorities, and not pay anyone who promises to recover funds. Have you been scammed with cryptocurrencies? The first steps recommended by the FBI 📚 Official sources:\n• FBI, press release of April 23, 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report\n• IC3 and ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf Educational content; not financial or legal advice. Narration with synthetic voice. BRYCTO · Crypto with the law and without smoke."
+      },
+      "pt": {
+        "title": "Você foi vítima de um golpe com criptomoedas? Os primeiros passos recomendados pelo FBI #shorts",
+        "description": "Resumindo: o FBI recomenda que as vítimas de golpes notifiquem imediatamente suas instituições financeiras, denunciem o ocorrido às autoridades e não paguem a quem prometer recuperar os fundos. Você foi vítima de um golpe com criptomoedas? Os primeiros passos recomendados pelo FBI 📚 Fontes oficiais:\n• FBI, comunicado de imprensa de 23 de abril de 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report\n• IC3 e ABA Foundation, Crypto Investment Scams (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf Conteúdo educativo; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com lei e sem fumaça."
+      },
+      "ar": {
+        "title": "هل تعرضت للاحتيال بالعملات المشفرة؟ الخطوات الأولى التي يوصي بها مكتب التحقيقات الفيدرالي #shorts",
+        "description": "باختصار: يوصي مكتب التحقيقات الفيدرالي ضحايا الاحتيال بإبلاغ مؤسساتهم المالية على الفور، والإبلاغ عن الأمر إلى السلطات، وعدم الدفع لأي شخص يعد باسترداد الأموال. هل تعرضت للاحتيال بالعملات المشفرة؟ الخطوات الأولى التي يوصي بها مكتب التحقيقات الفيدرالي 📚 المصادر الرسمية:\n• مكتب التحقيقات الفيدرالي، بيان صحفي بتاريخ 23 أبريل 2025: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report\n• مركز الشكاوى المتعلقة بالجرائم عبر الإنترنت (IC3) ومؤسسة جمعية المحامين الأمريكية (ABA)، عمليات الاحتيال في الاستثمار في العملات المشفرة (2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf محتوى تعليمي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · العملات المشفرة وفقًا للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "您是否曾因加密货币而受骗？FBI 建议的初步措施 #shorts",
+        "description": "简而言之：联邦调查局建议诈骗受害者立即通知其金融机构，向当局报案，并且不要向承诺追回资金的人付款。您是否曾遭遇过加密货币诈骗？联邦调查局建议采取的初步措施 📚 官方来源：\n• 美国联邦调查局，2025 年 4 月 23 日新闻稿：https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report\n• IC3 和 ABA 基金会，《加密货币投资骗局》（2024 年）：https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "암호화폐 사기를 당하셨나요? FBI가 권장하는 첫 번째 단계 #shorts",
+        "description": "요약: FBI는 사기 피해자들에게 즉시 금융 기관에 알리고, 당국에 신고하며, 자금 회수를 약속하는 사람에게 돈을 지불하지 말 것을 권고합니다. 암호화폐 사기를 당하셨나요? FBI가 권장하는 첫 번째 단계 📚 공식 출처:\n• FBI, 2025년 4월 23일자 보도자료: https://www.fbi.gov/news/press-releases/fbi-releases-annual-internet-crime-report\n• IC3 및 ABA Foundation, Crypto Investment Scams(2024): https://www.ic3.gov/Outreach/Brochures/2024_aba_cryptocurrency_infographic.pdf 교육용 콘텐츠이며, 금융 또는 법률 자문이 아닙니다. 인공 음성으로 내레이션. BRYCTO · 법률을 준수하고 투명한 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -52,7 +73,11 @@
       "visual": {
         "query": "person calling bank on phone worried"
       },
-      "texto_en": "Do you think you were scammed? The first thing is not to hide it."
+      "texto_en": "Do you think you were scammed? The first thing is not to hide it.",
+      "texto_pt": "Você acha que foi vítima de um golpe? A primeira coisa a fazer não é esconder isso.",
+      "texto_ar": "هل تعتقد أنك تعرضت للاحتيال؟ أول شيء يجب فعله هو عدم إخفاء الأمر.",
+      "texto_zh": "您认为自己被骗了吗？首先，不要隐瞒。",
+      "texto_ko": "사기를 당했다고 생각하시나요? 가장 먼저 할 일은 이를 숨기는 것이 아닙니다."
     },
     {
       "id": "mensaje",
@@ -61,10 +86,19 @@
       "emocion": "agil",
       "visual": {
         "query": "smartphone scam warning screen"
-      }
+      },
+      "texto_en": "In its 2024 report, presented on April 23, 2025, the FBI recommended that victims immediately notify all financial institutions involved in the transactions, file a complaint, and contact the authorities. In your country, that means talking to your bank and reporting the incident to the police. And remember: Don't pay anyone who promises to recover your funds. Reporting it in time can help others avoid falling victim. Educational content; not financial or legal advice.",
+      "texto_pt": "Na apresentação do seu relatório de 2024, em 23 de abril de 2025, o FBI recomendou que as vítimas notificassem imediatamente todas as instituições financeiras envolvidas nas transações, registrassem uma queixa e entrassem em contato com as autoridades. No seu país, isso significa falar com o seu banco e fazer uma denúncia à polícia. E lembre-se: não pague a quem promete recuperar seus fundos. Contar a tempo pode ajudar outras pessoas a não cair. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "عند تقديم تقريره لعام ألفين وأربعة وعشرين، في الثالث والعشرين من أبريل لعام ألفين وخمسة وعشرين، أوصى مكتب التحقيقات الفيدرالي الضحايا بإبلاغ جميع المؤسسات المالية المشاركة في المعاملات على الفور، وتقديم بلاغ والاتصال بالسلطات. في بلدك، يعني ذلك التحدث إلى مصرفك والإبلاغ عن الأمر إلى الشرطة. وتذكر: لا تدفع لأي شخص يعد باسترداد أموالك. قد يساعد الإبلاغ عن ذلك في الوقت المناسب الآخرين على عدم الوقوع في الفخ. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "在2025年4月23日提交的2024年报告中，联邦调查局建议受害者立即通知所有涉及交易的金融机构，提出投诉并联系主管部门。在你所在的国家/地区，这意味着要与你的银行沟通并向警方报案。请记住：不要向承诺帮您追回资金的人付款。 及时告知可以帮助他人避免跌倒。教育内容；非金融或法律建议。",
+      "texto_ko": "2025년 4월 23일, FBI는 2024년 보고서를 발표하면서 피해자들에게 거래에 관련된 모든 금융 기관에 즉시 알리고, 신고서를 제출하고, 당국에 연락할 것을 권고했습니다. 귀하의 국가에서는 이는 은행에 연락하고 경찰에 신고하는 것을 의미합니다. 그리고 기억하세요. 귀하의 자금을 회수하겠다고 약속하는 사람에게 돈을 지불하지 마세요. 적시에 알리면 다른 사람들이 넘어지지 않도록 도울 수 있습니다. 교육 콘텐츠이며, 금융 또는 법률 자문이 아닙니다."
     }
   ],
   "audios_extra": {
-    "en": "en-US-AndrewNeural"
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
