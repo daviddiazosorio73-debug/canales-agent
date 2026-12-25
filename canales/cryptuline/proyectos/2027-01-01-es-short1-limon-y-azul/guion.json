@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2027-01-01T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Spirulina with lemon: Why does the blue disappear? #shorts",
+        "description": "Spirulina with lemon: Why does the blue color disappear? In short: The phycocyanin in spirulina degrades under heat, light, acids, high pressure, and heavy metals (Yuan 2022). 📚 Sources (PubMed):\n• Yuan B, Li Z, Shan H, Dashnyam B, Xu X, McClements DJ, Zhang B, Tan M, Wang Z, Cao C. A review of recent strategies to improve the physical stability of phycocyanin. Curr Res Food Sci. 2022; 5:2329-2337. https://pubmed.ncbi.nlm.nih.gov/36467748/ · https://doi.org/10.1016/j.crfs.2022.11.019 Educational content for people over 18. It is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthetic voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Espirulina com limão: por que o azul desaparece? #shorts",
+        "description": "Espirulina com limão: por que o azul desaparece? Resumindo: A ficocianina da espirulina se degrada com calor, luz, ácidos, alta pressão e metais pesados (Yuan 2022). 📚 Fontes (PubMed):\n• Yuan B, Li Z, Shan H, Dashnyam B, Xu X, McClements DJ, Zhang B, Tan M, Wang Z, Cao C. A review of recent strategies to improve the physical stability of phycocyanin. Curr Res Food Sci. 2022;5:2329–2337. https://pubmed.ncbi.nlm.nih.gov/36467748/ · https://doi.org/10.1016/j.crfs.2022.11.019 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "السبيرولينا مع الليمون: لماذا يختفي اللون الأزرق؟ #shorts",
+        "description": "السبيرولينا مع الليمون: لماذا يختفي اللون الأزرق؟ باختصار: تتحلل الفيكوسيانين الموجودة في سبيرولينا بسبب الحرارة والضوء والأحماض والضغط العالي والمعادن الثقيلة (يوان 2022). 📚 المصادر (PubMed):\n• يوان ب، لي ز، شان ه، داشنيام ب، شو ش، ماكليمينتس د ج، تشانغ ب، تان م، وانغ ز، كاو س. مراجعة للاستراتيجيات الحديثة لتحسين الاستقرار الفيزيائي للفيوكوسيانين. مجلة الأبحاث الحالية في علوم الأغذية. 2022؛5:2329-2337. https://pubmed.ncbi.nlm.nih.gov/36467748/ · https://doi.org/10.1016/j.crfs.2022.11.019 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشر طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتيولين."
+      },
+      "zh-Hans": {
+        "title": "螺旋藻加柠檬：为什么蓝色会消失？ #shorts",
+        "description": "螺旋藻加柠檬：为什么蓝色会消失？简而言之：螺旋藻中的藻蓝蛋白会在热、光、酸、高压和重金属的作用下降解（Yuan 2022）。📚 参考资料（PubMed）：\n• Yuan B、Li Z、Shan H、Dashnyam B、Xu X、McClements DJ、Zhang B、Tan M、Wang Z、Cao C。《提高藻蓝蛋白物理稳定性的最新策略综述》。《当前食品科学研究》。2022 年；5：2329-2337。 https://pubmed.ncbi.nlm.nih.gov/36467748/ · https://doi.org/10.1016/j.crfs.2022.11.019 适合 18 岁以上人士的教育内容。本内容不能替代医生建议：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "레몬을 넣은 스피룰리나: 왜 파란색이 사라질까요? #shorts",
+        "description": "레몬을 넣은 스피룰리나: 왜 파란색이 사라질까요? 요약: 스피룰리나의 피코시아닌은 열, 빛, 산, 고압 및 중금속에 의해 분해됩니다(Yuan 2022). 📚 출처(PubMed):\n• Yuan B, Li Z, Shan H, Dashnyam B, Xu X, McClements DJ, Zhang B, Tan M, Wang Z, Cao C. 피코시아닌의 물리적 안정성을 향상시키기 위한 최근 전략에 대한 검토. Curr Res Food Sci. 2022;5:2329-2337. https://pubmed.ncbi.nlm.nih.gov/36467748/ · https://doi.org/10.1016/j.crfs.2022.11.019 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이요법, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "lemon squeezed over bowl kitchen"
-      }
+      },
+      "texto_en": "You added lemon to your spirulina preparation, and the color changed. It's not your imagination.",
+      "texto_pt": "Você colocou limão na sua preparação com espirulina e a cor mudou. Não é sua imaginação.",
+      "texto_ar": "لقد أضفتِ الليمون إلى مشروبكِ الذي يحتوي على سبيرولينا وتغير لونه. إنه ليس من خيالك.",
+      "texto_zh": "您在螺旋藻饮品中加入了柠檬，于是饮品的颜色发生了变化。这不是您的错觉。",
+      "texto_ko": "스피룰리나를 넣은 음료에 레몬을 넣었더니 색이 변했습니다. 착각이 아닙니다."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "blue smoothie in glass bright kitchen"
-      }
+      },
+      "texto_en": "According to Yuan's 2022 review, phycocyanin is very sensitive to chemical degradation caused by heat, light, acids, high pressure, and heavy metal ions. It is a protein, and in a very acidic environment, it can lose its shape and color. Practical tip: If you use lemon, use only a little. Today at 6:00 p.m. Lima time, the full video on phycocyanin in the kitchen will be available on Cryptuline. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "De acordo com a revisão de Yuan, de 2022, a ficocianina é muito sensível à degradação química causada pelo calor, pela luz, por ácidos, por alta pressão e por íons de metais pesados. Ela é uma proteína e, em um meio muito ácido, pode perder sua forma e sua cor. Ideia prática: se você usar limão, use pouco. Hoje, às 18h, horário de Lima, o vídeo completo sobre a ficocianina na cozinha, no Cryptuline. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "وفقًا لمراجعة يوان لعام ألفين واثنين وعشرين، فإن الفيكوسيانين حساس للغاية للتدهور الكيميائي بسبب الحرارة والضوء والأحماض والضغط العالي وأيونات المعادن الثقيلة. إنها بروتين، وفي وسط حمضي للغاية قد تفقد شكلها ولونها. فكرة عملية: إذا كنتِ تستخدمين الليمون، فليكن بكمية قليلة. اليوم في الساعة السادسة مساءً بتوقيت ليما، الفيديو الكامل عن استخدام الفيكوسيانين في الطهي، على Cryptuline. استشيري طبيبك قبل إجراء أي تغييرات. تابعنا على Cryptuline للحصول على المزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "根据袁在 2022 年的综述，藻蓝蛋白对热、光、酸、高压和重金属离子的化学降解非常敏感。它是一种蛋白质，在非常酸性的环境中可能会失去形状和颜色。实用建议：如果使用柠檬，请少量使用。今天下午 6 点（利马时间），在 Cryptuline 上观看有关厨房中藻蓝蛋白的完整视频。 在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学知识。",
+      "texto_ko": "2022년 유안(Yuan)의 연구에 따르면, 피코시아닌은 열, 빛, 산, 고압 및 중금속 이온에 의한 화학적 분해에 매우 민감합니다. 피코시아닌은 단백질이며, 매우 산성인 환경에서는 형태와 색상을 잃을 수 있습니다. 실용적인 팁: 레몬을 사용하는 경우, 소량만 사용하세요. 오늘 오후 6시(리마 시간)에 Cryptuline에서 주방에서 사용하는 피코시아닌에 대한 전체 동영상을 확인하실 수 있습니다. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
