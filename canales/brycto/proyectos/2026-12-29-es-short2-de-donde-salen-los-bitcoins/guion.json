@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-29",
+  "tema": "¿De dónde salen los bitcoins nuevos? No los imprime nadie",
+  "miniatura": {
+    "linea1": "¿QUIÉN LOS CREA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿De dónde salen los bitcoins nuevos? No los imprime nadie #shorts",
+    "descripcion": "En resumen: Según el documento de Nakamoto, la primera transacción de cada bloque crea una moneda nueva para quien creó el bloque: ese es el incentivo de la minería.\n\n¿De dónde salen los bitcoins nuevos? No los imprime nadie\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según el documento de Nakamoto, la primera transacción de cada bloque crea una moneda nueva para quien creó el bloque: ese es el incentivo de la minería.",
+    "preguntas": [
+      "¿Cómo se crean los bitcoins?",
+      "¿Por qué existe la minería?",
+      "¿Quién emite Bitcoin?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN LOS CREA?",
+      "texto": "Nadie imprime bitcoins. Entonces, ¿de dónde salen?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "coins falling slow motion dark"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el documento original, por convención, la primera transacción de cada bloque es especial: crea una moneda nueva que pertenece a quien creó el bloque. Ese es el incentivo para gastar electricidad y equipos en la prueba de trabajo. Así entran monedas en circulación sin un emisor central. No salen de una imprenta: salen del trabajo de validar bloques. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»",
+      "emocion": "agil",
+      "visual": {
+        "query": "mining rig fans lights"
+      }
+    }
+  ]
+}

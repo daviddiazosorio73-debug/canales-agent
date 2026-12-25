@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "¿Un pago con cripto es definitivo? Lo que advierte el BIS",
+  "miniatura": {
+    "linea1": "¿DEFINITIVO?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Un pago con cripto es definitivo? Lo que advierte el BIS #shorts",
+    "descripcion": "En resumen: Según el BIS (2018), la fragilidad del consenso descentralizado pone en duda la firmeza de los pagos individuales con criptomonedas.\n\n¿Un pago con cripto es definitivo? Lo que advierte el BIS\n\n📚 Fuentes oficiales:\n• BIS, Informe Económico Anual 2018, cap. V «Cryptocurrencies: looking beyond the hype» (24-jun-2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según el BIS (2018), la fragilidad del consenso descentralizado pone en duda la firmeza de los pagos individuales con criptomonedas.",
+    "preguntas": [
+      "¿Un pago con criptomonedas es irreversible?",
+      "¿Qué es la finalidad de un pago?",
+      "¿Qué riesgos señala el BIS?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿DEFINITIVO?",
+      "texto": "Pagaste con cripto. ¿Ese pago ya es definitivo?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "payment confirmation phone screen"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El BIS, en su Informe Económico Anual de 2018, advierte que la confianza en las criptomonedas puede evaporarse en cualquier momento por la fragilidad del consenso descentralizado, y que eso pone en duda la firmeza de los pagos individuales. En una blockchain, la firmeza depende de que la red siga de acuerdo. Definitivo, no siempre. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "BIS, Informe Económico Anual 2018, cap. V",
+      "emocion": "agil",
+      "visual": {
+        "query": "cracked glass close up"
+      }
+    }
+  ]
+}

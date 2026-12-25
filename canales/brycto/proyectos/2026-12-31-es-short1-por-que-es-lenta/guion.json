@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "tema": "¿Por qué las criptomonedas son lentas? Lo explica el BIS",
+  "miniatura": {
+    "linea1": "¿TAN LENTA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Por qué las criptomonedas son lentas? Lo explica el BIS #shorts",
+    "descripcion": "En resumen: Según el BIS (2018), las transacciones con criptomonedas son lentas y costosas, propensas a la congestión y no pueden crecer al ritmo de la demanda.\n\n¿Por qué las criptomonedas son lentas? Lo explica el BIS\n\n📚 Fuentes oficiales:\n• BIS, Informe Económico Anual 2018, cap. V «Cryptocurrencies: looking beyond the hype» (24-jun-2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según el BIS (2018), las transacciones con criptomonedas son lentas y costosas, propensas a la congestión y no pueden crecer al ritmo de la demanda.",
+    "preguntas": [
+      "¿Por qué las transacciones cripto son lentas?",
+      "¿Qué dice el BIS sobre las criptomonedas?",
+      "¿Las criptomonedas pueden escalar?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-31T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿POR QUÉ TAN LENTA?",
+      "texto": "¿Por qué un pago con cripto puede tardar y costar más?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "traffic jam city aerial"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El Banco de Pagos Internacionales, el BIS, lo dijo en su Informe Económico Anual de 2018: las transacciones son lentas y costosas, propensas a la congestión, y no pueden crecer al ritmo de la demanda. La razón está en el diseño: muchos nodos deben revisar y ponerse de acuerdo. Sin jefe, el acuerdo toma tiempo. Esa es la factura de la descentralización. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "BIS, Informe Económico Anual 2018, cap. V",
+      "emocion": "agil",
+      "visual": {
+        "query": "hourglass sand close up"
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "tipo": "divulgacion",
+  "fecha": "2026-12-28",
+  "serie": "Cripto con ley · BRYCTO",
+  "tema": "¿Qué es una blockchain? Lo que dice el documento original de Bitcoin y lo que advierte el BIS",
+  "titulos_alternativos": [
+    "¿Quién controla una blockchain? Nodos, bloques y prueba de trabajo explicados",
+    "Blockchain sin humo: el documento de Nakamoto frente al análisis del BIS"
+  ],
+  "miniatura": {
+    "linea1": "¿QUIÉN",
+    "linea2": "LA CONTROLA?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Qué es una blockchain? Nodos, bloques y prueba de trabajo según Nakamoto y el BIS",
+    "resumen": "Una blockchain es un registro compartido que se actualiza por bloques: según el documento de Satoshi Nakamoto, los nodos reúnen transacciones en bloques, los validan con prueba de trabajo y siguen la cadena más larga; el BIS (Informe Económico Anual 2018) advierte que ese consenso descentralizado es lento, costoso, consume grandes cantidades de energía y es frágil.",
+    "descripcion": "En resumen: Una blockchain es un registro compartido que se actualiza por bloques: según el documento de Satoshi Nakamoto, los nodos reúnen transacciones en bloques, los validan con prueba de trabajo y siguen la cadena más larga; el BIS (Informe Económico Anual 2018) advierte que ese consenso descentralizado es lento, costoso, consume grandes cantidades de energía y es frágil.\n\nLeemos el documento original de Bitcoin («Bitcoin: A Peer-to-Peer Electronic Cash System», de Satoshi Nakamoto) y el capítulo V del Informe Económico Anual 2018 del Banco de Pagos Internacionales (BIS). Qué es un bloque, qué hace un nodo, qué es la prueba de trabajo, por qué gana la cadena más larga, de dónde salen las monedas nuevas y qué límites señala el BIS: velocidad, costo, energía y firmeza de los pagos. Sin precios, sin recomendaciones de compra o venta. Desde enero, cada lunes profundizamos en blockchain: nodos, bloques, minería y validación.\n\n💬 ¿Qué otra pregunta te queda? Déjala en los comentarios.\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n• BIS, Informe Económico Anual 2018, cap. V «Cryptocurrencies: looking beyond the hype» (24-jun-2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "preguntas": [
+      "¿Qué es una blockchain y cómo funciona?",
+      "¿Qué hace un nodo de Bitcoin?",
+      "¿Qué es la prueba de trabajo?",
+      "¿Por qué la cadena más larga es la válida?",
+      "¿Qué límites de las criptomonedas señala el BIS?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "cadena de bloques",
+      "bitcoin",
+      "Satoshi Nakamoto",
+      "nodos",
+      "prueba de trabajo",
+      "proof of work",
+      "BIS",
+      "Banco de Pagos Internacionales",
+      "doble gasto",
+      "BRYCTO"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T00:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Introducción",
+      "texto": "Imagina un cuaderno de cuentas que no guarda ningún banco, ninguna empresa y ningún gobierno. Lo guardan muchas computadoras a la vez, y nadie puede borrar una página sin que los demás lo noten. Eso promete una blockchain. Pero ¿quién decide qué se escribe en ese cuaderno? ¿Y quién la controla de verdad? Hoy lo respondemos con dos documentos, no con opiniones. El primero es el texto original de Bitcoin, firmado por Satoshi Nakamoto. El segundo es el análisis del Banco de Pagos Internacionales, el BIS, el banco de los bancos centrales, en su Informe Económico Anual de 2018. Uno explica cómo funciona; el otro, qué límites tiene. Quédate hasta el final, porque la respuesta a quién la controla no es la que muchos creen. Y como siempre: contenido educativo; no es asesoría financiera ni legal.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "glowing chain links digital network dark"
+      }
+    },
+    {
+      "id": "problema",
+      "capitulo": "El problema: el doble gasto",
+      "texto": "Empecemos por el problema que se quería resolver. Una foto digital se puede copiar mil veces. Si el dinero digital fuera solo un archivo, ¿qué impediría gastarlo dos veces? A eso se le llama el problema del doble gasto. Tradicionalmente lo resuelve un intermediario de confianza: el banco lleva el registro y dice quién tiene qué. El documento de Nakamoto empieza con una idea directa: una versión de dinero electrónico puramente entre pares permitiría enviar pagos en línea directamente de una parte a otra. El BIS lo resume así: las criptomonedas superan el problema del doble gasto mediante un registro descentralizado. Y propone una imagen sencilla: el registro puede verse como un archivo, piensa en una hoja de cálculo de Excel, del que cada participante guarda una copia. La pregunta, entonces, es cómo se ponen de acuerdo miles de copias sin un jefe.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "two identical coins mirror reflection"
+      },
+      "referencia": "BIS, Informe Económico Anual 2018, cap. V"
+    },
+    {
+      "id": "bloques",
+      "capitulo": "Qué es un bloque",
+      "texto": "Aquí aparece el bloque. Según el documento original, cada nodo reúne las transacciones nuevas en un bloque. Un nodo es simplemente una computadora que participa en la red y guarda el registro. La propuesta de Nakamoto empieza con lo que él llama un servidor de sellos de tiempo: se toma un resumen digital, un hash, de un bloque de datos, y se publica ampliamente. Cada bloque nuevo incluye el hash del anterior. Por eso se habla de cadena: los bloques quedan enlazados en orden, uno detrás de otro. Si alguien quisiera cambiar una transacción antigua, cambiaría el hash de ese bloque, y con él, todos los que vienen después. Ahí está la idea de que el registro es difícil de alterar: no porque esté guardado bajo llave, sino porque cada página depende de la anterior.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "stacked glowing cubes data blocks"
+      },
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»"
+    },
+    {
+      "id": "nodos",
+      "capitulo": "Qué hace un nodo",
+      "texto": "El documento describe en seis pasos cómo funciona la red. Uno: las transacciones nuevas se transmiten a todos los nodos. Dos: cada nodo reúne las transacciones nuevas en un bloque. Tres: cada nodo trabaja para encontrar una prueba de trabajo difícil para su bloque. Cuatro: cuando un nodo la encuentra, transmite el bloque a todos. Cinco: los nodos aceptan el bloque solo si todas sus transacciones son válidas y no se gastaron antes. Y seis: los nodos expresan que lo aceptan trabajando en el siguiente bloque, usando el hash del bloque aceptado como hash anterior. Fíjate en el paso cinco: cada nodo revisa por su cuenta. No hay una oficina central que apruebe. Esa revisión repetida en muchas computadoras es la que reemplaza al intermediario.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "server room blinking lights network"
+      },
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»"
+    },
+    {
+      "id": "prueba",
+      "capitulo": "Prueba de trabajo",
+      "texto": "Ahora, la parte que más confunde: la prueba de trabajo. Según el documento, consiste en ir cambiando un número dentro del bloque, llamado nonce, hasta encontrar un valor que dé al hash del bloque la cantidad de ceros requerida. Es como un candado que solo se abre probando combinaciones una por una. Encontrar la combinación cuesta mucho cálculo; comprobar que es correcta cuesta muy poco. Nakamoto lo resume en una frase: la prueba de trabajo es, en esencia, una CPU, un voto. Es decir, el peso de cada participante no depende de cuántas identidades tenga, sino de cuánto poder de cálculo aporte. A este trabajo de buscar el bloque se le conoce popularmente como minería.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "computer processor heat close up"
+      },
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»"
+    },
+    {
+      "id": "cadena",
+      "capitulo": "La cadena más larga",
+      "texto": "¿Y si dos nodos encuentran bloques distintos al mismo tiempo? El documento lo resuelve así: los nodos siempre consideran correcta la cadena más larga y siguen trabajando para extenderla. La decisión de la mayoría está representada por la cadena más larga, la que tiene más esfuerzo de prueba de trabajo invertido. Y aquí está la condición de seguridad, escrita por el propio autor: el sistema es seguro mientras los nodos honestos, en conjunto, controlen más poder de cálculo que cualquier grupo de atacantes que cooperen. Dicho de otra forma: la blockchain no es invulnerable por magia. Su seguridad depende de quién tenga la mayoría del poder de cálculo.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "long road perspective horizon"
+      },
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»"
+    },
+    {
+      "id": "incentivo",
+      "capitulo": "De dónde salen las monedas nuevas",
+      "texto": "¿Por qué alguien gastaría electricidad y equipos en esto? Por el incentivo. Según el documento, por convención, la primera transacción de un bloque es una transacción especial que crea una moneda nueva, propiedad de quien creó el bloque. Así se ponen monedas en circulación sin una autoridad que las emita. Y sobre la privacidad, el documento no promete anonimato total: dice que la privacidad se mantiene conservando anónimas las claves públicas. Pero recuerda el paso uno: las transacciones se transmiten a todos los nodos. El registro es visible para la red; lo que no aparece es el nombre, solo una dirección. Por eso se habla de seudónimos, no de invisibilidad.",
+      "emocion": "narrativo",
+      "visual": {
+        "query": "gold coin spinning dark background"
+      },
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»"
+    },
+    {
+      "id": "limites",
+      "capitulo": "Lo que advierte el BIS",
+      "texto": "Hasta aquí, cómo funciona. Ahora, qué límites tiene, según el BIS. Su capítulo de 2018 parte de la promesa: las criptomonedas prometen reemplazar a las instituciones de confianza con tecnología de registro distribuido. Y luego enumera los problemas. Primero: las transacciones son lentas y costosas, propensas a la congestión, y no pueden crecer al ritmo de la demanda. Segundo: el consenso descentralizado detrás de la tecnología es frágil y consume grandes cantidades de energía. Tercero: la confianza puede evaporarse en cualquier momento por esa fragilidad, y eso pone en duda la firmeza, lo que los técnicos llaman finalidad, de los pagos individuales. Es decir, el mismo mecanismo que reemplaza al intermediario tiene un costo: energía, velocidad y certeza.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "traffic jam highway night lights"
+      },
+      "referencia": "BIS, Informe Económico Anual 2018, cap. V"
+    },
+    {
+      "id": "respuesta",
+      "capitulo": "¿Quién la controla?",
+      "texto": "Volvamos a la pregunta del inicio: ¿quién controla una blockchain? Según su propio diseño, nadie en particular y todos a la vez: los nodos que validan y la mayoría del poder de cálculo que decide cuál es la cadena válida. Esa es su fuerza y también su punto débil, porque si esa mayoría cambia de manos, cambia todo. Ni el documento de Nakamoto ni el BIS te dicen si debes comprar o vender algo, y nosotros tampoco. Lo que sí puedes hacer es entender cómo funciona antes de que alguien te venda una promesa. Desde enero, cada lunes profundizamos en blockchain: nodos, bloques, minería y validación. Deja en los comentarios qué parte quieres que expliquemos primero. Contenido educativo; no es asesoría financiera ni legal.",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "many hands holding light network"
+      }
+    }
+  ]
+}

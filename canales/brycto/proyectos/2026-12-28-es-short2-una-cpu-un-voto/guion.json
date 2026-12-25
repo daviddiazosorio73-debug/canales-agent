@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-28",
+  "tema": "«Una CPU, un voto»: qué es la prueba de trabajo",
+  "miniatura": {
+    "linea1": "¿1 CPU = 1 VOTO?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "«Una CPU, un voto»: qué es la prueba de trabajo #shorts",
+    "descripcion": "En resumen: La prueba de trabajo obliga a buscar un valor que dé al hash del bloque los ceros requeridos; Nakamoto la resume como «una CPU, un voto».\n\n«Una CPU, un voto»: qué es la prueba de trabajo\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "La prueba de trabajo obliga a buscar un valor que dé al hash del bloque los ceros requeridos; Nakamoto la resume como «una CPU, un voto».",
+    "preguntas": [
+      "¿Qué es la prueba de trabajo?",
+      "¿Qué es el nonce?",
+      "¿Qué es la minería de Bitcoin?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-28T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿1 CPU = 1 VOTO?",
+      "texto": "¿Una computadora, un voto?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "computer chip glowing close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Así define Satoshi Nakamoto la prueba de trabajo. Consiste en cambiar un número dentro del bloque, el nonce, hasta que su hash tenga los ceros requeridos. Es como probar combinaciones de un candado: encontrarla cuesta mucho cálculo; comprobarla, casi nada. Por eso el voto no depende de cuántas cuentas tengas, sino de cuánto poder de cálculo aportes. Una CPU, un voto. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»",
+      "emocion": "agil",
+      "visual": {
+        "query": "padlock combination dial close up"
+      }
+    }
+  ]
+}

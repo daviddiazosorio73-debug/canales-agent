@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-30",
+  "tema": "¿Y si alguien controla la mayoría del poder de cálculo?",
+  "miniatura": {
+    "linea1": "¿Y SI SON MAYORÍA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Y si alguien controla la mayoría del poder de cálculo? #shorts",
+    "descripcion": "En resumen: El documento de Nakamoto dice que el sistema es seguro mientras los nodos honestos controlen más poder de cálculo que cualquier grupo de atacantes.\n\n¿Y si alguien controla la mayoría del poder de cálculo?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "El documento de Nakamoto dice que el sistema es seguro mientras los nodos honestos controlen más poder de cálculo que cualquier grupo de atacantes.",
+    "preguntas": [
+      "¿Se puede hackear una blockchain?",
+      "¿Qué es un ataque del 51 por ciento?",
+      "¿Qué tan segura es Bitcoin?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-30T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿Y SI SON MAYORÍA?",
+      "texto": "¿Una blockchain es imposible de atacar?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hacker silhouette red screen"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Su propio creador puso una condición. El documento de Bitcoin dice que el sistema es seguro mientras los nodos honestos, juntos, controlen más poder de cálculo que cualquier grupo de atacantes que cooperen. Es decir, la seguridad no es absoluta: depende de quién tenga la mayoría. Si esa mayoría cambia de manos, la garantía cambia con ella. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»",
+      "emocion": "agil",
+      "visual": {
+        "query": "balance scale tipping"
+      }
+    }
+  ]
+}

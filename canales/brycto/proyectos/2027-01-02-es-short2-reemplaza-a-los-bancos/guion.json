@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "¿Las criptomonedas reemplazan a los bancos? La promesa y el límite",
+  "miniatura": {
+    "linea1": "¿ADIÓS BANCOS?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Las criptomonedas reemplazan a los bancos? La promesa y el límite #shorts",
+    "descripcion": "En resumen: El BIS (2018) dice que las criptomonedas prometen reemplazar a las instituciones de confianza, pero señala que son lentas, costosas, no escalan y su consenso es frágil.\n\n¿Las criptomonedas reemplazan a los bancos? La promesa y el límite\n\n📚 Fuentes oficiales:\n• BIS, Informe Económico Anual 2018, cap. V «Cryptocurrencies: looking beyond the hype» (24-jun-2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "El BIS (2018) dice que las criptomonedas prometen reemplazar a las instituciones de confianza, pero señala que son lentas, costosas, no escalan y su consenso es frágil.",
+    "preguntas": [
+      "¿Las criptomonedas reemplazarán a los bancos?",
+      "¿Qué opina el BIS de las criptomonedas?",
+      "¿Cuáles son los límites de las criptomonedas?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿ADIÓS BANCOS?",
+      "texto": "¿Las criptomonedas vienen a reemplazar a los bancos?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bank building columns"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Esa es la promesa, y el BIS la nombra así: las criptomonedas prometen reemplazar a las instituciones de confianza con tecnología de registro distribuido. Pero en el mismo informe de 2018 agrega los límites: transacciones lentas y costosas, que no crecen con la demanda, y un consenso frágil que consume mucha energía. Promesa y límite, en el mismo documento. Tú decides informado. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "BIS, Informe Económico Anual 2018, cap. V",
+      "emocion": "agil",
+      "visual": {
+        "query": "question mark neon sign"
+      }
+    }
+  ]
+}

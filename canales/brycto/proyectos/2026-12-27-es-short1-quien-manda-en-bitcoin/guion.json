@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-27",
+  "tema": "¿Quién manda en Bitcoin? La respuesta está en su documento original",
+  "miniatura": {
+    "linea1": "¿QUIÉN MANDA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Quién manda en Bitcoin? La respuesta está en su documento original #shorts",
+    "descripcion": "En resumen: En Bitcoin no manda un banco ni una empresa: según el documento de Nakamoto, los nodos revisan cada bloque y la cadena con más prueba de trabajo es la válida.\n\n¿Quién manda en Bitcoin? La respuesta está en su documento original\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "En Bitcoin no manda un banco ni una empresa: según el documento de Nakamoto, los nodos revisan cada bloque y la cadena con más prueba de trabajo es la válida.",
+    "preguntas": [
+      "¿Quién controla Bitcoin?",
+      "¿Qué es un nodo?",
+      "¿Bitcoin tiene dueño?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN MANDA?",
+      "texto": "¿Quién manda en Bitcoin? Ni un banco ni una empresa.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bitcoin symbol empty boardroom"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el documento original de Satoshi Nakamoto, la idea era enviar pagos en línea directamente de una parte a otra. En lugar de un jefe, hay nodos: computadoras que reciben las transacciones, las revisan y las guardan. Cada nodo acepta un bloque solo si todas sus transacciones son válidas y no se gastaron antes. Entonces, ¿quién manda? Las reglas que revisa cada nodo, y la mayoría del poder de cálculo que decide qué cadena vale. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»",
+      "emocion": "agil",
+      "visual": {
+        "query": "server racks network cables"
+      }
+    }
+  ]
+}

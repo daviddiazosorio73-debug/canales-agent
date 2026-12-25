@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "Doble gasto: el problema que Bitcoin quiso resolver",
+  "miniatura": {
+    "linea1": "¿2 VECES?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "Doble gasto: el problema que Bitcoin quiso resolver #shorts",
+    "descripcion": "En resumen: El doble gasto es gastar dos veces el mismo dinero digital; según el BIS y el documento de Nakamoto, se evita con un registro descentralizado que cada nodo revisa.\n\nDoble gasto: el problema que Bitcoin quiso resolver\n\n📚 Fuentes oficiales:\n• BIS, Informe Económico Anual 2018, cap. V «Cryptocurrencies: looking beyond the hype» (24-jun-2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "El doble gasto es gastar dos veces el mismo dinero digital; según el BIS y el documento de Nakamoto, se evita con un registro descentralizado que cada nodo revisa.",
+    "preguntas": [
+      "¿Qué es el doble gasto?",
+      "¿Cómo evita Bitcoin el doble gasto?",
+      "¿Por qué se necesita una blockchain?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿GASTAR 2 VECES?",
+      "texto": "¿Se puede gastar dos veces el mismo dinero digital?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "copy paste digital coin"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Una foto se copia mil veces. Si el dinero digital fuera solo un archivo, podrías gastarlo dos veces. Ese es el problema del doble gasto. El BIS explica que las criptomonedas lo superan con un registro descentralizado. Y el documento de Bitcoin agrega el filtro: cada nodo acepta un bloque solo si sus transacciones no se gastaron antes. Gastar dos veces no se prohíbe con un guardia: se detecta en cada copia. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "BIS, Informe Económico Anual 2018, cap. V; Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»",
+      "emocion": "agil",
+      "visual": {
+        "query": "ledger book pages close up"
+      }
+    }
+  ]
+}

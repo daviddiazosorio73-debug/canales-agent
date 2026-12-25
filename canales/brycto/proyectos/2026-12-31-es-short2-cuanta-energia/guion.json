@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "tema": "¿Cuánta energía gasta una blockchain? La advertencia del BIS",
+  "miniatura": {
+    "linea1": "¿CUÁNTA ENERGÍA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Cuánta energía gasta una blockchain? La advertencia del BIS #shorts",
+    "descripcion": "En resumen: El BIS (2018) advierte que el consenso descentralizado de las criptomonedas es frágil y consume grandes cantidades de energía.\n\n¿Cuánta energía gasta una blockchain? La advertencia del BIS\n\n📚 Fuentes oficiales:\n• BIS, Informe Económico Anual 2018, cap. V «Cryptocurrencies: looking beyond the hype» (24-jun-2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "El BIS (2018) advierte que el consenso descentralizado de las criptomonedas es frágil y consume grandes cantidades de energía.",
+    "preguntas": [
+      "¿Cuánta energía consume Bitcoin?",
+      "¿Por qué la minería gasta electricidad?",
+      "¿Qué dice el BIS sobre la energía de las criptomonedas?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-31T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CUÁNTA ENERGÍA?",
+      "texto": "¿Por qué una blockchain necesita tanta electricidad?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "power lines sunset electricity"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Porque la prueba de trabajo obliga a probar combinaciones sin parar. El BIS, en su Informe Económico Anual de 2018, lo resume así: el consenso descentralizado detrás de esta tecnología es frágil y consume grandes cantidades de energía. Es el precio de reemplazar a un intermediario por muchas computadoras compitiendo. La confianza no es gratis: se paga en electricidad. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "BIS, Informe Económico Anual 2018, cap. V",
+      "emocion": "agil",
+      "visual": {
+        "query": "electric meter spinning"
+      }
+    }
+  ]
+}

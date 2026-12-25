@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-29",
+  "tema": "Si hay dos versiones de la blockchain, ¿cuál gana?",
+  "miniatura": {
+    "linea1": "¿CUÁL GANA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "Si hay dos versiones de la blockchain, ¿cuál gana? #shorts",
+    "descripcion": "En resumen: Según el documento de Nakamoto, los nodos consideran correcta la cadena más larga, la que tiene más prueba de trabajo invertida.\n\nSi hay dos versiones de la blockchain, ¿cuál gana?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según el documento de Nakamoto, los nodos consideran correcta la cadena más larga, la que tiene más prueba de trabajo invertida.",
+    "preguntas": [
+      "¿Qué pasa si una blockchain se divide?",
+      "¿Por qué gana la cadena más larga?",
+      "¿Qué es un fork?"
+    ],
+    "tags": [
+      "blockchain",
+      "qué es blockchain",
+      "bitcoin",
+      "nodos",
+      "prueba de trabajo",
+      "BIS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CUÁL GANA?",
+      "texto": "Dos versiones de la misma blockchain. ¿Cuál gana?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "two roads fork forest"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El documento de Bitcoin lo responde: los nodos siempre consideran correcta la cadena más larga y siguen extendiéndola. Esa cadena representa la decisión de la mayoría, porque tiene más prueba de trabajo invertida. No gana la que tiene razón ni la que grita más fuerte: gana la que acumula más cálculo. Por eso la seguridad depende de quién controla la mayoría. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System»",
+      "emocion": "agil",
+      "visual": {
+        "query": "long road horizon perspective"
+      }
+    }
+  ]
+}
