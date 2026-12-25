@@ -1,5 +1,8 @@
-# Último reporte (2026-12-25 19:19 UTC)
+# Último reporte (2026-12-25 20:20 UTC)
 
 ## Subidos
 
 ## Fallos
+
+## En pausa
+- Cuota diaria de YouTube agotada (cuota_B): espera hasta las 02:05 de Lima y sigue solo.
