@@ -36,7 +36,16 @@
     "privacidad": "private",
     "publicar_en": "2026-12-26T12:00:00Z",
     "lista_id": null,
-    "localizaciones": {}
+    "localizaciones": {
+      "en": {
+        "title": "When should you slow down on a mine road? The MSHA answers #shorts",
+        "description": "In summary: MSHA asks you to observe speed limits, approach intersections with caution, and slow down when conditions require it. When should you slow down on a mine road? The MSHA answers 📚 Official sources:\n• MSHA, Best Practices BP-42 Truck Haulage (Jan-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, Powered Haulage Accidents Safety Alert: https://www.msha.gov/powered-haulage-accidents-safety-alert Educational content: this does not replace your company's mandatory training or procedures. Narration with synthesized voice. D.E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "Quando reduzir a velocidade em uma estrada de mineração? A MSHA responde #shorts",
+        "description": "Em resumo: A MSHA pede que os limites de velocidade sejam respeitados, que os cruzamentos sejam abordados com cautela e que a velocidade seja reduzida quando as condições assim o exigirem. Quando reduzir a velocidade em uma estrada de mineração? A MSHA responde 📚 Fontes oficiais:\n• MSHA, Best Practices BP-42 Truck Haulage (jan.-2009): https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/BP%20Cards/BP-42%20Truck%20Haulage.pdf\n• MSHA, Alerta de Segurança para Acidentes com Veículos Motorizados de Transporte: https://www.msha.gov/powered-haulage-accidents-safety-alert Conteúdo educativo: não substitui os treinamentos obrigatórios nem os procedimentos da sua empresa. Narração com voz sintetizada. D. E. Pentágono S.A."
+      }
+    }
   },
   "escenas": [
     {
@@ -47,7 +56,10 @@
       "emocion": "gancho",
       "visual": {
         "query": "truck driving on muddy mountain road rain"
-      }
+      },
+      "texto_en": "The limit is a number. Is it enough to just stick to it?",
+      "texto_pt": "O limite indica um valor. Basta respeitá-lo?",
+      "texto_ar": "الحد الأقصى يحدد رقمًا. هل يكفي الالتزام به؟"
     },
     {
       "id": "mensaje",
@@ -56,12 +68,20 @@
       "emocion": "agil",
       "visual": {
         "query": "open pit mine aerial view"
-      }
+      },
+      "texto_en": "Not always. The MSHA best practices card on truck hauling calls for slowing down where conditions require it. And its alert on haulage equipment calls for observing speed limits and approaching intersections with caution. During the rainy season in the mountains, mud, fog or hail can change the road in minutes. The limit is the maximum, not the goal. Drive according to what you see, not according to how much you're in a hurry. Educational content: Does not replace mandatory training or your company's procedures.",
+      "texto_pt": "Nem sempre. O cartão de boas práticas da MSHA sobre transporte com caminhões recomenda reduzir a velocidade quando as condições exigirem. E seu alerta sobre equipamentos de transporte pede que os limites de velocidade sejam respeitados e que os cruzamentos sejam abordados com cautela. Na estação chuvosa na serra, lama, neblina ou granizo mudam a estrada em poucos minutos. O limite é o máximo, não a meta. Dirija de acordo com o que você vê, não com a pressa. Conteúdo educacional: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "ليس دائمًا. توصي بطاقة الممارسات الجيدة الصادرة عن إدارة السلامة والصحة في مجال التعدين (MSHA) بشأن النقل بالشاحنات بخفض السرعة عندما تتطلب الظروف ذلك. وتدعو تحذيراتهم بشأن معدات النقل إلى احترام حدود السرعة والاقتراب من التقاطعات بحذر. في موسم الأمطار في المناطق الجبلية، يؤدي الطين أو الضباب أو البرد إلى تغيير حالة الطريق في غضون دقائق. الحد الأقصى هو الحد الأقصى، وليس الهدف. قد وفقًا لما تراه، وليس وفقًا لاستعجالك. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك."
     }
   ],
   "color_marca": [
     230,
     120,
     20
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural"
+  }
 }
