@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-24 20:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-24 21:29 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -24,7 +24,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 20 | [Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) | [fijar](https://studio.youtube.com/video/YJGfhIiKM6I/comments) | [editar](https://studio.youtube.com/video/YJGfhIiKM6I/edit) | — | sí |
 | mar 22 | [Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) | [fijar](https://studio.youtube.com/video/BFaOYyqsuCA/comments) | [editar](https://studio.youtube.com/video/BFaOYyqsuCA/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) · [Short: Batido verde: ¿el jugo cuenta como azúcar libre? #shorts](https://youtube.com/shorts/DizKmvGPjBA)
+**Escuchar:** [largo: Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) · [Short: Nochebuena: ¿la espirulina compensa una cena abundante? #sho](https://youtube.com/shorts/RJg2Uq9OkGo)
 
 ## Salud por el buen comer
 
@@ -57,7 +57,7 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: «Solo hoy, actúa ya»: la prisa es una señal de estafa, según](https://youtube.com/shorts/tP2kxNNeCAU)
+**Escuchar:** [Short: ¿Una «actualización cuántica» te pide mover tus monedas ya? ](https://youtube.com/shorts/UnmMeffusEM)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -65,5 +65,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
 
-**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Y si no chocaste? Alcohol al volante: infracción M.2 del MT](https://youtube.com/shorts/_tHACA5YaOI)
+**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿El Tribunal Constitucional tumbó la prórroga del REINFO? Lo](https://youtube.com/shorts/KpJDATb2tUc)
 
