@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-25 12:54 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-25 13:32 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -24,7 +24,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 20 | [Dominio propio en fiestas: ¿un polvo verde puede hacerlo por](https://youtu.be/YJGfhIiKM6I) | [fijar](https://studio.youtube.com/video/YJGfhIiKM6I/comments) | [editar](https://studio.youtube.com/video/YJGfhIiKM6I/edit) | — | sí |
 | mar 22 | [Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) | [fijar](https://studio.youtube.com/video/BFaOYyqsuCA/comments) | [editar](https://studio.youtube.com/video/BFaOYyqsuCA/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) · [Short: Espirulina en yogur: ¿la mezcla cambia su efecto? #shorts](https://youtube.com/shorts/TW0o9Dqpa78)
+**Escuchar:** [largo: Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) · [Short: Proteína de espirulina: ¿tan buena como la de arveja? #short](https://youtube.com/shorts/O0nm-GA0jNY)
 
 ## Salud por el buen comer
 
@@ -57,7 +57,7 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Mayores de 60: el grupo que más perdió en estafas por intern](https://youtube.com/shorts/a7YN7tSCtpU)
+**Escuchar:** [Short: ¿Quién puede ofrecerte inversiones en el Perú? Lo que recuer](https://youtube.com/shorts/UuXPsJWgDGs)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -65,5 +65,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
 
-**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: Cinturón en buen estado y puesto siempre: la regla de la MSH](https://youtube.com/shorts/0uBX320cuKA)
+**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: Sistemas que avisan antes del choque: detección de proximida](https://youtube.com/shorts/zzXpJeHYwfw)
 
