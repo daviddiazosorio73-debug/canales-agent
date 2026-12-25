@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-25 11:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-25 12:54 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -30,10 +30,10 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 18 | [ZUPPA DI LENTICCHIE alla SPIRULINA: ferro e anemia, cosa dic](https://youtu.be/c5l8pJvDr7E) | [fijar](https://studio.youtube.com/video/c5l8pJvDr7E/comments) | [editar](https://studio.youtube.com/video/c5l8pJvDr7E/edit) | [revisar](https://studio.youtube.com/video/c5l8pJvDr7E/translations) | — |
-| mar 22 | [PORRIDGE D'AVENA alla SPIRULINA in 10 minuti: abbassa la gli](https://youtu.be/fUvGjUaZIEE) | [fijar](https://studio.youtube.com/video/fUvGjUaZIEE/comments) | [editar](https://studio.youtube.com/video/fUvGjUaZIEE/edit) | — | — |
+| mar 22 | [PORRIDGE D'AVENA alla SPIRULINA in 10 minuti: abbassa la gli](https://youtu.be/fUvGjUaZIEE) | [fijar](https://studio.youtube.com/video/fUvGjUaZIEE/comments) | [editar](https://studio.youtube.com/video/fUvGjUaZIEE/edit) | [revisar](https://studio.youtube.com/video/fUvGjUaZIEE/translations) | — |
+| vie 25 | [PALLINE DI DATTERI alla SPIRULINA senza forno: e il colester](https://youtu.be/_OKN60Nj8yc) | [fijar](https://studio.youtube.com/video/_OKN60Nj8yc/comments) | [editar](https://studio.youtube.com/video/_OKN60Nj8yc/edit) | — | — |
 
-**Escuchar:** [largo: PORRIDGE D'AVENA alla SPIRULINA in 10 minuti: abbassa la gli](https://youtu.be/fUvGjUaZIEE)
+**Escuchar:** [largo: PALLINE DI DATTERI alla SPIRULINA senza forno: e il colester](https://youtu.be/_OKN60Nj8yc)
 
 ## DaDios7 · Radiología e Intervencionismo
 
