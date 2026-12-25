@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-24 18:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-24 19:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -63,7 +63,7 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| jue 17 | [Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) | [fijar](https://studio.youtube.com/video/bWDhY8ToKzI/comments) | [editar](https://studio.youtube.com/video/bWDhY8ToKzI/edit) | [revisar](https://studio.youtube.com/video/bWDhY8ToKzI/translations) | — |
+| jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
 
-**Escuchar:** [largo: Seguridad en minería en el Perú: IPERC, PETAR y tu derecho a](https://youtu.be/bWDhY8ToKzI) · [Short: ¿Y si no chocaste? Alcohol al volante: infracción M.2 del MT](https://youtube.com/shorts/_tHACA5YaOI)
+**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Y si no chocaste? Alcohol al volante: infracción M.2 del MT](https://youtube.com/shorts/_tHACA5YaOI)
 
