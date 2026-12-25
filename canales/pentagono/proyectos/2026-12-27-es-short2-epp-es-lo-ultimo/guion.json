@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-27",
+  "tema": "¿El EPP es la primera protección? La ley dice que es la última",
+  "miniatura": {
+    "linea1": "¿EL PRIMERO?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿El EPP es la primera protección? La ley dice que es la última #shorts",
+    "descripcion": "En resumen: Según los artículos 81 y 96 del DS 024-2016-EM, el EPP es la última acción en el control de riesgos y ocupa el quinto lugar de la jerarquía.\n\n¿El EPP es la primera protección? La ley dice que es la última\n\n📚 Fuentes oficiales:\n• DS N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto del DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según los artículos 81 y 96 del DS 024-2016-EM, el EPP es la última acción en el control de riesgos y ocupa el quinto lugar de la jerarquía.",
+    "preguntas": [
+      "¿Qué es la jerarquía de controles?",
+      "¿El EPP es suficiente para trabajar seguro?",
+      "¿Qué dice el artículo 96 del DS 024-2016-EM?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "EPP",
+      "equipo de protección personal",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "Pentágono",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "EPP",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿EL PRIMERO?",
+      "texto": "El casco no es tu primera protección. Es la última.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "falling rocks mine tunnel"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Lo dice el artículo ochenta y uno del DS cero veinticuatro, dos mil dieciséis, E M: el uso del EPP será la última acción a ser empleada en el control de riesgos. Y el artículo noventa y seis lo pone en quinto lugar de la jerarquía de controles. Antes hay que actuar sobre el peligro mismo. El casco no evita que caiga la roca: solo reduce el daño. Primero se controla el peligro; después, el EPP. Compártelo con tu cuadrilla y síguenos: cada día, una regla de seguridad explicada con la norma en la mano. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "DS 024-2016-EM, arts. 81 y 96",
+      "emocion": "agil",
+      "visual": {
+        "query": "pyramid blocks industrial"
+      }
+    }
+  ]
+}

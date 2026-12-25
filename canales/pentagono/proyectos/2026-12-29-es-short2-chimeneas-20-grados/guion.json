@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-29",
+  "tema": "Chimeneas de más de 20°: arnés, línea de vida y anclaje comprobado",
+  "miniatura": {
+    "linea1": "¿20 GRADOS?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "Chimeneas de más de 20°: arnés, línea de vida y anclaje comprobado #shorts",
+    "descripcion": "En resumen: Según el artículo 89 del DS 024-2016-EM, en chimeneas inclinadas de más de 20 grados se usa arnés, línea de vida y anclaje de resistencia adecuada y comprobada.\n\nChimeneas de más de 20°: arnés, línea de vida y anclaje comprobado\n\n📚 Fuentes oficiales:\n• DS N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto del DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el artículo 89 del DS 024-2016-EM, en chimeneas inclinadas de más de 20 grados se usa arnés, línea de vida y anclaje de resistencia adecuada y comprobada.",
+    "preguntas": [
+      "¿Qué EPP se usa en chimeneas mineras?",
+      "¿Qué dice el artículo 89 del DS 024-2016-EM?",
+      "¿Cuándo usar línea de vida en mina subterránea?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "EPP",
+      "equipo de protección personal",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "Pentágono",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "EPP",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿20 GRADOS?",
+      "texto": "¿Una chimenea inclinada sin arnés?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "steep underground shaft ladder"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El artículo ochenta y nueve del reglamento de seguridad minera es claro. En chimeneas y piques inclinados de más de veinte grados, los trabajadores deberán usar arnés, línea de vida y anclaje con la resistencia adecuada y comprobada. Fíjate en la última palabra: comprobada. No basta con que el anclaje parezca firme. Si no está comprobado, no está listo. Compártelo con tu cuadrilla y síguenos: cada día, una regla de seguridad explicada con la norma en la mano. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "DS 024-2016-EM, art. 89",
+      "emocion": "agil",
+      "visual": {
+        "query": "rope anchor rock close up"
+      }
+    }
+  ]
+}
