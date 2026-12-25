@@ -39,7 +39,8 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-26T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {}
   },
   "escenas": [
     {
@@ -50,7 +51,8 @@
       "emocion": "gancho",
       "visual": {
         "query": "person calling bank on phone worried"
-      }
+      },
+      "texto_en": "Do you think you were scammed? The first thing is not to hide it."
     },
     {
       "id": "mensaje",
@@ -61,5 +63,8 @@
         "query": "smartphone scam warning screen"
       }
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural"
+  }
 }
