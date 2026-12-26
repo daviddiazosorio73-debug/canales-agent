@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "¿Por qué no avanzó la formalización minera? 266 formalizados en casi tres años",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/YldY6rziiiA",
+  "miniatura": {
+    "linea1": "¿SOLO 266",
+    "linea2": "FORMALES?",
+    "etiqueta": "PENTÁGONO · MINERÍA"
+  },
+  "seo": {
+    "titulo": "¿Por qué no avanzó la formalización minera? Solo 266 formalizados #shorts",
+    "resumen": "Según cifras del MINEM citadas en la sentencia del Tribunal Constitucional contra la Ley 32537 (Exp. 00009-2026-PI/TC, ProActivo 23-dic-2026), entre 2024 y setiembre de 2026 solo 266 mineros completaron la formalización; el TC ya había dicho (STC 00017-2023-PI/TC) que estar en el REINFO no da la condición de formal. La Ley MAPE cierra el REINFO el 31 de diciembre de 2026.",
+    "preguntas": [
+      "¿Cuántos mineros se formalizaron con el REINFO?",
+      "¿Por qué fracasó la formalización minera en el Perú?",
+      "¿Estar en el REINFO me hace minero formal?",
+      "¿Qué pasa con el REINFO el 31 de diciembre de 2026?"
+    ],
+    "tags": [
+      "REINFO",
+      "formalización minera",
+      "MINEM",
+      "Tribunal Constitucional",
+      "Ley MAPE",
+      "minería artesanal",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "REINFO",
+      "FormalizaciónMinera",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T01:30:00Z",
+    "lista_id": null,
+    "descripcion": "En resumen: Según cifras del MINEM citadas en la sentencia del Tribunal Constitucional contra la Ley 32537 (Exp. 00009-2026-PI/TC, ProActivo 23-dic-2026), entre 2024 y setiembre de 2026 solo 266 mineros completaron la formalización; el TC ya había dicho (STC 00017-2023-PI/TC) que estar en el REINFO no da la condición de formal. La Ley MAPE cierra el REINFO el 31 de diciembre de 2026.\n\n¿Por qué no avanzó la formalización minera? 266 formalizados en casi tres años\n\n📚 Fuentes:\n• ProActivo, 23-dic-2026: https://proactivo.com.pe/tc-declara-inconstitucional-la-prorroga-del-reinfo/\n• ProActivo sobre la STC 00017-2023-PI/TC (abr-2025): https://proactivo.com.pe/tc-dispone-que-el-estado-se-abstenga-de-marco-normativo-de-exencion-o-liberacion-de-responsabilidad-penal-en-caso-reinfo/\n• El Peruano, 12-dic-2026: https://elperuano.pe/noticia/310885-senado-aprueba-ley-mape-y-reafirma-el-cierre-definitivo-del-reinfo-al-31-de-diciembre-de-este-ano\n\nContenido informativo y neutral: verifica la sentencia en tc.gob.pe y la norma en El Peruano. Narración con voz sintética. D. E. Pentágono S. A."
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SOLO 266 FORMALIZADOS?",
+      "texto": "¿Cuántos mineros se formalizaron en casi tres años? Doscientos sesenta y seis. ¿Por qué tan pocos?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "small scale gold miner tunnel helmet lamp"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según ProActivo, la sentencia del Tribunal Constitucional contra la Ley 32537, la que amplió el proceso de formalización, cita cifras del Ministerio de Energía y Minas: doscientos sesenta y seis mineros formalizados entre dos mil veinticuatro y setiembre de dos mil veintiséis. Una pista del porqué ya estaba en la sentencia cero cero diecisiete de dos mil veintitrés: estar inscrito en el REINFO no da, por sí solo, la condición de minero formal. Inscribirse es el primer paso, no la meta; formal es quien completa todos los requisitos y obtiene su autorización. Y el tiempo se acaba: la Ley MAPE cierra el REINFO el treinta y uno de diciembre. Entonces, ¿por qué tan pocos? Porque muchos se quedaron en la inscripción. Verifica la sentencia completa en la web del Tribunal Constitucional.",
+      "referencia": "Exp. 00009-2026-PI/TC (ProActivo, 23-dic-2026); STC 00017-2023-PI/TC; El Peruano, 12-dic-2026",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "stack of official documents stamp desk close up"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

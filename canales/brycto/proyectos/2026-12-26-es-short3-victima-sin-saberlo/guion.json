@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "Cae una red de estafa cripto… ¿y si la víctima eres tú sin saberlo?",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/kHCfk-FG8_g",
+  "miniatura": {
+    "linea1": "¿VÍCTIMA",
+    "linea2": "SIN SABERLO?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "seo": {
+    "titulo": "Cae una red de estafa cripto: ¿y si eres víctima sin saberlo? #shorts",
+    "resumen": "Según el informe 2024 del IC3 del FBI (p. 14), en la Operación Level Up se notificó a 4323 víctimas de fraude de inversión con criptomonedas y el 76 % no sabía que estaba siendo estafado. Si alguien que conociste en línea te lleva a una plataforma de inversión, verifica con el regulador antes de depositar.",
+    "preguntas": [
+      "¿Puedo ser víctima de una estafa cripto sin saberlo?",
+      "¿Qué es la Operación Level Up del FBI?",
+      "¿Cómo saber si una plataforma de inversión cripto es falsa?",
+      "¿Qué hago si sospecho que me estafaron con criptomonedas?"
+    ],
+    "tags": [
+      "estafas cripto",
+      "Operación Level Up",
+      "IC3 FBI",
+      "fraude de inversión",
+      "criptomonedas",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T01:30:00Z",
+    "lista_id": null,
+    "descripcion": "En resumen: Según el informe 2024 del IC3 del FBI (p. 14), en la Operación Level Up se notificó a 4323 víctimas de fraude de inversión con criptomonedas y el 76 % no sabía que estaba siendo estafado. Si alguien que conociste en línea te lleva a una plataforma de inversión, verifica con el regulador antes de depositar.\n\nCae una red de estafa cripto… ¿y si la víctima eres tú sin saberlo?\n\n📚 Fuentes:\n• FBI, IC3, Internet Crime Report 2024 (p. 14): https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n• SEC, CFTC, FINRA y NASAA, Investor Alert: Relationship Investment Scams: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO."
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿VÍCTIMA SIN SABERLO?",
+      "texto": "Cuando cae una red de estafa cripto, muchas víctimas recién se enteran. ¿Podrías ser una sin saberlo?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "police lights night city smartphone screen"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El FBI lo midió. En su informe dos mil veinticuatro, el IC3 cuenta que con la Operación Level Up avisó a cuatro mil trescientas veintitrés víctimas de fraude de inversión con criptomonedas. Y el setenta y seis por ciento no sabía que estaba siendo estafado. ¿Por qué? Porque la cuenta en pantalla sube y quien te guía parece un amigo. La SEC y la CFTC describen ese patrón: relaciones en línea que terminan en una plataforma de inversión falsa. Haz esta prueba hoy: si alguien que conociste en línea te llevó a invertir, verifica la plataforma con el regulador y pregúntale a alguien de confianza. ¿Podrías ser víctima sin saberlo? Sí, y por eso conviene verificar antes del siguiente depósito. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "FBI IC3, Internet Crime Report 2024, p. 14; SEC/CFTC Investor Alert",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "person looking at phone investment app doubt close up"
+      }
+    }
+  ]
+}
