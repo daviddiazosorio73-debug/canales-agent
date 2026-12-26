@@ -1,7 +1,8 @@
-# Último reporte (2026-12-26 01:10 UTC)
+# Último reporte (2026-12-26 02:11 UTC)
 
 ## Subidos
-- cryptuline: 2027-01-01-es-divulgacion-ficocianina-azul-cocina → https://youtu.be/0ivqAN_Gt3Y
+- cryptuline: 2027-01-01-es-short3-azucares-estabilizan: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
+- cryptuline: 2027-01-01-es-short3-azucares-estabilizan → https://youtu.be/AQU7Nui9DFY
 
 ## Fallos
 
