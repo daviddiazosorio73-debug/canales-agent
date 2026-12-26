@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "oceania",
+  "fecha": "2026-12-27",
+  "tema": "Top 10 Oceania · 2026-W52 · LIKES",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 LIKES",
+    "linea2": "OCEANIA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "Who got 568K likes in 7 days? The most liked #1 in Oceania 🏆 #shorts",
+    "descripcion": "The podium of the most liked videos in Oceania this week.\n\nFull countdown, from 10 to 1: https://youtu.be/KBeOlFPZ6d0\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T20:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Who got over 568 thousand likes in just seven days? The most liked video in Oceania this week. Watch the podium until the end.",
+      "emocion": "gancho",
+      "texto_pantalla": "568K LIKES IN 7 DAYS?",
+      "video_id": "pvgK1xKLrx4",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, Travis Scott - Burn This Shit Down (from GTAVI: The…, by Travis Scott, with over 405 thousand likes.",
+      "emocion": "agil",
+      "video_id": "vpx3xSFXfSo",
+      "puesto": 3,
+      "creador": "Travis Scott",
+      "cifra": 405642,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, How Do You Pump Water Automatically Without…, by The Universe Disagrees, with over 487 thousand likes.",
+      "emocion": "agil",
+      "video_id": "RETLDEI6YOM",
+      "puesto": 2,
+      "creador": "The Universe Disagrees",
+      "cifra": 487254,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: ¿Por qué construir 80 jardines encima de un…, by Construido, with over 568 thousand likes.",
+      "emocion": "enfasis",
+      "video_id": "pvgK1xKLrx4",
+      "puesto": 1,
+      "creador": "Construido",
+      "cifra": 568642,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "cierre",
+      "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "pvgK1xKLrx4",
+      "solo_fondo": true
+    }
+  ]
+}
