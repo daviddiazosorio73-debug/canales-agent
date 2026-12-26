@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-27T04:00:00Z",
   "siguiente_parada": "Europe",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-26T23:48:39Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -80,7 +80,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Africa, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over three hundred and sixty-four million views. But only one took number one. Welcome to Top 10 Social Media, Africa edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Good morning, Africa. This is Top 10 Social Media, and this week the continent did not stop watching. The thirty videos in today's countdown add up to more than three hundred and sixty-four million views. Thirty videos, three lists, and only three crowns. Which of them took the top spot? Stay with us, because the answer to number one is not the one you are thinking of.",
       "tarjeta": {
         "titulo": "TOP 10 · AFRICA",
         "sub": "Week 52"
@@ -90,7 +90,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Africa. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, the rules, quick and clear. We only count videos posted in the last seven days that trended in Africa. One video per creator on each list. Music and news have their own space. Every single number comes straight from the official YouTube API. And remember the weekly cut: every Saturday at eleven fifty-nine at night, local time on each continent. Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -102,7 +102,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. Next up, number ten, Denys Reach, with “It’s just chalk”. Over ten million views. And get this: it's a channel with about one hundred and ten thousand subscribers, playing in the big leagues this week. A Short of just twenty-four seconds.",
+      "texto": "We open with the ten most viewed videos of the week. At number ten, Denys Reach, with “It’s just chalk”. A Short of just twenty-four seconds that pulled in more than ten million views. And here is the surprise: a channel of about one hundred and ten thousand subscribers, playing in the big leagues this week.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -111,7 +111,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number nine, Седьмой Слой, with a video posted six days ago. Over eleven million views. And get this: it's a channel with about twenty-nine thousand subscribers, playing in the big leagues this week. It also has over one thousand comments."
+      "texto": "Number nine, Седьмой Слой, with a video posted six days ago. More than eleven million views and more than one thousand comments, from a channel of only about twenty-nine thousand subscribers. Small channel, huge week."
     },
     {
       "id": "v08",
@@ -119,7 +119,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number eight, CrimeScope, with “Gangster Thought He Could Leave McDonald's Without Paying”. Over eleven million views. And get this: it's a channel with about seventy-two thousand subscribers, playing in the big leagues this week. A Short of just thirty-nine seconds."
+      "texto": "At number eight, CrimeScope, with “Gangster Thought He Could Leave McDonald's Without Paying”. Thirty-nine seconds long, more than eleven million views, from a channel of about seventy-two thousand subscribers. Keep that name in mind. We will see it again today. More than once."
     },
     {
       "id": "v07",
@@ -127,7 +127,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number seven, SV68animation, with “I Thought My Dad Was Gone Until He Came Back to Save Me!”. Over twelve million views. And get this: it's a channel with about eight thousand, seven hundred subscribers, playing in the big leagues this week. A Short of just twenty-four seconds."
+      "texto": "Number seven, SV68animation, with “I Thought My Dad Was Gone Until He Came Back to Save Me!”. More than twelve million views in a Short of twenty-four seconds. The channel has about eight thousand, seven hundred subscribers. Fewer than nine thousand subscribers!"
     },
     {
       "id": "v06",
@@ -135,7 +135,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number six, MAPPA CHANNEL, with a video posted six days ago. Over thirteen million views. It also has over nine thousand comments."
+      "texto": "At number six, a heavyweight: MAPPA CHANNEL, with a video posted six days ago. More than thirteen million views and more than nine thousand comments. Another name to remember, because it will be back on the other two lists."
     },
     {
       "id": "v05",
@@ -143,7 +143,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number five, Bta3 Anime +, with a video posted four days ago. Over thirteen million views. And get this: it's a channel with about forty-two thousand subscribers, playing in the big leagues this week. A Short of just forty-six seconds."
+      "texto": "Number five, Bta3 Anime plus, with a video posted four days ago. More than thirteen million views in forty-six seconds, from a channel of about forty-two thousand subscribers."
     },
     {
       "id": "v04",
@@ -151,7 +151,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number four, The Universe Disagrees, with “How Do You Pump Water Automatically Without Electricity?”. Over sixteen million views. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. And get this: it's a channel with about fifty-five thousand subscribers, playing in the big leagues this week."
+      "texto": "And number four, the last stop before the podium. The Universe Disagrees, with “How Do You Pump Water Automatically Without Electricity?”. More than sixteen million views, and the best engagement on this list: three out of every hundred viewers liked or commented. All from a channel of about fifty-five thousand subscribers. Now, the podium."
     },
     {
       "id": "v03",
@@ -159,7 +159,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, from Egypt, Nuur Maged / نور ماجد , with a video posted six days ago. Over twenty-four million views. A Short of just six seconds. It also has over one thousand comments.",
+      "texto": "Bronze medal, and the first creator with a confirmed African country on this list: from Egypt, Nuur Maged, with a video posted six days ago. A Short of just six seconds. Six seconds, and more than twenty-four million views, plus more than one thousand comments.",
       "capitulo": "The podium"
     },
     {
@@ -168,7 +168,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, Construido, with a video posted two days ago. Over thirty-two million views. And get this: it's a channel with about one hundred and fifty thousand subscribers, playing in the big leagues this week. It got there in just two days."
+      "texto": "Silver medal. Construido, with a video posted only two days ago. More than thirty-two million views in forty-eight hours, from a channel of about one hundred and fifty thousand subscribers. Two days. That is all it needed. And yet, it was not enough for gold."
     },
     {
       "id": "v01",
@@ -176,7 +176,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most viewed, OOWZA, with “House Cat vs Tiger: Ultimate Bite Test!”. Over thirty-four million views. It was the fastest-growing video on this list: about four hundred and seventy thousand views per hour. And get this: it's a channel with about thirty-six thousand subscribers, playing in the big leagues this week."
+      "texto": "Drum roll, please. Number one most viewed in Africa this week: OOWZA, with “House Cat vs Tiger: Ultimate Bite Test!”. More than thirty-four million views. It was the fastest-growing video on the list, with about four hundred and seventy thousand views every hour. And the channel behind it has only about thirty-six thousand subscribers. The smallest channel on the podium, taking the biggest prize."
     },
     {
       "id": "c10",
@@ -184,7 +184,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. Number ten, More Techy, with “Would you rather christmas tower in roblox...”. Over three thousand comments. It also has over four hundred and twenty-four thousand views.",
+      "texto": "Now we change the scoreboard. Views tell you who watched. Comments tell you who could not stay silent. These are the ten most commented videos. Number ten, More Techy, with “Would you rather christmas tower in roblox”. More than three thousand comments on more than four hundred and twenty-four thousand views.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -193,7 +193,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number nine, ChocolatAndVanillah, with a video posted four days ago. Over four thousand comments. It also has over four hundred and eighty-seven thousand views."
+      "texto": "Number nine, ChocolatAndVanillah, with a video posted four days ago. More than four thousand comments and more than four hundred and eighty-seven thousand views."
     },
     {
       "id": "c08",
@@ -201,7 +201,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number eight, MAPPA CHANNEL, with a video posted six days ago. Over nine thousand comments. It also has over thirteen million views."
+      "texto": "Number eight, and here it is again: MAPPA CHANNEL. More than nine thousand comments on more than thirteen million views. Second list, second appearance."
     },
     {
       "id": "c07",
@@ -209,7 +209,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number seven, Portal Hype, with “Cars vs Giant Triple Axe Van Magic Portal Trap BeamNG Drive”. Over ten thousand comments. It has the best engagement rate on this list: nine out of every hundred viewers liked or commented. And get this: it's a channel with about seven thousand, nine hundred subscribers, playing in the big leagues this week."
+      "texto": "At number seven, Portal Hype, with “Cars vs Giant Triple Axe Van Magic Portal Trap BeamNG Drive”. More than ten thousand comments, and the best engagement on this list: nine out of every hundred viewers liked or commented. The channel has about seven thousand, nine hundred subscribers."
     },
     {
       "id": "c06",
@@ -217,7 +217,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number six, JudeLow, with “Ruining a youtuber SMP with an AI Data Center”. Over ten thousand comments. A video over thirty-eight minutes long, and people still stayed to watch. It also has over three point eight million views."
+      "texto": "Number six, JudeLow, with “Ruining a youtuber SMP with an AI Data Center”. More than ten thousand comments on a video over thirty-eight minutes long. More than three point eight million views."
     },
     {
       "id": "c05",
@@ -225,7 +225,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number five, Ferosa, with “I Heard AI Is Learning From Our Videos So I Made This”. Over thirteen thousand comments. And get this: it's a channel with about six thousand, six hundred subscribers, playing in the big leagues this week. It got there in just two days."
+      "texto": "Number five, Ferosa, with “I Heard AI Is Learning From Our Videos So I Made This”. More than thirteen thousand comments in just two days, from a channel of about six thousand, six hundred subscribers."
     },
     {
       "id": "c04",
@@ -233,7 +233,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number four, Travis Scott, with “Travis Scott - Burn This Shit Down from GTAVI: The Album”. Over nineteen thousand comments. It also has over nine point three million views."
+      "texto": "Number four, Travis Scott, with a track from GTA Six: The Album. More than nineteen thousand comments and more than nine point three million views. One step away from the podium."
     },
     {
       "id": "c03",
@@ -241,7 +241,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, CrimeScope, with “Gangster Thought He Could Leave McDonald's Without Paying”. Over nineteen thousand comments. It was the fastest-growing video on this list: about one hundred and fifty thousand views per hour. And get this: it's a channel with about seventy-two thousand subscribers, playing in the big leagues this week."
+      "texto": "Bronze medal for conversation, and here comes that name we told you to remember: CrimeScope, with “Gangster Thought He Could Leave McDonald's Without Paying”. More than nineteen thousand comments, and on this list it was the fastest-growing video, at about one hundred and fifty thousand views per hour."
     },
     {
       "id": "c02",
@@ -249,7 +249,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Team Cherry, with “Hollow Knight: Silksong - Steelslayer Teaser”. Over twenty-one thousand comments. A Short of just forty-eight seconds. It also has over five point four million views."
+      "texto": "Silver medal: Team Cherry, with “Hollow Knight: Silksong - Steelslayer Teaser”. A Short of forty-eight seconds that sparked more than twenty-one thousand comments, with more than five point four million views. Silver is impressive. But the gold medal is in another league entirely."
     },
     {
       "id": "c01",
@@ -257,7 +257,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And finally, number one most commented, HeartTouch Edits, with “Grandma Celebrated Her Birthday Alone”. Over seventy-nine thousand comments. And get this: it's a channel with about one hundred and thirty thousand subscribers, playing in the big leagues this week. A Short of just thirty-one seconds."
+      "texto": "And the number one most commented video in Africa: HeartTouch Edits, with “Grandma Celebrated Her Birthday Alone”. More than seventy-nine thousand comments. That is almost four times the silver medal. A Short of just thirty-one seconds, from a channel of about one hundred and thirty thousand subscribers."
     },
     {
       "id": "l10",
@@ -265,7 +265,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. Coming in at number ten, CrimeScope, with “Gangster Thought He Could Leave McDonald's Without Paying”. Over two hundred and seventy-two thousand likes. And get this: it's a channel with about seventy-two thousand subscribers, playing in the big leagues this week. A Short of just thirty-nine seconds.",
+      "texto": "And the final list, the one that measures pure approval: the ten most liked videos. At number ten, CrimeScope, for the third time today, with “Gangster Thought He Could Leave McDonald's Without Paying”. More than two hundred and seventy-two thousand likes. Three lists, three appearances.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -274,7 +274,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number nine, from Algeria, Until It's Made, with “Building a Typewriter From One Backwards Letter”. Over three hundred and nine thousand likes. And get this: it's a channel with about forty-four thousand subscribers, playing in the big leagues this week. It also has over seven point two million views."
+      "texto": "Number nine, from Algeria, Until It's Made, with “Building a Typewriter From One Backwards Letter”. More than three hundred and nine thousand likes and more than seven point two million views, from a channel of about forty-four thousand subscribers. Africa, represented on this list."
     },
     {
       "id": "l08",
@@ -282,7 +282,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number eight, Team Cherry, with “Hollow Knight: Silksong - Steelslayer Teaser”. Over three hundred and ten thousand likes. A Short of just forty-eight seconds. It also has over five point four million views."
+      "texto": "Number eight, Team Cherry, with “Hollow Knight: Silksong - Steelslayer Teaser”. More than three hundred and ten thousand likes. Silver in comments, and here again."
     },
     {
       "id": "l07",
@@ -290,7 +290,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number seven, MAPPA CHANNEL, with a video posted six days ago. Over three hundred and twenty-seven thousand likes. It also has over thirteen million views."
+      "texto": "Number seven, MAPPA CHANNEL, completing its hat trick: one video, three lists. More than three hundred and twenty-seven thousand likes."
     },
     {
       "id": "l06",
@@ -298,7 +298,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number six, Ferosa, with “I Heard AI Is Learning From Our Videos So I Made This”. Over three hundred and sixty-eight thousand likes. And get this: it's a channel with about six thousand, six hundred subscribers, playing in the big leagues this week. It got there in just two days."
+      "texto": "Number six, Ferosa, with “I Heard AI Is Learning From Our Videos So I Made This”. More than three hundred and sixty-eight thousand likes in two days, from a channel of about six thousand, six hundred subscribers."
     },
     {
       "id": "l05",
@@ -306,7 +306,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number five, 1Cell1Life, with a video posted five days ago. Over three hundred and seventy-two thousand likes. It also has over nine million views."
+      "texto": "Number five, 1Cell1Life, with a video posted five days ago. More than three hundred and seventy-two thousand likes and more than nine million views."
     },
     {
       "id": "l04",
@@ -314,7 +314,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number four, HeartTouch Edits, with “Grandma Celebrated Her Birthday Alone”. Over four hundred and fourteen thousand likes. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. And get this: it's a channel with about one hundred and thirty thousand subscribers, playing in the big leagues this week."
+      "texto": "Number four, HeartTouch Edits, with “Grandma Celebrated Her Birthday Alone”. The champion of comments also collects more than four hundred and fourteen thousand likes, with the best engagement on this list: six out of every hundred viewers liked or commented."
     },
     {
       "id": "l03",
@@ -322,7 +322,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Travis Scott, with “Travis Scott - Burn This Shit Down from GTAVI: The Album”. Over four hundred and twenty-three thousand likes. It also has over nine point three million views."
+      "texto": "Bronze medal, Travis Scott, with that track from GTA Six: The Album. More than four hundred and twenty-three thousand likes."
     },
     {
       "id": "l02",
@@ -330,7 +330,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, The Universe Disagrees, with “How Do You Pump Water Automatically Without Electricity?”. Over five hundred and twenty-four thousand likes. And get this: it's a channel with about fifty-five thousand subscribers, playing in the big leagues this week. It also has over sixteen million views."
+      "texto": "Silver medal, The Universe Disagrees, with “How Do You Pump Water Automatically Without Electricity?”. More than five hundred and twenty-four thousand likes and more than sixteen million views. Remarkable. But one video went even higher."
     },
     {
       "id": "l01",
@@ -338,13 +338,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most liked, Construido, with a video posted two days ago. Over six hundred and twenty-five thousand likes. It was the fastest-growing video on this list: about four hundred and fifty thousand views per hour. And get this: it's a channel with about one hundred and fifty thousand subscribers, playing in the big leagues this week."
+      "texto": "And here it is. Number one most liked in Africa: Construido, with the video posted just two days ago. More than six hundred and twenty-five thousand likes, at a pace of about four hundred and fifty thousand views per hour. Silver in views, but gold in the hearts of the audience. A channel of about one hundred and fifty thousand subscribers closes the countdown on top."
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And the world tour isn't over. Next stop: Europe. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Africa every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "And that was Top 10 Social Media, Africa edition. But the world tour isn't over. Next stop: Europe. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description, so go support the creators. Subscribe and hit the bell, so you are the first to know the winners in Africa every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. One more question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ Europe"
