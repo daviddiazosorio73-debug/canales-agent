@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-27T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What is a block in a blockchain? Explained in 30 seconds #shorts",
+        "description": "In short: A block is a package of transactions; each block includes the hash of the previous one, which is why they form a chain that is difficult to alter, according to Nakamoto's paper. What is a block in a blockchain? Explained in 30 seconds 📚 Official sources:\n• Satoshi Nakamoto, “Bitcoin: A Peer-to-Peer Electronic Cash System” (copy at MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "O que é um bloco em uma blockchain? Explicado em 30 segundos #shorts",
+        "description": "Resumindo: Um bloco é um pacote de transações; cada bloco inclui o hash do anterior, por isso formam uma cadeia difícil de alterar, segundo o documento de Nakamoto. O que é um bloco em um blockchain? Explicado em 30 segundos 📚 Fontes oficiais:\n• Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (Cópia no MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Conteúdo educacional; não é aconselhamento financeiro ou jurídico. Narração com voz sintética. BRYCTO · Criptomoeda com respaldo legal e sem subterfúgios."
+      },
+      "ar": {
+        "title": "ما المقصود بالكتلة في قاعدة البيانات التسلسلية؟ شرح في 30 ثانية #shorts",
+        "description": "باختصار: الكتلة عبارة عن حزمة من المعاملات؛ تتضمن كل كتلة تجزئة الكتلة السابقة، ولهذا السبب تشكل سلسلة يصعب تغييرها، وفقًا لوثيقة ناكاموتو. ما هي الكتلة في قاعدة البيانات المتسلسلة؟ شرح في 30 ثانية 📚 المصادر الرسمية:\n• ساتوشي ناكاموتو، \"البيتكوين: نظام نقدي إلكتروني من نظير إلى نظير\" (نسخة في معهد ماساتشوستس للتكنولوجيا): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf محتوى تعليمي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · عملة مشفرة قانونية وخالية من الغموض."
+      },
+      "zh-Hans": {
+        "title": "区块链中的区块是什么？30 秒快速讲解 #shorts",
+        "description": "简而言之：区块是一组交易；根据中本聪的论文，每个区块都包含前一个区块的哈希值，因此它们形成了一条难以篡改的链。区块链中的区块是什么？30 秒快速讲解 📚 官方资料来源：\n• 中本聪，《比特币：一种点对点的电子现金系统》 （麻省理工学院副本）： https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "블록체인에서 블록이란 무엇인가요? 30초 만에 설명하기 #shorts",
+        "description": "요약: 블록은 트랜잭션의 묶음입니다. 각 블록에는 이전 블록의 해시가 포함되어 있으므로 나카모토의 문서에 따르면 블록들은 변경하기 어려운 체인을 형성합니다. 블록체인에서 블록이란 무엇인가요? 30초 만에 설명 📚 공식 출처:\n• 사토시 나카모토, '비트코인: P2P 전자 화폐 시스템' (MIT 사본): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 교육 콘텐츠이며, 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률을 준수하고 투명한 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "glowing cubes connected chain"
-      }
+      },
+      "texto_en": "Why is it called a blockchain?",
+      "texto_pt": "Por que se chama blockchain?",
+      "texto_ar": "لماذا تسمى سلسلة الكتل؟",
+      "texto_zh": "为什么叫区块链？",
+      "texto_ko": "왜 블록체인이라고 부를까요?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "chain links close up macro"
-      }
+      },
+      "texto_en": "According to the original Bitcoin white paper, each node gathers new transactions into a block. That block receives a digital summary, a hash, and the next block includes the hash of the previous one. This is how they are linked, like links in a chain. If someone changes an old transaction, its hash changes and all the links that come after it are broken. That's why it's called a blockchain: each page depends on the one before it. Save this video, share it with those who are just starting out, and follow us: Every day, we answer a question using official and verifiable sources. Educational content; not financial or legal advice.",
+      "texto_pt": "De acordo com o documento original do Bitcoin, cada nó reúne as novas transações em um bloco. Esse bloco recebe um resumo digital, um hash, e o bloco seguinte inclui o hash do anterior. Assim, eles ficam conectados, como elos. Se alguém alterar uma transação antiga, isso altera o seu hash e quebra todos os elos que vêm depois. É por isso que se chama blockchain (cadeia de blocos): cada página depende da anterior. Salve este vídeo, compartilhe-o com quem está começando agora e siga a gente: todos os dias respondemos a uma pergunta com fontes oficiais e verificáveis. Conteúdo educativo; não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "وفقًا للوثيقة الأصلية لبيتكوين، تجمع كل عقدة المعاملات الجديدة في كتلة واحدة. تتلقى هذه الكتلة ملخصًا رقميًا، وهو تجزئة، وتتضمن الكتلة التالية تجزئة الكتلة السابقة. وهكذا يتم ربطهما معًا، مثل الحلقات. إذا قام شخص ما بتغيير معاملة قديمة، فإنه يغير تجزئتها ويكسر جميع الروابط التي تليها. لهذا السبب تُسمى سلسلة الكتل: تعتمد كل صفحة على الصفحة السابقة. احفظ هذا الفيديو، وشاركه مع من بدأ للتو واتبعنا: كل يوم نجيب على سؤال باستخدام مصادر رسمية ويمكن التحقق منها. محتوى تثقيفي؛ ليس استشارة مالية أو قانونية.",
+      "texto_zh": "根据比特币的原始白皮书，每个节点将新交易汇集到一个区块中。该区块会得到一个数字摘要，即哈希值，而下一个区块则包含上一个区块的哈希值。这样，它们就像链条的环节一样相互连接。如果有人更改了旧的交易，其哈希值也会随之改变，从而破坏了其后的所有区块链接。这就是为什么它被称为区块链：每一页都依赖于上一页。 请保存此视频，与新手分享并关注我们：我们每天都会根据官方和可核实的来源回答一个问题。教育内容；非金融或法律建议。",
+      "texto_ko": "비트코인 원문에 따르면 각 노드는 새로운 거래를 하나의 블록으로 모읍니다. 이 블록은 디지털 요약인 해시를 받고, 다음 블록은 이전 블록의 해시를 포함합니다. 이렇게 블록들은 고리처럼 연결됩니다. 누군가가 이전 거래를 변경하면 해당 거래의 해시가 변경되고 그 이후의 모든 연결 고리가 끊어집니다. 그래서 이를 블록체인이라고 합니다. 각 페이지가 이전 페이지에 의존하기 때문입니다. 이 동영상을 저장하고, 이제 막 시작하는 사람들과 공유하고, 저희를 팔로우하세요. 저희는 매일 공식적이고 검증 가능한 출처를 통해 한 가지 질문에 답변합니다. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
