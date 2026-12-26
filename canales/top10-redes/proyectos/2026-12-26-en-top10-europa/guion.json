@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-27T05:00:00Z",
   "siguiente_parada": "the Americas",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-27T00:48:50Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -79,7 +79,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Europe, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over four hundred and twenty-five million views. But only one took number one. Welcome to Top 10 Social Media, Europe edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Good morning, Europe. Thirty videos, one week, and more than four hundred and twenty-five million views between them. A craft channel with seventy thousand subscribers took on giants. A game studio drowned in comments. And one couple's surprise left an entire continent watching. But only one video takes number one, and we won't tell you which until the very end. This is Top 10 Social Media, Europe edition, week fifty-two. Three lists tonight: the most viewed, the most commented and the most liked videos of the week. Stay with us.",
       "tarjeta": {
         "titulo": "TOP 10 · EUROPE",
         "sub": "Week 52"
@@ -89,7 +89,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Europe. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, the rules, quick and clear. Only videos posted in the last seven days that trended in Europe. One video per creator on each list. Music and news have their own space. Every number comes straight from the official YouTube API, and the weekly cut is every Saturday at eleven fifty-nine at night, local time on each continent. Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -101,7 +101,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. At number ten, from United Kingdom, Futcrunch, with “Can I Find Mr Beast?”. Over ten million views. A Short of just forty-one seconds. It also has two hundred and seventy-nine comments.",
+      "texto": "We open with the ten most viewed videos of the week. At number ten, from the United Kingdom, Futcrunch, with “Can I Find Mr Beast?”. A Short of just forty-one seconds, and more than ten million views.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -110,7 +110,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number nine, from Germany, 5 Minuten Tricks SPIEL, with a video posted five days ago. Over ten million views. It also has eight hundred and thirty-three comments."
+      "texto": "Number nine comes from Germany. 5 Minuten Tricks SPIEL, with a video posted five days ago. More than ten million views and over eight hundred comments."
     },
     {
       "id": "v08",
@@ -118,7 +118,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number eight, Седьмой Слой, with a video posted six days ago. Over eleven million views. And get this: it's a channel with about twenty-nine thousand subscribers, playing in the big leagues this week. It also has over one thousand comments."
+      "texto": "At number eight, a true underdog: Седьмой Слой, a channel with about twenty-nine thousand subscribers. Its video, posted six days ago, crossed eleven million views. Small channel, big league."
     },
     {
       "id": "v07",
@@ -126,7 +126,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Next up, number seven, SEEDPIT Official, with “Kevin said wait here part 1”. Over twelve million views. A Short of just fifty-nine seconds. It also has over one thousand comments."
+      "texto": "Number seven, SEEDPIT Official, with “Kevin said wait here, part one”. Fifty-nine seconds long, more than twelve million views, and over one thousand comments. And we're only getting warmed up."
     },
     {
       "id": "v06",
@@ -134,7 +134,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number six, from Italy, Lionfield, with “Italians review authentic lasagna”. Over twelve million views. It has the best engagement rate on this list: five out of every hundred viewers liked or commented. It also has over two thousand comments."
+      "texto": "At number six, from Italy, Lionfield, with “Italians review authentic lasagna”. More than twelve million views, and the best engagement on this list: five out of every hundred viewers liked or commented. Remember that name. You may hear it again tonight."
     },
     {
       "id": "v05",
@@ -142,7 +142,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Coming in at number five, MAPPA CHANNEL, with a video posted six days ago. Over thirteen million views. It also has over nine thousand comments."
+      "texto": "Number five, MAPPA CHANNEL, with a trailer posted six days ago. More than thirteen million views and over nine thousand comments. The fans showed up in force."
     },
     {
       "id": "v04",
@@ -150,7 +150,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number four, The Universe Disagrees, with “How Do You Pump Water Automatically Without Electricity?”. Over sixteen million views. And get this: it's a channel with about fifty-five thousand subscribers, playing in the big leagues this week. It also has over two thousand comments."
+      "texto": "Number four, and the numbers jump. The Universe Disagrees, with “How Do You Pump Water Automatically Without Electricity?”. A channel of about fifty-five thousand subscribers, now past sixteen million views. Just three videos left between us and the top of this list."
     },
     {
       "id": "v03",
@@ -158,7 +158,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Craftsters, with “I Turned a Cheap Iron Man Into Doctor Doom!”. Over twenty-nine million views. And get this: it's a channel with about seventy thousand subscribers, playing in the big leagues this week. It also has over three thousand comments.",
+      "texto": "Now, the podium. Bronze medal: Craftsters, with “I Turned a Cheap Iron Man Into Doctor Doom!”. A channel of about seventy thousand subscribers, and a video with more than twenty-nine million views. Over three thousand comments, too.",
       "capitulo": "The podium"
     },
     {
@@ -167,7 +167,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, Construido, with a video posted three days ago. Over thirty-two million views. It was the fastest-growing video on this list: about four hundred and forty thousand views per hour. And get this: it's a channel with about one hundred and sixty thousand subscribers, playing in the big leagues this week."
+      "texto": "Silver medal goes to Construido, with a video posted only three days ago. More than thirty-two million views, and the fastest climb on this list: about four hundred and forty thousand views every hour. All from a channel of about one hundred and sixty thousand subscribers. So who could possibly beat that?"
     },
     {
       "id": "v01",
@@ -175,7 +175,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "And finally, number one most viewed, from United Kingdom, Yinrun's World, with “His face when I revealed it”. Over thirty-five million views. It also has over two thousand comments."
+      "texto": "Here it is. Number one most viewed in Europe this week, from the United Kingdom: Yinrun's World, with “His face when I revealed it”. More than thirty-five million views, and over two thousand comments. That is the most watched video on the continent."
     },
     {
       "id": "c10",
@@ -183,7 +183,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. Coming in at number ten, Jazzghost, with a video posted three days ago. Over four thousand comments. A video over thirty-eight minutes long, and people still stayed to watch. It also has over three point three million views.",
+      "texto": "Now let's switch from watching to talking: the ten most commented videos. At number ten, Jazzghost, with a video posted three days ago. More than four thousand comments, on a video over thirty-eight minutes long. People stayed, and they talked. It also passed three point three million views.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -192,7 +192,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number nine, from United Kingdom, MoreSidemen, with “Sidemen among us doomsday”. Over four thousand comments. A video over ninety-one minutes long, and people still stayed to watch. It also has over three point nine million views."
+      "texto": "Number nine, from the United Kingdom, MoreSidemen, with “Sidemen among us doomsday”. Over ninety-one minutes long, and still more than four thousand comments and three point nine million views."
     },
     {
       "id": "c08",
@@ -200,7 +200,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number eight, penguinz0, with “I Can't Stop Playing This”. Over five thousand comments. A video over twenty-seven minutes long, and people still stayed to watch. It got there in just one day."
+      "texto": "At number eight, penguinz0, with “I Can't Stop Playing This”. More than five thousand comments, and it got there in just one day."
     },
     {
       "id": "c07",
@@ -208,7 +208,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number seven, Mammootty Kampany, with a video posted two days ago. Over five thousand comments. It got there in just two days. It also has over two point six million views."
+      "texto": "Number seven, Mammootty Kampany, with a video posted two days ago. More than five thousand comments in just two days, and over two point six million views."
     },
     {
       "id": "c06",
@@ -216,7 +216,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number six, Abhupfilms, with “How Nature Built the Ultimate Jackhammer Bird”. Over five thousand comments. And get this: it's a channel with about twenty-nine thousand subscribers, playing in the big leagues this week. It also has over nine million views."
+      "texto": "Number six, Abhupfilms, with “How Nature Built the Ultimate Jackhammer Bird”. A channel of about twenty-nine thousand subscribers, with more than five thousand comments and over nine million views."
     },
     {
       "id": "c05",
@@ -224,7 +224,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number five, MAPPA CHANNEL, with a video posted six days ago. Over nine thousand comments. It also has over thirteen million views."
+      "texto": "At number five, a familiar face: MAPPA CHANNEL again. More than nine thousand comments on that trailer posted six days ago."
     },
     {
       "id": "c04",
@@ -232,7 +232,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number four, JudeLow, with “Ruining a youtuber SMP with an AI Data Center”. Over eleven thousand comments. A video over thirty-eight minutes long, and people still stayed to watch. It also has over three point nine million views."
+      "texto": "Number four, JudeLow, with “Ruining a youtuber SMP with an AI Data Center”. More than eleven thousand comments on a video over thirty-eight minutes long. Now the podium, and the gaps get huge."
     },
     {
       "id": "c03",
@@ -240,7 +240,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Travis Scott, with “Travis Scott - Burn This Shit Down from GTAVI: The Album”. Over nineteen thousand comments. It also has over nine point four million views."
+      "texto": "Bronze medal: Travis Scott, with a track from the album for GTA Six. More than nineteen thousand comments, and over nine point four million views."
     },
     {
       "id": "c02",
@@ -248,7 +248,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Team Cherry, with “Hollow Knight: Silksong - Steelslayer Teaser”. Over twenty-one thousand comments. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. A Short of just forty-eight seconds."
+      "texto": "Silver medal: Team Cherry, with the Steelslayer teaser for Hollow Knight: Silksong. Just forty-eight seconds, and more than twenty-one thousand comments. The best engagement on this list: six out of every hundred viewers liked or commented. Twenty-one thousand sounds like a lot. Wait for number one."
     },
     {
       "id": "c01",
@@ -256,7 +256,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most commented, from Finland, Brawl Stars, with “A free brawl pass plus for everyone!”. Over sixty-seven thousand comments. It was the fastest-growing video on this list: about four hundred and seventy thousand views per hour. It got there in just one day."
+      "texto": "Number one most commented, from Finland: Brawl Stars, with “A free brawl pass plus for everyone!”. More than sixty-seven thousand comments, in just one day. Three times the silver medal. And the fastest-growing video on this list, at about four hundred and seventy thousand views per hour."
     },
     {
       "id": "l10",
@@ -264,7 +264,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. At number ten, MAPPA CHANNEL, with a video posted six days ago. Over three hundred and twenty-seven thousand likes. It also has over thirteen million views.",
+      "texto": "And now the final list, the one that measures love: the ten most liked videos of the week. At number ten, MAPPA CHANNEL completes the hat trick, on all three lists, with more than three hundred and twenty-seven thousand likes.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -273,7 +273,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number nine, from Germany, Kibo Animates, with “Never Skip Bath Time for a Baby Tortoise”. Over three hundred and forty thousand likes. And get this: it's a channel with about forty-five thousand subscribers, playing in the big leagues this week. It also has over eight point four million views."
+      "texto": "Number nine, from Germany, Kibo Animates, with “Never Skip Bath Time for a Baby Tortoise”. A channel of about forty-five thousand subscribers, with more than three hundred and forty thousand likes and over eight point four million views."
     },
     {
       "id": "l08",
@@ -281,7 +281,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number eight, 1Cell1Life, with a video posted five days ago. Over three hundred and seventy-four thousand likes. It also has over nine million views."
+      "texto": "At number eight, 1Cell1Life, with a video posted five days ago. More than three hundred and seventy-four thousand likes and over nine million views."
     },
     {
       "id": "l07",
@@ -289,7 +289,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number seven, Abhupfilms, with “How Nature Built the Ultimate Jackhammer Bird”. Over three hundred and ninety-seven thousand likes. And get this: it's a channel with about twenty-nine thousand subscribers, playing in the big leagues this week. It also has over nine million views."
+      "texto": "Number seven, Abhupfilms and its jackhammer bird, back again. More than three hundred and ninety-seven thousand likes."
     },
     {
       "id": "l06",
@@ -297,7 +297,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number six, Travis Scott, with “Travis Scott - Burn This Shit Down from GTAVI: The Album”. Over four hundred and twenty-five thousand likes. It also has over nine point four million views."
+      "texto": "Number six, Travis Scott, with that GTA Six album track. More than four hundred and twenty-five thousand likes."
     },
     {
       "id": "l05",
@@ -305,7 +305,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number five, The Universe Disagrees, with “How Do You Pump Water Automatically Without Electricity?”. Over five hundred and twenty-eight thousand likes. And get this: it's a channel with about fifty-five thousand subscribers, playing in the big leagues this week. It also has over sixteen million views."
+      "texto": "Number five, The Universe Disagrees, with its water pump without electricity. More than five hundred and twenty-eight thousand likes, from a channel of about fifty-five thousand subscribers."
     },
     {
       "id": "l04",
@@ -313,7 +313,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number four, Craftsters, with “I Turned a Cheap Iron Man Into Doctor Doom!”. Over five hundred and thirty thousand likes. And get this: it's a channel with about seventy thousand subscribers, playing in the big leagues this week. It also has over twenty-nine million views."
+      "texto": "Number four, Craftsters, with that Iron Man turned into Doctor Doom. More than five hundred and thirty thousand likes. The podium is next, and it's tight."
     },
     {
       "id": "l03",
@@ -321,7 +321,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Construido, with a video posted three days ago. Over six hundred and thirty thousand likes. It was the fastest-growing video on this list: about four hundred and forty thousand views per hour. And get this: it's a channel with about one hundred and sixty thousand subscribers, playing in the big leagues this week."
+      "texto": "Bronze medal: Construido, with its video posted three days ago. More than six hundred and thirty thousand likes."
     },
     {
       "id": "l02",
@@ -329,7 +329,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, from Italy, Lionfield, with “Italians review authentic lasagna”. Over seven hundred and eight thousand likes. It has the best engagement rate on this list: five out of every hundred viewers liked or commented. It also has over twelve million views."
+      "texto": "Silver medal: remember that name from earlier? From Italy, Lionfield, with “Italians review authentic lasagna”. More than seven hundred and eight thousand likes. Only one video got more."
     },
     {
       "id": "l01",
@@ -337,13 +337,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most liked, from United Kingdom, Yinrun's World, with “His face when I revealed it”. Over seven hundred and ninety-three thousand likes. It also has over thirty-five million views."
+      "texto": "Drum roll, please. Number one most liked in Europe this week, from the United Kingdom: Yinrun's World, with “His face when I revealed it”. More than seven hundred and ninety-three thousand likes. Most viewed and most liked: a double crown for Europe."
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And the world tour isn't over. Next stop: the Americas. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Europe every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "And the world tour isn't over. Next stop: the Americas. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Europe every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. One more question: do you want a real award for the Top 10 winners? If you do, comment the hashtag Premios Top 10 RS, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show. See you next Sunday. #Top10RS",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ the Americas"
