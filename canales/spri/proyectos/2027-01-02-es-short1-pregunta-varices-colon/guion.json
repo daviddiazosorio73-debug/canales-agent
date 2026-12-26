@@ -46,6 +46,18 @@
       "pt": {
         "title": "Pode haver varizes no cólon? A resposta curta #shorts",
         "description": "Sim: na cirrose podem se formar varizes fora do esôfago e do estômago (varizes ectópicas), até no cólon, embora sejam raras; Liu e colaboradores (CVIR Endovasc 2020) citam uma pesquisa japonesa com 173 casos em cinco anos, só 6 no cólon.\n\n📚 Fontes (PubMed):\n• Liu C, Srinivasan S, Babu SB, Chung R. Balloon-occluded retrograde transvenous obliteration of colonic varices: a case report. CVIR Endovasc. 2020;3(1):17. Licença CC BY 4.0. https://pubmed.ncbi.nlm.nih.gov/32173771/ · https://doi.org/10.1186/s42155-020-00108-3\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "هل يمكن أن توجد دوالي في القولون؟ الإجابة المختصرة #shorts",
+        "description": "سؤال المريض: هل يمكن أن توجد دوالي في القولون؟ باختصار: نعم: في حالة تليف الكبد، يمكن أن تتشكل الدوالي خارج المريء والمعدة (الدوالي خارج موضعها الطبيعي)، حتى في القولون، على الرغم من أنها نادرة؛ ويستشهد ليو وزملاؤه (CVIR Endovasc 2020) بدراسة استقصائية يابانية شملت 173 حالة خلال خمس سنوات، وكانت 6 حالات فقط في القولون. 📚 المصادر (PubMed):\n• ليو سي، سرينيفاسان إس، بابو إس بي، تشونغ آر. إزالة دوالي القولون بالانسداد الرجعي عبر الوريد بالبالون: تقرير حالة. CVIR Endovasc. 2020؛3(1):17. ترخيص المشاع الإبداعي 4.0. https://pubmed.ncbi.nlm.nih.gov/32173771/ · https://doi.org/10.1186/s42155-020-00108-3 محتوى تعليمي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "结肠中会出现静脉曲张吗？简短的答案 #shorts",
+        "description": "患者提问：结肠中会出现静脉曲张吗？简而言之：是的，在肝硬化中，静脉曲张可能形成在食管和胃以外（异位静脉曲张），甚至在结肠中，尽管这种情况很少见；Liu 及其同事（CVIR Endovasc 2020）引用了一项日本调查，该调查在五年内记录了 173 例病例，其中只有 6 例发生在结肠中。📚 参考资料（PubMed）：\n• 刘C、斯里尼瓦桑S、巴布SB、钟R。 结肠静脉曲张的球囊阻断逆行经静脉闭塞术：一例病例报告。《CVIR Endovasc.》2020年；3(1)：17。CC BY 4.0 许可。https://pubmed.ncbi.nlm.nih.gov/32173771/ · https://doi.org/10.1186/s42155-020-00108-3 教育性内容；不能替代医疗咨询。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "대장에 정맥류가 있을 수 있나요? 간단한 답변 #shorts",
+        "description": "환자의 질문: 대장에 정맥류가 있을 수 있나요? 요약: 예. 간경변증에서는 식도와 위(이소성 정맥류) 이외에도 대장에도 정맥류가 생길 수 있지만, 드문 경우입니다. Liu와 공동 연구자들(CVIR Endovasc 2020)은 5년 동안 173건의 사례가 있었던 일본의 한 설문조사를 인용했는데, 그중 대장에 발생한 경우는 6건에 불과했습니다. 📚 출처(PubMed):\n• 리우 C, 스리니바산 S, 바부 SB, 청 R. 풍선 폐색 역행성 정맥내 결장 정맥류 폐쇄술: 증례 보고. CVIR Endovasc. 2020;3(1):17. CC BY 4.0 라이선스. https://pubmed.ncbi.nlm.nih.gov/32173771/ · https://doi.org/10.1186/s42155-020-00108-3 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 인공 음성 내레이션."
       }
     }
   },
@@ -60,7 +72,10 @@
       },
       "texto": "Tengo cirrosis. ¿Las várices solo salen en el esófago, o pueden salir en el colon?",
       "texto_en": "I have cirrhosis. Do varices only appear in the esophagus, or can they appear in the colon?",
-      "texto_pt": "Tenho cirrose. As varizes só aparecem no esôfago, ou podem aparecer no cólon?"
+      "texto_pt": "Tenho cirrose. As varizes só aparecem no esôfago, ou podem aparecer no cólon?",
+      "texto_ar": "أعاني من تليف الكبد. هل تظهر الدوالي فقط في المريء، أم يمكن أن تظهر في القولون؟",
+      "texto_zh": "我患有肝硬化。静脉曲张只会出现在食管中，还是也可能出现在结肠中？",
+      "texto_ko": "저는 간경변증이 있습니다. 정맥류는 식도에만 생기나요, 아니면 대장에도 생길 수 있나요?"
     },
     {
       "id": "mensaje",
@@ -71,7 +86,10 @@
       },
       "texto": "Respuesta corta: sí pueden, aunque es raro. En la cirrosis, la presión alta en la vena porta abre caminos alternativos para la sangre. Casi siempre son el esófago y el estómago, pero también pueden aparecer en el duodeno, el intestino, el colon o el recto: se llaman várices ectópicas. Liu y colaboradores citan una encuesta de Japón con ciento setenta y tres casos en cinco años; solo seis estaban en el colon. Si tienes cirrosis y sangras por el recto, es una emergencia: acude de inmediato. Consulta a tu médico.",
       "texto_en": "Short answer: yes they can, although it is rare. In cirrhosis, high pressure in the portal vein opens alternative routes for blood. Almost always these are the esophagus and stomach, but they can also appear in the duodenum, intestine, colon or rectum: they are called ectopic varices. Liu and colleagues cite a survey from Japan with one hundred seventy-three cases over five years; only six were in the colon. If you have cirrhosis and bleed from the rectum, it is an emergency: seek care immediately. Consult your doctor.",
-      "texto_pt": "Resposta curta: sim, podem, embora seja raro. Na cirrose, a pressão alta na veia porta abre caminhos alternativos para o sangue. Quase sempre são o esôfago e o estômago, mas também podem aparecer no duodeno, no intestino, no cólon ou no reto: chamam-se varizes ectópicas. Liu e colaboradores citam uma pesquisa do Japão com cento e setenta e três casos em cinco anos; só seis estavam no cólon. Se você tem cirrose e sangra pelo reto, é uma emergência: procure atendimento imediato. Consulte o seu médico."
+      "texto_pt": "Resposta curta: sim, podem, embora seja raro. Na cirrose, a pressão alta na veia porta abre caminhos alternativos para o sangue. Quase sempre são o esôfago e o estômago, mas também podem aparecer no duodeno, no intestino, no cólon ou no reto: chamam-se varizes ectópicas. Liu e colaboradores citam uma pesquisa do Japão com cento e setenta e três casos em cinco anos; só seis estavam no cólon. Se você tem cirrose e sangra pelo reto, é uma emergência: procure atendimento imediato. Consulte o seu médico.",
+      "texto_ar": "الإجابة المختصرة: نعم، يمكن ذلك، على الرغم من أنه أمر نادر الحدوث. في تليف الكبد، يؤدي ارتفاع الضغط في الوريد البابي إلى فتح مسارات بديلة لتدفق الدم. عادة ما تكون في المريء والمعدة، ولكن يمكن أن تظهر أيضًا في الاثني عشر أو الأمعاء أو القولون أو المستقيم: وتسمى الدوالي خارج الرحم. يستشهد ليو وزملاؤه بدراسة استقصائية من اليابان شملت مائة وثلاثة وسبعين حالة خلال خمس سنوات؛ وكانت ست حالات فقط في القولون. إذا كنت تعاني من تليف الكبد ونزيف من المستقيم، فهذه حالة طارئة: اذهب على الفور. استشر طبيبك.",
+      "texto_zh": "简短的回答是：可以，但这种情况很少见。在肝硬化中，门静脉高压会为血液开辟替代通路。这些部位几乎总是食管和胃，但也可能出现在十二指肠、小肠、结肠或直肠：它们被称为异位静脉曲张。Liu 及其同事引用了一项日本的调查，该调查在五年内收集了 173 例病例；其中只有 6 例位于结肠。 如果您患有肝硬化且出现直肠出血，这是一种紧急情况：请立即就医。请咨询您的医生。",
+      "texto_ko": "짧은 답변: 드물지만 가능합니다. 간경변에서는 문맥의 혈압이 높아지면서 혈액이 흐를 수 있는 대체 경로가 열립니다. 거의 항상 식도와 위에서 발생하지만, 십이지장, 소장, 결장 또는 직장에서도 발생할 수 있습니다. 이를 이소성 정맥류라고 합니다. 류(Liu)와 공동 연구자들은 5년 동안 173건의 사례가 있었던 일본의 한 설문조사를 인용합니다. 그중 단 6건만이 결장에 있었습니다. 간경변이 있고 직장에서 출혈이 있는 경우, 이는 응급 상황입니다. 즉시 병원을 방문하세요. 의사와 상의하세요."
     }
   ],
   "res_4k": true,
