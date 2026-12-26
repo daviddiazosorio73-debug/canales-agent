@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-26 12:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-26 13:36 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -24,7 +24,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 22 | [Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) | [fijar](https://studio.youtube.com/video/BFaOYyqsuCA/comments) | [editar](https://studio.youtube.com/video/BFaOYyqsuCA/edit) | — | sí |
 | vie 25 | [Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) | [fijar](https://studio.youtube.com/video/W7bf1b3LWic/comments) | [editar](https://studio.youtube.com/video/W7bf1b3LWic/edit) | — | sí |
 
-**Escuchar:** [largo: Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) · [Short: Sábado de descanso: la glucosa también necesita pausas #shor](https://youtube.com/shorts/3PRXgEI37hk)
+**Escuchar:** [largo: Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) · [Short: Espirulina y glucosa: el resumen de la semana en 60 segundos](https://youtube.com/shorts/nmZfWjAEN2E)
 
 ## Salud por el buen comer
 
@@ -57,7 +57,7 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: ¿Altas ganancias sin riesgo? La señal clásica de fraude segú](https://youtube.com/shorts/CnPj7IayINc)
+**Escuchar:** [Short: ¿Te estafaron con criptomonedas? Los primeros pasos que reco](https://youtube.com/shorts/Wnghx96h0y8)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -65,5 +65,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
 
-**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Cuándo bajar la velocidad en una vía minera? La MSHA respon](https://youtube.com/shorts/O5XaYcH5dtQ)
+**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: Cuatro reglas que salvan vidas en mina y carretera #shorts](https://youtube.com/shorts/pkoRtQyRRhw)
 
