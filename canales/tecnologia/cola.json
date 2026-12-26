@@ -24,7 +24,10 @@
     "facebook_url": "https://www.facebook.com/reel/4190484314577509",
     "meta_intentos": 1,
     "meta_error": "Instagram no procesó el video: {'id': '17940802485200570', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}",
-    "instagram_url": "https://www.instagram.com/reel/Dgcb1kApA9P/"
+    "instagram_url": "https://www.instagram.com/reel/Dgcb1kApA9P/",
+    "imex_id": "srE_xEAkyqQ",
+    "imex_desc_v2": true,
+    "imex_url": "https://youtube.com/shorts/srE_xEAkyqQ"
   },
   {
     "clave": "packham",
@@ -5221,7 +5224,12 @@
       "tipo": "proveedores",
       "tema": "minutos",
       "ids": []
-    }
+    },
+    "youtube_id": "Vu7J-yA4NAI",
+    "youtube_url": "https://youtube.com/shorts/Vu7J-yA4NAI",
+    "imex_id": "PCfIyQhDmDc",
+    "imex_desc_v2": true,
+    "imex_url": "https://youtube.com/shorts/PCfIyQhDmDc"
   },
   {
     "clave": "gen-2026-12-27-1230-propia",
