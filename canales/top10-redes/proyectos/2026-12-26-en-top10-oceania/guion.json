@@ -20,7 +20,7 @@
   "publicar_objetivo": "2026-12-26T19:00:00Z",
   "siguiente_parada": "Asia",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2026-12-26T14:48:30Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -80,7 +80,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Oceania, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over three hundred and fourteen million views. But only one took number one. Welcome to Top 10 Social Media, Oceania edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Good morning, Oceania. Thirty videos, three lists, and more than three hundred and fourteen million views between them. This week, a tiny channel took on the giants, a single clip of only a few seconds shook the charts, and a teaser set the comment section on fire. But only one video in each list gets to stand at number one. Welcome to Top 10 Social Media, Oceania edition. Today we count down the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay with us until the very end, because number one is not who you think.",
       "tarjeta": {
         "titulo": "TOP 10 · OCEANIA",
         "sub": "Week 52"
@@ -90,7 +90,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Oceania. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, the rules, quick and clear. We only count videos posted in the last seven days that trended in Oceania. One video per creator on each list. Music and news have their own space. Every number comes straight from the official YouTube API. And the weekly cut is every Saturday at eleven fifty-nine at night, local time on each continent. Ready? Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -102,7 +102,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. At number ten, Bang Usut, with a video posted four days ago. Over eight point seven million views. And get this: it's a channel with about eight thousand subscribers, playing in the big leagues this week. It also has over one thousand comments.",
+      "texto": "We open with the ten most viewed videos. At number ten, Bang Usut, with a video in Indonesian posted four days before the cut. More than eight point seven million views. And here's the surprise: a channel with just over eight thousand subscribers, playing in the big leagues this week. Almost two thousand people left a comment.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -111,7 +111,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number nine, snipy, with “What If a Jumbo Jet Were 10 Bigger?”. Over eight point nine million views. And get this: it's a channel with about five thousand, four hundred subscribers, playing in the big leagues this week. It also has over one thousand comments."
+      "texto": "At number nine, snipy, with a question that sounds simple: what if a jumbo jet were ten times bigger? More than eight point nine million views, from a channel with just over five thousand subscribers. That is more than a thousand views for every subscriber."
     },
     {
       "id": "v08",
@@ -119,7 +119,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number eight, PloxBox, with a video posted three days ago. Over eight point nine million views. And get this: it's a channel with about one hundred thousand subscribers, playing in the big leagues this week. It also has five hundred and seventeen comments."
+      "texto": "Number eight, PloxBox, with a video in Indonesian about a city whose ground looks like glass. More than eight point nine million views, from a channel with just over one hundred thousand subscribers. And it got there in about three days."
     },
     {
       "id": "v07",
@@ -127,7 +127,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number seven, NailsAreForFueling, with “A Stranger Rushed to Help an Elderly Woman Who Fell”. Over nine point five million views. And get this: it's a channel with about one hundred and sixty thousand subscribers, playing in the big leagues this week. A Short of just thirty seconds."
+      "texto": "At number seven, NailsAreForFueling, with a story that touched millions: a stranger who rushed to help an elderly woman after a fall. Just thirty seconds long, and more than nine point five million views."
     },
     {
       "id": "v06",
@@ -135,7 +135,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number six, Bloxy Productions, with “It's Not Fair.”. Over eleven million views. It got there in just two days. It also has over one thousand comments."
+      "texto": "At number six, Bloxy Productions, with a video called It's Not Fair. More than eleven million views in about two days. And over two hundred and seventy thousand likes, so keep that name in mind."
     },
     {
       "id": "v05",
@@ -143,7 +143,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number five, Седьмой Слой, with a video posted six days ago. Over eleven million views. And get this: it's a channel with about twenty-eight thousand subscribers, playing in the big leagues this week. It also has over one thousand comments."
+      "texto": "Number five, Седьмой Слой, with a video in Russian that asks why a fox can't reach the baby rabbits. More than eleven million views, from a channel with just over twenty-eight thousand subscribers. Nature, once again, wins the internet."
     },
     {
       "id": "v04",
@@ -151,7 +151,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number four, MAPPA CHANNEL, with a video posted six days ago. Over thirteen million views. It also has over nine thousand comments."
+      "texto": "Now the top four, and the numbers jump. At number four, MAPPA CHANNEL, with a new teaser in Japanese for Chainsaw Man, the Assassins Arc. More than thirteen million views and more than nine thousand comments. Remember that number, because we'll hear from this channel again."
     },
     {
       "id": "v03",
@@ -159,7 +159,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, The Universe Disagrees, with “How Do You Pump Water Automatically Without Electricity?”. Over fifteen million views. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. And get this: it's a channel with about fifty-two thousand subscribers, playing in the big leagues this week.",
+      "texto": "Bronze medal. The Universe Disagrees, with How Do You Pump Water Automatically Without Electricity. More than fifteen million views, and the best engagement on this list: three out of every hundred viewers liked or commented. All from a channel with just over fifty-two thousand subscribers.",
       "capitulo": "The podium"
     },
     {
@@ -168,7 +168,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, Construido, with a video posted two days ago. Over twenty-nine million views. It was the fastest-growing video on this list: about four hundred and seventy thousand views per hour. And get this: it's a channel with about one hundred and fifty thousand subscribers, playing in the big leagues this week."
+      "texto": "Silver medal. Construido, with a video in Spanish that asks why you would build eighty gardens on top of a parking lot. Just over one minute long, posted about three days before the cut, and already more than twenty-nine million views. A channel with just over one hundred and fifty thousand subscribers, almost on top of Oceania. Almost."
     },
     {
       "id": "v01",
@@ -176,7 +176,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most viewed, from Australia, Double Trouble Squad, with “Christmas is coming”. Over thirty-eight million views. A Short of just eight seconds. It also has one hundred and nineteen comments."
+      "texto": "And now, the moment. The most viewed video of the week in Oceania comes from Australia. Double Trouble Squad, with Christmas is coming. Only eight seconds long, and more than thirty-eight million views. Eight seconds, thirty-eight million views. Proof that in this countdown, short can mean huge. Congratulations, Double Trouble Squad, number one most viewed!"
     },
     {
       "id": "c10",
@@ -184,7 +184,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. In position number ten, Disney, with “Oswald Official Trailer Streaming on Disney February 17”. Over two thousand comments. It got there in just one day. It also has over two point six million views.",
+      "texto": "Views tell you who watched. Comments tell you who got people talking. Here are the ten most commented videos. At number ten, Disney, with the official trailer for Oswald. More than two thousand comments and more than two point six million views, in about one day.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -193,7 +193,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number nine, from Australia, Code Bullet, with “AI Learns to Fly a Car Deep Reinforcement Learning”. Over three thousand comments. A video over twenty-four minutes long, and people still stayed to watch. It also has over two point five million views."
+      "texto": "At number nine, from Australia, Code Bullet, with an AI that learns to fly a car. A video over twenty-four minutes long, more than three thousand comments, and more than two point five million views."
     },
     {
       "id": "c08",
@@ -201,7 +201,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number eight, from Australia, TGG, with “GTA 6: Rockstar Officially Explains Why There's No Epilogue”. Over three thousand comments. A video over twenty-two minutes long, and people still stayed to watch. It also has over one million views."
+      "texto": "Number eight, also from Australia, TGG, with a long breakdown on GTA six and why there is no epilogue. Over twenty-two minutes long, and almost four thousand comments. More than three thousand nine hundred, to be exact."
     },
     {
       "id": "c07",
@@ -209,7 +209,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number seven, Nikanmana, with “No Stadium. No Luxury. Just Pure Football Magic.”. Over four thousand comments. And get this: it's a channel with about thirteen thousand subscribers, playing in the big leagues this week. A Short of just forty-five seconds."
+      "texto": "At number seven, Nikanmana, with forty-five seconds of street football: no stadium, no luxury, just the game. More than four thousand comments, from a channel with just over thirteen thousand subscribers."
     },
     {
       "id": "c06",
@@ -217,7 +217,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number six, penguinz0, with “I Can't Stop Playing This”. Over four thousand comments. A video over twenty-seven minutes long, and people still stayed to watch. It got there in just one day."
+      "texto": "Number six, penguinz0, with I Can't Stop Playing This. Over twenty-seven minutes long, and more than four thousand five hundred comments in barely a day."
     },
     {
       "id": "c05",
@@ -225,7 +225,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number five, Mammootty Kampany, with a video posted one day ago. Over five thousand comments. It got there in just one day. It also has over two point four million views."
+      "texto": "At number five, Mammootty Kampany, with the official teaser for Mela, in Malayalam. More than five thousand seven hundred comments and more than two point four million views, in about two days."
     },
     {
       "id": "c04",
@@ -233,7 +233,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number four, MAPPA CHANNEL, with a video posted six days ago. Over nine thousand comments. It also has over thirteen million views."
+      "texto": "Number four, and here it is again: MAPPA CHANNEL and the Chainsaw Man teaser. More than nine thousand comments. One of the most talked-about videos of the week, and it's not done yet."
     },
     {
       "id": "c03",
@@ -241,7 +241,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, JudeLow, with “Ruining a youtuber SMP with an AI Data Center”. Over ten thousand comments. A video over thirty-eight minutes long, and people still stayed to watch. It got there in just two days."
+      "texto": "Bronze medal. JudeLow, with Ruining a YouTuber SMP with an AI Data Center. A video over thirty-eight minutes long, and still more than ten thousand comments in about three days."
     },
     {
       "id": "c02",
@@ -249,7 +249,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Travis Scott, with “Travis Scott - Burn This Shit Down from GTAVI: The Album”. Over nineteen thousand comments. It was the fastest-growing video on this list: about one hundred and thirty thousand views per hour. It got there in just two days."
+      "texto": "Silver medal. Travis Scott, with Burn This Shit Down, from GTA six, the album. More than nineteen thousand comments, from a channel with over twenty million subscribers. Huge, but it is still not number one."
     },
     {
       "id": "c01",
@@ -257,7 +257,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most commented, Team Cherry, with “Hollow Knight: Silksong - Steelslayer Teaser”. Over twenty-one thousand comments. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. A Short of just forty-eight seconds."
+      "texto": "Drum roll, please. The most commented video of the week in Oceania: Team Cherry, with the Steelslayer teaser for Hollow Knight: Silksong. Just forty-eight seconds long, and more than twenty-one thousand comments. Six out of every hundred viewers liked or commented, the best engagement on this list. Congratulations, Team Cherry, number one most commented!"
     },
     {
       "id": "l10",
@@ -265,7 +265,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. Next up, number ten, Virat Raghav, with “The Great Indian Fat Wedding in UP”. Over two hundred and thirteen thousand likes. It also has over five point five million views.",
+      "texto": "One list left: the ten most liked videos, where the audience votes with a tap. At number ten, Virat Raghav, with The Great Indian Fat Wedding in U P. More than two hundred and thirteen thousand likes and more than five point five million views.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -274,7 +274,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number nine, Bang Usut, with a video posted four days ago. Over two hundred and forty-one thousand likes. And get this: it's a channel with about eight thousand subscribers, playing in the big leagues this week. It also has over eight point seven million views."
+      "texto": "At number nine, Bang Usut, back again after making the views list. More than two hundred and forty-one thousand likes, from a channel with just over eight thousand subscribers."
     },
     {
       "id": "l08",
@@ -282,7 +282,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number eight, Bloxy Productions, with “It's Not Fair.”. Over two hundred and seventy-one thousand likes. It got there in just two days. It also has over eleven million views."
+      "texto": "Number eight, Bloxy Productions, with It's Not Fair. We told you to remember the name: more than two hundred and seventy-one thousand likes."
     },
     {
       "id": "l07",
@@ -290,7 +290,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number seven, Nikanmana, with “No Stadium. No Luxury. Just Pure Football Magic.”. Over two hundred and eighty-four thousand likes. And get this: it's a channel with about thirteen thousand subscribers, playing in the big leagues this week. A Short of just forty-five seconds."
+      "texto": "At number seven, Nikanmana and that street football clip. More than two hundred and eighty-four thousand likes, on top of its four thousand comments."
     },
     {
       "id": "l06",
@@ -298,7 +298,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "At number six, Team Cherry, with “Hollow Knight: Silksong - Steelslayer Teaser”. Over three hundred and eight thousand likes. It has the best engagement rate on this list: six out of every hundred viewers liked or commented. A Short of just forty-eight seconds."
+      "texto": "Number six, Team Cherry, our most commented champion, adds more than three hundred and eight thousand likes."
     },
     {
       "id": "l05",
@@ -306,7 +306,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number five, MAPPA CHANNEL, with a video posted six days ago. Over three hundred and twenty-five thousand likes. It also has over thirteen million views."
+      "texto": "At number five, MAPPA CHANNEL, on all three lists this week. More than three hundred and twenty-five thousand likes for the Chainsaw Man teaser."
     },
     {
       "id": "l04",
@@ -314,7 +314,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number four, 1Cell1Life, with a video posted four days ago. Over three hundred and fifty-four thousand likes. It also has over eight point five million views."
+      "texto": "Number four, 1Cell1Life, with a video in Spanish about how one heart is replaced by another. More than three hundred and fifty-four thousand likes and more than eight point five million views."
     },
     {
       "id": "l03",
@@ -322,7 +322,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Travis Scott, with “Travis Scott - Burn This Shit Down from GTAVI: The Album”. Over four hundred and five thousand likes. It got there in just two days. It also has over eight point five million views."
+      "texto": "Bronze medal. Travis Scott and the GTA six album track. More than four hundred and five thousand likes in about three days."
     },
     {
       "id": "l02",
@@ -330,7 +330,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, The Universe Disagrees, with “How Do You Pump Water Automatically Without Electricity?”. Over four hundred and eighty-seven thousand likes. And get this: it's a channel with about fifty-two thousand subscribers, playing in the big leagues this week. It also has over fifteen million views."
+      "texto": "Silver medal. The Universe Disagrees, with the water pump that needs no electricity. More than four hundred and eighty-seven thousand likes. Bronze in views, silver in likes, for a channel with just over fifty-two thousand subscribers."
     },
     {
       "id": "l01",
@@ -338,13 +338,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most liked, Construido, with a video posted two days ago. Over five hundred and sixty-eight thousand likes. It was the fastest-growing video on this list: about four hundred and seventy thousand views per hour. And get this: it's a channel with about one hundred and fifty thousand subscribers, playing in the big leagues this week."
+      "texto": "And here it is. The most liked video of the week in Oceania. Silver in views, but gold right here: Construido, with eighty gardens on top of a parking lot. More than five hundred and sixty-eight thousand likes. Almost one like for every fifty views. Congratulations, Construido, number one most liked!"
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And the world tour isn't over. Next stop: Asia. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Oceania every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "That's the week in Oceania. And the world tour isn't over. Next stop: Asia. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description, so go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Oceania every Sunday. And remember: the top three of each list move on to the global ranking. Next week, that video could be yours. One more question for you: do you want a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show. See you next Sunday.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ Asia"
