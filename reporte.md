@@ -1,8 +1,7 @@
-# Último reporte (2026-12-25 23:19 UTC)
+# Último reporte (2026-12-26 01:10 UTC)
 
 ## Subidos
-- cryptuline: 2027-01-01-es-divulgacion-ficocianina-azul-cocina: pistas de idioma listas para Studio → release «audios-extra-2026-S52»
-- cryptuline: 2027-01-01-es-divulgacion-ficocianina-azul-cocina → https://youtu.be/VPnm7rcszu4
+- cryptuline: 2027-01-01-es-divulgacion-ficocianina-azul-cocina → https://youtu.be/0ivqAN_Gt3Y
 
 ## Fallos
 
