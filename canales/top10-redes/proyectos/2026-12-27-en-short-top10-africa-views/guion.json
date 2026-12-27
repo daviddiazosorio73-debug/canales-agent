@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-27T11:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "Quem conseguiu 34 milhões de visualizações em 7 dias? O número 1 mais visto na África 🏆 #shorts",
+        "description": "O pódio dos vídeos mais vistos na África esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/G85GqcKI3p4 Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "من حصل على 34 مليون مشاهدة في 7 أيام؟ الأكثر مشاهدة رقم 1 في أفريقيا 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر مشاهدة في أفريقيا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/G85GqcKI3p4 البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "谁在7天内获得了3400万次观看？非洲观看次数最多的视频排名第一🏆 #shorts",
+        "description": "本周非洲观看次数最多的视频榜单。完整倒数，从第 10 名到第 1 名：https://youtu.be/G85GqcKI3p4数据来自 YouTube 官方 API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "7일 만에 조회수 3,400만 회를 기록한 사람은 누구일까요? 아프리카에서 가장 많이 본 동영상 1위 🏆 #shorts",
+        "description": "이번 주 아프리카에서 가장 많이 본 동영상의 순위입니다. 10위부터 1위까지 전체 순위: https://youtu.be/G85GqcKI3p4 공식 YouTube API에서 제공하는 데이터입니다. 인공 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -45,7 +63,11 @@
       "emocion": "gancho",
       "texto_pantalla": "34M VIEWS IN 7 DAYS?",
       "video_id": "_EZDGp5NhiM",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Quem conseguiu mais de 34 milhões de visualizações em apenas sete dias? O vídeo mais visto na África esta semana. Assista ao pódio até o final.",
+      "texto_ar": "من حصل على أكثر من 34 مليون مشاهدة في سبعة أيام فقط؟ الفيديو الأكثر مشاهدة في أفريقيا هذا الأسبوع. شاهد المنصة حتى النهاية.",
+      "texto_zh": "谁在短短七天内获得了超过3400万次观看？本周非洲观看次数最多的视频。请一直看到最后。",
+      "texto_ko": "단 7일 만에 조회수 3,400만 회를 넘긴 주인공은 누구일까요? 이번 주 아프리카에서 가장 많이 본 동영상. 끝까지 시상식을 시청하세요."
     },
     {
       "id": "p3",
@@ -55,7 +77,11 @@
       "puesto": 3,
       "creador": "Nuur Maged / نور ماجد",
       "cifra": 24928173,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em terceiro lugar, حتى البيضة ماسبتهاش - سامحوني 🥚🦆😭, de Nuur Maged / نور ماجد, com mais de 24 milhões de visualizações.",
+      "texto_ar": "في المركز الثالث، حتى البيضة ماسبتهاش - سامحوني 🥚🦆😭، من نور ماجد، مع أكثر من 24 مليون مشاهدة.",
+      "texto_zh": "排名第三的是Nuur Maged / نور ماجد的《 حتى البيضة ماسبتهاش - سامحوني 》🥚🦆😭，该视频的观看次数超过2400万次。",
+      "texto_ko": "3위는 누르 마제드(Nuur Maged / نور ماجد)의 'حتى البيضة ماسبتهاش - سامحوني'로, 조회수가 2,400만 회를 넘었습니다. 🥚🦆😭"
     },
     {
       "id": "p2",
@@ -65,7 +91,11 @@
       "puesto": 2,
       "creador": "Construido",
       "cifra": 32551088,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em segundo lugar, ¿Por qué construir 80 jardines encima de un…, de Construido, com mais de 32 milhões de visualizações.",
+      "texto_ar": "في المرتبة الثانية، ¿Por qué construir 80 jardines encima de un…، من Construido، مع أكثر من 32 مليون مشاهدة.",
+      "texto_zh": "排名第二的是Construido的《¿Por qué construir 80 jardines encima de un…》，浏览量超过3200万次。",
+      "texto_ko": "2위는 Construido의 '¿Por qué construir 80 jardines encima de un…'으로, 조회수가 3,200만 회를 넘었습니다."
     },
     {
       "id": "p1",
@@ -75,14 +105,28 @@
       "puesto": 1,
       "creador": "OOWZA",
       "cifra": 34139870,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "E o número um: \"House Cat vs Tiger: Ultimate Bite Test!\" (Gato doméstico vs. tigre: o teste de mordida definitivo!), da OOWZA, com mais de 34 milhões de visualizações.",
+      "texto_ar": "والفيديو الأول: \"القط المنزلي مقابل النمر: اختبار العضة النهائي!\" 🐱🐅، من OOWZA، مع أكثر من 34 مليون مشاهدة.",
+      "texto_zh": "第一名：《家猫大战老虎：终极咬合力测试！🐱🐅》，由OOWZA发布，观看次数超过3400万次。",
+      "texto_ko": "그리고 1위: OOWZA의 '집냥이 vs 호랑이: 궁극의 물기 테스트!' 🐱🐅, 조회수 3,400만 회 이상."
     },
     {
       "id": "cierre",
       "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "_EZDGp5NhiM",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Merecia vencer? Comente quem deveria ter sido o número um. A contagem regressiva completa, de dez a um, está na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "هل استحق الفوز؟ علّقوا من كان يجب أن يكون في المرتبة الأولى. العد التنازلي الكامل، من عشرة إلى واحد، موجود في الوصف. هاشتاغ أفضل 10 RS.",
+      "texto_zh": "它配得上获胜吗？请在评论区写下您认为谁本应排名第一。从十到一的完整倒数排名在描述中。话题标签：Top 10 RS。",
+      "texto_ko": "우승할 자격이 있었나요? 1위는 누가 차지했어야 했는지 댓글로 알려주세요. 10위부터 1위까지의 전체 순위는 설명란에 있습니다. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
