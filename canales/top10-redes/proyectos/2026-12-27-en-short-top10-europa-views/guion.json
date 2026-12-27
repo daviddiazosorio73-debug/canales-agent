@@ -35,7 +35,25 @@
     "categoria_id": "24",
     "privacidad": "private",
     "publicar_en": "2026-12-27T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "Quem conseguiu 35 milhões de visualizações em 7 dias? O número 1 mais visto na Europa 🏆 #shorts",
+        "description": "O pódio dos vídeos mais vistos na Europa esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/ptzJDEe3aCs Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "من حصل على 35 مليون مشاهدة في 7 أيام؟ الأكثر مشاهدة رقم 1 في أوروبا 🏆 #shorts",
+        "description": "منصة الفائزين بأكثر مقاطع الفيديو مشاهدةً في أوروبا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/ptzJDEe3aCs البيانات من واجهة برمجة تطبيقات YouTube الرسمية. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "谁在7天内获得了3500万次观看？欧洲观看次数最多的视频排名第一🏆 #shorts",
+        "description": "本周欧洲观看次数最多的视频排行榜。完整倒数，从第 10 名到第 1 名：https://youtu.be/ptzJDEe3aCs数据来自官方 YouTube API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "7일 만에 조회수 3,500만 회를 기록한 사람은 누구일까요? 유럽에서 가장 많이 본 동영상 1위 🏆 #shorts",
+        "description": "이번 주 유럽에서 가장 많이 본 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/ptzJDEe3aCs 공식 YouTube API에서 제공한 데이터입니다. 합성 음성 내레이션. #Top10RS #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -45,7 +63,11 @@
       "emocion": "gancho",
       "texto_pantalla": "35M VIEWS IN 7 DAYS?",
       "video_id": "siU97VwZ5Jc",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Quem conseguiu mais de 35 milhões de visualizações em apenas sete dias? O vídeo mais visto na Europa esta semana. Assista ao pódio até o final.",
+      "texto_ar": "من حصل على أكثر من 35 مليون مشاهدة في سبعة أيام فقط؟ الفيديو الأكثر مشاهدة في أوروبا هذا الأسبوع. شاهد المنصة حتى النهاية.",
+      "texto_zh": "谁在短短七天内获得了超过3500万次观看？本周欧洲观看次数最多的视频。请一直看到领奖台的最后。",
+      "texto_ko": "단 7일 만에 조회수 3,500만 회를 돌파한 주인공은 누구일까요? 이번 주 유럽에서 가장 많이 본 동영상. 끝까지 포디엄을 지켜보세요."
     },
     {
       "id": "p3",
@@ -55,7 +77,11 @@
       "puesto": 3,
       "creador": "Craftsters",
       "cifra": 29906631,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em terceiro lugar, \"I Turned a Cheap Iron Man Into Doctor Doom!\" (Transformei um Homem de Ferro barato no Doutor Destino!), dos Craftsters, com mais de 29 milhões de visualizações.",
+      "texto_ar": "في المركز الثالث، \"حوّلتُ رجلًا حديديًا رخيصًا إلى الدكتور دوم!\"، من Craftsters، مع أكثر من 29 مليون مشاهدة.",
+      "texto_zh": "排名第三的是Craftsters的《我把一个廉价的钢铁侠变成了末日博士！》，该视频的观看次数超过2900万次。",
+      "texto_ko": "3위는 Craftsters의 '저렴한 아이언맨을 닥터 둠으로 바꿔봤습니다!'로, 조회수가 2,900만 회를 넘었습니다."
     },
     {
       "id": "p2",
@@ -65,7 +91,11 @@
       "puesto": 2,
       "creador": "Construido",
       "cifra": 32839302,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "Em segundo lugar, ¿Por qué construir 80 jardines encima de un…, de Construido, com mais de 32 milhões de visualizações.",
+      "texto_ar": "في المركز الثاني، ¿Por qué construir 80 jardines encima de un…، من Construido، مع أكثر من 32 مليون مشاهدة.",
+      "texto_zh": "排名第二的是Construido的《为什么要在……上面建造80座花园？》，浏览量超过3200万次。",
+      "texto_ko": "2위는 Construido의 '¿Por qué construir 80 jardines encima de un…'으로, 조회수가 3,200만 회를 넘었습니다."
     },
     {
       "id": "p1",
@@ -75,14 +105,28 @@
       "puesto": 1,
       "creador": "Yinrun's World",
       "cifra": 35622718,
-      "categoria": "VIEWS"
+      "categoria": "VIEWS",
+      "texto_pt": "E o número um: His face when I revealed it 😳🙈, do Yinrun's World, com mais de 35 milhões de visualizações.",
+      "texto_ar": "والأول: وجهه عندما كشفت عنه 😳🙈، بواسطة عالم يينرون، مع أكثر من 35 مليون مشاهدة.",
+      "texto_zh": "第一名是《当我揭露时他的表情😳🙈》，来自Yinrun's World，浏览量超过3500万次。",
+      "texto_ko": "그리고 1위: 제가 공개했을 때 그의 표정 😳🙈, Yinrun's World, 조회수 3,500만 회 이상."
     },
     {
       "id": "cierre",
       "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
       "emocion": "calido",
       "video_id": "siU97VwZ5Jc",
-      "solo_fondo": true
+      "solo_fondo": true,
+      "texto_pt": "Merecia vencer? Comente quem deveria ter sido o número um. A contagem regressiva completa, de dez a um, está na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "هل استحق الفوز؟ علّقوا من كان يجب أن يكون في المرتبة الأولى. العد التنازلي الكامل، من عشرة إلى واحد، موجود في الوصف. هاشتاغ أفضل 10 RS.",
+      "texto_zh": "它配得上获胜吗？请在评论区写下您认为谁本应排名第一。从十到一的完整倒计时在描述中。话题标签：Top 10 RS。",
+      "texto_ko": "우승할 자격이 있었나요? 1위는 누가 차지했어야 했는지 댓글로 알려주세요. 10위부터 1위까지의 전체 순위는 설명란에 있습니다. 해시태그 Top 10 RS."
     }
-  ]
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
