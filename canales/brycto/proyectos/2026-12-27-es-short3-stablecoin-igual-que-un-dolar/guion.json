@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-27",
+  "tema": "¿Una stablecoin vale lo mismo que un dólar? Las tres pruebas del BIS",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/kHCfk-FG8_g",
+  "miniatura": {
+    "linea1": "¿1 USDT = 1 DÓLAR?",
+    "linea2": "",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "seo": {
+    "titulo": "¿Una stablecoin vale lo mismo que un dólar? Lo que dice el BIS #shorts",
+    "resumen": "El Banco de Pagos Internacionales (BIS), en su Informe Económico Anual 2025 (cap. III, 29-jun-2025), concluye que las stablecoins rinden mal frente a tres pruebas: aceptación a la par (singleness), elasticidad e integridad, y que han sido la opción preferida para usos ilícitos que evaden controles. Una stablecoin no es lo mismo que un dólar en un banco.",
+    "preguntas": [
+      "¿Una stablecoin es igual a un dólar?",
+      "¿Qué dice el BIS sobre las stablecoins?",
+      "¿Por qué los estafadores usan stablecoins?",
+      "¿Las stablecoins están reguladas en el Perú?"
+    ],
+    "tags": [
+      "stablecoins",
+      "USDT",
+      "BIS",
+      "Banco de Pagos Internacionales",
+      "estafas cripto",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-28T01:30:00Z",
+    "lista_id": null,
+    "descripcion": "En resumen: El Banco de Pagos Internacionales (BIS), en su Informe Económico Anual 2025 (cap. III, 29-jun-2025), concluye que las stablecoins rinden mal frente a tres pruebas: aceptación a la par (singleness), elasticidad e integridad, y que han sido la opción preferida para usos ilícitos que evaden controles. Una stablecoin no es lo mismo que un dólar en un banco.\n\n¿Una stablecoin vale lo mismo que un dólar? Las tres pruebas del BIS\n\n📚 Fuentes:\n• BIS, Annual Economic Report 2025, cap. III «The next-generation monetary and financial system» (29-jun-2025): https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system\n• BIS, nota de prensa del 24-jun-2025: https://www.bis.org/press/p250624.htm\n• SMV, alerta sobre criptomonedas (El Peruano, 06-mar-2025): https://www.elperuano.pe/noticia/265609-criptomonedas-en-peru-smv-alerta-sobre-fraudes-y-estafas-en-ofertas-sin-regulacion\n\nContenido educativo; no es asesoría financiera ni legal."
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿1 USDT = 1 DÓLAR?",
+      "texto": "Te pagan en una stablecoin y te dicen: es igual que un dólar. ¿Seguro?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "dollar bill next to smartphone crypto app close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El Banco de Pagos Internacionales, el banco de los bancos centrales, lo evaluó en su Informe Económico Anual de junio de dos mil veinticinco. Concluyó que las stablecoins rinden mal en tres pruebas. Uno: que se acepten siempre a la par, uno a uno. Dos: elasticidad, que el sistema pague a tiempo sin atascarse. Tres: integridad, protección contra el delito financiero. Y añade que han sido la opción preferida para usos ilícitos, porque no aplican los controles de conocer a tu cliente de la banca tradicional. Por eso aparecen en tantas redes de estafa. Y en el Perú, la SMV recordó que no existe una regulación específica que respalde la oferta de criptomonedas. ¿Es igual que un dólar? No: depende de quien la emite y nadie te la garantiza como un depósito. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "BIS, Annual Economic Report 2025, cap. III; SMV, El Peruano 06-mar-2025",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "bank vault door closing slow motion"
+      }
+    }
+  ]
+}

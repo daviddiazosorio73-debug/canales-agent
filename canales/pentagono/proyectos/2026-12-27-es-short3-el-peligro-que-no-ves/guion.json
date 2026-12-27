@@ -1,0 +1,65 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-27",
+  "tema": "¿El peligro que no ves? Gases por ventilación deficiente y tu derecho a retirarte",
+  "tendencia": true,
+  "tendencia_ref": "propio",
+  "miniatura": {
+    "linea1": "¿LO QUE",
+    "linea2": "NO VES?",
+    "etiqueta": "PENTÁGONO · MINERÍA"
+  },
+  "seo": {
+    "titulo": "¿El peligro que no ves en la mina? Gases y mala ventilación #shorts",
+    "resumen": "Según el boletín de accidentes mortales de Osinergmin de marzo de 2025, uno de los dos accidentes mortales del primer trimestre de 2025 en la mediana y gran minería se debió a la inhalación de gases por ventilación deficiente. El DS 024-2016-EM (art. 40) reconoce al trabajador el derecho a retirarse de un área ante un peligro de alto riesgo.",
+    "preguntas": [
+      "¿Cuáles son las causas de accidentes mortales en minería en el Perú?",
+      "¿Qué pasa si la ventilación en la mina es deficiente?",
+      "¿Puedo retirarme de una labor minera peligrosa?",
+      "¿Qué dice el artículo 40 del DS 024-2016-EM?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "ventilación minera",
+      "gases en mina",
+      "Osinergmin",
+      "DS 024-2016-EM",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentágono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-28T01:30:00Z",
+    "lista_id": null,
+    "descripcion": "En resumen: Según el boletín de accidentes mortales de Osinergmin de marzo de 2025, uno de los dos accidentes mortales del primer trimestre de 2025 en la mediana y gran minería se debió a la inhalación de gases por ventilación deficiente. El DS 024-2016-EM (art. 40) reconoce al trabajador el derecho a retirarse de un área ante un peligro de alto riesgo.\n\n¿El peligro que no ves? Gases por ventilación deficiente y tu derecho a retirarte\n\n📚 Fuentes:\n• Osinergmin, Boletín de accidentes mortales, marzo 2025: https://rendiciondecuentas.osinergmin.gob.pe/Archivos/2025/Osinergmin-DRC-MI-boletin-accidentes-mortales-2025-03.pdf\n• Decreto Supremo N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/dispositivo/NL/1409579-1\n• OIT, Convenio 176 sobre seguridad y salud en las minas, 1995: https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@americas/@ro-lima/@sro-lima/documents/publication/wcms_672892.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa."
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿EL PELIGRO QUE NO VES?",
+      "texto": "En la mina, el peligro más grave a veces no se ve. ¿Sabes cuál es?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "dark mine tunnel headlamp dust air"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El aire. Osinergmin, que fiscaliza la seguridad de la infraestructura en la mediana y gran minería, registró en su boletín de marzo de dos mil veinticinco dos accidentes mortales en el primer trimestre de ese año. Una de las causas fue la inhalación de gases por una ventilación deficiente. Por eso, si el aire en tu labor no está controlado, no es momento de apurarse. El Decreto Supremo cero veinticuatro de dos mil dieciséis, en su artículo cuarenta, reconoce tu derecho a retirarte de cualquier área de trabajo al detectar un peligro de alto riesgo. Y la OIT lo recoge en su Convenio ciento setenta y seis. ¿El peligro que no ves? El gas. Si dudas del aire, sal, avisa a tu supervisor y sigue el procedimiento. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "Osinergmin, boletín de accidentes mortales, marzo 2025; DS 024-2016-EM, art. 40; OIT, Convenio 176",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "industrial ventilation fan underground mine"
+      }
+    }
+  ]
+}
