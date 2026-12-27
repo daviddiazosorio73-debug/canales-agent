@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2027-01-03T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Before trying spirulina: Product quality matters #shorts",
+        "description": "Before trying spirulina: Product quality matters In short: Gogna's 2023 review warns of possible adverse effects from toxins such as microcystins; product quality matters, and it is advisable to consult a doctor. 📚 Sources (PubMed):\n• Gogna S, Kaur J, Sharma K, Prasad R, Singh J, Bhadariya V, Kumar P, Jarial S. Spirulina – An Edible Cyanobacterium with Potential Therapeutic Health Benefits and Toxicological Consequences. J Am Nutr Assoc. 2023;42(6):559-572. https://pubmed.ncbi.nlm.nih.gov/35916491/ · https://doi.org/10.1080/27697061.2022.2103852 Educational content for people over 18 years of age. It does not replace medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthetic voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Antes de experimentar a espirulina: a qualidade do produto é importante #shorts",
+        "description": "Antes de experimentar a espirulina: a qualidade do produto é importante Resumindo: A revisão de Gogna de 2023 alerta para possíveis efeitos adversos de toxinas como as microcistinas; a qualidade do produto é importante e é aconselhável consultar um médico. 📚 Fontes (PubMed):\n• Gogna S, Kaur J, Sharma K, Prasad R, Singh J, Bhadariya V, Kumar P, Jarial S. Spirulina – An Edible Cyanobacterium with Potential Therapeutic Health Benefits and Toxicological Consequences. J Am Nutr Assoc. 2023;42(6):559-572. https://pubmed.ncbi.nlm.nih.gov/35916491/ · https://doi.org/10.1080/27697061.2022.2103852 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintética. Cryptuline."
+      },
+      "ar": {
+        "title": "قبل تجربة الإسبيرولينا: جودة المنتج مهمة #shorts",
+        "description": "قبل تجربة سبيرولينا: جودة المنتج مهمة باختصار: تحذر مراجعة غوغنا لعام 2023 من الآثار الضارة المحتملة للسموم مثل الميكروسيستين؛ جودة المنتج مهمة ومن المستحسن استشارة الطبيب. 📚 المصادر (PubMed):\n• غوغنا س، كور ج، شارما ك، براساد ر، سينغ ج، بهاداريا ف، كومار ب، جاريال س. سبيرولينا - بكتيريا زرقاء قابلة للأكل ذات فوائد صحية علاجية محتملة وعواقب سمية. مجلة الجمعية الأمريكية للتغذية. 2023؛42(6):559-572. https://pubmed.ncbi.nlm.nih.gov/35916491/ · https://doi.org/10.1080/27697061.2022.2103852 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشر طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "在尝试螺旋藻之前：产品质量至关重要 #shorts",
+        "description": "在尝试螺旋藻之前：产品质量至关重要简而言之：Gogna 2023 年的综述警告称，微囊藻毒素等毒素可能产生不良反应；产品质量至关重要，应咨询医生。📚 来源（PubMed）：\n• Gogna S、Kaur J、Sharma K、Prasad R、Singh J、Bhadariya V、Kumar P、Jarial S。《螺旋藻——一种具有潜在治疗保健益处和毒理学后果的可食用蓝藻》。 《美国营养协会杂志》。2023 年；42(6)：559-572。https://pubmed.ncbi.nlm.nih.gov/35916491/ · https://doi.org/10.1080/27697061.2022.2103852 18 岁以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "스피룰리나를 시도하기 전에: 제품의 품질이 중요합니다 #shorts",
+        "description": "스피룰리나를 시도하기 전에: 제품의 품질이 중요합니다 요약: 2023년 Gogna의 리뷰는 마이크로시스틴과 같은 독소로 인한 잠재적인 부작용에 대해 경고합니다. 제품의 품질이 중요하며 의사와 상담하는 것이 좋습니다. 📚 출처(PubMed):\n• Gogna S, Kaur J, Sharma K, Prasad R, Singh J, Bhadariya V, Kumar P, Jarial S. 스피룰리나 - 잠재적인 치료적 건강상의 이점과 독성학적 결과가 있는 식용 남조류. J Am Nutr Assoc. 2023;42(6):559-572. https://pubmed.ncbi.nlm.nih.gov/35916491/ · https://doi.org/10.1080/27697061.2022.2103852 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식단, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "green powder jar in laboratory"
-      }
+      },
+      "texto_en": "Before buying spirulina, there is something that matters more than the color or the price.",
+      "texto_pt": "Antes de comprar espirulina, há algo que é mais importante do que a cor ou o preço.",
+      "texto_ar": "قبل شراء الإسبيرولينا، هناك شيء أكثر أهمية من اللون أو السعر.",
+      "texto_zh": "在购买螺旋藻之前，有一点比颜色或价格更重要。",
+      "texto_ko": "스피룰리나를 구매하기 전에 색상이나 가격보다 더 중요한 것이 있습니다."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "doctor discussing with patient office"
-      }
+      },
+      "texto_en": "Quality. Gogna's 2023 review warns that spirulina can have adverse effects due to toxins such as microcystins, which can contribute to poisoning, liver damage, and digestive discomfort. That's why the origin and control of the product matter. We don't recommend any specific brands. If you're thinking about trying it, ask your doctor if it's right for you. Tomorrow, Sunday, a new episode of Cryptuline. Consult your doctor before making any changes. Follow us on Cryptuline for more health science.",
+      "texto_pt": "A qualidade. A revisão de Gogna, de 2023, alerta que a espirulina pode ter efeitos adversos devido a toxinas como as microcistinas, que podem contribuir para intoxicação, danos ao fígado e desconforto digestivo. É por isso que a origem e o controle do produto são importantes. Não recomendamos marcas. Se você está pensando em experimentar, pergunte ao seu médico se ela é adequada para você. Amanhã, domingo, nova edição do Cryptuline. Consulte o seu médico antes de fazer alterações. Siga-nos no Cryptuline para ver mais conteúdos sobre ciência da saúde.",
+      "texto_ar": "الجودة. تحذر مراجعة غونيا، لعام ألفين وثلاثة وعشرين، من أنَّ سبيرولينا قد يكون لها آثار ضارة بسبب السموم مثل الميكروسيستينات، التي قد تساهم في التسمم وتلف الكبد واضطرابات الجهاز الهضمي. لهذا السبب فإن أصل المنتج ومراقبته أمران مهمان. نحن لا نوصي بعلامات تجارية معينة. إذا كنت تفكر في تجربتها، فاسأل طبيبك عما إذا كانت مناسبة لك. غدًا الأحد، حلقة جديدة من كريبتولين. استشيري طبيبك قبل إجراء أي تغييرات. تابعنا على Cryptuline للحصول على المزيد من المعلومات العلمية المتعلقة بالصحة.",
+      "texto_zh": "质量。Gogna 在 2023 年的综述中警告称，螺旋藻可能因微囊藻毒素等毒素而产生不良反应，这些毒素可能导致中毒、肝脏损伤和消化不适。因此，产品的来源和管控至关重要。我们不推荐任何品牌。如果您正在考虑尝试螺旋藻，请咨询您的医生，了解它是否适合您。明天是星期日，敬请关注新一期的《加密货币简讯》。 在做出任何改变之前，请咨询您的医生。在 Cryptuline 上关注我们，了解更多健康科学资讯。",
+      "texto_ko": "품질. 2023년 고냐(Gogna)의 검토에 따르면, 스피룰리나는 미세시스틴과 같은 독소로 인해 중독, 간 손상 및 소화기 불편을 유발할 수 있는 부작용이 있을 수 있다고 경고합니다. 따라서 제품의 원산지와 품질 관리가 중요합니다. 저희는 특정 브랜드를 추천하지 않습니다. 스피룰리나를 복용해 보려고 생각하신다면, 본인에게 적합한지 의사에게 문의하시기 바랍니다. 내일 일요일, Cryptuline의 새로운 에디션이 나옵니다. 변화를 시도하기 전에 의사와 상의하세요. 더 많은 건강 과학 정보를 얻으려면 Cryptuline에서 저희를 팔로우하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
