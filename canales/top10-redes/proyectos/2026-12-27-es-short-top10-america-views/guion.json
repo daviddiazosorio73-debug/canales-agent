@@ -1,0 +1,88 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "america",
+  "fecha": "2026-12-27",
+  "tema": "Top 10 América · 2026-W52 · VISTAS",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 VISTAS",
+    "linea2": "AMÉRICA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "¿Quién logró 34M vistas en 7 días? El #1 más visto de América 🏆 #shorts",
+    "descripcion": "El podio de los videos más visto de América esta semana.\n\nConteo completo, del 10 al 1: https://youtu.be/ZaEnJadh53c\n\nDatos de la API oficial de YouTube. Narración con voz sintética. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "videos virales",
+      "tendencias youtube",
+      "shorts",
+      "top 10 redes sociales"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-27T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Quién consiguió más de 34 millones de vistas en solo siete días? El video más visto de América esta semana. Mira el podio hasta el final.",
+      "emocion": "gancho",
+      "texto_pantalla": "¿34M VISTAS EN 7 DÍAS?",
+      "video_id": "pvgK1xKLrx4",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "En el tercer lugar, SOY EL ÚLTIMO PAPEL HIGIÉNICO DEL BAÑO!!!, de SoyGelo, con más de 20 millones de vistas.",
+      "emocion": "agil",
+      "video_id": "YrLqkPDhKQw",
+      "puesto": 3,
+      "creador": "SoyGelo",
+      "cifra": 20916868,
+      "categoria": "VISTAS"
+    },
+    {
+      "id": "p2",
+      "texto": "En el segundo lugar, En mi colonia NO SE PAGA CON DINERO… ¡se paga…, de Barro Relatos, con más de 23 millones de vistas.",
+      "emocion": "agil",
+      "video_id": "oktt5HIJobY",
+      "puesto": 2,
+      "creador": "Barro Relatos",
+      "cifra": 23446468,
+      "categoria": "VISTAS"
+    },
+    {
+      "id": "p1",
+      "texto": "Y el número uno: ¿Por qué construir 80 jardines encima de un…, de Construido, con más de 34 millones de vistas.",
+      "emocion": "enfasis",
+      "video_id": "pvgK1xKLrx4",
+      "puesto": 1,
+      "creador": "Construido",
+      "cifra": 34286975,
+      "categoria": "VISTAS"
+    },
+    {
+      "id": "cierre",
+      "texto": "¿Merecía ganar? Comenta quién debió ser el número uno. El conteo completo, del diez al uno, está en la descripción. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "pvgK1xKLrx4",
+      "solo_fondo": true
+    }
+  ]
+}

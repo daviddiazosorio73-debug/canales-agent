@@ -1,0 +1,88 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "america",
+  "fecha": "2026-12-28",
+  "tema": "Top 10 América · 2026-W52 · COMENTARIOS",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 COMENTARIOS",
+    "linea2": "AMÉRICA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "¿Quién logró 48K comentarios en 7 días? El #1 más comentado de América 🏆 #shorts",
+    "descripcion": "El podio de los videos más comentado de América esta semana.\n\nConteo completo, del 10 al 1: https://youtu.be/ZaEnJadh53c\n\nDatos de la API oficial de YouTube. Narración con voz sintética. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "videos virales",
+      "tendencias youtube",
+      "shorts",
+      "top 10 redes sociales"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-28T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Quién consiguió más de 48 mil comentarios en solo siete días? El video más comentado de América esta semana. Mira el podio hasta el final.",
+      "emocion": "gancho",
+      "texto_pantalla": "¿48K COMENTARIOS EN 7 DÍAS?",
+      "video_id": "vKhEwAI9WzY",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "En el tercer lugar, Hollow Knight: Silksong - Steelslayer Teaser, de Team Cherry, con más de 21 mil comentarios.",
+      "emocion": "agil",
+      "video_id": "CEJm5_Rj8VY",
+      "puesto": 3,
+      "creador": "Team Cherry",
+      "cifra": 21645,
+      "categoria": "COMENTARIOS"
+    },
+    {
+      "id": "p2",
+      "texto": "En el segundo lugar, The Legend of Zelda – Official Trailer, de Nintendo of America, con más de 37 mil comentarios.",
+      "emocion": "agil",
+      "video_id": "nij2SeF120M",
+      "puesto": 2,
+      "creador": "Nintendo of America",
+      "cifra": 37764,
+      "categoria": "COMENTARIOS"
+    },
+    {
+      "id": "p1",
+      "texto": "Y el número uno: VENOM REWORK TRAILER + SHOWCASE | Blox Fruits, de Gamer Robot, con más de 48 mil comentarios.",
+      "emocion": "enfasis",
+      "video_id": "vKhEwAI9WzY",
+      "puesto": 1,
+      "creador": "Gamer Robot",
+      "cifra": 48640,
+      "categoria": "COMENTARIOS"
+    },
+    {
+      "id": "cierre",
+      "texto": "¿Merecía ganar? Comenta quién debió ser el número uno. El conteo completo, del diez al uno, está en la descripción. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "vKhEwAI9WzY",
+      "solo_fondo": true
+    }
+  ]
+}

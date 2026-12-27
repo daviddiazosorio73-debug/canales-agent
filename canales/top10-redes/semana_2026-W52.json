@@ -12,7 +12,8 @@
   "KBeOlFPZ6d0",
   "I1BvbVuORm4",
   "G85GqcKI3p4",
-  "ptzJDEe3aCs"
+  "ptzJDEe3aCs",
+  "ZaEnJadh53c"
  ],
  "enlazados": [
   "KBeOlFPZ6d0>I1BvbVuORm4",
@@ -20,6 +21,8 @@
   "I1BvbVuORm4>G85GqcKI3p4",
   "G85GqcKI3p4>fin",
   "G85GqcKI3p4>ptzJDEe3aCs",
-  "ptzJDEe3aCs>fin"
+  "ptzJDEe3aCs>fin",
+  "ptzJDEe3aCs>ZaEnJadh53c",
+  "ZaEnJadh53c>fin"
  ]
 }

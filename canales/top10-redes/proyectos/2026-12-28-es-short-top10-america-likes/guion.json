@@ -1,0 +1,88 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "america",
+  "fecha": "2026-12-28",
+  "tema": "Top 10 América · 2026-W52 · LIKES",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 LIKES",
+    "linea2": "AMÉRICA",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "¿Quién logró 656K likes en 7 días? El #1 con más likes de América 🏆 #shorts",
+    "descripcion": "El podio de los videos con más likes de América esta semana.\n\nConteo completo, del 10 al 1: https://youtu.be/ZaEnJadh53c\n\nDatos de la API oficial de YouTube. Narración con voz sintética. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "videos virales",
+      "tendencias youtube",
+      "shorts",
+      "top 10 redes sociales"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-28T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Quién consiguió más de 656 mil likes en solo siete días? El video con más likes de América esta semana. Mira el podio hasta el final.",
+      "emocion": "gancho",
+      "texto_pantalla": "¿656K LIKES EN 7 DÍAS?",
+      "video_id": "pvgK1xKLrx4",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "En el tercer lugar, Brennan Falls FACE FIRST Into Her TRAP!🤣, de The Character Sheet, con más de 479 mil likes.",
+      "emocion": "agil",
+      "video_id": "Bid4UZYt2X8",
+      "puesto": 3,
+      "creador": "The Character Sheet",
+      "cifra": 479839,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p2",
+      "texto": "En el segundo lugar, How Do You Pump Water Automatically Without…, de The Universe Disagrees, con más de 544 mil likes.",
+      "emocion": "agil",
+      "video_id": "RETLDEI6YOM",
+      "puesto": 2,
+      "creador": "The Universe Disagrees",
+      "cifra": 544977,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p1",
+      "texto": "Y el número uno: ¿Por qué construir 80 jardines encima de un…, de Construido, con más de 656 mil likes.",
+      "emocion": "enfasis",
+      "video_id": "pvgK1xKLrx4",
+      "puesto": 1,
+      "creador": "Construido",
+      "cifra": 656514,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "cierre",
+      "texto": "¿Merecía ganar? Comenta quién debió ser el número uno. El conteo completo, del diez al uno, está en la descripción. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "pvgK1xKLrx4",
+      "solo_fondo": true
+    }
+  ]
+}
