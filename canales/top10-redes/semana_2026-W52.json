@@ -10,12 +10,15 @@
  "en_lista": [
   "KBeOlFPZ6d0",
   "I1BvbVuORm4",
-  "G85GqcKI3p4"
+  "G85GqcKI3p4",
+  "ptzJDEe3aCs"
  ],
  "enlazados": [
   "KBeOlFPZ6d0>I1BvbVuORm4",
   "I1BvbVuORm4>fin",
   "I1BvbVuORm4>G85GqcKI3p4",
-  "G85GqcKI3p4>fin"
+  "G85GqcKI3p4>fin",
+  "G85GqcKI3p4>ptzJDEe3aCs",
+  "ptzJDEe3aCs>fin"
  ]
 }

@@ -1,0 +1,88 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "europa",
+  "fecha": "2026-12-28",
+  "tema": "Top 10 Europe · 2026-W52 · LIKES",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 LIKES",
+    "linea2": "EUROPE",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "Who got 793K likes in 7 days? The most liked #1 in Europe 🏆 #shorts",
+    "descripcion": "The podium of the most liked videos in Europe this week.\n\nFull countdown, from 10 to 1: https://youtu.be/ptzJDEe3aCs\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-12-28T06:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Who got over 793 thousand likes in just seven days? The most liked video in Europe this week. Watch the podium until the end.",
+      "emocion": "gancho",
+      "texto_pantalla": "793K LIKES IN 7 DAYS?",
+      "video_id": "siU97VwZ5Jc",
+      "solo_fondo": true
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, ¿Por qué construir 80 jardines encima de un…, by Construido, with over 630 thousand likes.",
+      "emocion": "agil",
+      "video_id": "pvgK1xKLrx4",
+      "puesto": 3,
+      "creador": "Construido",
+      "cifra": 630340,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, Italians REVIEW AUTHENTIC LASAGNA @Jose.elCook, by Lionfield, with over 708 thousand likes.",
+      "emocion": "agil",
+      "video_id": "evyh72Kwp_s",
+      "puesto": 2,
+      "creador": "Lionfield",
+      "cifra": 708398,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: His face when I revealed it 😳🙈, by Yinrun's World, with over 793 thousand likes.",
+      "emocion": "enfasis",
+      "video_id": "siU97VwZ5Jc",
+      "puesto": 1,
+      "creador": "Yinrun's World",
+      "cifra": 793858,
+      "categoria": "LIKES"
+    },
+    {
+      "id": "cierre",
+      "texto": "Did it deserve to win? Comment who should have been number one. The full countdown, from ten to one, is in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "siU97VwZ5Jc",
+      "solo_fondo": true
+    }
+  ]
+}
