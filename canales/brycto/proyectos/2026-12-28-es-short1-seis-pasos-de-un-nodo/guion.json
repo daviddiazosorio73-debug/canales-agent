@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-28T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The 6 steps that make the Bitcoin network work, according to Nakamoto #shorts",
+        "description": "In summary: According to Nakamoto’s paper, the Bitcoin network operates in six steps: broadcast, gather into blocks, proof of work, broadcast the block, validate it, and build on it. The 6 steps by which the Bitcoin network operates, according to Nakamoto 📚 Official sources:\n• Satoshi Nakamoto, “Bitcoin: A Peer-to-Peer Electronic Cash System” (copy at MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "As 6 etapas de funcionamento da rede Bitcoin, segundo Nakamoto #shorts",
+        "description": "Resumindo: de acordo com o artigo de Nakamoto, a rede Bitcoin funciona em seis etapas: disseminar, reunir em blocos, prova de trabalho, disseminar o bloco, validá-lo e construir sobre ele. As 6 etapas com as quais a rede Bitcoin funciona, segundo Nakamoto 📚 Fontes oficiais:\n• Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (Cópia no MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Conteúdo educacional; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoeda com respaldo legal e sem subterfúgios."
+      },
+      "ar": {
+        "title": "الخطوات الست التي يعمل بها شبكة البيتكوين، وفقًا لناكاموتو #shorts",
+        "description": "باختصار: وفقًا لوثيقة ناكاموتو، تعمل شبكة البيتكوين في ست خطوات: النشر، والتجميع في كتل، وإثبات العمل، ونشر الكتلة، والتحقق من صحتها، والبناء عليها. الخطوات الست التي تعمل بها شبكة البيتكوين، وفقًا لناكاموتو 📚 المصادر الرسمية:\n• ساتوشي ناكاموتو، \"بيتكوين: نظام نقدي إلكتروني من نظير إلى نظير\" (نسخة في معهد ماساتشوستس للتكنولوجيا): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf محتوى تعليمي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · عملة مشفرة قانونية وخالية من الغش."
+      },
+      "zh-Hans": {
+        "title": "根据中本聪的说法，比特币网络运作的 6 个步骤 #shorts",
+        "description": "简而言之：根据中本聪的论文，比特币网络通过六个步骤运作：传播、打包成区块、工作量证明、传播区块、验证区块以及在其基础上构建。根据中本聪的说法，比特币网络运作的6个步骤📚官方资料来源：\n• 中本聪，《比特币：一种点对点的电子现金系统》 （麻省理工学院副本）： https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法且透明的加密货币。"
+      },
+      "ko": {
+        "title": "나카모토에 따르면 비트코인 네트워크가 작동하는 6단계 #shorts",
+        "description": "요약: 나카모토의 논문에 따르면 비트코인 네트워크는 전파, 블록으로 모으기, 작업 증명, 블록 전파, 검증, 블록 위에 구축하기의 6단계로 작동합니다. 나카모토에 따르면 비트코인 네트워크가 작동하는 6단계 📚 공식 출처:\n• 사토시 나카모토, «비트코인: P2P 전자 화폐 시스템» (MIT 사본): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 교육 콘텐츠이며, 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률을 준수하고 투명한 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "computer network nodes animation"
-      }
+      },
+      "texto_en": "Bitcoin works in just six steps.",
+      "texto_pt": "O Bitcoin funciona em apenas seis etapas.",
+      "texto_ar": "تعمل البيتكوين في ست خطوات فقط.",
+      "texto_zh": "比特币的运作只需六个步骤。",
+      "texto_ko": "비트코인은 단 6단계로 작동합니다."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "data center blue lights"
-      }
+      },
+      "texto_en": "It says so in his original paper. One: New transactions are sent to all nodes. Two: Each node gathers them into a block. Three: Each node looks for a proof of work. Four: The node that finds it sends the block to everyone. Five: The nodes only accept it if everything is valid and hasn't been spent before. Six: They start the next block on top of that one. Six steps, no boss. Save this video, share it with those who are just starting out, and follow us: Every day, we answer a question using official and verifiable sources. Educational content; not financial or legal advice.",
+      "texto_pt": "É o que diz o seu documento original. Um: as novas transações são enviadas para todos os nós. Dois: cada nó as reúne em um bloco. Três: cada nó procura uma prova de trabalho. Quatro: quem a encontra envia o bloco para todos. Cinco: os nós só o aceitam se tudo estiver válido e não tiver sido gasto antes. Seis: eles começam o próximo bloco a partir dele. Seis passos, nenhum chefe. Salve este vídeo, compartilhe-o com quem está começando agora e siga-nos: todos os dias respondemos a uma pergunta com fontes oficiais e verificáveis. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "هذا ما ورد في وثيقته الأصلية. أولاً: يتم إرسال المعاملات الجديدة إلى جميع العُقد. ثانيًا: تجمعها كل عقدة في كتلة. ثالثًا: تبحث كل عقدة عن إثبات العمل. رابعًا: من يعثر عليها يرسل الكتلة إلى الجميع. خامسًا: لا تقبل العُقد ذلك إلا إذا كان كل شيء صالحًا ولم يتم إنفاقه من قبل. سادسًا: يبدأون الكتلة التالية بعد تلك. ست خطوات، بدون رئيس. احفظ هذا الفيديو، وشاركه مع من بدأ للتو واتبعنا: كل يوم نجيب على سؤال باستخدام مصادر رسمية ويمكن التحقق منها. محتوى تثقيفي؛ ليس استشارة مالية أو قانونية.",
+      "texto_zh": "他的原始论文中是这么说的。第一：新交易被发送到所有节点。第二：每个节点将它们收集到一个区块中。第三：每个节点都寻找工作量证明。第四：找到工作量证明的节点将区块发送给所有节点。第五：只有当所有信息都有效且之前未被使用时，节点才会接受该区块。第六步：在此基础上开始下一个区块。六个步骤，没有老板。 请收藏此视频，与新手分享，并关注我们：我们每天都会根据官方和可核实的来源回答一个问题。教育内容；不构成财务或法律建议。",
+      "texto_ko": "원문에 그렇게 나와 있습니다. 첫째, 새로운 거래가 모든 노드로 전송됩니다. 둘째, 각 노드가 새로운 거래들을 하나의 블록으로 모읍니다. 셋째, 각 노드는 작업 증명을 찾습니다. 넷째, 이를 찾은 노드가 블록을 모든 노드에 전송합니다. 다섯째, 노드는 모든 것이 유효하고 이전에 사용되지 않은 경우에만 블록을 수락합니다. 여섯째: 그 블록을 기반으로 다음 블록을 시작합니다. 6단계, 관리자 없음. 이 동영상을 저장하고, 이제 막 시작하는 사람들과 공유하고, 저희를 팔로우하세요. 저희는 매일 공식적이고 검증 가능한 출처를 통해 한 가지 질문에 답해드립니다. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
