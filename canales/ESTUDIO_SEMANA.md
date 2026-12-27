@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-27 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-27 13:31 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,7 +13,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 27 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/ptzJDEe3aCs) | [fijar](https://studio.youtube.com/video/ptzJDEe3aCs/comments) | [editar](https://studio.youtube.com/video/ptzJDEe3aCs/edit) | — | sí |
 | dom 27 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/ZaEnJadh53c) | [fijar](https://studio.youtube.com/video/ZaEnJadh53c/comments) | [editar](https://studio.youtube.com/video/ZaEnJadh53c/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/ZaEnJadh53c) · [Short: Who got 21K comments in 7 days? The most commented #1 in Asi](https://youtube.com/shorts/2JO0BpGJGtY)
+**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/ZaEnJadh53c) · [Short: Who got 79K comments in 7 days? The most commented #1 in Afr](https://youtube.com/shorts/-6btgeptEJE)
 
 ## Cryptuline · Salud con ciencia
 
@@ -23,7 +23,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 22 | [Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) | [fijar](https://studio.youtube.com/video/BFaOYyqsuCA/comments) | [editar](https://studio.youtube.com/video/BFaOYyqsuCA/edit) | — | sí |
 | vie 25 | [Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) | [fijar](https://studio.youtube.com/video/W7bf1b3LWic/comments) | [editar](https://studio.youtube.com/video/W7bf1b3LWic/edit) | — | sí |
 
-**Escuchar:** [largo: Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) · [Short: Estrés de fin de año: ¿la espirulina trae paz? #shorts](https://youtube.com/shorts/FVGCNE6wpcc)
+**Escuchar:** [largo: Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) · [Short: Espirulina y sueño: lo que encontró un ensayo de 8 semanas #](https://youtube.com/shorts/g0wOy1GICSs)
 
 ## Salud por el buen comer
 
@@ -56,7 +56,7 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: ¿Quién manda en Bitcoin? La respuesta está en su documento o](https://youtube.com/shorts/wdo00sxuFiw)
+**Escuchar:** [Short: ¿Qué es un bloque en una blockchain? Explicado en 30 segundo](https://youtube.com/shorts/Niv3c-CtEEo)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -64,5 +64,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
 
-**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Quién paga tu EPP en la mina? Lo dice la ley #shorts](https://youtube.com/shorts/MxjbvR-1x1s)
+**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿El EPP es la primera protección? La ley dice que es la últi](https://youtube.com/shorts/S92FedJR52Q)
 
