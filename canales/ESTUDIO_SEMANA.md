@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-27 06:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-27 07:59 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,14 +7,13 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| dom 20 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) | [fijar](https://studio.youtube.com/video/nfQRBrke8IA/comments) | [editar](https://studio.youtube.com/video/nfQRBrke8IA/edit) | [revisar](https://studio.youtube.com/video/nfQRBrke8IA/translations) | sí |
-| sáb 26 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/KBeOlFPZ6d0) | [fijar](https://studio.youtube.com/video/KBeOlFPZ6d0/comments) | [editar](https://studio.youtube.com/video/KBeOlFPZ6d0/edit) | — | sí |
+| sáb 26 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/KBeOlFPZ6d0) | [fijar](https://studio.youtube.com/video/KBeOlFPZ6d0/comments) | [editar](https://studio.youtube.com/video/KBeOlFPZ6d0/edit) | [revisar](https://studio.youtube.com/video/KBeOlFPZ6d0/translations) | sí |
 | sáb 26 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/I1BvbVuORm4) | [fijar](https://studio.youtube.com/video/I1BvbVuORm4/comments) | [editar](https://studio.youtube.com/video/I1BvbVuORm4/edit) | — | sí |
 | sáb 26 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/G85GqcKI3p4) | [fijar](https://studio.youtube.com/video/G85GqcKI3p4/comments) | [editar](https://studio.youtube.com/video/G85GqcKI3p4/edit) | — | sí |
 | dom 27 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/ptzJDEe3aCs) | [fijar](https://studio.youtube.com/video/ptzJDEe3aCs/comments) | [editar](https://studio.youtube.com/video/ptzJDEe3aCs/edit) | — | sí |
 | dom 27 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/ZaEnJadh53c) | [fijar](https://studio.youtube.com/video/ZaEnJadh53c/comments) | [editar](https://studio.youtube.com/video/ZaEnJadh53c/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/ZaEnJadh53c) · [Short: Who got 34M views in 7 days? The most viewed #1 in Africa 🏆 ](https://youtube.com/shorts/228xMdjQG4E)
+**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/ZaEnJadh53c) · [Short: Who got 35M views in 7 days? The most viewed #1 in Europe 🏆 ](https://youtube.com/shorts/-dyljFQU8EI)
 
 ## Cryptuline · Salud con ciencia
 
@@ -24,7 +23,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 22 | [Espirulina y glucosa: ¿lo que pasa en ratas pasa en ti?](https://youtu.be/BFaOYyqsuCA) | [fijar](https://studio.youtube.com/video/BFaOYyqsuCA/comments) | [editar](https://studio.youtube.com/video/BFaOYyqsuCA/edit) | — | sí |
 | vie 25 | [Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) | [fijar](https://studio.youtube.com/video/W7bf1b3LWic/comments) | [editar](https://studio.youtube.com/video/W7bf1b3LWic/edit) | — | sí |
 
-**Escuchar:** [largo: Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) · [Short: Antes de probar espirulina: lo que dice la ciencia sobre su ](https://youtube.com/shorts/KLizhMzUXyo)
+**Escuchar:** [largo: Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) · [Short: Estrés de fin de año: ¿la espirulina trae paz? #shorts](https://youtube.com/shorts/FVGCNE6wpcc)
 
 ## Salud por el buen comer
 
@@ -57,7 +56,7 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Cae una red de estafa cripto: ¿y si eres víctima sin saberlo](https://youtube.com/shorts/iOmhpBzoprU)
+**Escuchar:** [Short: ¿Quién manda en Bitcoin? La respuesta está en su documento o](https://youtube.com/shorts/wdo00sxuFiw)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -65,5 +64,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
 
-**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Por qué no avanzó la formalización minera? Solo 266 formali](https://youtube.com/shorts/CX6WhKmMod4)
+**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Quién paga tu EPP en la mina? Lo dice la ley #shorts](https://youtube.com/shorts/MxjbvR-1x1s)
 
