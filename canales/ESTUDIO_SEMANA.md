@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-26 23:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-27 00:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,14 +7,14 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| dom 20 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/jeGxtDwPlmQ) | [fijar](https://studio.youtube.com/video/jeGxtDwPlmQ/comments) | [editar](https://studio.youtube.com/video/jeGxtDwPlmQ/edit) | [revisar](https://studio.youtube.com/video/jeGxtDwPlmQ/translations) | sí |
-| dom 20 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/soUaPgFYDak) | [fijar](https://studio.youtube.com/video/soUaPgFYDak/comments) | [editar](https://studio.youtube.com/video/soUaPgFYDak/edit) | — | sí |
+| dom 20 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/soUaPgFYDak) | [fijar](https://studio.youtube.com/video/soUaPgFYDak/comments) | [editar](https://studio.youtube.com/video/soUaPgFYDak/edit) | [revisar](https://studio.youtube.com/video/soUaPgFYDak/translations) | sí |
 | dom 20 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) | [fijar](https://studio.youtube.com/video/nfQRBrke8IA/comments) | [editar](https://studio.youtube.com/video/nfQRBrke8IA/edit) | — | sí |
 | sáb 26 | [Top 10 Oceania: Most Viewed, Commented & Liked on YouTube | ](https://youtu.be/KBeOlFPZ6d0) | [fijar](https://studio.youtube.com/video/KBeOlFPZ6d0/comments) | [editar](https://studio.youtube.com/video/KBeOlFPZ6d0/edit) | — | sí |
 | sáb 26 | [Top 10 Asia: Most Viewed, Commented & Liked on YouTube | Wee](https://youtu.be/I1BvbVuORm4) | [fijar](https://studio.youtube.com/video/I1BvbVuORm4/comments) | [editar](https://studio.youtube.com/video/I1BvbVuORm4/edit) | — | sí |
 | sáb 26 | [Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/G85GqcKI3p4) | [fijar](https://studio.youtube.com/video/G85GqcKI3p4/comments) | [editar](https://studio.youtube.com/video/G85GqcKI3p4/edit) | — | sí |
+| dom 27 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/ptzJDEe3aCs) | [fijar](https://studio.youtube.com/video/ptzJDEe3aCs/comments) | [editar](https://studio.youtube.com/video/ptzJDEe3aCs/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 Africa: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/G85GqcKI3p4) · [Short: Who got 38M views in 7 days? The most viewed #1 in Oceania 🏆](https://youtube.com/shorts/6mMb6oOpA2g)
+**Escuchar:** [largo: Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/ptzJDEe3aCs) · [Short: Who got 38M views in 7 days? The most viewed #1 in Oceania 🏆](https://youtube.com/shorts/6mMb6oOpA2g)
 
 ## Cryptuline · Salud con ciencia
 
