@@ -8909,7 +8909,11 @@
       "ids": []
     },
     "youtube_id": "z5G4L4RTSzo",
-    "youtube_url": "https://youtube.com/shorts/z5G4L4RTSzo"
+    "youtube_url": "https://youtube.com/shorts/z5G4L4RTSzo",
+    "extra_fb": {
+      "iasd": "https://www.facebook.com/reel/1747636243554846",
+      "club": "https://www.facebook.com/reel/30088844957395009"
+    }
   },
   {
     "clave": "sk-20261228T1700-producto",
@@ -9503,5 +9507,34 @@
     },
     "youtube_id": "u_kHQF_p3YM",
     "youtube_url": "https://youtube.com/shorts/u_kHQF_p3YM"
+  },
+  {
+    "clave": "sk-20261229T2200-producto",
+    "archivo": "gen/sk-20261229T2200-producto.mp4",
+    "titulo": "Horno Turbo GN/GLP 5 Bandejas · S/ 11,547.00 | Sankys Perú #Shorts",
+    "descripcion": "En resumen: Horno Turbo GN/GLP 5 Bandejas de Ventus cuesta S/ 11,547.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Hornos. Ideal para: Panaderías, pastelerías, pizzerías y restaurantes.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta horno turbo gn/glp 5 bandejas en Perú?\n• ¿Dónde comprar hornos con envío a todo el Perú?\n• ¿Qué hornos me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=PRP-5000&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #Hornos #Sankys #Peru #Shorts",
+    "tags": [
+      "hornos",
+      "hornos perú",
+      "hornos precio",
+      "ventus",
+      "PRP-5000",
+      "sankys",
+      "sankys perú",
+      "tienda online perú",
+      "envío a todo el perú",
+      "precios con igv"
+    ],
+    "publicar_en": "2026-12-29T22:00:00Z",
+    "texto_reel": "En resumen: Horno Turbo GN/GLP 5 Bandejas de Ventus cuesta S/ 11,547.00 con IGV en Sankys, tienda online con envío a todo el Perú. Categoría: Hornos. Ideal para: Panaderías, pastelerías, pizzerías y restaurantes.\n\nPreguntas que responde este video:\n• ¿Cuánto cuesta horno turbo gn/glp 5 bandejas en Perú?\n• ¿Dónde comprar hornos con envío a todo el Perú?\n• ¿Qué hornos me conviene para mi casa o negocio?\n\n🛒 Ver y cotizar este producto: https://sankys01.github.io/sankys/?p=PRP-5000&d=yt\n📦 Catálogo completo (+972 productos): https://sankys01.github.io/sankys/?d=yt\n\nSankys · Para tu casa y tu negocio · Precios con IGV · Envío a todo el Perú.\n\n#Ventus #Hornos #Sankys #Peru",
+    "gen": {
+      "tipo": "producto",
+      "ids": [
+        "PRP-5000"
+      ],
+      "col": null
+    },
+    "youtube_id": "Rhel-rngk4s",
+    "youtube_url": "https://youtube.com/shorts/Rhel-rngk4s"
   }
 ]
