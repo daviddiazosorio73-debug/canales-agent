@@ -1,9 +1,10 @@
-# Último reporte (2026-12-28 02:56 UTC)
+# Último reporte (2026-12-28 03:20 UTC)
 
 ## Subidos
-- parachique (espejo de brycto): 2026-12-29-es-short1-gana-la-cadena-mas-larga → https://youtu.be/b35s8pkwsKc
-- brycto: 2026-12-29-es-short1-gana-la-cadena-mas-larga → https://youtu.be/6ZN9k8GE8Tw
-- pentagono: 2026-12-29-es-short1-arnes-desde-1-80: pistas de idioma listas para Studio → release «audios-extra-2026-S53»
-- pentagono: 2026-12-29-es-short1-arnes-desde-1-80 → https://youtu.be/c7v_fMcvvkM
+- dadios7 (espejo de spri): 2026-12-28-es-short2-quien-califica-tips-precoz → https://youtu.be/O6-8G8qarH8
+- brycto: 2026-12-28-es-short3-airdrop-gratis-firmar: pistas de idioma listas para Studio → release «audios-extra-2026-S53»
+- brycto: 2026-12-28-es-short3-airdrop-gratis-firmar → https://youtu.be/YkK26LUyf9s
+- pentagono: 2026-12-28-es-short3-tres-dias-reinfo-lo-seguro: pistas de idioma listas para Studio → release «audios-extra-2026-S53»
+- pentagono: 2026-12-28-es-short3-tres-dias-reinfo-lo-seguro → https://youtu.be/pG4JKMBN2yU
 
 ## Fallos
