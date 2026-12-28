@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-28 12:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-28 13:39 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -23,7 +23,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 25 | [Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) | [fijar](https://studio.youtube.com/video/W7bf1b3LWic/comments) | [editar](https://studio.youtube.com/video/W7bf1b3LWic/edit) | — | sí |
 | dom 27 | [Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) | [fijar](https://studio.youtube.com/video/mkrBfE5rg14/comments) | [editar](https://studio.youtube.com/video/mkrBfE5rg14/edit) | — | sí |
 
-**Escuchar:** [largo: Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) · [Short: Proteína C reactiva: ¿qué es y qué tiene que ver la espiruli](https://youtube.com/shorts/vERNw89UFcA)
+**Escuchar:** [largo: Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) · [Short: IL-6 y TNF alfa: ¿la espirulina los baja? #shorts](https://youtube.com/shorts/kwnMbnfXr58)
 
 ## Salud por el buen comer
 
@@ -56,7 +56,7 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Los 6 pasos con los que funciona la red de Bitcoin, según Na](https://youtube.com/shorts/9MEKJ3z6R2o)
+**Escuchar:** [Short: «Una CPU, un voto»: qué es la prueba de trabajo #shorts](https://youtube.com/shorts/NqrMxSvRIrA)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -64,5 +64,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
 
-**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Tu casco está rajado? Lo que dice la norma minera #shorts](https://youtube.com/shorts/72en0qbXdpE)
+**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Trabajas para una contratista? También te toca EPP #shorts](https://youtube.com/shorts/vwLhcJj8M44)
 
