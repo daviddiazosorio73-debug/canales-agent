@@ -1,0 +1,74 @@
+{
+  "serie": "Shorts · SPRI",
+  "tema": "Contra el reloj: ¿quién califica para el TIPS precoz tras un sangrado por várices?",
+  "revision_medica": "pendiente",
+  "res_4k": true,
+  "tendencia_ref": "https://youtube.com/shorts/wMDg78AQGVk",
+  "miniatura": {
+    "linea1": "¿QUIÉN",
+    "linea2": "CALIFICA?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "Várices que sangran: ¿quién califica para el TIPS precoz? #shorts",
+    "descripcion": "Contra el reloj: ¿quién califica para el TIPS precoz tras un sangrado por várices en la cirrosis?\n\nEn resumen: En el metaanálisis de datos individuales de Nicoară-Farcău (Gastroenterology 2021; 1327 pacientes de 7 estudios), el TIPS en las primeras 72 horas redujo a menos de la mitad el riesgo de morir al año (HR 0,44) en pacientes de alto riesgo: Child-Pugh C por debajo de 14 puntos o Child-Pugh B con sangrado activo.\n\nLímites: incluye estudios observacionales; el beneficio se vio en pacientes de alto riesgo seleccionados, no en todos.\n\n📚 Fuentes (PubMed):\n• Nicoară-Farcău O, Han G, Rudler M, Angrisani D, Monescillo A, Torres F, et al. Effects of Early Placement of Transjugular Portosystemic Shunts in Patients With High-Risk Acute Variceal Bleeding: a Meta-analysis of Individual Patient Data. Gastroenterology. 2021;160(1):193-205.e10. https://pubmed.ncbi.nlm.nih.gov/32980344/ · https://doi.org/10.1053/j.gastro.2020.09.026\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "En el metaanálisis de datos individuales de Nicoară-Farcău (Gastroenterology 2021; 1327 pacientes de 7 estudios), el TIPS en las primeras 72 horas redujo a menos de la mitad el riesgo de morir al año (HR 0,44) en pacientes de alto riesgo: Child-Pugh C por debajo de 14 puntos o Child-Pugh B con sangrado activo.",
+    "preguntas": [
+      "¿Quién califica para un TIPS precoz?",
+      "¿Qué es el alto riesgo en el sangrado por várices?",
+      "¿El TIPS precoz reduce la mortalidad en la cirrosis?",
+      "¿Qué es la escala Child-Pugh?"
+    ],
+    "tags": [
+      "TIPS precoz",
+      "várices esofágicas",
+      "cirrosis",
+      "Child-Pugh",
+      "sangrado por várices",
+      "radiología intervencionista",
+      "SPRI",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T00:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN CALIFICA?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hospital emergency clock wall close up"
+      },
+      "texto": "En el infarto se habla de un código contra el reloj. ¿Y cuando sangran las várices en la cirrosis? ¿Quién califica para el TIPS precoz?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Nicoară-Farcău O, Gastroenterology, 2021",
+      "visual": {
+        "query": "angiography suite monitor close up"
+      },
+      "texto": "Un metaanálisis de Nicoară-Farcău y colaboradores, publicado en Gastroenterology en dos mil veintiuno, reunió los datos individuales de mil trescientos veintisiete pacientes de siete estudios: tres ensayos y cuatro observacionales. En los pacientes de alto riesgo, colocar un TIPS en las primeras setenta y dos horas redujo a menos de la mitad el riesgo de morir en el primer año. ¿Y quién es de alto riesgo? Child-Pugh C por debajo de catorce puntos, o Child-Pugh B con sangrado activo en la endoscopia. Incluye estudios observacionales y no aplica a todos los pacientes. Entonces, ¿quién califica? Lo decide tu equipo, con hepatología y radiología intervencionista, y el reloj corre. Consulta a tu médico."
+    }
+  ],
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-28",
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

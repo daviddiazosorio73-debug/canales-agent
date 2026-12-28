@@ -1,0 +1,74 @@
+{
+  "serie": "Minería segura · Pentágono",
+  "tema": "Tres días para el cierre del REINFO: lo seguro y lo que aún es noticia sobre el TC",
+  "tendencia_ref": "https://youtube.com/shorts/GJ6bLy8-Dwk",
+  "miniatura": {
+    "linea1": "¿3 DÍAS?",
+    "linea2": "REINFO",
+    "etiqueta": "PENTÁGONO · MINERÍA"
+  },
+  "seo": {
+    "titulo": "REINFO cierra en 3 días y el fallo del TC: ¿qué es seguro hoy? #shorts",
+    "descripcion": "En resumen: Según El Peruano, la Ley MAPE (promulgada el 18 de diciembre de 2026) cierra el REINFO el 31 de diciembre de 2026; en 2027 solo hay un plazo de adecuación improrrogable y de acceso cerrado. Que el TC declaró inconstitucional la Ley 32537 lo informó El Comercio el 21 de diciembre citando fuentes; a esa fecha la sentencia no estaba publicada.\n\nREINFO cierra en 3 días y el fallo del TC: lo seguro y lo que aún es noticia.\n\n📚 Fuentes:\n• El Peruano, 12-dic-2026: https://elperuano.pe/noticia/310885-senado-aprueba-ley-mape-y-reafirma-el-cierre-definitivo-del-reinfo-al-31-de-diciembre-de-este-ano\n• El Peruano, 18-dic-2026: https://elperuano.pe/noticia/311418-presidenta-fujimori-promulga-autografa-de-ley-de-la-pequena-mineria-y-mineria-artesanal\n• El Comercio, 21-dic-2026 (cita fuentes; sentencia pendiente de publicación a esa fecha): https://elcomercio.pe/politica/reinfo-tribunal-constitucional-declara-inconstitucional-ley-que-ampliaba-registro-noticia/\n• Tribunal Constitucional, nota de prensa 12-nov-2026 (Exp. 00009-2026-PI/TC): https://www.tc.gob.pe/institucional/notas-de-prensa/pleno-del-tc-sesiono-en-audiencia-y-dejo-al-voto-cuatro-procesos-constitucionales/\n\nContenido informativo y neutral: verifica la sentencia y la norma en sus fuentes oficiales. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según El Peruano, la Ley MAPE (promulgada el 18 de diciembre de 2026) cierra el REINFO el 31 de diciembre de 2026; en 2027 solo hay un plazo de adecuación improrrogable y de acceso cerrado. Que el TC declaró inconstitucional la Ley 32537 lo informó El Comercio el 21 de diciembre citando fuentes; a esa fecha la sentencia no estaba publicada.",
+    "preguntas": [
+      "¿Cuándo cierra el REINFO?",
+      "¿El Tribunal Constitucional declaró inconstitucional la ampliación del REINFO?",
+      "¿Qué pasa con el REINFO en 2027?",
+      "¿Qué es la Ley MAPE?"
+    ],
+    "tags": [
+      "REINFO",
+      "cierre del REINFO",
+      "Ley MAPE",
+      "Tribunal Constitucional",
+      "Ley 32537",
+      "formalización minera",
+      "minería artesanal",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "REINFO",
+      "Pentágono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "3 DÍAS: ¿QUÉ ES SEGURO?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "calendar page countdown close up"
+      },
+      "texto": "¿El Tribunal Constitucional tumbó la ampliación del REINFO? Y en tres días cierra el registro. ¿Qué es seguro hoy?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "El Peruano, 12 y 18-dic-2026; El Comercio, 21-dic-2026; TC, 12-nov-2026",
+      "visual": {
+        "query": "small scale gold mining andes landscape"
+      },
+      "texto": "Lo seguro, según el diario oficial El Peruano: la Ley de la Pequeña Minería y Minería Artesanal, promulgada el dieciocho de diciembre, cierra el REINFO el treinta y uno de diciembre de dos mil veintiséis. En dos mil veintisiete solo queda un plazo de adecuación improrrogable y de acceso cerrado, y quien fue excluido no se reincorpora. Lo que aún es noticia: el veintiuno de diciembre, El Comercio informó, citando fuentes, que el Pleno del Tribunal declaró inconstitucional la Ley 32537, la que amplió el registro. A esa fecha, la sentencia no estaba publicada: búscala en la web oficial del Tribunal. ¿Qué es seguro hoy? Que en tres días cierra el REINFO. Revisa tus documentos solo en canales oficiales, no con tramitadores."
+    }
+  ],
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-28",
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

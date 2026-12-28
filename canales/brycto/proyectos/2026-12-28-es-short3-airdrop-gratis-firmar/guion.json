@@ -1,0 +1,76 @@
+{
+  "serie": "Cripto con ley · BRYCTO",
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "tema": "¿Airdrop gratis? Conectar no es lo mismo que firmar",
+  "tendencia_ref": "propio",
+  "miniatura": {
+    "linea1": "¿AIRDROP",
+    "linea2": "GRATIS?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Airdrop gratis? Te piden conectar y firmar: ojo con tu billetera #shorts",
+    "descripcion": "En resumen: Conectar tu billetera a una web le muestra tu dirección, pero firmar puede autorizarla a mover tus tokens; un «airdrop gratis» que pide firmar a ciegas es una trampa común. El IC3 del FBI registró más de 9300 millones de dólares en pérdidas en denuncias con criptomonedas en 2024.\n\n¿Airdrop gratis? Conectar no es lo mismo que firmar.\n\n📚 Fuentes oficiales:\n• FBI, IC3, Internet Crime Report 2024: https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Conectar tu billetera a una web le muestra tu dirección, pero firmar puede autorizarla a mover tus tokens; un «airdrop gratis» que pide firmar a ciegas es una trampa común. El IC3 del FBI registró más de 9300 millones de dólares en pérdidas en denuncias con criptomonedas en 2024.",
+    "preguntas": [
+      "¿Es seguro conectar mi billetera a una web?",
+      "¿Qué pasa si firmo una transacción en una web falsa?",
+      "¿Cómo reconocer un airdrop falso?"
+    ],
+    "tags": [
+      "airdrop falso",
+      "estafa cripto",
+      "seguridad wallet",
+      "firmar transacción",
+      "billetera cripto",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-29T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿AIRDROP GRATIS?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "smartphone notification gift box screen"
+      },
+      "texto": "¿Ganaste un airdrop gratis y solo te piden conectar tu billetera y firmar? Espera."
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "FBI IC3, Internet Crime Report 2024",
+      "visual": {
+        "query": "hand hovering over phone sign button"
+      },
+      "texto": "Conectar tu billetera a una web le deja ver tu dirección. Firmar es otra cosa: una firma puede autorizar a esa web a mover tus tokens. Así funciona el truco: un mensaje o un anuncio te avisa de un premio, el enlace lleva a una copia de una web conocida y el botón reclamar esconde un permiso para vaciar tu billetera. Antes de firmar, entra tú mismo a la web oficial del proyecto, lee qué estás aprobando y desconfía de la prisa. El informe dos mil veinticuatro del IC3 del FBI registró más de nueve mil trescientos millones de dólares en pérdidas en denuncias con criptomonedas. ¿Airdrop gratis? Si te pide firmar a ciegas, no es regalo: es trampa. Contenido educativo; no es asesoría financiera ni legal."
+    }
+  ],
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-28",
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}
