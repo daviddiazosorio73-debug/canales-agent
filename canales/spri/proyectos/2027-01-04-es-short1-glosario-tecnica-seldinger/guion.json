@@ -45,6 +45,18 @@
       "pt": {
         "title": "O que é a técnica de Seldinger? O truque de 1953 que evita abrir #shorts",
         "description": "A técnica de Seldinger, descrita por Sven Ivar Seldinger na Acta Radiologica em 1953, substitui a agulha por um cateter para entrar nos vasos sem cirurgia e é a base da radiologia intervencionista.\n\n📚 Fontes (PubMed):\n• Seldinger SI. Catheter replacement of the needle in percutaneous arteriography; a new technique. Acta Radiol. 1953;39(5):368-76. https://pubmed.ncbi.nlm.nih.gov/13057644/ · https://doi.org/10.3109/00016925309136722\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      },
+      "ar": {
+        "title": "ما هي تقنية سيلدينجر؟ الحيلة التي تم اكتشافها في عام 1953 والتي تجنب إجراء عملية جراحية مفتوحة #shor",
+        "description": "مسرد مصطلحات الأشعة التداخلية: تقنية سلدينغر، الإجراء الذي تم في عام 1953 والذي فتح المجال للأشعة التداخلية. باختصار: تستبدل تقنية سيلدينغر، التي وصفها سفين إيفار سيلدينغر في مجلة أكتا راديولوجيكا في عام 1953، الإبرة بقسطرة لدخول الأوعية دون جراحة وهي أساس الأشعة التداخلية. 📚 المصادر (PubMed):\n• سيلدينغر س. إ. استبدال الإبرة بالقسطرة في تصوير الشرايين عن طريق الجلد؛ تقنية جديدة. مجلة أبحاث الأشعة. 1953؛39(5):368-76. https://pubmed.ncbi.nlm.nih.gov/13057644/ · https://doi.org/10.3109/00016925309136722 محتوى تثقيفي؛ لا يحل محل الاستشارة الطبية. استشر طبيبك. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "什么是塞尔丁格技术？1953 年的妙招，避免开刀 #shorts",
+        "description": "介入性放射学（IR）术语表：塞尔丁格技术，1953 年开创介入性放射学的新方法。简而言之：塞尔丁格技术由斯文·伊瓦尔·塞尔丁格于 1953 年在《放射学学报》中提出，该技术用导管代替针头，无需手术即可进入血管，是介入放射学的基础。📚 来源（PubMed）：\n• Seldinger SI. 经皮动脉造影中导管替代针头：一种新方法。放射学学报。 1953;39(5):368-76. https://pubmed.ncbi.nlm.nih.gov/13057644/ · https://doi.org/10.3109/00016925309136722 教育性内容；不能替代就医。请咨询您的医生。合成语音旁白。"
+      },
+      "ko": {
+        "title": "셀딩거 기법이란 무엇인가요? 개복 수술을 피할 수 있는 1953년의 비법 #shorts",
+        "description": "중재적 방사선학 용어집: 중재적 방사선학의 문을 연 1953년의 혁신, 셀딩거 기법. 요약: 1953년 스벤 이바르 셀딩거(Sven Ivar Seldinger)가 Acta Radiologica에 발표한 셀딩거 기법은 수술 없이 혈관에 접근하기 위해 바늘 대신 카테터를 사용하는 기법으로, 중재적 방사선학의 기반이 되었습니다. 📚 출처(PubMed):\n• 셀딩거 SI. 경피적 동맥조영술에서 바늘을 카테터로 대체: 새로운 기법. 방사선학 저널. 1953;39(5):368-76. https://pubmed.ncbi.nlm.nih.gov/13057644/ · https://doi.org/10.3109/00016925309136722 교육용 콘텐츠로, 의학적 진찰을 대체하지 않습니다. 의사와 상의하세요. 합성 음성 내레이션."
       }
     }
   },
@@ -59,7 +71,10 @@
       },
       "texto": "¿Cómo entra un médico a tu arteria sin abrirte la piel más que unos milímetros? Con un truco de 1953.",
       "texto_en": "How does a doctor get into your artery without opening the skin more than a few millimeters? With a trick from 1953.",
-      "texto_pt": "Como um médico entra na sua artéria sem abrir a pele mais que alguns milímetros? Com um truque de 1953."
+      "texto_pt": "Como um médico entra na sua artéria sem abrir a pele mais que alguns milímetros? Com um truque de 1953.",
+      "texto_ar": "كيف يدخل الطبيب إلى شريانك دون شق جلدك أكثر من بضعة ملليمترات؟ بحيلة تعود إلى عام 1953.",
+      "texto_zh": "医生如何在只切开几毫米皮肤的情况下进入您的动脉？靠的是 1953 年的一项发明。",
+      "texto_ko": "의사가 피부를 몇 밀리미터밖에 절개하지 않고 어떻게 동맥에 접근할 수 있을까요? 1953년에 고안된 기법을 사용합니다."
     },
     {
       "id": "mensaje",
@@ -70,12 +85,18 @@
       },
       "texto": "Se llama técnica de Seldinger. En 1953, el radiólogo sueco Sven Ivar Seldinger publicó en Acta Radiologica cómo reemplazar la aguja por un catéter. Se punza el vaso con una aguja, se pasa una guía, se retira la aguja y sobre la guía avanza el catéter. Por ese mismo punto pasan después balones, stents o material para cerrar un vaso que sangra. Casi todo procedimiento endovascular empieza todavía así. Por eso, setenta años después, una aguja y una guía siguen siendo la puerta de entrada de la radiología intervencionista. Mañana a las ocho de la noche, hora de Lima, te contamos toda la historia y su evidencia.",
       "texto_en": "It is called the Seldinger technique. In 1953, Swedish radiologist Sven Ivar Seldinger published in Acta Radiologica how to replace the needle with a catheter. The vessel is punctured with a needle, a guidewire is passed, the needle is removed and the catheter advances over the wire. Through that same point pass balloons, stents or material to close a bleeding vessel. Almost every endovascular procedure still begins this way. That is why, seventy years later, a needle and a wire are still the doorway to interventional radiology. Tomorrow at eight p.m. Lima time, we tell the whole story and its evidence.",
-      "texto_pt": "Chama-se técnica de Seldinger. Em 1953, o radiologista sueco Sven Ivar Seldinger publicou na Acta Radiologica como substituir a agulha por um cateter. Punciona-se o vaso com uma agulha, passa-se um fio-guia, retira-se a agulha e sobre o fio avança o cateter. Por esse mesmo ponto passam depois balões, stents ou material para fechar um vaso que sangra. Quase todo procedimento endovascular ainda começa assim. Por isso, setenta anos depois, uma agulha e um fio continuam sendo a porta de entrada da radiologia intervencionista. Amanhã às oito da noite, horário de Lima, contamos toda a história e sua evidência."
+      "texto_pt": "Chama-se técnica de Seldinger. Em 1953, o radiologista sueco Sven Ivar Seldinger publicou na Acta Radiologica como substituir a agulha por um cateter. Punciona-se o vaso com uma agulha, passa-se um fio-guia, retira-se a agulha e sobre o fio avança o cateter. Por esse mesmo ponto passam depois balões, stents ou material para fechar um vaso que sangra. Quase todo procedimento endovascular ainda começa assim. Por isso, setenta anos depois, uma agulha e um fio continuam sendo a porta de entrada da radiologia intervencionista. Amanhã às oito da noite, horário de Lima, contamos toda a história e sua evidência.",
+      "texto_ar": "تسمى تقنية سيلدينغر. في عام 1953، نشر أخصائي الأشعة السويدي سفين إيفار سيلدينغر في مجلة أكتا راديولوجيكا كيفية استبدال الإبرة بقسطرة. يتم ثقب الوعاء بإبرة، ثم يتم تمرير سلك دليلي، وبعد ذلك تُسحب الإبرة ويُمرر القثطار فوق السلك الدليلي. ومن خلال نفس النقطة، يتم بعد ذلك تمرير البالونات أو الدعامات أو المواد لإغلاق الوعاء النازف. لا تزال جميع الإجراءات الوعائية تقريبًا تبدأ بهذه الطريقة. لهذا السبب، وبعد سبعين عامًا، لا تزال الإبرة والسلك الموجه هما البوابة إلى الأشعة التداخلية. غدًا في الساعة الثامنة مساءً بتوقيت ليما، سنخبرك بالقصة الكاملة وأدلتها.",
+      "texto_zh": "这种技术被称为塞尔丁格技术。1953年，瑞典放射科医生斯文·伊瓦尔·塞尔丁格（Sven Ivar Seldinger）在《放射学杂志》（Acta Radiologica）上发表文章，介绍了如何用导管替代针头。用针刺穿血管，插入导丝，拔出针头，然后沿导丝推进导管。随后，通过同一穿刺点插入球囊、支架或用于闭合出血血管的材料。几乎所有血管内手术仍然以这种方式开始。 因此，七十年后的今天，针和导丝仍然是介入放射学的入门工具。明天晚上八点（利马时间），我们将为您讲述整个故事及其证据。",
+      "texto_ko": "이것을 셀딩거 기법이라고 합니다. 1953년 스웨덴의 방사선과 의사 스벤 이바르 젤딩거(Sven Ivar Seldinger)는 'Acta Radiologica'에 바늘을 카테터로 대체하는 방법을 발표했습니다. 혈관을 바늘로 천자하고, 유도선을 통과시킨 후 바늘을 제거하고 유도선을 따라 카테터를 삽입합니다. 이후 같은 지점을 통해 풍선, 스텐트 또는 출혈이 있는 혈관을 폐쇄하기 위한 재료가 통과합니다. 거의 모든 혈관 내 시술은 여전히 이렇게 시작됩니다. 그래서 70년이 지난 지금도 바늘과 유도 와이어는 여전히 중재적 영상의학의 관문입니다. 내일 오후 8시(리마 시간)에 전체 이야기와 근거를 알려드리겠습니다."
     }
   ],
   "res_4k": true,
   "audios_extra": {
     "en": "en-US-AndrewNeural",
-    "pt": "pt-BR-AntonioNeural"
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
 }
