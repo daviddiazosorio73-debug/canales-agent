@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-29T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Where do new bitcoins come from? No one prints them #shorts",
+        "description": "In short: According to Nakamoto's paper, the first transaction in each block creates a new coin for whoever created the block – that is the incentive for mining. Where do new bitcoins come from? No one prints them 📚 Official sources:\n• Satoshi Nakamoto, “Bitcoin: A Peer-to-Peer Electronic Cash System” (copy at MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "De onde vêm os novos bitcoins? Ninguém os imprime #shorts",
+        "description": "Em resumo: de acordo com o documento de Nakamoto, a primeira transação de cada bloco cria uma nova moeda para quem criou o bloco: esse é o incentivo da mineração. De onde vêm os novos Bitcoins? Ninguém os imprime 📚 Fontes oficiais:\n• Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (cópia no MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Conteúdo educativo. Não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem subterfúgios."
+      },
+      "ar": {
+        "title": "من أين تأتي البيتكوينات الجديدة؟ لا أحد يطبعها #shorts",
+        "description": "باختصار: وفقًا لوثيقة ناكاموتو، فإن المعاملة الأولى في كل كتلة تخلق عملة جديدة لمن أنشأ الكتلة: وهذا هو الحافز للتعدين. من أين تأتي البيتكوينات الجديدة؟ لا أحد يطبعها 📚 المصادر الرسمية:\n• ساتوشي ناكاموتو، \"البيتكوين: نظام نقدي إلكتروني من نظير إلى نظير\" (نسخة في معهد ماساتشوستس للتكنولوجيا): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf محتوى تعليمي؛ ليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. برايكتو · العملات المشفرة وفقًا للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "新的比特币从哪里来？没有人印制比特币 #shorts",
+        "description": "简而言之：根据中本聪的白皮书，每个区块的第一个交易都会为区块的创建者创造一个新的币，这就是挖矿的激励机制。新比特币从哪里来？没有人印刷它们📚 官方资料来源：\n• 中本聪，《比特币：一种点对点的电子现金系统》（麻省理工学院副本）： https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "새로운 비트코인은 어디에서 나오나요? 아무도 발행하지 않습니다. #shorts",
+        "description": "요약: 나카모토의 문서에 따르면, 각 블록의 첫 번째 거래는 블록을 생성한 사람을 위해 새로운 코인을 생성합니다. 이것이 바로 채굴의 인센티브입니다. 새로운 비트코인은 어디에서 나오나요? 아무도 비트코인을 인쇄하지 않습니다. 📚 공식 출처:\n• 사토시 나카모토, '비트코인: P2P 전자 현금 시스템'(MIT 사본): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다. 합성 음성 내레이션. BRYCTO · 법률에 부합하고 투명한 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "coins falling slow motion dark"
-      }
+      },
+      "texto_en": "No one prints bitcoins. So where do they come from?",
+      "texto_pt": "Ninguém imprime bitcoins. Então, de onde eles vêm?",
+      "texto_ar": "لا أحد يطبع البيتكوين. إذن من أين تأتي؟",
+      "texto_zh": "没有人印制比特币。那么，比特币是从哪里来的呢？",
+      "texto_ko": "비트코인을 인쇄하는 사람은 없습니다. 그렇다면 비트코인은 어디에서 나오나요?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "mining rig fans lights"
-      }
+      },
+      "texto_en": "According to the original paper, by convention, the first transaction in each block is special: it creates a new coin that belongs to whoever created the block. That is the incentive to spend electricity and equipment on proof of work. This is how coins enter circulation without a central issuer. They do not come from a printing press: they come from the work of validating blocks. Save this video, share it with those who are just starting out, and follow us: Every day, we answer a question using official and verifiable sources. Educational content; not financial or legal advice.",
+      "texto_pt": "De acordo com o documento original, por convenção, a primeira transação de cada bloco é especial: ela cria uma nova moeda que pertence a quem criou o bloco. Esse é o incentivo para gastar eletricidade e equipamentos na prova de trabalho. É assim que as moedas entram em circulação sem um emissor central. Elas não saem de uma gráfica: saem do trabalho de validação de blocos. Salve este vídeo, compartilhe-o com quem está começando agora e siga a gente: todos os dias, respondemos a uma pergunta com fontes oficiais e verificáveis. Conteúdo educativo; não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "وفقًا للوثيقة الأصلية، وبحسب العرف، فإن المعاملة الأولى في كل كتلة هي معاملة خاصة: فهي تنشئ عملة جديدة تخص الشخص الذي أنشأ الكتلة. هذا هو الحافز لإنفاق الكهرباء والمعدات في إثبات العمل. وبهذه الطريقة تدخل العملات إلى التداول دون جهة إصدار مركزية. لا تخرج من مطبعة: بل تخرج من عملية التحقق من صحة الكتل. احفظ هذا الفيديو، وشاركه مع من بدأ للتو واتبعنا: كل يوم نجيب على سؤال باستخدام مصادر رسمية ويمكن التحقق منها. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "根据原始文件，按照惯例，每个区块的第一个交易是特殊的：它会创建一个新币，该币属于区块的创建者。这就是在工作量证明中消耗电力和设备的激励措施。这就是货币在没有中央发行机构的情况下进入流通的方式。它们不是从印刷厂出来的：它们来自验证区块的工作。 请收藏此视频，与新手分享，并关注我们：我们每天都会根据官方和可核实的来源回答一个问题。教育内容；非金融或法律建议。",
+      "texto_ko": "원문서에 따르면 관례상 각 블록의 첫 번째 거래는 특별합니다. 블록을 생성한 사람에게 귀속되는 새로운 코인을 생성하기 때문입니다. 이것이 작업 증명에 전기와 장비를 사용하는 인센티브입니다. 이런 식으로 중앙 발행기관 없이 코인이 유통됩니다. 화폐는 인쇄소에서 나오는 것이 아니라 블록을 검증하는 작업에서 나옵니다. 이 동영상을 저장하고, 이제 막 시작하는 사람들과 공유하고, 저희를 팔로우하세요. 저희는 매일 공식적이고 검증 가능한 출처를 통해 한 가지 질문에 답변합니다. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
