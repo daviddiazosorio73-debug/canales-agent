@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-08",
+  "serie": "Shorts · SPRI",
+  "tema": "La pregunta del paciente: ¿puede volver el sangrado después de una embolización bronquial?",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿PUEDE",
+    "linea2": "VOLVER?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "¿Puede volver el sangrado después de una embolización bronquial? #shorts",
+    "descripcion": "La pregunta del paciente: ¿puede volver el sangrado después de una embolización bronquial?.\n\nEn resumen: Sí: tras la embolización de arterias bronquiales, la hemoptisis volvió entre el 10 y el 57 % según la serie (Panda, Diagn Interv Radiol 2017) y en el 23 % en un metaanálisis de 2511 pacientes (Zheng, J Interv Med 2021), por embolización incompleta, recanalización o nuevas colaterales.\n\n📚 Fuentes (PubMed):\n• Panda A, Bhalla AS, Goyal A. Bronchial artery embolization in hemoptysis: a systematic review. Diagn Interv Radiol. 2017;23(4):307-317. https://pubmed.ncbi.nlm.nih.gov/28703105/ · https://doi.org/10.5152/dir.2017.16454\n• Zheng Z, Zhuang Z, Yang M, Luo J, Zhang W, Yan Z, et al. Bronchial artery embolization for hemoptysis: a systematic review and meta-analysis. J Interv Med. 2021;4(4):172-180. https://pubmed.ncbi.nlm.nih.gov/35586385/ · https://doi.org/10.1016/j.jimed.2021.08.003\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "Sí: tras la embolización de arterias bronquiales, la hemoptisis volvió entre el 10 y el 57 % según la serie (Panda, Diagn Interv Radiol 2017) y en el 23 % en un metaanálisis de 2511 pacientes (Zheng, J Interv Med 2021), por embolización incompleta, recanalización o nuevas colaterales.",
+    "preguntas": [
+      "¿Puede volver la hemoptisis después de una embolización?",
+      "¿Por qué vuelve a sangrar después de una embolización bronquial?",
+      "¿Se puede repetir una embolización bronquial?"
+    ],
+    "tags": [
+      "hemoptisis",
+      "recurrencia",
+      "embolización de arterias bronquiales",
+      "radiología intervencionista",
+      "pregunta del paciente",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-08T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Can bleeding come back after bronchial artery embolization? #shorts",
+        "description": "Yes: after bronchial artery embolization, hemoptysis recurred in 10 to 57% depending on the series (Panda, Diagn Interv Radiol 2017) and in 23% in a meta-analysis of 2511 patients (Zheng, J Interv Med 2021), due to incomplete embolization, recanalization or new collaterals.\n\n📚 Sources (PubMed):\n• Panda A, Bhalla AS, Goyal A. Bronchial artery embolization in hemoptysis: a systematic review. Diagn Interv Radiol. 2017;23(4):307-317. https://pubmed.ncbi.nlm.nih.gov/28703105/ · https://doi.org/10.5152/dir.2017.16454\n• Zheng Z, Zhuang Z, Yang M, Luo J, Zhang W, Yan Z, et al. Bronchial artery embolization for hemoptysis: a systematic review and meta-analysis. J Interv Med. 2021;4(4):172-180. https://pubmed.ncbi.nlm.nih.gov/35586385/ · https://doi.org/10.1016/j.jimed.2021.08.003\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "O sangramento pode voltar depois de uma embolização brônquica? #shorts",
+        "description": "Sim: após a embolização das artérias brônquicas, a hemoptise voltou entre 10 e 57% conforme a série (Panda, Diagn Interv Radiol 2017) e em 23% numa metanálise de 2511 pacientes (Zheng, J Interv Med 2021), por embolização incompleta, recanalização ou novas colaterais.\n\n📚 Fontes (PubMed):\n• Panda A, Bhalla AS, Goyal A. Bronchial artery embolization in hemoptysis: a systematic review. Diagn Interv Radiol. 2017;23(4):307-317. https://pubmed.ncbi.nlm.nih.gov/28703105/ · https://doi.org/10.5152/dir.2017.16454\n• Zheng Z, Zhuang Z, Yang M, Luo J, Zhang W, Yan Z, et al. Bronchial artery embolization for hemoptysis: a systematic review and meta-analysis. J Interv Med. 2021;4(4):172-180. https://pubmed.ncbi.nlm.nih.gov/35586385/ · https://doi.org/10.1016/j.jimed.2021.08.003\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PUEDE VOLVER A SANGRAR?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "worried patient hands holding tissue hospital bed soft light"
+      },
+      "texto": "Me embolizaron la arteria del pulmón y ya no sangro. ¿Puede volver? Es la pregunta que más escuchamos.",
+      "texto_en": "They embolized my lung artery and I no longer bleed. Can it come back? It is the question we hear most.",
+      "texto_pt": "Embolizaram a artéria do meu pulmão e não sangro mais. Pode voltar? É a pergunta que mais ouvimos."
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Panda A, Diagn Interv Radiol, 2017",
+      "visual": {
+        "query": "angiography image blood vessels branching monitor dark room"
+      },
+      "texto": "La respuesta honesta es sí, puede volver. En la revisión sistemática de Panda, en Diagnostic and Interventional Radiology, el sangrado volvió entre el diez y el cincuenta y siete por ciento según la serie. En el metaanálisis de Zheng, con más de dos mil pacientes, en el veintitrés por ciento. ¿Por qué? Porque quedó una arteria sin cerrar, porque la arteria tratada se volvió a abrir o porque aparecieron vasos nuevos. También influye la enfermedad de fondo, como la tuberculosis o los aspergilomas. Por eso importan el control de esa enfermedad y el seguimiento. Si vuelves a toser sangre, acude de inmediato a emergencias. Consulta a tu médico.",
+      "texto_en": "The honest answer is yes, it can come back. In Panda's systematic review, in Diagnostic and Interventional Radiology, bleeding recurred in between ten and fifty-seven percent depending on the series. In Zheng's meta-analysis, with more than two thousand patients, in twenty-three percent. Why? Because an artery was left open, because the treated artery reopened or because new vessels appeared. The underlying disease matters too, such as tuberculosis or aspergillomas. That is why controlling that disease and follow-up matter. If you cough up blood again, go to the emergency room immediately. Consult your doctor.",
+      "texto_pt": "A resposta honesta é sim, pode voltar. Na revisão sistemática de Panda, na Diagnostic and Interventional Radiology, o sangramento voltou entre dez e cinquenta e sete por cento conforme a série. Na metanálise de Zheng, com mais de dois mil pacientes, em vinte e três por cento. Por quê? Porque ficou uma artéria sem fechar, porque a artéria tratada voltou a abrir ou porque surgiram vasos novos. A doença de base também influi, como a tuberculose ou os aspergilomas. Por isso importam o controle dessa doença e o seguimento. Se voltar a tossir sangue, vá imediatamente à emergência. Consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural"
+  }
+}

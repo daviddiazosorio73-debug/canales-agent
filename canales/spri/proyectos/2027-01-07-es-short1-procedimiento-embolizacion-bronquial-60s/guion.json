@@ -1,0 +1,81 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-07",
+  "serie": "Shorts · SPRI",
+  "tema": "El procedimiento en 60 segundos: embolización de arterias bronquiales en la hemoptisis",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿TOSER",
+    "linea2": "SANGRE?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "Toser sangre: cómo se cierra la arteria sin abrir el tórax #shorts",
+    "descripcion": "El procedimiento en 60 segundos: embolización de arterias bronquiales en la hemoptisis.\n\nEn resumen: La embolización de arterias bronquiales cierra desde dentro, con un catéter, la arteria que sangra en la hemoptisis; en un metaanálisis de 2511 pacientes logró control inmediato en el 99 % con 0,2 % de complicaciones mayores (Zheng, J Interv Med 2021).\n\n📚 Fuentes (PubMed):\n• Zheng Z, Zhuang Z, Yang M, Luo J, Zhang W, Yan Z, et al. Bronchial artery embolization for hemoptysis: a systematic review and meta-analysis. J Interv Med. 2021;4(4):172-180. https://pubmed.ncbi.nlm.nih.gov/35586385/ · https://doi.org/10.1016/j.jimed.2021.08.003\n• Panda A, Bhalla AS, Goyal A. Bronchial artery embolization in hemoptysis: a systematic review. Diagn Interv Radiol. 2017;23(4):307-317. https://pubmed.ncbi.nlm.nih.gov/28703105/ · https://doi.org/10.5152/dir.2017.16454\n\nContenido educativo; no reemplaza la consulta médica. Consulta a tu médico. Narración con voz sintética.",
+    "resumen": "La embolización de arterias bronquiales cierra desde dentro, con un catéter, la arteria que sangra en la hemoptisis; en un metaanálisis de 2511 pacientes logró control inmediato en el 99 % con 0,2 % de complicaciones mayores (Zheng, J Interv Med 2021).",
+    "preguntas": [
+      "¿Qué es la embolización de arterias bronquiales?",
+      "¿Cómo se trata la hemoptisis masiva?",
+      "¿La embolización bronquial requiere cirugía?"
+    ],
+    "tags": [
+      "embolización de arterias bronquiales",
+      "hemoptisis",
+      "radiología intervencionista",
+      "procedimiento",
+      "SPRI",
+      "interventional radiology",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-07T17:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Coughing up blood: how the artery is closed without opening the chest #shorts",
+        "description": "Bronchial artery embolization closes the bleeding artery from inside with a catheter in hemoptysis; in a meta-analysis of 2511 patients it achieved immediate control in 99% with 0.2% major complications (Zheng, J Interv Med 2021).\n\n📚 Sources (PubMed):\n• Zheng Z, Zhuang Z, Yang M, Luo J, Zhang W, Yan Z, et al. Bronchial artery embolization for hemoptysis: a systematic review and meta-analysis. J Interv Med. 2021;4(4):172-180. https://pubmed.ncbi.nlm.nih.gov/35586385/ · https://doi.org/10.1016/j.jimed.2021.08.003\n• Panda A, Bhalla AS, Goyal A. Bronchial artery embolization in hemoptysis: a systematic review. Diagn Interv Radiol. 2017;23(4):307-317. https://pubmed.ncbi.nlm.nih.gov/28703105/ · https://doi.org/10.5152/dir.2017.16454\n\nEducational content; it does not replace medical advice. Consult your doctor."
+      },
+      "pt": {
+        "title": "Tossir sangue: como a artéria é fechada sem abrir o tórax #shorts",
+        "description": "A embolização das artérias brônquicas fecha por dentro, com um cateter, a artéria que sangra na hemoptise; numa metanálise de 2511 pacientes obteve controle imediato em 99% com 0,2% de complicações maiores (Zheng, J Interv Med 2021).\n\n📚 Fontes (PubMed):\n• Zheng Z, Zhuang Z, Yang M, Luo J, Zhang W, Yan Z, et al. Bronchial artery embolization for hemoptysis: a systematic review and meta-analysis. J Interv Med. 2021;4(4):172-180. https://pubmed.ncbi.nlm.nih.gov/35586385/ · https://doi.org/10.1016/j.jimed.2021.08.003\n• Panda A, Bhalla AS, Goyal A. Bronchial artery embolization in hemoptysis: a systematic review. Diagn Interv Radiol. 2017;23(4):307-317. https://pubmed.ncbi.nlm.nih.gov/28703105/ · https://doi.org/10.5152/dir.2017.16454\n\nConteúdo educativo; não substitui a consulta médica. Consulte o seu médico."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TOSER SANGRE SIN CIRUGÍA?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "3D anatomy render lungs bronchial tree blood vessels"
+      },
+      "texto": "Toses sangre y es mucha. ¿Hay que abrir el tórax? No siempre. Te lo explico en sesenta segundos.",
+      "texto_en": "You cough up blood and it is a lot. Does the chest need to be opened? Not always. Here it is in sixty seconds.",
+      "texto_pt": "Você tosse sangue e é muito. É preciso abrir o tórax? Nem sempre. Aqui vai em sessenta segundos."
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Zheng Z, J Interv Med, 2021",
+      "visual": {
+        "query": "microcatheter medical device macro close up blue background"
+      },
+      "texto": "Se llama embolización de arterias bronquiales. Para quién: personas con hemoptisis importante, sobre todo en la emergencia o si la cirugía es de alto riesgo. Cómo: con un catéter que entra por una arteria, el médico llega a la arteria bronquial que sangra y la tapona por dentro con partículas, guiado por rayos X. Qué dice la evidencia: en un metaanálisis de Zheng, en el Journal of Interventional Medicine, con dos mil quinientos once pacientes, el control inmediato fue del noventa y nueve por ciento y las complicaciones mayores, del cero coma dos. Pero el sangrado puede volver. Hoy a las ocho de la noche, hora de Lima, vemos un caso real paso a paso. Consulta a tu médico.",
+      "texto_en": "It is called bronchial artery embolization. For whom: people with significant hemoptysis, especially in emergencies or when surgery is high risk. How: with a catheter entering through an artery, the doctor reaches the bleeding bronchial artery and plugs it from inside with particles, guided by X-rays. What the evidence says: in a meta-analysis by Zheng, in the Journal of Interventional Medicine, with two thousand five hundred eleven patients, immediate control was ninety-nine percent and major complications zero point two. But bleeding can return. Today at eight p.m. Lima time, we look at a real case step by step. Consult your doctor.",
+      "texto_pt": "Chama-se embolização das artérias brônquicas. Para quem: pessoas com hemoptise importante, sobretudo na emergência ou quando a cirurgia é de alto risco. Como: com um cateter que entra por uma artéria, o médico chega à artéria brônquica que sangra e a tampa por dentro com partículas, guiado por raios X. O que diz a evidência: numa metanálise de Zheng, no Journal of Interventional Medicine, com dois mil quinhentos e onze pacientes, o controle imediato foi de noventa e nove por cento e as complicações maiores, de zero vírgula dois. Mas o sangramento pode voltar. Hoje às oito da noite, horário de Lima, vemos um caso real passo a passo. Consulte o seu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural"
+  }
+}
