@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-28 06:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-28 07:31 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -13,7 +13,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 27 | [Top 10 Europe: Most Viewed, Commented & Liked on YouTube | W](https://youtu.be/ptzJDEe3aCs) | [fijar](https://studio.youtube.com/video/ptzJDEe3aCs/comments) | [editar](https://studio.youtube.com/video/ptzJDEe3aCs/edit) | — | sí |
 | dom 27 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/ZaEnJadh53c) | [fijar](https://studio.youtube.com/video/ZaEnJadh53c/comments) | [editar](https://studio.youtube.com/video/ZaEnJadh53c/edit) | — | sí |
 
-**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/ZaEnJadh53c) · [Short: Who got 793K likes in 7 days? The most liked #1 in Europe 🏆 ](https://youtube.com/shorts/9ftmw9xiSfE)
+**Escuchar:** [largo: Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/ZaEnJadh53c) · [Short: ¿Quién logró 656K likes en 7 días? El #1 con más likes de Am](https://youtube.com/shorts/pCgGQ2FaqtA)
 
 ## Cryptuline · Salud con ciencia
 
@@ -23,7 +23,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 25 | [Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) | [fijar](https://studio.youtube.com/video/W7bf1b3LWic/comments) | [editar](https://studio.youtube.com/video/W7bf1b3LWic/edit) | — | sí |
 | dom 27 | [Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) | [fijar](https://studio.youtube.com/video/mkrBfE5rg14/comments) | [editar](https://studio.youtube.com/video/mkrBfE5rg14/edit) | — | sí |
 
-**Escuchar:** [largo: Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) · [Short: Paz interior: un hábito que ningún suplemento reemplaza #sho](https://youtube.com/shorts/7keCdQG2zy4)
+**Escuchar:** [largo: Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) · [Short: Proteína C reactiva: ¿qué es y qué tiene que ver la espiruli](https://youtube.com/shorts/vERNw89UFcA)
 
 ## Salud por el buen comer
 
@@ -56,7 +56,7 @@ Sin videos largos publicados esta semana.
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: ¿Una stablecoin vale lo mismo que un dólar? Lo que dice el B](https://youtube.com/shorts/Ka5bOBUzQ0I)
+**Escuchar:** [Short: Los 6 pasos con los que funciona la red de Bitcoin, según Na](https://youtube.com/shorts/9MEKJ3z6R2o)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -64,5 +64,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
 
-**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿El peligro que no ves en la mina? Gases y mala ventilación ](https://youtube.com/shorts/bUN4L8-Br9Y)
+**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Tu casco está rajado? Lo que dice la norma minera #shorts](https://youtube.com/shorts/72en0qbXdpE)
 
