@@ -42,7 +42,21 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-29T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "From what height is a harness required in mining? #shorts",
+        "description": "In summary: According to Article 134 of Supreme Decree 024-2016-EM, a fall prevention and arrest system with a lifeline and harness is used from a height of 1.80 m. From what height is a harness mandatory in mining? 📚 Official sources:\n• Supreme Decree No. 024-2016-EM, Occupational Health and Safety Regulations for Mining (El Peruano, July 28, 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Text of Supreme Decree 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf Educational content: This does not replace mandatory training or your company's procedures. Narration with synthesized voice. D. E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "A partir de que altura o uso do cinto de segurança é obrigatório na mineração? #shorts",
+        "description": "Em resumo: De acordo com o artigo 134 do DS 024-2016-EM, a partir de 1,80 m de altura, é utilizado um sistema de prevenção e proteção contra quedas com linha de vida e cinturão de segurança. A partir de que altura o uso do cinto de segurança é obrigatório na mineração? 📚 Fontes oficiais:\n• DS Nº 024-2016-EM, Regulamento de Segurança e Saúde Ocupacional na Mineração (El Peruano, 28 de julho de 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto do DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintética. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "من أي ارتفاع يصبح حزام الأمان إلزاميًا في مجال التعدين؟ #shorts",
+        "description": "باختصار: وفقًا للمادة 134 من المرسوم التشريعي رقم 024-2016-EM، يُستخدم نظام منع السقوط والوقاية منه مع حبل نجاة وحزام أمان بدءًا من ارتفاع 1.80 متر. من أي ارتفاع يصبح حزام الأمان إلزاميًا في مجال التعدين؟ 📚 المصادر الرسمية:\n• المرسوم التشريعي رقم 024-2016-EM، لائحة السلامة والصحة المهنية في قطاع التعدين (صحيفة إل بيروانو، 28 يوليو 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• نص المرسوم التشريعي رقم 024-2016-EM (FAOLEX، منظمة الأغذية والزراعة): https://faolex.fao.org/docs/pdf/per160277.pdf المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو المساهمة"
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +67,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "worker harness height industrial"
-      }
+      },
+      "texto_en": "From what height do you need a harness in the mine?",
+      "texto_pt": "A partir de que altura você precisa de um cinto de segurança na mina?",
+      "texto_ar": "من أي ارتفاع تحتاج إلى حزام أمان في المنجم؟",
+      "texto_zh": "在矿井中，从多高处开始需要使用安全带？"
     },
     {
       "id": "mensaje",
@@ -62,7 +80,16 @@
       "emocion": "agil",
       "visual": {
         "query": "lifeline anchor point close up"
-      }
+      },
+      "texto_en": "From one point eight meters. More or less, the height of a person. Article 134 of Supreme Decree 024 of 2016, EM states that for work at height or at different levels from 1.80 meters and up, a fall prevention and arrest system must be used, with a lifeline and a safety harness. And Article 129 considers it high-risk work. Share it with your crew and follow us: every day, a safety rule explained with the standard in hand. Educational content: It does not replace mandatory training or your company's procedures.",
+      "texto_pt": "A partir de um metro e oitenta centímetros. Mais ou menos a altura de uma pessoa. O artigo cento e trinta e quatro do DS 024 de 2016, E M estabelece que, para trabalhos em altura ou em diferentes níveis a partir de 1,80 m, deve ser utilizado um sistema de prevenção e detenção de quedas, com linha de vida e cinto de segurança. E o artigo cento e vinte e nove o considera um trabalho de alto risco. Compartilhe com sua equipe e siga a gente: todos os dias, uma regra de segurança explicada com base na norma. Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "من ارتفاع متر وثمانين سنتيمترًا. تقريبًا، طول شخص. تنص المادة مائة وأربعة وثلاثون من المرسوم رقم صفر وأربعة وعشرين لعام ألفين وستة عشر، E M على أنه بالنسبة للأعمال التي تتم على ارتفاعات أو على مستويات مختلفة ابتداءً من متر وثمانين سنتيمترًا، يجب استخدام نظام للوقاية من السقوط ومنعه، مع حبل نجاة وحزام أمان. وتعتبره المادة مائة وتسعة وعشرون عملًا عالي الخطورة. شاركها مع فريقك وتابعنا: كل يوم، يتم شرح قاعدة سلامة مع الإشارة إلى اللائحة. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural"
+  }
 }
