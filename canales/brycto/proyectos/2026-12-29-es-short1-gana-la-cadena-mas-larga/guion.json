@@ -43,28 +43,7 @@
     "privacidad": "private",
     "publicar_en": "2026-12-29T12:00:00Z",
     "lista_id": null,
-    "localizaciones": {
-      "en": {
-        "title": "If there are two versions of the blockchain, which one wins? #shorts",
-        "description": "In summary: According to Nakamoto's paper, nodes consider the longest chain, the one with the most proof of work invested, to be correct. If there are two versions of the blockchain, which one wins? 📚 Official sources:\n• Satoshi Nakamoto, “Bitcoin: A Peer-to-Peer Electronic Cash System” (copy at MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
-      },
-      "pt": {
-        "title": "Se houver duas versões do blockchain, qual delas prevalece? #shorts",
-        "description": "Em resumo: De acordo com o documento de Nakamoto, os nós consideram correta a cadeia mais longa, aquela que tem mais prova de trabalho investida. Se houver duas versões do blockchain, qual delas vence? 📚 Fontes oficiais:\n• Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (cópia no MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Conteúdo educativo; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem subterfúgios."
-      },
-      "ar": {
-        "title": "إذا كان هناك نسختان من قاعدة البيانات التسلسلية، فأيهما تفوز؟ #shorts",
-        "description": "باختصار: وفقًا لوثيقة ناكاموتو، تعتبر العُقد أن أطول سلسلة هي الصحيحة، وهي السلسلة التي تحتوي على أكبر قدر من إثبات العمل المستثمر. إذا كان هناك نسختان من سلسلة الكتل، فأيهما تفوز؟ 📚 المصادر الرسمية:\n• ساتوشي ناكاموتو، \"البيتكوين: نظام نقدي إلكتروني من نظير إلى نظير\" (نسخة في معهد ماساتشوستس للتكنولوجيا): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf محتوى تعليمي؛ ليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · العملات المشفرة وفقًا للقانون وبدون غموض."
-      },
-      "zh-Hans": {
-        "title": "如果存在两个版本的区块链，哪个版本会胜出？ #shorts",
-        "description": "总结：根据中本聪的论文，节点认为最长的链是正确的，即投入工作量证明最多的链。如果存在两个版本的区块链，哪个版本会胜出？ 📚 官方资料来源：\n• 中本聪，《比特币：一种点对点的电子现金系统》（麻省理工学院副本）： https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
-      },
-      "ko": {
-        "title": "블록체인 버전이 두 가지라면 어느 쪽이 우세할까요? #shorts",
-        "description": "요약: 나카모토의 논문에 따르면, 노드들은 가장 긴 체인, 즉 가장 많은 작업 증명이 투자된 체인을 올바른 것으로 간주합니다. 블록체인에 두 가지 버전이 있는 경우, 어느 버전이 승리하나요? 📚 공식 출처:\n• 사토시 나카모토, '비트코인: P2P 전자 화폐 시스템'(MIT 사본): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다. 합성 음성 내레이션. BRYCTO · 법률에 부합하고 투명한 암호화폐."
-      }
-    }
+    "localizaciones": {}
   },
   "escenas": [
     {
