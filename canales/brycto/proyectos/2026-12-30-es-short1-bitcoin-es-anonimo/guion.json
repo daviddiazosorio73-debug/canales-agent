@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-30T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Is Bitcoin anonymous? Its own white paper says otherwise. #shorts",
+        "description": "In summary: According to Nakamoto's paper, transactions are broadcast to the entire network, and privacy depends on keeping public keys anonymous: it is a pseudonym, not total anonymity. Is Bitcoin anonymous? Its own paper says otherwise 📚 Official sources:\n• Satoshi Nakamoto, “Bitcoin: A Peer-to-Peer Electronic Cash System” (copy at MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "O Bitcoin é anônimo? O próprio documento dele diz o contrário. #shorts",
+        "description": "Em resumo: De acordo com o documento de Nakamoto, as transações são divulgadas para toda a rede e a privacidade depende de manter as chaves públicas anônimas: trata-se de um pseudônimo, não de anonimato total. O Bitcoin é anônimo? O próprio documento dele diz o contrário 📚 Fontes oficiais:\n• Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (Cópia no MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Conteúdo educacional; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem fumaça."
+      },
+      "ar": {
+        "title": "هل البيتكوين مجهولة الهوية؟ ورقتها البحثية تقول خلاف ذلك #shorts",
+        "description": "باختصار: وفقًا لوثيقة ناكاموتو، يتم نشر المعاملات في جميع أنحاء الشبكة وتعتمد الخصوصية على الحفاظ على سرية المفاتيح العامة: إنه اسم مستعار، وليس إخفاء هوية تامًا. هل البيتكوين مجهولة الهوية؟ وثيقته الخاصة تقول خلاف ذلك 📚 المصادر الرسمية:\n• ساتوشي ناكاموتو، \"البيتكوين: نظام نقدي إلكتروني من نظير إلى نظير\" (نسخة في معهد ماساتشوستس للتكنولوجيا): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf محتوى تعليمي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · عملة مشفرة قانونية وخالية من الغموض."
+      },
+      "zh-Hans": {
+        "title": "比特币是匿名的吗？其白皮书另有说法。 #shorts",
+        "description": "简而言之：根据中本聪的论文，交易会传播到整个网络，而隐私取决于保持公钥的匿名性：这是假名，而非完全匿名。比特币是匿名的吗？中本聪的论文另有说法📚官方资料来源：\n• 中本聪，《比特币：一种点对点的电子现金系统》 （麻省理工学院副本）： https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "비트코인은 익명인가요? 비트코인 백서에는 다른 내용이 적혀 있습니다. #shorts",
+        "description": "요약: 나카모토의 논문에 따르면, 거래는 전체 네트워크에 전파되며 개인 정보 보호는 공개 키를 익명으로 유지하는 데 달려 있습니다. 즉, 이는 완전한 익명이 아닌 가명입니다. 비트코인은 익명인가요? 나카모토의 논문은 다른 내용을 말합니다. 📚 공식 출처:\n• 사토시 나카모토, '비트코인: P2P 전자 화폐 시스템' (MIT 사본): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 교육 콘텐츠이며, 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률을 준수하고 투명한 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "magnifying glass digital screen"
-      }
+      },
+      "texto_en": "Is Bitcoin anonymous? Not exactly.",
+      "texto_pt": "O Bitcoin é anônimo? Não exatamente.",
+      "texto_ar": "هل البيتكوين مجهولة الهوية؟ ليس تمامًا.",
+      "texto_zh": "比特币是匿名的吗？不完全是。",
+      "texto_ko": "비트코인은 익명인가요? 정확히 말하자면 그렇지 않습니다."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "anonymous mask digital code"
-      }
+      },
+      "texto_en": "According to the original paper, new transactions are sent to all nodes on the network. The ledger is visible. What the paper proposes for privacy is to keep public keys anonymous: an address appears in the ledger, not your name. That's why we talk about pseudonymity, not invisibility. If someone links your address to you, your history is visible. Save this video, share it with those who are just starting out, and follow us: Every day, we answer a question using official and verifiable sources. Educational content; not financial or legal advice.",
+      "texto_pt": "De acordo com seu documento original, as novas transações são enviadas para todos os nós da rede. O registro é visível. O que o documento propõe para a privacidade é manter as chaves públicas anônimas: um endereço aparece no registro, não o seu nome. É por isso que falamos de pseudônimo, e não de invisibilidade. Se alguém vincular seu endereço a você, seu histórico ficará visível. Salve este vídeo, compartilhe-o com quem está começando agora e siga-nos: todos os dias respondemos a uma pergunta com fontes oficiais e verificáveis. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "وفقًا لوثيقه الأصلي، يتم إرسال المعاملات الجديدة إلى جميع عقد الشبكة. السجل مرئي. ما يقترحه المستند فيما يتعلق بالخصوصية هو إبقاء المفاتيح العامة مجهولة الهوية: يظهر عنوان في السجل، وليس اسمك. لهذا السبب نتحدث عن الاسم المستعار، وليس عن عدم إمكانية الرؤية. إذا ربط شخص ما عنوانك بك، فسيصبح سجلك مرئيًا. احفظ هذا الفيديو، وشاركه مع من بدأ للتو واتبعنا: كل يوم نجيب على سؤال باستخدام مصادر رسمية ويمكن التحقق منها. محتوى تثقيفي؛ ليس استشارة مالية أو قانونية.",
+      "texto_zh": "根据其原始文件，新交易将被发送到网络中的所有节点。账本是公开的。该文件针对隐私问题提出的建议是，保持公钥的匿名性：账本中显示的是地址，而不是您的姓名。这就是为什么我们说的是化名，而不是隐身。如果有人将您的地址与您关联起来，您的历史记录就会被看到。 请保存此视频，与新手分享并关注我们：我们每天都会根据官方和可核实的来源回答一个问题。教育内容；不构成财务或法律建议。",
+      "texto_ko": "원래 문서에 따르면 새로운 거래는 네트워크의 모든 노드로 전송됩니다. 원장은 공개됩니다. 이 문서가 개인정보 보호를 위해 제안하는 것은 공개 키를 익명으로 유지하는 것입니다. 즉, 원장에 귀하의 이름이 아닌 주소가 표시됩니다. 그래서 익명성이지, 투명성이 아닙니다. 누군가가 귀하의 주소를 귀하와 연결하면 귀하의 내역이 공개됩니다. 이 동영상을 저장하고, 이제 막 시작하는 사람들과 공유하고, 저희를 팔로우하세요. 저희는 매일 공식적이고 검증 가능한 출처를 통해 한 가지 질문에 답변합니다. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
