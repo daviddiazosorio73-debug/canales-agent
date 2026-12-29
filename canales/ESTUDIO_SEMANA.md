@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-29 11:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-29 12:45 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -29,10 +29,10 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| mar 22 | [PORRIDGE D'AVENA alla SPIRULINA in 10 minuti: abbassa la gli](https://youtu.be/fUvGjUaZIEE) | [fijar](https://studio.youtube.com/video/fUvGjUaZIEE/comments) | [editar](https://studio.youtube.com/video/fUvGjUaZIEE/edit) | [revisar](https://studio.youtube.com/video/fUvGjUaZIEE/translations) | — |
-| vie 25 | [PALLINE DI DATTERI alla SPIRULINA senza forno: e il colester](https://youtu.be/_OKN60Nj8yc) | [fijar](https://studio.youtube.com/video/_OKN60Nj8yc/comments) | [editar](https://studio.youtube.com/video/_OKN60Nj8yc/edit) | — | — |
+| vie 25 | [PALLINE DI DATTERI alla SPIRULINA senza forno: e il colester](https://youtu.be/_OKN60Nj8yc) | [fijar](https://studio.youtube.com/video/_OKN60Nj8yc/comments) | [editar](https://studio.youtube.com/video/_OKN60Nj8yc/edit) | [revisar](https://studio.youtube.com/video/_OKN60Nj8yc/translations) | — |
+| mar 29 | [BARRETTE D'AVENA alla SPIRULINA senza forno: aiuta nello spo](https://youtu.be/Rme97x3SUnI) | [fijar](https://studio.youtube.com/video/Rme97x3SUnI/comments) | [editar](https://studio.youtube.com/video/Rme97x3SUnI/edit) | — | — |
 
-**Escuchar:** [largo: PALLINE DI DATTERI alla SPIRULINA senza forno: e il colester](https://youtu.be/_OKN60Nj8yc)
+**Escuchar:** [largo: BARRETTE D'AVENA alla SPIRULINA senza forno: aiuta nello spo](https://youtu.be/Rme97x3SUnI)
 
 ## DaDios7 · Radiología e Intervencionismo
 
