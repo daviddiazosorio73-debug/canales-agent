@@ -1,0 +1,79 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2026-12-29",
+  "tendencia": true,
+  "tendencia_ref": "propio",
+  "tema": "¿Quién paga tu casco en la mina? Lo que dice el DS 024-2016-EM",
+  "miniatura": {
+    "linea1": "¿QUIÉN PAGA?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Quién paga tu casco en la mina? La norma responde #shorts",
+    "descripcion": "En resumen: Según el artículo 26 literal g) del DS 024-2016-EM, el titular minero debe proporcionar y mantener, sin costo alguno, los equipos de protección personal de todos los trabajadores; el artículo 53 obliga a las contratistas a darlos en cantidad y calidad requeridas.\n\n¿Quién paga tu casco en la mina?\n\n📚 Fuentes oficiales:\n• DS N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto del DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el artículo 26 literal g) del DS 024-2016-EM, el titular minero debe proporcionar y mantener, sin costo alguno, los equipos de protección personal de todos los trabajadores; el artículo 53 obliga a las contratistas a darlos en cantidad y calidad requeridas.",
+    "preguntas": [
+      "¿Quién paga el EPP en minería en Perú?",
+      "¿Me pueden descontar el casco o el respirador?",
+      "¿La contratista debe darme EPP?",
+      "¿Qué dice el artículo 26 del DS 024-2016-EM?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "EPP",
+      "equipo de protección personal",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "contratistas mineras",
+      "Pentágono",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "EPP",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-30T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN PAGA TU CASCO?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "mining helmet on table close up"
+      },
+      "texto": "Tu casco, tus lentes, tu respirador. ¿Quién los paga: tú o la empresa?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "DS 024-2016-EM, art. 26 a) y g); art. 53",
+      "visual": {
+        "query": "miners safety equipment protective gear"
+      },
+      "texto": "La norma lo dice claro. El artículo veintiséis del DS cero veinticuatro, dos mil dieciséis, E M, sobre las obligaciones del titular minero, en su literal a: asumir de manera absoluta los costos de seguridad y salud ocupacional. Y en su literal g: proporcionar y mantener, sin costo alguno, para todos los trabajadores, equipos de protección personal. Proporcionar y mantener: no solo entregarlo el primer día. ¿Trabajas para una contratista? El artículo cincuenta y tres le pide darte EPP en cantidad y calidad requeridas. Entonces, ¿quién paga tu casco? La empresa, sin costo para ti. Compártelo con tu cuadrilla. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

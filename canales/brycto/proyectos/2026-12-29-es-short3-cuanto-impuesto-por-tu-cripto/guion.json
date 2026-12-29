@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-29",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/kbfLNVNf0t4",
+  "tema": "¿Cuánto impuesto pagas por tu cripto en Perú? Lo que dice (y no dice) la norma",
+  "miniatura": {
+    "linea1": "¿CUÁNTO PAGAS?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Cuánto impuesto pagas por tu cripto en Perú? Desconfía de esta respuesta #shorts",
+    "descripcion": "En resumen: En nuestra revisión de diciembre de 2026 no encontramos un informe oficial de la SUNAT que fije cómo tributan las ganancias con criptoactivos; desde el DS 006-2023-JUS, los proveedores de servicios de activos virtuales (PSAV) son sujetos obligados a informar a la UIF-Perú. Guarda tus registros y consulta a un contador colegiado.\n\n¿Cuánto impuesto pagas por tu cripto en Perú?\n\n📚 Fuentes oficiales:\n• Decreto Supremo N.° 006-2023-JUS (El Peruano, 27-jul-2023): https://busquedas.elperuano.pe/normaslegales/decreto-supremo-que-amplia-la-lista-de-los-sujetos-obligados-decreto-supremo-n-006-2023-jus-2200155-7/\n• SUNAT, portal oficial (informes y orientación): https://www.sunat.gob.pe/\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "En nuestra revisión de diciembre de 2026 no encontramos un informe oficial de la SUNAT que fije cómo tributan las ganancias con criptoactivos; desde el DS 006-2023-JUS, los proveedores de servicios de activos virtuales (PSAV) son sujetos obligados a informar a la UIF-Perú. Guarda tus registros y consulta a un contador colegiado.",
+    "preguntas": [
+      "¿Se pagan impuestos por criptomonedas en Perú?",
+      "¿La SUNAT tiene una regla oficial sobre cripto?",
+      "¿Los exchanges informan a la UIF en Perú?",
+      "¿Qué debo guardar si compro o vendo cripto?"
+    ],
+    "tags": [
+      "impuestos criptomonedas",
+      "SUNAT cripto",
+      "cripto Perú",
+      "UIF",
+      "PSAV",
+      "DS 006-2023-JUS",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2026-12-30T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CUÁNTO IMPUESTO?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "tax forms calculator desk close up"
+      },
+      "texto": "¿Cuánto impuesto pagas por tu cripto en Perú? Si alguien te da una cifra exacta, desconfía."
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "DS 006-2023-JUS; revisión de informes de SUNAT, diciembre 2026",
+      "visual": {
+        "query": "receipts folder documents organized"
+      },
+      "texto": "Revisamos los informes publicados por la SUNAT y, a diciembre de dos mil veintiséis, no encontramos un informe oficial que fije cómo tributan las ganancias con criptoactivos. Lo que sí está escrito: desde el Decreto Supremo cero cero seis, dos mil veintitrés, JUS, las plataformas que ofrecen servicios con activos virtuales son sujetos obligados a informar a la Unidad de Inteligencia Financiera. O sea: tus operaciones no son invisibles. Entonces, ¿cuánto pagas? Eso lo define tu caso con un contador colegiado, no un video. Guarda tus comprobantes y registros. Síguenos: cuando la SUNAT publique un criterio oficial, lo leeremos aquí con número y fecha. Contenido educativo; no es asesoría financiera ni legal."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}
