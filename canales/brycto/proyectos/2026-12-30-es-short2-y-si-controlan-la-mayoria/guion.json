@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2026-12-30T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What if someone controls most of the computing power? #shorts",
+        "description": "In summary: Nakamoto's paper states that the system is secure as long as honest nodes control more computing power than any group of attackers. What if someone controls the majority of the computing power? 📚 Official sources:\n• Satoshi Nakamoto, “Bitcoin: A Peer-to-Peer Electronic Cash System” (copy at MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "E se alguém controlar a maior parte do poder de computação? #shorts",
+        "description": "Resumindo: O artigo de Nakamoto afirma que o sistema é seguro enquanto os nós honestos controlarem mais poder de computação do que qualquer grupo de invasores. E se alguém controlar a maioria do poder de computação? 📚 Fontes oficiais:\n• Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (cópia no MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Conteúdo educativo. Não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem subterfúgios."
+      },
+      "ar": {
+        "title": "ماذا لو كان هناك من يتحكم في معظم قوة الحوسبة؟ #shorts",
+        "description": "باختصار: تنص ورقة ناكاموتو على أن النظام آمن طالما أن العُقد الصادقة تسيطر على قوة حوسبة أكبر من أي مجموعة من المهاجمين. ماذا لو كان هناك شخص يتحكم في معظم القدرة الحاسوبية؟ 📚 المصادر الرسمية:\n• ساتوشي ناكاموتو، \"البيتكوين: نظام نقدي إلكتروني من نظير إلى نظير\" (نسخة في معهد ماساتشوستس للتكنولوجيا): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf محتوى تعليمي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · العملات المشفرة وفقًا للقانون وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "如果有人控制了大部分的算力，会怎么样？ #shorts",
+        "description": "简而言之：中本聪的论文指出，只要诚实的节点控制的算力超过任何攻击者群体，系统就是安全的。如果有人控制了大部分算力，会怎么样？ 📚 官方资料来源：\n• 中本聪，《比特币：一种点对点的电子现金系统》（麻省理工学院副本）： https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 教育性内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "누군가가 대부분의 컴퓨팅 파워를 통제한다면 어떻게 될까요? #shorts",
+        "description": "요약: 나카모토의 논문은 정직한 노드가 공격자 그룹보다 더 많은 컴퓨팅 파워를 통제하는 한 시스템이 안전하다고 말합니다. 누군가가 대부분의 컴퓨팅 파워를 통제한다면 어떻게 될까요? 📚 공식 출처:\n• 사토시 나카모토, '비트코인: P2P 전자 화폐 시스템'(MIT 사본): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 교육용 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률에 따라 투명하게 운영되는 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "hacker silhouette red screen"
-      }
+      },
+      "texto_en": "Is a blockchain impossible to attack?",
+      "texto_pt": "É impossível atacar um blockchain?",
+      "texto_ar": "هل من المستحيل مهاجمة قاعدة البيانات المتسلسلة؟",
+      "texto_zh": "区块链是否不可能被攻击？",
+      "texto_ko": "블록체인은 공격할 수 없는 것인가요?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "balance scale tipping"
-      }
+      },
+      "texto_en": "Its own creator set a condition. The Bitcoin white paper states that the system is secure as long as honest nodes, together, control more computing power than any group of cooperating attackers. In other words, security is not absolute: it depends on who has the majority. If that majority changes hands, the guarantee changes with it. Save this video, share it with those who are just starting out, and follow us: Every day, we answer a question using official and verifiable sources. Educational content; not financial or legal advice.",
+      "texto_pt": "Seu próprio criador impôs uma condição. O documento do Bitcoin afirma que o sistema é seguro enquanto os nós honestos, juntos, controlarem mais poder de computação do que qualquer grupo de invasores que cooperem entre si. Ou seja, a segurança não é absoluta: depende de quem tem a maioria. Se essa maioria mudar de mãos, a garantia muda junto com ela. Salve este vídeo, compartilhe-o com quem está começando agora e siga a gente: todos os dias respondemos a uma pergunta com fontes oficiais e verificáveis. Conteúdo educativo; não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "وضع مبتكرها شرطًا. تنص ورقة البيتكوين على أن النظام آمن طالما أن العُقد الصادقة، مجتمعة، تتحكم في قوة حوسبة أكبر من أي مجموعة من المهاجمين المتعاونين. بمعنى آخر، الأمن ليس مطلقًا: إنه يعتمد على من يمتلك الأغلبية. إذا انتقلت هذه الأغلبية إلى أيدٍ أخرى، فإن الضمان ينتقل معها. احفظ هذا الفيديو، وشاركه مع من بدأ للتو واتبعنا: كل يوم نجيب على سؤال باستخدام مصادر رسمية ويمكن التحقق منها. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "它的创造者自己设定了一个条件。比特币白皮书指出，只要诚实的节点加在一起控制的算力超过任何一个合作攻击者的算力，系统就是安全的。也就是说，安全性并非绝对的：它取决于谁拥有多数。如果这一多数易手，保障也会随之改变。 请保存此视频，与新手分享并关注我们：我们每天都会根据官方和可核实的来源回答一个问题。教育内容；非金融或法律建议。",
+      "texto_ko": "비트코인의 창시자 본인이 조건을 걸었습니다. 비트코인 백서는 정직한 노드들이 함께 협력하는 공격자 그룹보다 더 많은 컴퓨팅 파워를 통제하는 한 시스템이 안전하다고 말합니다. 즉, 보안은 절대적이지 않으며, 누가 과반수를 차지하느냐에 달려 있습니다. 이 다수가 다른 사람의 손에 넘어간다면, 보장도 그에 따라 달라집니다. 이 동영상을 저장하고, 이제 막 시작하는 사람들과 공유하고, 저희를 팔로우하세요. 저희는 매일 공식적이고 검증 가능한 출처를 통해 한 가지 질문에 답해드립니다. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
