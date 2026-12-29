@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-28 18:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-28 19:30 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -54,9 +54,11 @@ Sin videos largos publicados esta semana.
 
 ## BRYCTO · Cripto con ley y sin humo
 
-Sin videos largos publicados esta semana.
+| Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
+|---|---|---|---|---|---|
+| lun 28 | [¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) | [fijar](https://studio.youtube.com/video/xhW5yx1GqQc/comments) | [editar](https://studio.youtube.com/video/xhW5yx1GqQc/edit) | [revisar](https://studio.youtube.com/video/xhW5yx1GqQc/translations) | — |
 
-**Escuchar:** [Short: «Una CPU, un voto»: qué es la prueba de trabajo #shorts](https://youtube.com/shorts/NqrMxSvRIrA)
+**Escuchar:** [largo: ¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) · [Short: «Una CPU, un voto»: qué es la prueba de trabajo #shorts](https://youtube.com/shorts/NqrMxSvRIrA)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
