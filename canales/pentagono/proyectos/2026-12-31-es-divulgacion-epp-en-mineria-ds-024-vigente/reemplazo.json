@@ -3,20 +3,19 @@
   "antes": {
     "uploadStatus": "processed",
     "privacyStatus": "private",
-    "publishAt": "2027-01-01T00:00:00Z",
     "license": "youtube",
-    "embeddable": true,
-    "publicStatsViewable": true,
+    "embeddable": false,
+    "publicStatsViewable": false,
     "madeForKids": false,
     "selfDeclaredMadeForKids": false
   },
   "despues": {
     "uploadStatus": "processed",
     "privacyStatus": "private",
-    "publishAt": "2027-01-01T00:00:00Z",
     "license": "youtube",
     "embeddable": false,
     "publicStatsViewable": false,
+    "madeForKids": false,
     "selfDeclaredMadeForKids": false
   },
   "resultado": "privado sin programar"
