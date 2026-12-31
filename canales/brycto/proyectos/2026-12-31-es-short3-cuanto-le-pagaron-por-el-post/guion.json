@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/L1mHkLJZPA4",
+  "tema": "Le pagaron 250 mil dólares por un post cripto. ¿Cuánto le costó no decirlo? (SEC, 2022)",
+  "miniatura": {
+    "linea1": "¿$250 MIL",
+    "linea2": "POR UN POST?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "Le pagaron 250 mil dólares por un post cripto. ¿Cuánto le costó callarlo? #shorts",
+    "descripcion": "En resumen: Según la SEC (comunicado 2022-183, 3-oct-2022), a Kim Kardashian le pagaron 250 000 dólares por un post de Instagram sobre los tokens EMAX de EthereumMax sin revelar el pago; aceptó pagar 1,26 millones de dólares y no promocionar criptoactivos que sean valores durante tres años, sin admitir ni negar los hechos.\n\nUn famoso te recomienda una cripto: ¿le pagaron por decirlo?\n\n📚 Fuente oficial:\n• SEC, «SEC Charges Kim Kardashian for Unlawfully Touting Crypto Security», comunicado 2022-183 (3-oct-2022): https://www.sec.gov/newsroom/press-releases/2022-183\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según la SEC (comunicado 2022-183, 3-oct-2022), a Kim Kardashian le pagaron 250 000 dólares por un post de Instagram sobre los tokens EMAX de EthereumMax sin revelar el pago; aceptó pagar 1,26 millones de dólares y no promocionar criptoactivos que sean valores durante tres años, sin admitir ni negar los hechos.",
+    "preguntas": [
+      "¿Por qué la SEC multó a Kim Kardashian?",
+      "¿Cuánto le pagaron a Kim Kardashian por promocionar EthereumMax?",
+      "¿Un influencer debe decir si le pagan por promocionar una cripto?"
+    ],
+    "tags": [
+      "Kim Kardashian SEC",
+      "EthereumMax",
+      "EMAX",
+      "influencer cripto",
+      "SEC",
+      "estafa cripto",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿$250 MIL POR UN POST?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "smartphone social media post glowing screen dark"
+      },
+      "texto": "Le pagaron doscientos cincuenta mil dólares por un solo post sobre una cripto. ¿Cuánto le costó no decirlo?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "SEC, comunicado 2022-183, 3-oct-2022",
+      "visual": {
+        "query": "gavel courtroom close up"
+      },
+      "texto": "Lo dice la SEC, el regulador de valores de Estados Unidos, en su comunicado del tres de octubre de dos mil veintidós. A Kim Kardashian le pagaron doscientos cincuenta mil dólares por publicar en Instagram sobre los tokens EMAX, de EthereumMax, y no reveló ese pago. Para cerrar el caso aceptó pagar un millón doscientos sesenta mil dólares y no promocionar criptoactivos que sean valores durante tres años, sin admitir ni negar los hechos. ¿Cuánto le costó no decirlo? Cinco veces lo que cobró. La lección: cuando un famoso te recomienda una cripto, pregunta primero si le pagaron. Contenido educativo; no es asesoría financiera ni legal."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

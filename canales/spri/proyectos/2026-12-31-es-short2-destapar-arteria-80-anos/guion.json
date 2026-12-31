@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "serie": "Shorts · SPRI",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/_vx044B6zVU",
+  "tema": "¿Se puede destapar con catéter una arteria del cerebro? ¿Sirve a los 80 años? Metaanálisis HERMES",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿A LOS 80",
+    "linea2": "TAMBIÉN?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "¿Destapar una arteria del cerebro a los 80 años? Lo que mostró HERMES #shorts",
+    "descripcion": "¿Se puede destapar con un catéter una arteria del cerebro? ¿Y a los 80 años?\n\nEn resumen: En el metaanálisis HERMES (Goyal et al., Lancet 2016; 5 ensayos aleatorizados, 1287 pacientes con ictus por oclusión de una arteria grande), la trombectomía con catéter dentro de las 12 horas redujo la discapacidad a los 90 días frente al tratamiento estándar, también en mayores de 80 años, sin diferencias en mortalidad ni en hemorragia cerebral sintomática.\n\n📚 Fuente (PubMed):\n• Goyal M, Menon BK, van Zwam WH, Dippel DWJ, Mitchell PJ, Demchuk AM, et al.; HERMES collaborators. Endovascular thrombectomy after large-vessel ischaemic stroke: a meta-analysis of individual patient data from five randomised trials. Lancet. 2016;387(10029):1723-31. https://pubmed.ncbi.nlm.nih.gov/26898852/ · https://doi.org/10.1016/S0140-6736(16)00163-X\n\nContenido educativo; no reemplaza la consulta médica. Ante signos de ictus, llama a emergencias. Narración con voz sintética. SPRI · Radiología Intervencionista.",
+    "resumen": "En el metaanálisis HERMES (Goyal et al., Lancet 2016; 5 ensayos aleatorizados, 1287 pacientes con ictus por oclusión de una arteria grande), la trombectomía con catéter dentro de las 12 horas redujo la discapacidad a los 90 días frente al tratamiento estándar, también en mayores de 80 años, sin diferencias en mortalidad ni en hemorragia cerebral sintomática.",
+    "preguntas": [
+      "¿Qué es la trombectomía mecánica?",
+      "¿Se puede destapar una arteria del cerebro con un catéter?",
+      "¿La trombectomía sirve en mayores de 80 años?",
+      "¿Qué mostró el metaanálisis HERMES?"
+    ],
+    "tags": [
+      "trombectomía mecánica",
+      "ictus",
+      "accidente cerebrovascular",
+      "HERMES",
+      "radiología intervencionista",
+      "neurointervencionismo",
+      "SPRI",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T00:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿A LOS 80 TAMBIÉN?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "catheter angiography suite monitor brain vessels close up"
+      },
+      "texto": "Se tapa una arteria del cerebro. ¿Se puede destapar con un catéter? ¿Y a los ochenta años?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Goyal M, Lancet, 2016 (HERMES)",
+      "visual": {
+        "query": "macro blood vessel red flow"
+      },
+      "texto": "Se llama trombectomía mecánica: por un catéter se llega hasta el coágulo y se retira. El metaanálisis HERMES, de Goyal y colaboradores, publicado en The Lancet en dos mil dieciséis, unió cinco ensayos aleatorizados con mil doscientos ochenta y siete pacientes con ictus por oclusión de una arteria grande. Tratados dentro de las doce horas, tuvieron menos discapacidad a los noventa días que con el tratamiento estándar, y la mortalidad y la hemorragia cerebral sintomática no fueron diferentes. Entonces, ¿a los ochenta años también? En ese análisis, sí: el beneficio se vio en mayores de ochenta. Pero no todos califican, y el tiempo manda. Ante un ictus, llama a emergencias y consulta a tu médico."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

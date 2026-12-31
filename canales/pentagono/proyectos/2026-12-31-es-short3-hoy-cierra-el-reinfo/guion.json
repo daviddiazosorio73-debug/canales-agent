@@ -1,0 +1,73 @@
+{
+  "serie": "Minería segura · Pentágono",
+  "tema": "Hoy cierra el REINFO: ¿qué cambia desde mañana?",
+  "tendencia_ref": "propio",
+  "miniatura": {
+    "linea1": "¿HOY",
+    "linea2": "CIERRA?",
+    "etiqueta": "PENTÁGONO · MINERÍA"
+  },
+  "seo": {
+    "titulo": "Hoy cierra el REINFO. ¿Qué cambia desde mañana para el minero? #shorts",
+    "descripcion": "En resumen: Según El Peruano, la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE, promulgada el 18 de diciembre de 2026) cierra el REINFO el 31 de diciembre de 2026; en 2027 solo queda un plazo de adecuación improrrogable y de acceso cerrado, y quien fue excluido no se reincorpora.\n\nHoy cierra el REINFO: qué dice la norma sobre 2027.\n\n📚 Fuentes:\n• El Peruano, 12-dic-2026: https://elperuano.pe/noticia/310885-senado-aprueba-ley-mape-y-reafirma-el-cierre-definitivo-del-reinfo-al-31-de-diciembre-de-este-ano\n• El Peruano, 18-dic-2026: https://elperuano.pe/noticia/311418-presidenta-fujimori-promulga-autografa-de-ley-de-la-pequena-mineria-y-mineria-artesanal\n\nContenido informativo y neutral: verifica la norma en El Peruano y tus trámites solo en canales oficiales. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según El Peruano, la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE, promulgada el 18 de diciembre de 2026) cierra el REINFO el 31 de diciembre de 2026; en 2027 solo queda un plazo de adecuación improrrogable y de acceso cerrado, y quien fue excluido no se reincorpora.",
+    "preguntas": [
+      "¿Cuándo cierra el REINFO?",
+      "¿Qué pasa con el REINFO en 2027?",
+      "¿Qué es la Ley MAPE?",
+      "¿Un minero excluido del REINFO puede volver a inscribirse?"
+    ],
+    "tags": [
+      "REINFO",
+      "cierre del REINFO",
+      "Ley MAPE",
+      "formalización minera",
+      "minería artesanal",
+      "pequeña minería",
+      "Perú",
+      "shorts"
+    ],
+    "hashtags": [
+      "REINFO",
+      "Pentágono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿HOY CIERRA EL REINFO?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "closed padlock gate mining site sunset"
+      },
+      "texto": "Hoy, treinta y uno de diciembre, cierra el REINFO. ¿Qué cambia desde mañana?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "El Peruano, 12 y 18-dic-2026 (Ley MAPE)",
+      "visual": {
+        "query": "official documents stamp desk close up"
+      },
+      "texto": "Según el diario oficial El Peruano, la Ley de la Pequeña Minería y Minería Artesanal, promulgada el dieciocho de diciembre, fija el cierre del registro de formalización, el REINFO, para hoy, treinta y uno de diciembre de dos mil veintiséis. Desde mañana, en dos mil veintisiete, solo queda un plazo de adecuación improrrogable y de acceso cerrado. Y quien fue excluido no se reincorpora. Entonces, ¿qué cambia desde mañana? Que ya no hay inscripción nueva: solo avanza quien ya estaba y cumple. Revisa tu situación solo en canales oficiales, nunca con tramitadores, y comparte esto con tu cooperativa."
+    }
+  ],
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}
