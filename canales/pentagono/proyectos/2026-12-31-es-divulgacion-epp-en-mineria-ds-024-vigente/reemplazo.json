@@ -1,0 +1,23 @@
+{
+  "video_viejo": "KvOi6C4vhmQ",
+  "antes": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-01T00:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "despues": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-01T00:00:00Z",
+    "license": "youtube",
+    "embeddable": false,
+    "publicStatsViewable": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "resultado": "privado sin programar"
+}
