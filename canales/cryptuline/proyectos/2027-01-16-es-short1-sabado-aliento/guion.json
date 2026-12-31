@@ -1,0 +1,69 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-16",
+  "tema": "Sábado: el aliento de vida y tu sangre",
+  "miniatura": {
+    "linea1": "¿ALIENTO Y HIERRO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "El aliento de vida y el hierro de tu sangre: una reflexión de sábado #shorts",
+    "descripcion": "Sábado: el aliento de vida y tu sangre\n\nEn resumen: La hemoglobina, con hierro en su centro, lleva el oxígeno que respiras; esta semana vimos que la evidencia sobre espirulina y hierro es preliminar (Lacurezeanu 2025) y que los remedios simples trabajan juntos.\n\n📚 Fuentes (PubMed):\n• Lacurezeanu A, Vodnar DC. Arthrospira platensis and Chlorella vulgaris Consumption on Iron Status: A Systematic Review of In Vivo Studies. Mol Nutr Food Res. 2025;69(24):e70318. https://pubmed.ncbi.nlm.nih.gov/41255135/ · https://doi.org/10.1002/mnfr.70318\n\n📖 Biblia (paráfrasis): Génesis 2:7.\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La hemoglobina, con hierro en su centro, lleva el oxígeno que respiras; esta semana vimos que la evidencia sobre espirulina y hierro es preliminar (Lacurezeanu 2025) y que los remedios simples trabajan juntos.",
+    "preguntas": [
+      "¿Qué dice la Biblia sobre el aliento de vida?",
+      "¿Qué relación hay entre el hierro y el oxígeno?",
+      "¿Cuáles son los remedios naturales?"
+    ],
+    "tags": [
+      "sábado",
+      "remedios naturales",
+      "reflexión",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-16T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿ALIENTO Y HIERRO?",
+      "texto": "Cada respiración depende de un poco de hierro en tu sangre.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "sunrise over mountains peaceful"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Génesis, Dios sopla en el ser humano aliento de vida. Y hoy sabemos que ese aire llega a cada célula gracias a la hemoglobina, que tiene hierro en su centro. Esta semana vimos que la espirulina tiene una evidencia interesante pero preliminar sobre el hierro: de treinta y dos estudios, solo siete en humanos, según Lacurezeanu. Entonces, ¿de qué depende cada respiración? De un regalo que se cuida con aire puro, agua, descanso y buena mesa. Feliz sábado. Consulta a tu médico. Esto es Cryptuline.",
+      "referencia": "Génesis 2:7 · Lacurezeanu A, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "person resting in nature sabbath peace"
+      }
+    }
+  ]
+}

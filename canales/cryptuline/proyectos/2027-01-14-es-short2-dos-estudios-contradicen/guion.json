@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-14",
+  "tema": "¿Por qué dos estudios de espirulina se contradicen?",
+  "miniatura": {
+    "linea1": "¿QUIÉN TIENE RAZÓN?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Mismo investigador, misma dosis de espirulina, resultados opuestos #shorts",
+    "descripcion": "¿Por qué dos estudios de espirulina se contradicen?\n\nEn resumen: Con 6 g/día de espirulina, un estudio de 11 hombres durante 7 días encontró más hemoglobina (Gurney 2020) y otro de 20 ciclistas durante 3 semanas no encontró cambios (Gurney 2025): los estudios pequeños necesitan replicarse.\n\n📚 Fuentes (PubMed):\n• Gurney T, Spendiff O. Spirulina supplementation improves oxygen uptake in arm cycling exercise. Eur J Appl Physiol. 2020;120(12):2657-2664. https://pubmed.ncbi.nlm.nih.gov/32892320/ · https://doi.org/10.1007/s00421-020-04487-2\n• Gurney T, Brouner J, Spendiff O. Physiological effects of spirulina supplementation during lactate threshold exercise at simulated altitude (2,500 m): a randomized controlled trial. J Int Soc Sports Nutr. 2025;22(1):2498484. https://pubmed.ncbi.nlm.nih.gov/40310870/ · https://doi.org/10.1080/15502783.2025.2498484\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Con 6 g/día de espirulina, un estudio de 11 hombres durante 7 días encontró más hemoglobina (Gurney 2020) y otro de 20 ciclistas durante 3 semanas no encontró cambios (Gurney 2025): los estudios pequeños necesitan replicarse.",
+    "preguntas": [
+      "¿Por qué los estudios científicos se contradicen?",
+      "¿Qué es la replicación en ciencia?",
+      "¿La espirulina sube la hemoglobina?"
+    ],
+    "tags": [
+      "replicación",
+      "cómo leer un estudio",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-14T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN TIENE RAZÓN?",
+      "texto": "Mismo investigador. Misma dosis de espirulina. Resultados opuestos. ¿Quién tiene razón?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "two scientific papers side by side"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En dos mil veinte, Gurney dio seis gramos diarios de espirulina a once hombres durante siete días: la hemoglobina fue más alta que con placebo. En dos mil veinticinco, su equipo dio la misma dosis a veinte ciclistas durante tres semanas: la hemoglobina no cambió. ¿Quién tiene razón? Ninguno por sí solo. Con muestras tan pequeñas, el azar pesa, y por eso la ciencia necesita repetir los estudios. Mañana a las seis de la tarde, platos ricos en hierro con espirulina, en Cryptuline. Consulta a tu médico.",
+      "referencia": "Gurney T, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "scales balance concept"
+      }
+    }
+  ]
+}

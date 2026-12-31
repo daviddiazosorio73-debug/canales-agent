@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-14",
+  "tema": "¿Qué es la hepcidina y qué tiene que ver con la espirulina?",
+  "miniatura": {
+    "linea1": "¿HEPCIDINA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "La hormona que cierra la puerta al hierro… y lo que vieron con la espirulina #shorts",
+    "descripcion": "¿Qué es la hepcidina y qué tiene que ver con la espirulina?\n\nEn resumen: La hepcidina es una hormona que, con la inflamación, frena la absorción del hierro; la revisión de Lacurezeanu (2025) describe que la espirulina y la chlorella redujeron la hepcidina inducida por inflamación; de los 32 estudios revisados, 25 fueron en animales.\n\n📚 Fuentes (PubMed):\n• Lacurezeanu A, Vodnar DC. Arthrospira platensis and Chlorella vulgaris Consumption on Iron Status: A Systematic Review of In Vivo Studies. Mol Nutr Food Res. 2025;69(24):e70318. https://pubmed.ncbi.nlm.nih.gov/41255135/ · https://doi.org/10.1002/mnfr.70318\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La hepcidina es una hormona que, con la inflamación, frena la absorción del hierro; la revisión de Lacurezeanu (2025) describe que la espirulina y la chlorella redujeron la hepcidina inducida por inflamación; de los 32 estudios revisados, 25 fueron en animales.",
+    "preguntas": [
+      "¿Qué es la hepcidina?",
+      "¿Por qué la inflamación baja el hierro?",
+      "¿La espirulina mejora la absorción del hierro?"
+    ],
+    "tags": [
+      "hepcidina",
+      "inflamación",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-14T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿HEPCIDINA?",
+      "texto": "Hay una hormona que le cierra la puerta al hierro. Y casi nadie la conoce.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "door closing light shadow"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Se llama hepcidina. Cuando hay inflamación, sube y frena la absorción del hierro, aunque comas suficiente. La revisión de Lacurezeanu, de dos mil veinticinco, describe que la espirulina y la chlorella redujeron esa hepcidina inducida por inflamación, lo que ayudaría a absorber mejor el hierro. Pero de treinta y dos estudios, veinticinco fueron en animales. Entonces, ¿quién cierra la puerta al hierro? La hepcidina. Si la espirulina la abre en personas, todavía hay que confirmarlo. Consulta a tu médico. Esto es Cryptuline.",
+      "referencia": "Lacurezeanu A, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "inflammation concept medical illustration"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-12",
+  "tema": "¿Siete días de espirulina suben la hemoglobina?",
+  "miniatura": {
+    "linea1": "¿EN 7 DÍAS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "7 días de espirulina y la hemoglobina subió… ¿o no? #shorts",
+    "descripcion": "¿Siete días de espirulina suben la hemoglobina?\n\nEn resumen: En un ensayo cruzado con 11 hombres, 6 g/día de espirulina durante 7 días se asoció con hemoglobina de 154 g/L frente a 144 con placebo (Gurney 2020); un estudio posterior del mismo grupo no lo repitió (Gurney 2025).\n\n📚 Fuentes (PubMed):\n• Gurney T, Spendiff O. Spirulina supplementation improves oxygen uptake in arm cycling exercise. Eur J Appl Physiol. 2020;120(12):2657-2664. https://pubmed.ncbi.nlm.nih.gov/32892320/ · https://doi.org/10.1007/s00421-020-04487-2\n• Gurney T, Brouner J, Spendiff O. Physiological effects of spirulina supplementation during lactate threshold exercise at simulated altitude (2,500 m): a randomized controlled trial. J Int Soc Sports Nutr. 2025;22(1):2498484. https://pubmed.ncbi.nlm.nih.gov/40310870/ · https://doi.org/10.1080/15502783.2025.2498484\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En un ensayo cruzado con 11 hombres, 6 g/día de espirulina durante 7 días se asoció con hemoglobina de 154 g/L frente a 144 con placebo (Gurney 2020); un estudio posterior del mismo grupo no lo repitió (Gurney 2025).",
+    "preguntas": [
+      "¿La espirulina sube la hemoglobina rápido?",
+      "¿Hay estudios de espirulina en deportistas?",
+      "¿Por qué los estudios se contradicen?"
+    ],
+    "tags": [
+      "hemoglobina",
+      "deportistas",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-12T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿EN 7 DÍAS?",
+      "texto": "Siete días de espirulina y la hemoglobina subió. Pero hay un detalle.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "athlete arm cycling exercise lab"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el estudio de Gurney y Spendiff, de dos mil veinte, once hombres tomaron seis gramos diarios de espirulina o placebo durante siete días. Con espirulina, la hemoglobina fue de ciento cincuenta y cuatro gramos por litro, frente a ciento cuarenta y cuatro con placebo. El detalle: solo once personas. Y en dos mil veinticinco, el mismo grupo probó tres semanas con veinte ciclistas, y la hemoglobina no cambió. Entonces, ¿suben en siete días? Un estudio pequeño dijo que sí; otro, que no. Hoy a las seis de la tarde, toda la evidencia, en Cryptuline. Consulta a tu médico.",
+      "referencia": "Gurney T, 2020",
+      "emocion": "agil",
+      "visual": {
+        "query": "red blood cells microscope"
+      }
+    }
+  ]
+}

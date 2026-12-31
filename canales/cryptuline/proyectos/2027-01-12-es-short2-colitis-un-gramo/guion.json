@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-12",
+  "tema": "Espirulina y hierro en colitis ulcerosa: qué encontró un ensayo",
+  "miniatura": {
+    "linea1": "¿1 GRAMO AL DÍA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "1 gramo de espirulina al día y el hierro en sangre subió… en estas personas #shorts",
+    "descripcion": "Espirulina y hierro en colitis ulcerosa: qué encontró un ensayo\n\nEn resumen: En un ensayo aleatorizado doble ciego con 80 adultos con colitis ulcerosa, 1 g/día de espirulina durante 8 semanas aumentó el hierro sérico frente al placebo (Moradi 2023); el resultado se limita a esa población.\n\n📚 Fuentes (PubMed):\n• Moradi S, Foshati S, Poorbaferani F, Talebi S, Bagheri R, Amirian P, Parvizi F, Nordvall M, Wong A, Zobeiri M. The effects of spirulina supplementation on serum iron and ferritin, anemia parameters, and fecal occult blood in adults with ulcerative colitis: A randomized, double-blinded, placebo-controlled trial. Clin Nutr ESPEN. 2023;57:755-763. https://pubmed.ncbi.nlm.nih.gov/37739734/ · https://doi.org/10.1016/j.clnesp.2023.08.019\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En un ensayo aleatorizado doble ciego con 80 adultos con colitis ulcerosa, 1 g/día de espirulina durante 8 semanas aumentó el hierro sérico frente al placebo (Moradi 2023); el resultado se limita a esa población.",
+    "preguntas": [
+      "¿La espirulina ayuda en la anemia por colitis?",
+      "¿Qué dosis de espirulina se usó en los estudios?",
+      "¿La espirulina sube el hierro en sangre?"
+    ],
+    "tags": [
+      "colitis ulcerosa",
+      "hierro sérico",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-12T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿EN QUIÉNES?",
+      "texto": "Un gramo de espirulina al día. Ocho semanas. El hierro en sangre subió… pero ¿en quiénes?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "doctor holding patient hands consultation"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Moradi y colaboradores, en dos mil veintitrés, estudiaron a ochenta adultos con colitis ulcerosa, una enfermedad inflamatoria del intestino. La mitad tomó un gramo diario de espirulina y la otra mitad, placebo, durante ocho semanas, con doble ciego. Con espirulina, el hierro en sangre aumentó frente al placebo. ¿En quiénes? En personas con colitis ulcerosa. No sabemos si pasa lo mismo en otras personas, y no reemplaza el tratamiento. Consulta a tu médico. Esto es Cryptuline.",
+      "referencia": "Moradi S, 2023",
+      "emocion": "agil",
+      "visual": {
+        "query": "capsules on table close up"
+      }
+    }
+  ]
+}

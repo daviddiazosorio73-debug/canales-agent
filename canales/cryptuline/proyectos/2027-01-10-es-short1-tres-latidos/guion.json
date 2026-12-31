@@ -1,0 +1,69 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-10",
+  "tema": "¿La espirulina mejora tu sangre en la altura?",
+  "miniatura": {
+    "linea1": "¿EN LA ALTURA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿La espirulina mejora tu sangre en la altura? Esto encontró un ensayo #shorts",
+    "descripcion": "¿La espirulina mejora tu sangre en la altura?\n\nEn resumen: En un ensayo cruzado con 20 ciclistas sanos, 6 g/día de espirulina por 3 semanas bajó la frecuencia cardiaca en el umbral (152 vs. 155 latidos/min), pero no mejoró la hemoglobina ni otras variables (Gurney 2025).\n\n📚 Fuentes (PubMed):\n• Gurney T, Brouner J, Spendiff O. Physiological effects of spirulina supplementation during lactate threshold exercise at simulated altitude (2,500 m): a randomized controlled trial. J Int Soc Sports Nutr. 2025;22(1):2498484. https://pubmed.ncbi.nlm.nih.gov/40310870/ · https://doi.org/10.1080/15502783.2025.2498484\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En un ensayo cruzado con 20 ciclistas sanos, 6 g/día de espirulina por 3 semanas bajó la frecuencia cardiaca en el umbral (152 vs. 155 latidos/min), pero no mejoró la hemoglobina ni otras variables (Gurney 2025).",
+    "preguntas": [
+      "¿La espirulina sube la hemoglobina?",
+      "¿La espirulina sirve para la altura?",
+      "¿La espirulina mejora el rendimiento?"
+    ],
+    "tags": [
+      "altura",
+      "ciclismo",
+      "hemoglobina",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-10T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿Y LA HEMOGLOBINA?",
+      "texto": "Tres semanas de espirulina, veinte ciclistas, aire de montaña… y la hemoglobina no se movió.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "cyclist on mountain road"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el ensayo de Gurney y colaboradores, de dos mil veinticinco, veinte ciclistas sanos tomaron seis gramos diarios de espirulina o placebo durante tres semanas, y luego pedalearon respirando un aire como el de dos mil quinientos metros. Con espirulina, el corazón latió un poco menos en el umbral: ciento cincuenta y dos frente a ciento cincuenta y cinco latidos por minuto. Pero la hemoglobina no subió y casi nada más cambió. Entonces, ¿mejoró su sangre? No en este estudio. Hoy a las seis de la tarde: agua, aire y sol, y el hierro de tu sangre, en Cryptuline. Consulta a tu médico.",
+      "referencia": "Gurney T, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "heart rate monitor on wrist exercise"
+      }
+    }
+  ]
+}

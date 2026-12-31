@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-16",
+  "tema": "Espirulina y hierro: resumen de la semana",
+  "miniatura": {
+    "linea1": "¿QUÉ SABEMOS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Espirulina y hierro en 60 segundos: lo que sabemos y lo que no #shorts",
+    "descripcion": "Espirulina y hierro: resumen de la semana\n\nEn resumen: Espirulina y hierro: hay señales en estudios pequeños y en animales (Lacurezeanu 2025), resultados que no siempre se repiten (Gurney 2020 y 2025) y gran variación de hierro entre productos (Isani 2022); la vitamina C ayuda a absorber el hierro vegetal (Hallberg 1989).\n\n📚 Fuentes (PubMed):\n• Lacurezeanu A, Vodnar DC. Arthrospira platensis and Chlorella vulgaris Consumption on Iron Status: A Systematic Review of In Vivo Studies. Mol Nutr Food Res. 2025;69(24):e70318. https://pubmed.ncbi.nlm.nih.gov/41255135/ · https://doi.org/10.1002/mnfr.70318\n• Gurney T, Spendiff O. Spirulina supplementation improves oxygen uptake in arm cycling exercise. Eur J Appl Physiol. 2020;120(12):2657-2664. https://pubmed.ncbi.nlm.nih.gov/32892320/ · https://doi.org/10.1007/s00421-020-04487-2\n• Gurney T, Brouner J, Spendiff O. Physiological effects of spirulina supplementation during lactate threshold exercise at simulated altitude (2,500 m): a randomized controlled trial. J Int Soc Sports Nutr. 2025;22(1):2498484. https://pubmed.ncbi.nlm.nih.gov/40310870/ · https://doi.org/10.1080/15502783.2025.2498484\n• Isani G, Ferlizza E, Bertocchi M, Dalmonte T, Menotta S, Fedrizzi G, Andreani G. Iron Content, Iron Speciation and Phycocyanin in Commercial Samples of Arthrospira spp. Int J Mol Sci. 2022;23(22):13949. https://pubmed.ncbi.nlm.nih.gov/36430428/ · https://doi.org/10.3390/ijms232213949\n• Hallberg L, Brune M, Rossander L. Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate. Am J Clin Nutr. 1989;49(1):140-4. https://pubmed.ncbi.nlm.nih.gov/2911999/ · https://doi.org/10.1093/ajcn/49.1.140\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "Espirulina y hierro: hay señales en estudios pequeños y en animales (Lacurezeanu 2025), resultados que no siempre se repiten (Gurney 2020 y 2025) y gran variación de hierro entre productos (Isani 2022); la vitamina C ayuda a absorber el hierro vegetal (Hallberg 1989).",
+    "preguntas": [
+      "¿La espirulina sirve para la anemia?",
+      "¿Cuánto hierro tiene la espirulina?",
+      "¿Cómo absorber mejor el hierro?"
+    ],
+    "tags": [
+      "resumen",
+      "anemia",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-16T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUÉ SABEMOS?",
+      "texto": "Una semana de estudios sobre espirulina y hierro en sesenta segundos. ¿Qué sabemos de verdad?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "notebook summary with pen on desk"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Uno: de treinta y dos estudios sobre espirulina, chlorella y hierro, solo siete fueron en humanos, según Lacurezeanu. Dos: un estudio pequeño de Gurney vio más hemoglobina en siete días, pero otro de su equipo no lo repitió. Tres: según Isani, el hierro varía más de cuatro veces entre productos. Cuatro: según Hallberg, la vitamina C ayuda a contrarrestar lo que frena la absorción del hierro. Entonces, ¿qué sabemos? Que es prometedor, pero preliminar. Consulta a tu médico. Esto es Cryptuline.",
+      "referencia": "Lacurezeanu A, 2025",
+      "emocion": "agil",
+      "visual": {
+        "query": "spirulina powder and lemon on table"
+      }
+    }
+  ]
+}

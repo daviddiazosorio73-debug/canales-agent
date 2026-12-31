@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-13",
+  "tema": "Espirulina y anemia en ratas: ¿vale para personas?",
+  "miniatura": {
+    "linea1": "¿Y EN TI?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "En ratas, la espirulina superó al sulfato ferroso… ¿y en personas? #shorts",
+    "descripcion": "Espirulina y anemia en ratas: ¿vale para personas?\n\nEn resumen: En ratas con anemia por falta de hierro, la dieta con espirulina regeneró la hemoglobina con una eficiencia de 54 % frente a 47 % del sulfato ferroso (Gao 2019); es un resultado en animales.\n\n📚 Fuentes (PubMed):\n• Gao F, Guo W, Zeng M, Feng Y, Feng G. Effect of microalgae as iron supplements on iron-deficiency anemia in rats. Food Funct. 2019;10(2):723-732. https://pubmed.ncbi.nlm.nih.gov/30664135/ · https://doi.org/10.1039/c8fo01834k\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En ratas con anemia por falta de hierro, la dieta con espirulina regeneró la hemoglobina con una eficiencia de 54 % frente a 47 % del sulfato ferroso (Gao 2019); es un resultado en animales.",
+    "preguntas": [
+      "¿Los estudios en animales sirven para personas?",
+      "¿La espirulina es mejor que el sulfato ferroso?",
+      "¿Qué dice la ciencia de la espirulina y la anemia?"
+    ],
+    "tags": [
+      "estudios en animales",
+      "sulfato ferroso",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-13T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿Y EN TI?",
+      "texto": "En ratas con anemia, la espirulina le ganó al sulfato ferroso. ¿Significa que te sirve a ti?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "laboratory rat white close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Gao y colaboradores, en dos mil diecinueve, dieron distintas dietas a ratas con anemia por falta de hierro. Con espirulina como fuente de hierro, la eficiencia de regeneración de la hemoglobina fue de cincuenta y cuatro por ciento, frente a cuarenta y siete con sulfato ferroso. Interesante. Pero son ratas. Entonces, ¿te sirve a ti? No lo sabemos: un resultado en animales es una pista para investigar en personas, no una prueba. Si te recetaron hierro, no lo cambies por tu cuenta. Consulta a tu médico. Esto es Cryptuline.",
+      "referencia": "Gao F, 2019",
+      "emocion": "agil",
+      "visual": {
+        "query": "scientist taking notes in laboratory"
+      }
+    }
+  ]
+}

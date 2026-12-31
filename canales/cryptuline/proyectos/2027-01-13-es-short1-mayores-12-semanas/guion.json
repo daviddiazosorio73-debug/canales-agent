@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-13",
+  "tema": "Espirulina y anemia en mayores de 50: qué encontró un estudio",
+  "miniatura": {
+    "linea1": "¿Y SIN PLACEBO?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Mayores de 50 con anemia: 12 semanas de espirulina y un gran límite #shorts",
+    "descripcion": "Espirulina y anemia en mayores de 50: qué encontró un estudio\n\nEn resumen: En 40 voluntarios de 50 años o más con antecedente de anemia, 12 semanas de espirulina se asociaron con un aumento de la hemoglobina corpuscular media; el resumen no describe grupo placebo (Selmi 2011).\n\n📚 Fuentes (PubMed):\n• Selmi C, Leung PS, Fischer L, German B, Yang CY, Kenny TP, Cysewski GR, Gershwin ME. The effects of Spirulina on anemia and immune function in senior citizens. Cell Mol Immunol. 2011;8(3):248-54. https://pubmed.ncbi.nlm.nih.gov/21278762/ · https://doi.org/10.1038/cmi.2010.76\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En 40 voluntarios de 50 años o más con antecedente de anemia, 12 semanas de espirulina se asociaron con un aumento de la hemoglobina corpuscular media; el resumen no describe grupo placebo (Selmi 2011).",
+    "preguntas": [
+      "¿La espirulina sirve para la anemia en adultos mayores?",
+      "¿Qué es la hemoglobina corpuscular media?",
+      "¿Por qué importa el grupo placebo?"
+    ],
+    "tags": [
+      "adultos mayores",
+      "anemia",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-13T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿FALTA ALGO?",
+      "texto": "Doce semanas de espirulina en mayores de cincuenta con anemia. Mejoró algo… pero falta algo clave.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "senior couple walking in park"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Selmi y colaboradores, en dos mil once, siguieron a cuarenta voluntarios de cincuenta años o más con antecedente de anemia. Tomaron espirulina doce semanas y terminaron treinta. Subió de forma constante la hemoglobina corpuscular media, y en las mujeres el cambio llegó antes. ¿Qué falta? Un grupo placebo: según el resumen, todos tomaron espirulina, así que no sabemos cuánto se debió a ella. Los autores piden estudios aleatorizados. Consulta a tu médico. Esto es Cryptuline.",
+      "referencia": "Selmi C, 2011",
+      "emocion": "agil",
+      "visual": {
+        "query": "elderly woman drinking water kitchen"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-15",
+  "tema": "¿Espirulina en la sopa caliente?",
+  "miniatura": {
+    "linea1": "¿EN LA SOPA?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "¿Espirulina en la sopa caliente? Mejor así #shorts",
+    "descripcion": "¿Espirulina en la sopa caliente?\n\nEn resumen: La ficocianina de la espirulina es sensible al calor y la luz (Yu 2024) y gran parte de su hierro está unido a ella (Isani 2022); por eso conviene añadirla en frío o al final.\n\n📚 Fuentes (PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. Phycocyanin from microalgae: A comprehensive review covering microalgal culture, phycocyanin sources and stability. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362\n• Isani G, Ferlizza E, Bertocchi M, Dalmonte T, Menotta S, Fedrizzi G, Andreani G. Iron Content, Iron Speciation and Phycocyanin in Commercial Samples of Arthrospira spp. Int J Mol Sci. 2022;23(22):13949. https://pubmed.ncbi.nlm.nih.gov/36430428/ · https://doi.org/10.3390/ijms232213949\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "La ficocianina de la espirulina es sensible al calor y la luz (Yu 2024) y gran parte de su hierro está unido a ella (Isani 2022); por eso conviene añadirla en frío o al final.",
+    "preguntas": [
+      "¿Se puede cocinar la espirulina?",
+      "¿La espirulina pierde propiedades con el calor?",
+      "¿Cómo usar espirulina en recetas?"
+    ],
+    "tags": [
+      "recetas con espirulina",
+      "ficocianina",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-15T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿EN LA SOPA?",
+      "texto": "¿Le echas espirulina a la sopa hirviendo? Espera.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "steaming soup pot on stove"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La revisión de Yu, de dos mil veinticuatro, explica que la ficocianina, el pigmento azul de la espirulina, es sensible al calor y a la luz. Y el estudio de Isani, de dos mil veintidós, encontró que gran parte del hierro de la espirulina está unido a esa ficocianina. Entonces, ¿en la sopa hirviendo? Mejor no: añádela al final, cuando ya está tibia, o úsala en frío, en un aliño con limón, un hummus o un batido de naranja. Y guárdala en un frasco opaco. Consulta a tu médico. Esto es Cryptuline.",
+      "referencia": "Yu Z, 2024",
+      "emocion": "agil",
+      "visual": {
+        "query": "green smoothie orange slices glass"
+      }
+    }
+  ]
+}

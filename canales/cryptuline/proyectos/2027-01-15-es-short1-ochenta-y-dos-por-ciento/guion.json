@@ -1,0 +1,69 @@
+{
+  "lang": "es",
+  "voz_fundador": true,
+  "color_marca": [
+    46,
+    196,
+    140
+  ],
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "tipo": "short",
+  "fecha": "2027-01-15",
+  "tema": "¿Qué bloquea el hierro de tu comida?",
+  "miniatura": {
+    "linea1": "¿82 % MENOS?",
+    "linea2": "?",
+    "etiqueta": "CRYPTULINE"
+  },
+  "seo": {
+    "titulo": "Esta sustancia redujo hasta 82 % el hierro absorbido… y esto lo contrarrestó #shorts",
+    "descripcion": "¿Qué bloquea el hierro de tu comida?\n\nEn resumen: En personas, los fitatos redujeron la absorción del hierro entre 18 % y 82 % según la dosis, y la vitamina C contrarrestó esa inhibición (Hallberg 1989).\n\n📚 Fuentes (PubMed):\n• Hallberg L, Brune M, Rossander L. Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate. Am J Clin Nutr. 1989;49(1):140-4. https://pubmed.ncbi.nlm.nih.gov/2911999/ · https://doi.org/10.1093/ajcn/49.1.140\n\nContenido educativo para mayores de 18 años. No reemplaza la consulta médica: consulta a tu médico antes de cambiar tu alimentación, tu actividad física o un tratamiento. Narración con voz sintética. Cryptuline.",
+    "resumen": "En personas, los fitatos redujeron la absorción del hierro entre 18 % y 82 % según la dosis, y la vitamina C contrarrestó esa inhibición (Hallberg 1989).",
+    "preguntas": [
+      "¿Qué reduce la absorción del hierro?",
+      "¿La vitamina C ayuda a absorber el hierro?",
+      "¿Qué son los fitatos?"
+    ],
+    "tags": [
+      "fitatos",
+      "vitamina C",
+      "absorción de hierro",
+      "espirulina",
+      "hierro",
+      "salud con ciencia",
+      "cryptuline",
+      "shorts"
+    ],
+    "hashtags": [
+      "Cryptuline",
+      "SaludConCiencia",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-15T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿82 % MENOS?",
+      "texto": "Una sustancia común en los granos redujo hasta un ochenta y dos por ciento el hierro absorbido.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "whole grain bread and legumes table"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Son los fitatos, presentes en granos y legumbres. En el estudio de Hallberg y colaboradores, de mil novecientos ochenta y nueve, hecho en personas, dos miligramos de fitato redujeron la absorción del hierro un dieciocho por ciento, y doscientos cincuenta miligramos, un ochenta y dos por ciento. Pero algo lo contrarrestó: la vitamina C. Por eso el hierro de las legumbres o de la espirulina se aprovecha mejor con limón, pimiento o naranja. Hoy a las seis de la tarde, cuatro platos con hierro y espirulina, en Cryptuline. Consulta a tu médico.",
+      "referencia": "Hallberg L, 1989",
+      "emocion": "agil",
+      "visual": {
+        "query": "lemon squeezed over lentil salad"
+      }
+    }
+  ]
+}
