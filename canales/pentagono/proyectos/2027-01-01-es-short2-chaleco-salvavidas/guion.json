@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2027-01-01T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A life jacket in a mine? Yes, when there is water #shorts",
+        "description": "In summary: According to Article 94 of Supreme Decree 024-2016-EM, life jackets and ropes must be used where there is a risk of falling into water. A life jacket in a mine? Yes, when there is water 📚 Official sources:\n• Supreme Decree No. 024-2016-EM, Regulation on Occupational Health and Safety in Mining (El Peruano, July 28, 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Text of Supreme Decree 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf Educational content: This does not replace your company's mandatory training or procedures. Narration with synthesized voice. D. E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "Colete salva-vidas em uma mina? Sim, quando há água #shorts",
+        "description": "Em resumo: De acordo com o artigo 94 do DS 024-2016-EM, onde houver risco de queda na água, devem ser usados coletes salva-vidas e cordas. Colete salva-vidas em uma mina? Sim, quando há água 📚 Fontes oficiais:\n• Decreto Supremo Nº 024-2016-EM, Regulamento de Segurança e Saúde Ocupacional na Mineração (El Peruano, 28 de julho de 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto do DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintetizada. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "سترة نجاة في منجم؟ نعم، عندما يكون هناك ماء #shorts",
+        "description": "باختصار: وفقًا للمادة 94 من المرسوم الأعلى رقم 024-2016-EM، يجب استخدام سترات النجاة والحبال في الأماكن التي يوجد فيها خطر السقوط في الماء. سترة نجاة في منجم؟ نعم، عندما يكون هناك ماء 📚 المصادر الرسمية:\n• المرسوم التشريعي رقم 024-2016-EM، لائحة السلامة والصحة المهنية في مجال التعدين (الجريدة الرسمية \"إل بيروانو\"، 28 يوليو 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• نص المرسوم الأعلى رقم 024-2016-EM (FAOLEX، منظمة الأغذية والزراعة للأمم المتحدة): https://faolex.fao.org/docs/pdf/per160277.pdf المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو المساهمة"
+      },
+      "zh-Hans": {
+        "title": "矿井里要穿救生衣吗？是的，当有水时。 #shorts",
+        "description": "总之：根据第 024-2016-EM 号最高法令第 94 条的规定，在存在落水危险的地方，必须穿戴救生衣并使用绳索。矿井里要穿救生衣吗？是的，当有水时。 📚 官方资料来源：\n• 第 024-2016-EM 号最高法令，《采矿业职业安全与健康条例》（《秘鲁官方公报》，2016 年 7 月 28 日）： https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• 第 024-2016-EM 号最高法令的文本（粮农组织法律数据库，粮农组织）： https://faolex.fao.org/docs/pdf/per160277.pdf 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A.（五角大楼股份有限公司）"
+      },
+      "ko": {
+        "title": "광산에서 구명조끼를 착용해야 하나요? 네, 물이 있을 때요. #shorts",
+        "description": "요약: DS 024-2016-EM 제94조에 따르면, 물에 빠질 위험이 있는 곳에서는 구명조끼와 로프를 착용해야 합니다. 광산에서 구명조끼를 착용해야 하나요? 네, 물이 있을 때요. 📚 공식 출처:\n• 대통령령 제024-2016-EM호, 광업 부문 산업안전보건 규정(엘 페루아노, 2016년 7월 28일): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• DS 024-2016-EM 본문(FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다. 인공 음성 내레이션. D. E. 펜타곤 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "industrial water pond edge"
-      }
+      },
+      "texto_en": "A life jacket in a mine?",
+      "texto_pt": "Um colete salva-vidas em uma mina?",
+      "texto_ar": "سترة نجاة في منجم؟",
+      "texto_zh": "矿井里要穿救生衣吗？",
+      "texto_ko": "광산에서 구명조끼요?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "life jacket orange close up"
-      }
+      },
+      "texto_en": "Yes. Article ninety-four of the mining safety regulations states: Life jackets and ropes must be used where there is a risk of falling into the water. Ponds, canals, rivers near the operation. In the rainy season, the water rises and the edges become slippery. If there is a risk of falling into the water, the life jacket must be worn. Share this with your crew and follow us: every day, a safety rule explained with the standard in hand. Educational content: Does not replace mandatory training or your company's procedures.",
+      "texto_pt": "Sim. O artigo noventa e quatro do regulamento de segurança minerária diz: coletes salva-vidas e cordas devem ser usados onde houver risco de queda na água. Lagoas, canais, rios próximos à operação. Na estação chuvosa, a água sobe e as bordas ficam escorregadias. Se houver risco de cair na água, o colete deve ser usado. Compartilhe com a sua equipe e siga a gente: todos os dias, uma regra de segurança explicada com a norma em mãos. Conteúdo educacional: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "نعم. تنص المادة الرابعة والتسعون من لائحة السلامة في المناجم على ما يلي: يجب ارتداء سترات النجاة واستخدام الحبال في الأماكن التي يوجد فيها خطر السقوط في الماء. البرك والقنوات والأنهار القريبة من موقع العمل. في موسم الأمطار، يرتفع منسوب المياه وتصبح الحواف زلقة. إذا كان هناك خطر السقوط في الماء، فيجب ارتداء سترة النجاة. شارك هذا مع فريقك وتابعنا: كل يوم، يتم شرح قاعدة سلامة مع الإشارة إلى اللائحة. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "是的。《矿山安全条例》第九十四条规定：在存在落水危险的地方，必须穿戴救生衣并系上绳索。作业场所附近的池塘、运河和河流。雨季时，水位会升高，边缘会变得湿滑。如果存在落水的风险，则必须穿上救生衣。请与您的工作团队分享并关注我们：每天都会根据相关规范解释一条安全规定。 教育内容：不替代强制性培训或您所在公司的程序。",
+      "texto_ko": "네. 광산 안전 규정 제94조는 다음과 같이 명시하고 있습니다. 물에 빠질 위험이 있는 곳에서는 구명조끼와 로프를 착용해야 합니다. 작업장 근처의 연못, 수로, 강. 장마철에는 수위가 높아지고 가장자리가 미끄러워집니다. 물에 빠질 위험이 있는 경우, 구명조끼를 착용해야 합니다. 이 내용을 작업반과 공유하고 저희를 팔로우해 주세요. 매일 규정을 근거로 안전 수칙을 설명해 드립니다. 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
