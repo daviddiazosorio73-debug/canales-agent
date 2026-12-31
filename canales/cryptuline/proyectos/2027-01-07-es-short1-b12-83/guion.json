@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2027-01-07T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Does spirulina really contain vitamin B12? #shorts",
+        "description": "Does spirulina really contain vitamin B12? In short: In spirulina tablets analyzed, 83% of the purified B12 was pseudovitamin B12 and only 17% was vitamin B12 (Watanabe 1999). 📚 Sources (PubMed):\n• Watanabe F, Katsura H, Takenaka S, Fujita T, Abe K, Tamura Y, Nakatsuka T, Nakano Y. Pseudovitamin B(12) is the predominant cobamide of an algal health food, spirulina tablets. J Agric Food Chem. 1999;47(11):4736–41. https://pubmed.ncbi.nlm.nih.gov/10552882/ · https://doi.org/10.1021/jf990541b Educational content for people over 18. It is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthesized voice. Cryptuline."
+      },
+      "pt": {
+        "title": "A espirulina realmente contém vitamina B12? #shorts",
+        "description": "A espirulina realmente contém vitamina B12? Em resumo: Nos comprimidos de espirulina analisados, 83% da B12 purificada era pseudovitamina B12 e apenas 17% era vitamina B12 (Watanabe, 1999). 📚 Fontes (PubMed):\n• Watanabe F, Katsura H, Takenaka S, Fujita T, Abe K, Tamura Y, Nakatsuka T, Nakano Y. Pseudovitamin B(12) is the predominant cobamide of an algal health food, spirulina tablets. J Agric Food Chem. 1999;47(11):4736-41. https://pubmed.ncbi.nlm.nih.gov/10552882/ · https://doi.org/10.1021/jf990541b Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte o seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintetizada. Cryptuline."
+      },
+      "ar": {
+        "title": "هل تحتوي الإسبيرولينا حقًا على فيتامين ب12؟ #shorts",
+        "description": "هل تحتوي سبيرولينا حقًا على فيتامين ب12؟ باختصار: في أقراص سبيرولينا التي تم تحليلها، كان 83% من فيتامين ب12 المنقى عبارة عن فيتامين ب12 الزائف وكان 17% فقط عبارة عن فيتامين ب12 (واتانابي 1999). 📚 المصادر (PubMed):\n• واتانابي ف.، كاتسورا ه.، تاكيناكا س.، فوجيتا ت.، آبي ك.، تامورا ي.، ناكاتسوكا ت.، ناكانو ي. الفيتامين الزائف ب(12) هو الكوباميد السائد في طعام صحي من الطحالب، أقراص سبيرولينا. مجلة الكيمياء الزراعية والغذائية. 1999؛47(11):4736-41. https://pubmed.ncbi.nlm.nih.gov/10552882/ · https://doi.org/10.1021/jf990541b محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشيري طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "螺旋藻真的含有维生素 B12 吗？ #shorts",
+        "description": "螺旋藻真的含有维生素 B12 吗？综上所述：在所分析的螺旋藻片中，83% 的纯化 B12 是假性维生素 B12，仅有 17% 是维生素 B12（Watanabe，1999 年）。📚 参考资料（PubMed）：\n• Watanabe F, Katsura H, Takenaka S, Fujita T, Abe K, Tamura Y, Nakatsuka T, Nakano Y. 假维生素 B(12) 是一种藻类保健食品——螺旋藻片剂中的主要钴胺素。《农业与食品化学杂志》。1999 年；47(11)：4736-41。 https://pubmed.ncbi.nlm.nih.gov/10552882/ · https://doi.org/10.1021/jf990541b 适合 18 岁以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育锻炼或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "스피룰리나에 정말 비타민 B12가 함유되어 있나요? #shorts",
+        "description": "스피룰리나에는 정말 비타민 B12가 들어 있나요? 요약: 분석된 스피룰리나 정제에서 정제된 B12의 83%는 유사 비타민 B12였고, 단 17%만이 비타민 B12였습니다(Watanabe 1999). 📚 출처(PubMed):\n• Watanabe F, Katsura H, Takenaka S, Fujita T, Abe K, Tamura Y, Nakatsuka T, Nakano Y. 조류 건강 식품인 스피룰리나 정제의 주요 코바마이드는 유사 비타민 B(12)입니다. J Agric Food Chem. 1999;47(11):4736-41. https://pubmed.ncbi.nlm.nih.gov/10552882/ · https://doi.org/10.1021/jf990541b 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이요법, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하십시오. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "spirulina tablets in hand close up"
-      }
+      },
+      "texto_en": "Spirulina is marketed as being rich in B12. A laboratory took a closer look.",
+      "texto_pt": "A espirulina é vendida como rica em B12. Um laboratório analisou isso de perto.",
+      "texto_ar": "تُباع السبيرولينا على أنها غنية بفيتامين ب12. قام مختبر بفحصها عن كثب.",
+      "texto_zh": "螺旋藻被宣传为富含维生素 B12。一家实验室进行了深入研究。",
+      "texto_ko": "스피룰리나는 비타민 B12가 풍부한 것으로 판매됩니다. 한 실험실에서 자세히 살펴보았습니다."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "laboratory chromatography equipment"
-      }
+      },
+      "texto_en": "In 1999, Watanabe and colleagues analyzed spirulina tablets. One laboratory method yielded between six and nine times more B12 than another method based on intrinsic factor, the protein with which the body absorbs this vitamin. When purified, eighty-three percent was pseudovitamin B12, a similar compound, and only seventeen percent was vitamin B12. It's an old laboratory study, but the message is clear: don't rely on spirulina as your source of B12. On Friday, the full video. Consult your doctor.",
+      "texto_pt": "Watanabe e colaboradores, em 1999, analisaram comprimidos de espirulina. Um método de laboratório fornecia de seis a nove vezes mais B12 do que outro método baseado no fator intrínseco, a proteína com a qual o corpo absorve essa vitamina. Ao purificá-la, 83% era pseudovitamina B12, um composto semelhante, e apenas 17% era vitamina B12. É um estudo de laboratório e antigo, mas a mensagem é clara: não conte com a espirulina como sua fonte de B12. Na sexta-feira, vídeo completo. Consulte o seu médico.",
+      "texto_ar": "قام واتانابي وزملاؤه، في عام ألف وتسعمائة وتسعة وتسعين، بتحليل أقراص سبيرولينا. أعطت إحدى الطرق المختبرية ما بين ستة وتسعة أضعاف من فيتامين ب12 مقارنة بطريقة أخرى تعتمد على العامل الداخلي، وهو البروتين الذي يمتص الجسم من خلاله هذا الفيتامين. عند تنقيتها، كان ثلاثة وثمانون بالمائة منها عبارة عن فيتامين ب12 الزائف، وهو مركب مشابه، وكان سبعة عشر بالمائة فقط منها عبارة عن فيتامين ب12. إنها دراسة مختبرية وقديمة، لكن الرسالة واضحة: لا تعتمد على سبيرولينا كمصدر لفيتامين ب12. يوم الجمعة، الفيديو الكامل. استشر طبيبك.",
+      "texto_zh": "1999 年，渡边及其合作者对螺旋藻片进行了分析。一种实验室方法测得的维生素 B12 含量比另一种基于内因子（人体吸收这种维生素的蛋白质）的方法测得的含量高 6 至 9 倍。经过纯化后，83% 是与维生素 B12 类似的化合物——假维生素 B12，只有 17% 是维生素 B12。 这是一项较早的实验室研究，但其信息很明确：不要将螺旋藻作为维生素 B12 的来源。周五将发布完整视频。请咨询您的医生。",
+      "texto_ko": "와타나베와 그의 동료들은 1999년에 스피룰리나 정제를 분석했습니다. 한 실험실 방법은 체내에서 이 비타민을 흡수하는 단백질인 내인자(intrinsic factor)에 기반한 다른 방법보다 6~9배 더 많은 B12를 보여주었습니다. 스피룰리나를 정제했을 때, 83%는 유사한 성분인 유사 비타민 B12였고, 17%만이 비타민 B12였습니다. 이것은 오래된 실험실 연구이지만, 그 메시지는 분명합니다. 스피룰리나를 비타민 B12의 공급원으로 삼지 마십시오. 금요일에 전체 동영상이 공개됩니다. 의사와 상의하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
