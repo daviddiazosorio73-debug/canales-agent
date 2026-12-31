@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-30 20:20 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-30 21:25 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -23,7 +23,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 27 | [Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) | [fijar](https://studio.youtube.com/video/mkrBfE5rg14/comments) | [editar](https://studio.youtube.com/video/mkrBfE5rg14/edit) | — | sí |
 | mar 29 | [Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) | [fijar](https://studio.youtube.com/video/1syKbXqhCp0/comments) | [editar](https://studio.youtube.com/video/1syKbXqhCp0/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) · [Short: Espirulina: dosis de 1 a 8 gramos en los ensayos #shorts](https://youtube.com/shorts/QA65Z1pUqPI)
+**Escuchar:** [largo: Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) · [Short: Espirulina en enfermedades: ¿cuántos ensayos hay de verdad? ](https://youtube.com/shorts/kjzSfdZmxew)
 
 ## Salud por el buen comer
 
@@ -58,7 +58,7 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | lun 28 | [¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) | [fijar](https://studio.youtube.com/video/xhW5yx1GqQc/comments) | [editar](https://studio.youtube.com/video/xhW5yx1GqQc/edit) | [revisar](https://studio.youtube.com/video/xhW5yx1GqQc/translations) | — |
 
-**Escuchar:** [largo: ¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) · [Short: ¿Y si alguien controla la mayoría del poder de cálculo? #sho](https://youtube.com/shorts/vfuL21AQ1Ro)
+**Escuchar:** [largo: ¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) · [Short: Un influencer te vende un token. ¿Quién lo autorizó? #shorts](https://youtube.com/shorts/KGpf1y1qIWI)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -66,5 +66,5 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
 
-**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Por qué tu EPP debe tener reflectantes en la mina? #shorts](https://youtube.com/shorts/jb0XRw7GUpI)
+**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: Tu casco no es la primera defensa en la mina. Es la quinta #](https://youtube.com/shorts/w6X9rMm4M-s)
 
