@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2027-01-01T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Blockchain explained with an Excel spreadsheet, according to the BIS #shorts",
+        "description": "In summary: The BIS (2018) compares the ledger of a blockchain to a spreadsheet that each participant keeps: a decentralized ledger against double spending. Blockchain explained using an Excel spreadsheet, according to the BIS 📚 Official sources:\n• BIS, Annual Economic Report 2018, Chap. V “Cryptocurrencies: looking beyond the hype” (June 24, 2018): https://www.bis.org/publ/arpdf/ar2018e5.htm Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "Blockchain explicada com uma planilha do Excel, de acordo com o BIS #shorts",
+        "description": "Em resumo: O BIS (2018) compara o registro de uma blockchain a uma planilha que cada participante guarda: um registro descentralizado contra o gasto duplo. Blockchain explicada com uma planilha do Excel, de acordo com o BIS 📚 Fontes oficiais:\n• BIS, Relatório Econômico Anual de 2018, cap. V \"Cryptocurrencies: looking beyond the hype\" (24 de junho de 2018): https://www.bis.org/publ/arpdf/ar2018e5.htm Conteúdo educativo. Não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoeda com respaldo legal e sem fraudes."
+      },
+      "ar": {
+        "title": "شرح تقنية البلوكتشين باستخدام جدول بيانات إكسل، وفقًا لبنك التسويات الدولية #shorts",
+        "description": "باختصار: يقارن بنك التسويات الدولية (2018) سجل قاعدة البيانات المتسلسلة بجدول بيانات يحتفظ به كل مشارك: سجل لامركزي ضد الإنفاق المزدوج. شرح تقنية البلوكتشين باستخدام جدول بيانات إكسل، وفقًا للبنك الدولي للتسويات 📚 المصادر الرسمية:\n• بنك التسويات الدولية، التقرير الاقتصادي السنوي لعام 2018، الفصل الخامس \"العملات المشفرة: النظر إلى ما وراء الضجة\" (24 يونيو 2018): https://www.bis.org/publ/arpdf/ar2018e5.htm محتوى تعليمي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · عملات مشفرة خاضعة للقانون وخالية من الغموض."
+      },
+      "zh-Hans": {
+        "title": "根据国际清算银行（BIS）的说法，通过 Excel 表格来解释区块链 #shorts",
+        "description": "简而言之：国际清算银行（2018 年）将区块链的账本比作每个参与者都保存的电子表格：一个防止双重支付的去中心化账本。根据国际清算银行（BIS）的说法，用 Excel 表格解释区块链 📚 官方来源：\n• 国际清算银行（BIS），《2018年年度经济报告》，第五章“加密货币：透过炒作看本质”（2018年6月24日）：https://www.bis.org/publ/arpdf/ar2018e5.htm 本内容仅用于教育目的，不构成财务或法律建议。 合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "BIS에 따르면, 블록체인은 엑셀 시트로 설명할 수 있습니다. #shorts",
+        "description": "요약: BIS(2018)는 블록체인의 장부를 각 참여자가 저장하는 스프레드시트에 비유합니다. 이는 이중 지출을 방지하는 분산형 장부입니다. BIS에 따르면, 엑셀 시트로 설명한 블록체인 📚 공식 출처:\n• BIS, 2018년 연례 경제 보고서, 제5장 '암호화폐: 과대 광고 너머를 바라보며'(2018년 6월 24일): https://www.bis.org/publ/arpdf/ar2018e5.htm 교육용 콘텐츠로, 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률이 적용되고 투명한 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "spreadsheet on laptop screen"
-      }
+      },
+      "texto_en": "Is a blockchain an Excel spreadsheet?",
+      "texto_pt": "Um blockchain é uma planilha do Excel?",
+      "texto_ar": "هل قاعدة البيانات التسلسلية عبارة عن جدول بيانات إكسل؟",
+      "texto_zh": "区块链是一张 Excel 表格吗？",
+      "texto_ko": "블록체인은 엑셀 시트인가요?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "many computer screens same data"
-      }
+      },
+      "texto_en": "Almost. In its 2018 Annual Economic Report, the BIS explains that the ledger can be seen as a file, and literally says: Think of an Excel spreadsheet. The difference is that it is not kept by a single person: each participant has their own copy, and all of them must match. This is how cryptocurrencies overcome double spending with a decentralized ledger. An Excel spreadsheet, yes, but with many owners. Save this video, share it with those who are just starting out, and follow us: Every day, we answer a question using official and verifiable sources. Educational content; not financial or legal advice.",
+      "texto_pt": "Quase. O BIS, em seu Relatório Econômico Anual de 2018, explica que o registro pode ser visto como um arquivo e diz literalmente: pense em uma planilha do Excel. A diferença é que ela não é mantida por uma única pessoa: cada participante tem sua própria cópia, e todas devem coincidir. É assim que as criptomoedas superam o gasto duplo com um registro descentralizado. Uma planilha do Excel, sim, mas com muitos proprietários. Salve este vídeo, compartilhe-o com quem está começando agora e siga a gente: todos os dias, respondemos a uma pergunta com fontes oficiais e verificáveis. Conteúdo educativo; não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "تقريبًا. يوضح بنك التسويات الدولية، في تقريره الاقتصادي السنوي لعام 2018، أنه يمكن النظر إلى السجل على أنه ملف، ويقول حرفيًا: فكر في جدول بيانات إكسل. الفرق هو أنه لا يحتفظ بها شخص واحد فقط: كل مشارك لديه نسخته الخاصة، ويجب أن تتطابق جميعها. وبهذه الطريقة تتغلب العملات المشفرة على الإنفاق المزدوج من خلال سجل لامركزي. ملف إكسل، نعم، ولكن مع العديد من المالكين. احفظ هذا الفيديو، وشاركه مع من بدأ للتو واتبعنا: كل يوم نجيب على سؤال باستخدام مصادر رسمية ويمكن التحقق منها. محتوى تثقيفي؛ ليس استشارة مالية أو قانونية.",
+      "texto_zh": "差不多。国际清算银行在其 2018 年《年度经济报告》中解释说，可以将账本视为一个文件，并明确指出：想象一下一个 Excel 电子表格。不同之处在于，它不是由一个人保管：每个参与者都有自己的副本，所有副本都必须一致。因此，加密货币通过去中心化账本解决了双重支付问题。没错，就是一个Excel表格，但有许多所有者。 请保存此视频，与新手分享并关注我们：我们每天都会根据官方和可核实的来源回答一个问题。教育内容；不构成财务或法律建议。",
+      "texto_ko": "거의 맞습니다. BIS는 2018년 연례 경제 보고서에서 원장을 파일로 볼 수 있다고 설명하며 다음과 같이 말합니다. \"엑셀 스프레드시트를 떠올려 보세요.\" 차이점은 한 사람이 이를 보관하는 것이 아니라 각 참여자가 자신의 사본을 가지고 있으며 모든 사본이 일치해야 한다는 것입니다. 이와 같이 암호화폐는 분산 원장을 통해 이중 지불 문제를 해결합니다. 엑셀 파일이 맞지만, 소유자가 여러 명입니다. 이 동영상을 저장하고, 이제 막 시작하는 사람들과 공유하고, 저희를 팔로우하세요. 저희는 매일 공식적이고 검증 가능한 출처를 통해 한 가지 질문에 답변합니다. 교육 목적으로 제공되는 콘텐츠로, 재정적 또는 법적 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
