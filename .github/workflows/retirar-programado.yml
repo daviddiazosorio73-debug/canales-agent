@@ -1,0 +1,33 @@
+name: Quitar la programación de un video reemplazado
+# Corre scripts/retirar_programado.py sobre un proyecto con "reemplaza_video_id" (el viejo queda privado, sin hora).
+on:
+  workflow_dispatch:
+    inputs:
+      proyecto:
+        description: "Ruta del proyecto (canales/<canal>/proyectos/<carpeta>)"
+        required: true
+      canal:
+        description: "Canal (clave de canales.json)"
+        required: true
+permissions:
+  contents: read
+jobs:
+  retirar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      GOOGLE_CLIENT_ID_B: ${{ secrets.GOOGLE_CLIENT_ID_B }}
+      GOOGLE_CLIENT_SECRET_B: ${{ secrets.GOOGLE_CLIENT_SECRET_B }}
+      REFRESH_TOKEN_PENTAGONO: ${{ secrets.REFRESH_TOKEN_PENTAGONO }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests google-api-python-client google-auth-oauthlib
+      - env:
+          PROYECTO: ${{ inputs.proyecto }}
+          CANAL: ${{ inputs.canal }}
+        run: |
+          python -c "import json,os,sys;sys.path.insert(0,'scripts');from runner import token_file;c=os.environ['CANAL'];assert token_file(c,json.load(open('canales.json'))[c]), 'falta el token'"
+          python scripts/retirar_programado.py "$PROYECTO" --canal "$CANAL"
+          cat "$PROYECTO/reemplazo.json"
