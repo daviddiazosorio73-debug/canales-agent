@@ -345,6 +345,8 @@ def main():
             run("upload.py", proj, env, "--canal", canal)
             shutil.copy(proj / "salida" / "publicado.json", proj / "publicado.json")
             guardar_ya(proj)  # se sube a git al instante: si la corrida se corta, no se vuelve a subir (sin duplicados)
+            if g.get("reemplaza_video_id"):  # versión corregida: el video viejo queda privado y sin programar
+                run_opc("retirar_programado.py", proj, env, "--canal", canal)
             if multi:  # pistas ES/PT/…: se dejan en la release semanal «audios-extra-AAAA-Snn» (1 .zip por video) para subirlas en YouTube Studio
                 try:
                     run("audios_extra.py", proj, env)
