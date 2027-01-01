@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "serie": "Shorts · SPRI",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/_vx044B6zVU",
+  "tema": "¿Cateterismo por la muñeca o por la ingle? Lo que mostró el ensayo RIVAL",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "miniatura": {
+    "linea1": "¿MUÑECA",
+    "linea2": "O INGLE?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "¿Cateterismo por la muñeca o por la ingle? Lo que mostró RIVAL en 7021 pacientes #shorts",
+    "descripcion": "¿Por dónde entra el catéter para destapar una arteria del corazón: por la muñeca o por la ingle?\n\nEn resumen: En el ensayo RIVAL (Jolly et al., Lancet 2011; 7021 pacientes con síndrome coronario agudo en 32 países), entrar por la arteria radial (muñeca) o por la femoral (ingle) dio resultados similares en muerte, infarto, ictus o sangrado mayor a 30 días (3,7 % frente a 4,0 %), pero por la muñeca hubo menos hematomas grandes (42 frente a 106) y menos pseudoaneurismas que requirieron cierre (7 frente a 23).\n\n📚 Fuente (PubMed):\n• Jolly SS, Yusuf S, Cairns J, Niemelä K, Xavier D, Widimsky P, et al.; RIVAL trial group. Radial versus femoral access for coronary angiography and intervention in patients with acute coronary syndromes (RIVAL): a randomised, parallel group, multicentre trial. Lancet. 2011;377(9775):1409-20. https://pubmed.ncbi.nlm.nih.gov/21470671/ · https://doi.org/10.1016/S0140-6736(11)60404-2\n\nContenido educativo; no reemplaza la consulta médica. Ante dolor de pecho, llama a emergencias. Narración con voz sintética. SPRI · Radiología Intervencionista.",
+    "resumen": "En el ensayo RIVAL (Jolly et al., Lancet 2011; 7021 pacientes con síndrome coronario agudo en 32 países), entrar por la arteria radial (muñeca) o por la femoral (ingle) dio resultados similares en muerte, infarto, ictus o sangrado mayor a 30 días (3,7 % frente a 4,0 %), pero por la muñeca hubo menos hematomas grandes (42 frente a 106) y menos pseudoaneurismas que requirieron cierre (7 frente a 23).",
+    "preguntas": [
+      "¿El cateterismo se puede hacer por la muñeca?",
+      "¿Es mejor el acceso radial o el femoral?",
+      "¿Qué mostró el ensayo RIVAL?",
+      "¿Qué complicaciones tiene el cateterismo por la ingle?"
+    ],
+    "tags": [
+      "acceso radial",
+      "acceso femoral",
+      "cateterismo",
+      "RIVAL",
+      "radiología intervencionista",
+      "hematoma",
+      "SPRI",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T00:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿MUÑECA O INGLE?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "doctor hand pressing patient wrist radial pulse close up"
+      },
+      "texto": "Para destapar una arteria del corazón, el catéter puede entrar por la muñeca o por la ingle. ¿Cuál es mejor?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Jolly SS, Lancet, 2011 (RIVAL)",
+      "visual": {
+        "query": "catheterization lab angiography monitor cardiology"
+      },
+      "texto": "El ensayo RIVAL, de Jolly y colaboradores, publicado en The Lancet en dos mil once, sorteó a siete mil veintiún pacientes con síndrome coronario agudo en treinta y dos países: la mitad por la arteria de la muñeca, la otra mitad por la de la ingle. A los treinta días, muerte, infarto, ictus o sangrado mayor fueron parecidos: tres coma siete por ciento frente a cuatro por ciento. La diferencia estuvo en la zona de entrada: por la muñeca hubo cuarenta y dos hematomas grandes, frente a ciento seis por la ingle, y siete pseudoaneurismas que hubo que cerrar, frente a veintitrés. Entonces, ¿muñeca o ingle? Las dos son seguras, y la muñeca deja menos complicaciones en el sitio de punción. Tu médico elige según tu caso."
+    }
+  ],
+  "res_4k": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

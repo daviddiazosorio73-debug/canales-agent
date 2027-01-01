@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tendencia": true,
+  "tendencia_ref": "propio",
+  "tema": "¿Te piden pagar en cripto para proteger tu dinero? Lo que dice la FTC",
+  "miniatura": {
+    "linea1": "¿PAGA",
+    "linea2": "EN CRIPTO?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Te piden pagar en cripto para «proteger tu dinero»? Lo que dice la FTC #shorts",
+    "descripcion": "En resumen: Según la Comisión Federal de Comercio de EE. UU. (FTC), solo los estafadores exigen pagos en criptomonedas: ningún negocio legítimo te pedirá enviar cripto por adelantado, ni para comprar algo ni para proteger tu dinero.\n\nSi alguien te exige cripto por adelantado, detente.\n\n📚 Fuente oficial:\n• FTC, «What To Know About Cryptocurrency and Scams» (consumer.ftc.gov): https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según la Comisión Federal de Comercio de EE. UU. (FTC), solo los estafadores exigen pagos en criptomonedas: ningún negocio legítimo te pedirá enviar cripto por adelantado, ni para comprar algo ni para proteger tu dinero.",
+    "preguntas": [
+      "¿Un banco o empresa puede pedirme pagar en criptomonedas?",
+      "¿Cómo saber si un pago en cripto es una estafa?",
+      "¿Qué dice la FTC sobre pagos en criptomonedas?"
+    ],
+    "tags": [
+      "estafa cripto",
+      "pago en criptomonedas",
+      "FTC",
+      "fraude",
+      "seguridad cripto",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿PAGAR EN CRIPTO?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "phone urgent message warning red notification dark"
+      },
+      "texto": "Te llaman: tu dinero está en peligro y, para protegerlo, tienes que enviarlo en cripto. ¿Lo haces?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "FTC, What To Know About Cryptocurrency and Scams",
+      "visual": {
+        "query": "hand stop gesture against smartphone screen"
+      },
+      "texto": "La Comisión Federal de Comercio de Estados Unidos, la FTC, lo dice sin rodeos en su guía para consumidores: solo los estafadores exigen pagos en criptomonedas. Y añade que ningún negocio legítimo te va a pedir que envíes cripto por adelantado, ni para comprar algo ni para proteger tu dinero. ¿Por qué lo prefieren? Porque, como advierte la misma guía, si algo sale mal, es probable que nadie pueda ayudarte a recuperar tus fondos. Entonces, ¿lo haces? No. Cuelga, no envíes nada y llama tú al número oficial de tu banco o empresa. Contenido educativo; no es asesoría financiera ni legal."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

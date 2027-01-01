@@ -1,0 +1,71 @@
+{
+  "serie": "Minería segura · Pentágono",
+  "tema": "Un camión minero empujó una camioneta con el supervisor dentro: ¿qué falló? (MSHA, 2017)",
+  "tendencia_ref": "https://youtube.com/shorts/V_WHMeA4LLc",
+  "miniatura": {
+    "linea1": "¿QUÉ",
+    "linea2": "FALLÓ?",
+    "etiqueta": "PENTÁGONO · MINERÍA"
+  },
+  "seo": {
+    "titulo": "Un camión minero empujó una camioneta con el supervisor dentro. ¿Qué falló? #shorts",
+    "descripcion": "En resumen: Según una alerta de accidente grave de la MSHA (19-jun-2017), un conductor de camión de acarreo con seis semanas de experiencia avanzó al oír la bocina del cargador y empujó entre 9 y 12 metros la camioneta de un supervisor que estaba delante; el supervisor salió por la ventana sin lesiones. La MSHA recomienda banderas o luces estroboscópicas altas en vehículos pequeños, verificar que nadie esté en la ruta antes de moverse, tocar bocina y esperar, y no usar el celular al operar.\n\n📚 Fuente oficial:\n• MSHA, «MNM Serious Accident Alert – Surface Haul Truck» (19-jun-2017): https://www.msha.gov/news-media/alerts-hazards/mnm-serious-accident-alert-surface-haul-truck\n\nContenido informativo: sigue siempre los procedimientos y reglas de tránsito de tu unidad minera. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según una alerta de accidente grave de la MSHA (19-jun-2017), un conductor de camión de acarreo con seis semanas de experiencia avanzó al oír la bocina del cargador y empujó entre 9 y 12 metros la camioneta de un supervisor que estaba delante; el supervisor salió por la ventana sin lesiones. La MSHA recomienda banderas o luces estroboscópicas altas en vehículos pequeños, verificar que nadie esté en la ruta antes de moverse, tocar bocina y esperar, y no usar el celular al operar.",
+    "preguntas": [
+      "¿Por qué un camión minero no ve una camioneta?",
+      "¿Dónde no estacionar en una mina a tajo abierto?",
+      "¿Qué recomienda la MSHA para vehículos pequeños en mina?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "camión minero",
+      "puntos ciegos",
+      "MSHA",
+      "tajo abierto",
+      "accidente minero",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Pentágono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUÉ FALLÓ?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "giant mining haul truck open pit close up"
+      },
+      "texto": "Un camión minero avanzó y empujó una camioneta, con el supervisor adentro, unos diez metros. ¿Qué falló?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "MSHA, Serious Accident Alert, 19-jun-2017",
+      "visual": {
+        "query": "pickup truck with safety flag mine site"
+      },
+      "texto": "Lo cuenta una alerta de accidente grave de la MSHA, el regulador minero de Estados Unidos. El conductor del camión, con seis semanas de experiencia, se detuvo a unos nueve metros de la camioneta del supervisor. El cargador tocó la bocina para que se acercara, el camión avanzó y empujó la camioneta entre nueve y doce metros. El supervisor salió por la ventana, sin lesiones. ¿Qué falló? Nadie confirmó que la ruta estuviera libre. La MSHA recomienda poner banderas o luces altas en los vehículos pequeños, verificar que nadie esté delante antes de moverse, tocar bocina y esperar, y no usar el celular al operar. Comparte esto con tu cuadrilla."
+    }
+  ],
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}
