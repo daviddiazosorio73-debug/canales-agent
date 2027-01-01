@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2027-01-08T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Why is spirulina used in cold snacks? #shorts",
+        "description": "Why is spirulina used in cold snacks? In short: Phycocyanin, the blue pigment in spirulina, is stable below 45°C and sensitive to heat and light (Yu 2024); that's why it should be used in cold preparations. 📚 Sources (PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. Phycocyanin from microalgae: A comprehensive review covering microalgal culture, phycocyanin sources and stability. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 Educational content for people over 18 years of age. It is not a substitute for medical advice: Consult your doctor before changing your diet, physical activity, or treatment. Narration with synthetic voice. Cryptuline."
+      },
+      "pt": {
+        "title": "Por que a espirulina é usada em lanches frios? #shorts",
+        "description": "Por que a espirulina é usada em lanches frios? Resumindo: A ficocianina, o pigmento azul da espirulina, é estável abaixo de 45 °C e sensível ao calor e à luz (Yu 2024); por isso, é aconselhável usá-la em preparações frias. 📚 Fontes (PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. Phycocyanin from microalgae: A comprehensive review covering microalgal culture, phycocyanin sources and stability. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 Conteúdo educativo para maiores de 18 anos. Não substitui a consulta médica: consulte seu médico antes de mudar sua alimentação, sua atividade física ou um tratamento. Narração com voz sintetizada. Cryptuline."
+      },
+      "ar": {
+        "title": "لماذا توجد السبيرولينا في الوجبات الخفيفة الباردة؟ #shorts",
+        "description": "لماذا تُستخدم السبيرولينا في الوجبات الخفيفة الباردة؟ باختصار: الفيكوسيانين، الصباغ الأزرق للسبيرولينا، مستقر عند درجات حرارة أقل من 45 درجة مئوية وحساس للحرارة والضوء (يو 2024)؛ ولهذا السبب من المستحسن استخدامه في المستحضرات الباردة. 📚 المصادر (PubMed):\n• يو ز، تشاو و، صن ه، مو ه، ليو ج، يو ه، داي ل، كونغ ك، يانغ س. الفيكوسيانين من الطحالب الدقيقة: مراجعة شاملة تغطي زراعة الطحالب الدقيقة ومصادر الفيكوسيانين واستقراره. مجلة أبحاث الأغذية الدولية. 2024؛186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 محتوى تثقيفي للأشخاص الذين تزيد أعمارهم عن 18 عامًا. لا يحل محل الاستشارة الطبية: استشر طبيبك قبل تغيير نظامك الغذائي أو نشاطك البدني أو علاجك. سرد بصوت اصطناعي. كريبتولين."
+      },
+      "zh-Hans": {
+        "title": "为什么螺旋藻会出现在冷食零食中？ #shorts",
+        "description": "为什么螺旋藻适合用于冷食零食？简而言之：藻蓝蛋白是螺旋藻中的蓝色色素，在 45 °C 以下时稳定，但对热和光敏感（Yu 2024）；因此，建议在冷制备中使用。📚 参考资料（PubMed）：\n• Yu Z、Zhao W、Sun H、Mou H、Liu J、Yu H、Dai L、Kong Q、Yang S。《微藻中的藻蓝蛋白：涵盖微藻培养、藻蓝蛋白来源和稳定性的综合综述》。《国际食品研究》。 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 18 岁以上人士的教育内容。本内容不能替代医疗咨询：在改变饮食、体育活动或治疗方案之前，请咨询您的医生。合成语音旁白。Cryptuline。"
+      },
+      "ko": {
+        "title": "왜 스피룰리나가 차가운 스낵에 들어가는 걸까요? #shorts",
+        "description": "왜 스피룰리나는 차가운 스낵에 들어갈까요? 요약: 스피룰리나의 청색 색소인 피코시아닌은 45°C 이하에서 안정적이며 열과 빛에 민감합니다(Yu 2024). 따라서 차가운 음식에 사용하는 것이 좋습니다. 📚 출처(PubMed):\n• Yu Z, Zhao W, Sun H, Mou H, Liu J, Yu H, Dai L, Kong Q, Yang S. 미세조류 유래 피코시아닌: 미세조류 배양, 피코시아닌 공급원 및 안정성을 다루는 포괄적 검토. Food Res Int. 2024;186:114362. https://pubmed.ncbi.nlm.nih.gov/38729724/ · https://doi.org/10.1016/j.foodres.2024.114362 만 18세 이상을 위한 교육 콘텐츠. 의료 상담을 대체하지 않습니다. 식이요법, 신체 활동 또는 치료를 변경하기 전에 의사와 상의하세요. 인공 음성 내레이션. Cryptuline."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "green smoothie in glass close up"
-      }
+      },
+      "texto_en": "Your spirulina energy balls go in the oven… and that's the mistake.",
+      "texto_pt": "Suas bolinhas energéticas com espirulina vão ao forno... e esse é o erro.",
+      "texto_ar": "كرات الطاقة الخاصة بك مع سبيرولينا تدخل الفرن... وهذا هو الخطأ.",
+      "texto_zh": "您的螺旋藻能量球正在烘焙……这就是问题所在。",
+      "texto_ko": "스피룰리나를 넣은 에너지 볼을 오븐에 넣습니다... 그리고 이것이 실수입니다."
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "energy balls with oats and dates"
-      }
+      },
+      "texto_en": "According to the review by Yu et al. from 2024, phycocyanin, the blue pigment in spirulina, is very stable below 45 degrees, but it is sensitive to heat and light. So, for your snacks, it's better cold: no-bake oatmeal and date balls, chickpea hummus or yogurt with fruit, with the spirulina added at the end. And store it in an opaque jar. So, why cold? To avoid degrading its pigment. Today at 6:00 p.m., more ideas on Cryptuline. Consult your doctor.",
+      "texto_pt": "De acordo com a revisão de Yu e colaboradores, de 2024, a ficocianina, o pigmento azul da espirulina, é muito estável abaixo de 45 graus, mas é sensível ao calor e à luz. Portanto, para os seus lanches, é melhor consumi-la fria: bolinhas de aveia e tâmaras sem assar, homus de grão-de-bico ou iogurte com frutas, com a espirulina no final. E guarde-a em um frasco opaco. Então, por que frio? Para não degradar seu pigmento. Hoje, às seis da tarde, mais ideias na Cryptuline. Consulte o seu médico.",
+      "texto_ar": "وفقًا لمراجعة يو وزملاؤه، في عام ألفين وأربعة وعشرين، فإن الفيكوسيانين، وهو الصباغ الأزرق للسبيرولينا، مستقر للغاية عند درجة حرارة أقل من خمسة وأربعين درجة، ولكنه حساس للحرارة والضوء. لهذا السبب، من الأفضل أن تكون وجباتك الخفيفة باردة: كرات الشوفان والتمر غير المخبوزة، أو حمص الحمص أو الزبادي مع الفاكهة، مع إضافة السبيرولينا في النهاية. واحفظها في وعاء معتم. إذن، لماذا يجب أن تكون باردة؟ لكي لا تتلف صبغتها. اليوم في الساعة السادسة مساءً، المزيد من الأفكار في كريبتولين. استشر طبيبك.",
+      "texto_zh": "根据 Yu 及其合作者在 2024 年的综述，螺旋藻中的蓝色色素——藻蓝蛋白在 45 度以下非常稳定，但对热和光敏感。因此，对于零食来说，最好是冷食：免烤燕麦枣丸、鹰嘴豆泥或水果酸奶，最后再加入螺旋藻。并将其存放在不透明的罐子中。那么，为什么要在低温下食用呢？为了不使色素降解。 今天下午六点，在 Cryptuline 上了解更多创意。请咨询您的医生。",
+      "texto_ko": "2024년 유(Yu)와 공동 연구자들의 연구에 따르면, 스피룰리나의 청색 색소인 피코시아닌은 45도 이하에서는 매우 안정적이지만 열과 빛에 민감합니다. 따라서 간식에는 차갑게 먹는 것이 좋습니다. 오트밀과 대추를 넣은 노베이크 볼, 병아리콩 후무스 또는 과일 요거트에 마지막으로 스피룰리나를 넣으세요. 그리고 불투명한 용기에 보관하세요. 그렇다면 왜 차갑게 보관해야 할까요? 색소가 변성되지 않도록 하기 위해서입니다. 오늘 오후 6시, Cryptuline에서 더 많은 아이디어를 만나보세요. 의사와 상의하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
