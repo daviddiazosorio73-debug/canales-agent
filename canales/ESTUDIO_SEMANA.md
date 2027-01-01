@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2027-01-01 12:44 (Lima)
+# Rutina semanal en YouTube Studio — 2027-01-01 13:39 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -23,7 +23,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 27 | [Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) | [fijar](https://studio.youtube.com/video/mkrBfE5rg14/comments) | [editar](https://studio.youtube.com/video/mkrBfE5rg14/edit) | — | sí |
 | mar 29 | [Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) | [fijar](https://studio.youtube.com/video/1syKbXqhCp0/comments) | [editar](https://studio.youtube.com/video/1syKbXqhCp0/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) · [Short: Espirulina con limón: ¿por qué desaparece el azul? #shorts](https://youtube.com/shorts/sPLf8OM5EmM)
+**Escuchar:** [largo: Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) · [Short: Cómo guardar la espirulina en casa: luz y calor #shorts](https://youtube.com/shorts/Z1uAfic-0uM)
 
 ## Salud por el buen comer
 
@@ -58,7 +58,7 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | lun 28 | [¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) | [fijar](https://studio.youtube.com/video/xhW5yx1GqQc/comments) | [editar](https://studio.youtube.com/video/xhW5yx1GqQc/edit) | [revisar](https://studio.youtube.com/video/xhW5yx1GqQc/translations) | — |
 
-**Escuchar:** [largo: ¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) · [Short: ¿Un pago con cripto es definitivo? Lo que advierte el BIS #s](https://youtube.com/shorts/GkyWBKjBRI0)
+**Escuchar:** [largo: ¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) · [Short: Blockchain explicada con una hoja de Excel, según el BIS #sh](https://youtube.com/shorts/seWt5HV-rkI)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -67,5 +67,5 @@ Sin videos largos publicados esta semana.
 | jue 31 | [¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/A6nW6g87Xd4) | [fijar](https://studio.youtube.com/video/A6nW6g87Xd4/comments) | [editar](https://studio.youtube.com/video/A6nW6g87Xd4/edit) | [revisar](https://studio.youtube.com/video/A6nW6g87Xd4/translations) | — |
 | jue 31 | [¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) | [fijar](https://studio.youtube.com/video/KvOi6C4vhmQ/comments) | [editar](https://studio.youtube.com/video/KvOi6C4vhmQ/edit) | — | — |
 
-**Escuchar:** [largo: ¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) · [Short: ¿Bloqueador en la mina? La ley pide mínimo FPS 30 #shorts](https://youtube.com/shorts/Z8Y5Ij2H1tg)
+**Escuchar:** [largo: ¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) · [Short: ¿Chaleco salvavidas en una mina? Sí, cuando hay agua #shorts](https://youtube.com/shorts/-D-lI6Xb8ZY)
 
