@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-31 18:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-31 19:29 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -64,7 +64,8 @@ Sin videos largos publicados esta semana.
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| jue 24 | [¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) | [fijar](https://studio.youtube.com/video/2mm-45Ne_ac/comments) | [editar](https://studio.youtube.com/video/2mm-45Ne_ac/edit) | [revisar](https://studio.youtube.com/video/2mm-45Ne_ac/translations) | — |
+| jue 31 | [¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/A6nW6g87Xd4) | [fijar](https://studio.youtube.com/video/A6nW6g87Xd4/comments) | [editar](https://studio.youtube.com/video/A6nW6g87Xd4/edit) | [revisar](https://studio.youtube.com/video/A6nW6g87Xd4/translations) | — |
+| jue 31 | [¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) | [fijar](https://studio.youtube.com/video/KvOi6C4vhmQ/comments) | [editar](https://studio.youtube.com/video/KvOi6C4vhmQ/edit) | — | — |
 
-**Escuchar:** [largo: ¿Llegas a casa esta Nochebuena? Alcohol, cansancio y cinturó](https://youtu.be/2mm-45Ne_ac) · [Short: ¿Usar cualquier lente? La norma minera lo prohíbe #shorts](https://youtube.com/shorts/SCeBCNeImog)
+**Escuchar:** [largo: ¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) · [Short: ¿Usar cualquier lente? La norma minera lo prohíbe #shorts](https://youtube.com/shorts/SCeBCNeImog)
 
