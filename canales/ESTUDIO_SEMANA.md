@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-31 19:29 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-31 21:30 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -23,7 +23,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | dom 27 | [Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) | [fijar](https://studio.youtube.com/video/mkrBfE5rg14/comments) | [editar](https://studio.youtube.com/video/mkrBfE5rg14/edit) | — | sí |
 | mar 29 | [Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) | [fijar](https://studio.youtube.com/video/1syKbXqhCp0/comments) | [editar](https://studio.youtube.com/video/1syKbXqhCp0/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) · [Short: Ficocianina: 45 grados que cambian tu receta #shorts](https://youtube.com/shorts/OnemkL66-ps)
+**Escuchar:** [largo: Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) · [Short: Fin de año: una lección de la ciencia para el año nuevo #sho](https://youtube.com/shorts/-vGsnP3IS_c)
 
 ## Salud por el buen comer
 
@@ -58,7 +58,7 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | lun 28 | [¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) | [fijar](https://studio.youtube.com/video/xhW5yx1GqQc/comments) | [editar](https://studio.youtube.com/video/xhW5yx1GqQc/edit) | [revisar](https://studio.youtube.com/video/xhW5yx1GqQc/translations) | — |
 
-**Escuchar:** [largo: ¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) · [Short: ¿Cuánta energía gasta una blockchain? La advertencia del BIS](https://youtube.com/shorts/6f7uZuVVxZg)
+**Escuchar:** [largo: ¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) · [Short: Le pagaron 250 mil dólares por un post cripto. ¿Cuánto le co](https://youtube.com/shorts/ZLubFoWlxnk)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -67,5 +67,5 @@ Sin videos largos publicados esta semana.
 | jue 31 | [¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/A6nW6g87Xd4) | [fijar](https://studio.youtube.com/video/A6nW6g87Xd4/comments) | [editar](https://studio.youtube.com/video/A6nW6g87Xd4/edit) | [revisar](https://studio.youtube.com/video/A6nW6g87Xd4/translations) | — |
 | jue 31 | [¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) | [fijar](https://studio.youtube.com/video/KvOi6C4vhmQ/comments) | [editar](https://studio.youtube.com/video/KvOi6C4vhmQ/edit) | — | — |
 
-**Escuchar:** [largo: ¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) · [Short: ¿Usar cualquier lente? La norma minera lo prohíbe #shorts](https://youtube.com/shorts/SCeBCNeImog)
+**Escuchar:** [largo: ¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) · [Short: Hoy cierra el REINFO. ¿Qué cambia desde mañana para el miner](https://youtube.com/shorts/cMY9cNRGgn8)
 
