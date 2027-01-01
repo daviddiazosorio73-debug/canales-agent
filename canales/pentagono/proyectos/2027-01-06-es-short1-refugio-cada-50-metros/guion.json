@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2027-01-06",
+  "tema": "¿Cada cuántos metros debe haber un refugio en la mina?",
+  "miniatura": {
+    "linea1": "¿CADA 50 M?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Cada cuántos metros debe haber un refugio en la mina? #shorts",
+    "descripcion": "En resumen: Según el DS 024-2016-EM, las galerías deben tener refugios cada 50 m (art. 214 i) y en rampas a no más de 50 m, o 30 m en curvas (art. 216).\n\n¿Cada cuántos metros debe haber un refugio en la mina?\n\n📚 Fuentes oficiales:\n• DS N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto del DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el DS 024-2016-EM, las galerías deben tener refugios cada 50 m (art. 214 i) y en rampas a no más de 50 m, o 30 m en curvas (art. 216).",
+    "preguntas": [
+      "¿Cada cuántos metros hay refugios en mina subterránea?",
+      "¿Qué dice el artículo 216 del DS 024-2016-EM?",
+      "¿Qué es un refugio minero?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "mina subterránea",
+      "refugios",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "Pentágono",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "MineriaSubterranea",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-06T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CADA 50 M?",
+      "texto": "Bajo tierra, ¿a cuántos metros tienes un refugio?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "underground tunnel lights"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El artículo doscientos catorce, literal i, del DS cero veinticuatro, dos mil dieciséis, E M pide que las galerías y otros trabajos cuenten con refugios cada cincuenta metros. Y el doscientos dieciséis, en rampas, refugios y puntos de cruce a no más de cincuenta metros en tangentes largas, y a no más de treinta en tangentes cortas y curvas. Compartelo con tu cuadrilla y síguenos: cada día, una regla de seguridad explicada con la norma en la mano. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "DS 024-2016-EM, arts. 214 i) y 216",
+      "emocion": "agil",
+      "visual": {
+        "query": "tunnel niche safety bay"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

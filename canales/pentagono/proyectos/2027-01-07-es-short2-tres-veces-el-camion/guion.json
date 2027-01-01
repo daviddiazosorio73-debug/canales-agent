@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2027-01-07",
+  "tema": "¿Qué tan ancha debe ser una vía minera?",
+  "miniatura": {
+    "linea1": "¿CUÁNTO DE ANCHO?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Qué tan ancha debe ser una vía minera? #shorts",
+    "descripcion": "En resumen: Según el art. 262 c) del DS 024-2016-EM, las vías mineras miden al menos 3 veces el ancho del vehículo más grande en doble sentido y 2 veces en un solo sentido.\n\n¿Qué tan ancha debe ser una vía minera?\n\n📚 Fuentes oficiales:\n• DS N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto del DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el art. 262 c) del DS 024-2016-EM, las vías mineras miden al menos 3 veces el ancho del vehículo más grande en doble sentido y 2 veces en un solo sentido.",
+    "preguntas": [
+      "¿Qué ancho debe tener una vía minera?",
+      "¿Qué dice el artículo 262 c) del DS 024-2016-EM?",
+      "¿Cómo se calcula el ancho de una rampa?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "vías mineras",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "Pentágono",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "SeguridadVial",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-07T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿CUÁNTO DE ANCHO?",
+      "texto": "¿Cuánto debe medir de ancho una vía en la mina?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "two haul trucks passing road"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Depende del camión más grande. El artículo doscientos sesenta y dos, literal c, del DS cero veinticuatro, dos mil dieciséis, E M pide vías de no menos de tres veces el ancho del vehículo más grande en doble sentido, y no menos de dos veces en un solo sentido. Si llegan camiones más anchos, la vía debe crecer con ellos. Compartelo con tu cuadrilla y síguenos: cada día, una regla de seguridad explicada con la norma en la mano. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "DS 024-2016-EM, art. 262 c)",
+      "emocion": "agil",
+      "visual": {
+        "query": "wide dirt road mine aerial"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2027-01-08",
+  "tema": "¿Qué altura debe tener el muro de seguridad en una vía minera?",
+  "miniatura": {
+    "linea1": "¿¾ DE LLANTA?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Qué altura debe tener el muro de seguridad en una vía minera? #shorts",
+    "descripcion": "En resumen: Según el art. 262 e) del DS 024-2016-EM, el muro de seguridad de las vías mineras no será menor de ¾ de la altura de la llanta más grande.\n\n¿Qué altura debe tener el muro de seguridad en una vía minera?\n\n📚 Fuentes oficiales:\n• DS N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto del DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el art. 262 e) del DS 024-2016-EM, el muro de seguridad de las vías mineras no será menor de ¾ de la altura de la llanta más grande.",
+    "preguntas": [
+      "¿Qué altura debe tener el muro de seguridad minero?",
+      "¿Qué es un muro de seguridad en una vía minera?",
+      "¿Qué dice el artículo 262 e) del DS 024-2016-EM?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "muro de seguridad",
+      "bermas",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "Pentágono",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "SeguridadVial",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-08T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿¾ DE LLANTA?",
+      "texto": "¿Qué tan alto debe ser el muro que te separa del vacío?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "giant haul truck tire close"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El artículo doscientos sesenta y dos, literal e, del DS cero veinticuatro, dos mil dieciséis, E M dice que el muro de seguridad no será menor de tres cuartas partes de la altura de la llanta más grande de los vehículos que circulan por caminos, rampas o zigzag. Si ves un muro más bajo, repórtalo. Compartelo con tu cuadrilla y síguenos: cada día, una regla de seguridad explicada con la norma en la mano. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "DS 024-2016-EM, art. 262 e)",
+      "emocion": "agil",
+      "visual": {
+        "query": "safety berm road edge"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

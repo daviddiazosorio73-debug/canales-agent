@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2027-01-09",
+  "tema": "¿El cinturón es obligatorio en el asiento de atrás en la mina?",
+  "miniatura": {
+    "linea1": "¿ATRÁS TAMBIÉN?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿El cinturón es obligatorio en el asiento de atrás en la mina? #shorts",
+    "descripcion": "En resumen: Según el art. 417 f) del DS 024-2016-EM, en vehículos livianos el cinturón es obligatorio en asientos delanteros y posteriores.\n\n¿El cinturón es obligatorio en el asiento de atrás en la mina?\n\n📚 Fuentes oficiales:\n• DS N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto del DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el art. 417 f) del DS 024-2016-EM, en vehículos livianos el cinturón es obligatorio en asientos delanteros y posteriores.",
+    "preguntas": [
+      "¿Es obligatorio el cinturón atrás en la mina?",
+      "¿Qué dice el artículo 417 del DS 024-2016-EM?",
+      "¿Los equipos mineros deben tener cinturón?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "cinturón de seguridad",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "Pentágono",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "SeguridadVial",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-09T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿ATRÁS TAMBIÉN?",
+      "texto": "Vas en el asiento de atrás. ¿Te pones el cinturón?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "rear seat seatbelt buckle"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Sí. El artículo cuatrocientos diecisiete, literal f, del DS cero veinticuatro, dos mil dieciséis, E M dice que en vehículos livianos el uso del cinturón de seguridad es obligatorio tanto en los asientos delanteros como en los posteriores. Y el trescientos setenta y ocho pide que el equipo móvil tenga cinturones en buen estado para usarlos todo el tiempo. Compartelo con tu cuadrilla y síguenos: cada día, una regla de seguridad explicada con la norma en la mano. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "DS 024-2016-EM, arts. 378 b) y 417 f)",
+      "emocion": "agil",
+      "visual": {
+        "query": "pickup driving dirt road"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

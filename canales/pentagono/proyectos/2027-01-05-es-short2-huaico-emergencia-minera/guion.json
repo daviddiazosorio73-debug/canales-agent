@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2027-01-05",
+  "tema": "¿Un huaico o deslizamiento es una emergencia minera?",
+  "miniatura": {
+    "linea1": "¿HUAICO EN LA MINA?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Un huaico o deslizamiento es una emergencia minera? #shorts",
+    "descripcion": "En resumen: Según el art. 7 del DS 024-2016-EM, una emergencia minera puede ser consecuencia de un fenómeno natural, como un deslizamiento.\n\n¿Un huaico o deslizamiento es una emergencia minera?\n\n📚 Fuentes oficiales:\n• DS N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto del DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el art. 7 del DS 024-2016-EM, una emergencia minera puede ser consecuencia de un fenómeno natural, como un deslizamiento.",
+    "preguntas": [
+      "¿Qué es una emergencia minera?",
+      "¿Qué hacer ante un huaico en la mina?",
+      "¿Qué dice el DS 024-2016-EM sobre deslizamientos?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "huaicos",
+      "emergencia minera",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "Pentágono",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Huaicos",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿HUAICO EN LA MINA?",
+      "texto": "Baja el lodo por la quebrada. ¿Es una emergencia minera?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "mudslide mountain valley"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El reglamento no usa la palabra huaico, pero el artículo siete del DS cero veinticuatro, dos mil dieciséis, E M define la emergencia minera como un evento no deseado consecuencia de un fenómeno natural, y da como ejemplo el deslizamiento. Se atiende con el plan de emergencias y la brigada. Conoce tu punto de reunión antes de necesitarlo. Compartelo con tu cuadrilla y síguenos: cada día, una regla de seguridad explicada con la norma en la mano. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "DS 024-2016-EM, art. 7",
+      "emocion": "agil",
+      "visual": {
+        "query": "emergency assembly point sign"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

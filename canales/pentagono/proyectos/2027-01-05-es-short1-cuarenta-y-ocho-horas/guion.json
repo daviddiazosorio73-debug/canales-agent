@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    230,
+    120,
+    20
+  ],
+  "serie": "Minería segura · Pentágono",
+  "tipo": "short",
+  "fecha": "2027-01-05",
+  "tema": "¿Cuánta agua debe poder manejar una mina con riesgo de inundación?",
+  "miniatura": {
+    "linea1": "¿48 HORAS?",
+    "linea2": "?",
+    "etiqueta": "PENTÁGONO · SEGURIDAD"
+  },
+  "seo": {
+    "titulo": "¿Cuánta agua debe poder manejar una mina con riesgo de inundación? #shorts",
+    "descripcion": "En resumen: Según el art. 261 del DS 024-2016-EM, las minas sin drenaje por gravedad con peligro de inundación deben poder captar al menos 48 horas de flujo continuo.\n\n¿Cuánta agua debe poder manejar una mina con riesgo de inundación?\n\n📚 Fuentes oficiales:\n• DS N.° 024-2016-EM, Reglamento de Seguridad y Salud Ocupacional en Minería (El Peruano, 28-jul-2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto del DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf\n\nContenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa. Narración con voz sintética. D. E. Pentágono S. A.",
+    "resumen": "Según el art. 261 del DS 024-2016-EM, las minas sin drenaje por gravedad con peligro de inundación deben poder captar al menos 48 horas de flujo continuo.",
+    "preguntas": [
+      "¿Qué exige la ley ante inundaciones en minas?",
+      "¿Qué dice el artículo 261 del DS 024-2016-EM?",
+      "¿Qué es drenaje por gravedad?"
+    ],
+    "tags": [
+      "seguridad minera",
+      "inundación",
+      "DS 024-2016-EM",
+      "minería Perú",
+      "Pentágono",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadMinera",
+      "Lluvias",
+      "Pentagono",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿48 HORAS?",
+      "texto": "Si se inunda la mina, ¿cuánto tiempo debe aguantar?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "water flooding tunnel"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El artículo doscientos sesenta y uno del DS cero veinticuatro, dos mil dieciséis, E M, para minas sin drenaje por gravedad con peligro de inundaciones graves, pide instalaciones para captar la avenida de agua de, por lo menos, cuarenta y ocho horas de flujo continuo. Y un protocolo de respuesta a emergencias dentro del plan de la mina. Compartelo con tu cuadrilla y síguenos: cada día, una regla de seguridad explicada con la norma en la mano. Contenido educativo: no reemplaza la capacitación obligatoria ni los procedimientos de tu empresa.",
+      "referencia": "DS 024-2016-EM, art. 261 f) y g)",
+      "emocion": "agil",
+      "visual": {
+        "query": "water pump pipes industrial"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}
