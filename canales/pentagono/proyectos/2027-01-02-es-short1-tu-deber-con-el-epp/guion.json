@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2027-01-02T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "PPE is also your responsibility: what the standard says #shorts",
+        "description": "In summary: According to Articles 47 and 48 of Supreme Decree 024-2016-EM, workers must use safety equipment properly and must not damage or alter it. PPE is also your responsibility: what the standard says 📚 Official sources:\n• Supreme Decree No. 024-2016-EM, Regulation on Occupational Safety and Health in Mining (El Peruano, July 28, 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Text of Supreme Decree 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf Educational content: This does not replace mandatory training or your company's procedures. Narration with synthesized voice. D.E. Pentágono S.A."
+      },
+      "pt": {
+        "title": "O EPI também é de sua responsabilidade: o que diz a norma #shorts",
+        "description": "Em resumo: De acordo com os artigos 47 e 48 do DS 024-2016-EM, o trabalhador deve usar os equipamentos de segurança de forma adequada e não danificá-los nem alterá-los. O EPI também é de sua responsabilidade: o que diz a norma 📚 Fontes oficiais:\n• DS Nº 024-2016-EM, Regulamento de Segurança e Saúde Ocupacional na Mineração (El Peruano, 28 de julho de 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto do DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintetizada. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "معدات الوقاية الشخصية هي أيضًا مسؤوليتك: ما تنص عليه اللائحة #shorts",
+        "description": "باختصار: وفقًا للمادتين 47 و48 من المرسوم الأعلى رقم 024-2016-EM، يجب على العامل استخدام معدات السلامة بشكل صحيح وعدم إتلافها أو تغييرها. معدات الوقاية الشخصية هي أيضًا مسؤوليتك: ما تنص عليه اللائحة 📚 المصادر الرسمية:\n• المرسوم التشريعي رقم 024-2016-EM، لائحة السلامة والصحة المهنية في مجال التعدين (صحيفة إل بيروانو، 28 يوليو 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• نص المرسوم التشريعي رقم 024-2016-EM (FAOLEX، منظمة الأغذية والزراعة للأمم المتحدة): https://faolex.fao.org/docs/pdf/per160277.pdf المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م."
+      },
+      "zh-Hans": {
+        "title": "个人防护装备 (PPE) 也是您的责任：标准规定 #shorts",
+        "description": "综上所述：根据第 024-2016-EM 号最高法令第 47 条和第 48 条的规定，工人必须正确使用安全装备，不得损坏或篡改安全装备。个人防护装备（PPE）也是您的责任：法规的规定 📚 官方资料来源：\n• 第 024-2016-EM 号最高法令，《采矿业职业安全与健康条例》（《秘鲁人报》，2016 年 7 月 28 日）： https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• 第 024-2016-EM 号最高法令的文本（粮农组织法律数据库，粮农组织）： https://faolex.fao.org/docs/pdf/per160277.pdf 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A.（五角大楼股份有限公司）"
+      },
+      "ko": {
+        "title": "PPE는 또한 귀하의 책임입니다. 규정에 명시된 내용 #shorts",
+        "description": "요약: DS 024-2016-EM 제47조 및 제48조에 따르면, 근로자는 안전 장비를 적절히 사용해야 하며, 이를 손상하거나 변형해서는 안 됩니다. PPE도 귀하의 책임입니다. 규정에 명시된 내용 📚 공식 출처:\n• 대통령령 제024-2016-EM호, 광업 부문 산업안전보건 규정(엘 페루아노, 2016년 7월 28일): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• DS 024-2016-EM 본문(FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다. 인공 음성 내레이션. D. E. 펜타곤 S. A."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "worker putting on helmet"
-      }
+      },
+      "texto_en": "The company gives you PPE. What's your part?",
+      "texto_pt": "A empresa fornece o EPI. E a sua parte?",
+      "texto_ar": "توفر لك الشركة معدات الوقاية الشخصية. وماذا عن دورك؟",
+      "texto_zh": "公司为您提供个人防护装备 (PPE)。那么您的责任是什么呢？",
+      "texto_ko": "회사가 개인보호구를 제공합니다. 그렇다면 여러분의 역할은 무엇인가요?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "safety gear hanging locker"
-      }
+      },
+      "texto_en": "Article forty-seven of Supreme Decree No. 024 of 2016, E M states that workers must make proper use of all safety guards, devices and equipment. And Article 48 asks that you not tamper with, change, move, remove, damage, or destroy the safety devices. The company pays for it; you use it properly and take care of it. That's how it works. Share it with your crew and follow us: every day, a safety rule explained with the standard in hand. Educational content: This does not replace mandatory training or your company's procedures.",
+      "texto_pt": "O artigo quarenta e sete do DS 024 de 2016, E M, estabelece que os trabalhadores devem fazer uso adequado de todas as proteções, dispositivos e equipamentos de segurança. E o artigo quarenta e oito pede que não se intervenha, altere, mova, subtraia, danifique ou destrua os dispositivos de segurança. A empresa paga por isso; você usa corretamente e cuida. É assim que funciona. Compartilhe com sua equipe e siga-nos: todos os dias, uma regra de segurança explicada com a norma em mãos. Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "تنص المادة السابعة والأربعون من المرسوم رقم صفر أربعة وعشرين لعام ألفين وستة عشر، E M على أنه يجب على العمال استخدام جميع وسائل الحماية والأجهزة ومعدات السلامة بشكل صحيح. وتطلب المادة الثامنة والأربعون عدم التدخل في أجهزة السلامة أو تغييرها أو نقلها أو سرقتها أو إتلافها أو تدميرها. الشركة هي من تدفع ثمنها؛ وأنت تستخدمها بشكل صحيح وتعتني بها. هكذا تسير الأمور. شاركها مع فريقك وتابعنا: كل يوم، يتم شرح قاعدة سلامة مع الإشارة إلى اللائحة ذات الصلة. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "2016 年第 024 号最高法令第四十七条规定，工人必须正确使用所有安全防护装置、设备和工具。第四十八条规定，不得干预、更换、移动、盗窃、损坏或破坏安全装置。公司出钱购买；您要正确使用并妥善保管。就是这么简单。 请与您的团队分享并关注我们：每天都会根据相关标准解释一条安全规则。教育内容：不替代您公司的强制性培训或程序。",
+      "texto_ko": "2016년 제024호 대통령령 제47조, E M은 근로자가 모든 안전 장치, 기기 및 도구를 적절히 사용해야 한다고 명시하고 있습니다. 그리고 제48조는 안전 장치를 조작하거나, 변경하거나, 이동시키거나, 훔치거나, 손상시키거나, 파손하지 말 것을 요구합니다. 회사가 비용을 지불하고, 여러분은 이를 올바르게 사용하고 관리합니다. 이렇게 작동합니다. 동료들과 공유하고 저희를 팔로우하세요. 매일 규정에 따라 안전 수칙을 설명해 드립니다. 교육 콘텐츠: 필수 교육이나 귀사 절차를 대체하지 않습니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
