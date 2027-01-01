@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-06",
+  "tema": "¿Necesitas descargar toda la blockchain para verificar un pago?",
+  "miniatura": {
+    "linea1": "¿TODA LA CADENA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Necesitas descargar toda la blockchain para verificar un pago? #shorts",
+    "descripcion": "En resumen: Según Nakamoto, con la verificación simplificada basta guardar las cabeceras de la cadena más larga; es fiable mientras los nodos honestos controlen la red.\n\n¿Necesitas descargar toda la blockchain para verificar un pago?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según Nakamoto, con la verificación simplificada basta guardar las cabeceras de la cadena más larga; es fiable mientras los nodos honestos controlen la red.",
+    "preguntas": [
+      "¿Qué es SPV en Bitcoin?",
+      "¿Se puede verificar un pago sin toda la blockchain?",
+      "¿Qué es un nodo ligero?"
+    ],
+    "tags": [
+      "SPV",
+      "verificación de pagos",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-06T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TODA LA CADENA?",
+      "texto": "¿Tienes que descargar toda la blockchain para revisar un pago?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "magnifying glass document"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "No según el diseño original. La sección ocho del documento de Nakamoto describe la verificación simplificada de pagos: el usuario solo guarda las cabeceras de la cadena más larga. No comprueba la transacción por sí mismo, pero al ubicarla en la cadena ve que la red la aceptó. Con una condición: es fiable mientras los nodos honestos controlen la red. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, sección 8",
+      "emocion": "agil",
+      "visual": {
+        "query": "phone screen scrolling list"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

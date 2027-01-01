@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-09",
+  "tema": "¿De qué depende la seguridad de Bitcoin?",
+  "miniatura": {
+    "linea1": "¿QUIÉN MANDA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿De qué depende la seguridad de Bitcoin? #shorts",
+    "descripcion": "En resumen: Según Nakamoto, Bitcoin es seguro mientras los nodos honestos controlen más poder de cálculo que cualquier grupo de atacantes.\n\n¿De qué depende la seguridad de Bitcoin?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según Nakamoto, Bitcoin es seguro mientras los nodos honestos controlen más poder de cálculo que cualquier grupo de atacantes.",
+    "preguntas": [
+      "¿Es seguro Bitcoin?",
+      "¿De qué depende la seguridad de una blockchain?",
+      "¿Qué es un nodo honesto?"
+    ],
+    "tags": [
+      "seguridad blockchain",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-09T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN MANDA?",
+      "texto": "Toda la seguridad de Bitcoin depende de una sola condición.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "castle wall fortress"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Y la escribió Nakamoto. El sistema es seguro mientras los nodos honestos, en conjunto, controlen más poder de cálculo que cualquier grupo de atacantes. Y la verificación simplificada de pagos es fiable mientras los nodos honestos controlen la red. Sin esa mayoría honesta, las garantías se debilitan. Esa es la condición que debes recordar siempre. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, resumen y sección 8",
+      "emocion": "agil",
+      "visual": {
+        "query": "crowd hands raised vote"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-03",
+  "tema": "¿Se puede cambiar un bloque viejo de Bitcoin?",
+  "miniatura": {
+    "linea1": "¿BORRAR EL PASADO?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Se puede cambiar un bloque viejo de Bitcoin? #shorts",
+    "descripcion": "En resumen: Según el documento de Nakamoto, modificar un bloque pasado exige rehacer la prueba de trabajo de ese bloque y de todos los posteriores.\n\n¿Se puede cambiar un bloque viejo de Bitcoin?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según el documento de Nakamoto, modificar un bloque pasado exige rehacer la prueba de trabajo de ese bloque y de todos los posteriores.",
+    "preguntas": [
+      "¿Se puede modificar un bloque de Bitcoin?",
+      "¿Por qué la blockchain es difícil de alterar?",
+      "¿Qué es la prueba de trabajo?"
+    ],
+    "tags": [
+      "modificar blockchain",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿BORRAR EL PASADO?",
+      "texto": "¿Alguien puede borrar un pago viejo de la blockchain?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "old ledger book pages close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el documento original de Bitcoin, el de Satoshi Nakamoto, para modificar un bloque pasado un atacante tendría que rehacer la prueba de trabajo de ese bloque y de todos los bloques que vienen después. Cada bloque nuevo es otra capa de trabajo encima. Por eso, cuanto más viejo es un pago, más caro es reescribirlo. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, sección 4",
+      "emocion": "agil",
+      "visual": {
+        "query": "concrete layers wall texture"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

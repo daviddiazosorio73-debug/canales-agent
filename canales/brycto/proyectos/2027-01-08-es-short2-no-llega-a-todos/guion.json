@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-08",
+  "tema": "¿Una transacción tiene que llegar a todos los nodos?",
+  "miniatura": {
+    "linea1": "¿A TODOS?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Una transacción tiene que llegar a todos los nodos? #shorts",
+    "descripcion": "En resumen: Según Nakamoto, las transacciones nuevas no necesitan llegar a todos los nodos: si llegan a muchos, entran pronto en un bloque.\n\n¿Una transacción tiene que llegar a todos los nodos?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según Nakamoto, las transacciones nuevas no necesitan llegar a todos los nodos: si llegan a muchos, entran pronto en un bloque.",
+    "preguntas": [
+      "¿Cómo se difunde una transacción de bitcoin?",
+      "¿Qué es un nodo?",
+      "¿Cuánto tarda una transacción en entrar en un bloque?"
+    ],
+    "tags": [
+      "red bitcoin",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-08T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿A TODOS?",
+      "texto": "¿Tu transacción tiene que llegar a cada nodo del mundo?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "network lights globe night"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "No. La sección cinco del documento de Nakamoto dice que las transacciones nuevas no necesitan llegar a todos los nodos. Si llegan a muchos, entrarán en un bloque en poco tiempo. Así la red no depende de que cada computadora esté conectada todo el tiempo. Lo que importa es que llegue a muchos. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, sección 5",
+      "emocion": "agil",
+      "visual": {
+        "query": "fiber optic cables glowing"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

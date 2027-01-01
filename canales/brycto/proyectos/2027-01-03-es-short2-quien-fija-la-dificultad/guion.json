@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-03",
+  "tema": "¿Quién fija la dificultad de minar bitcoin?",
+  "miniatura": {
+    "linea1": "¿QUIÉN LA FIJA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Quién fija la dificultad de minar bitcoin? #shorts",
+    "descripcion": "En resumen: Según Nakamoto, la dificultad de la prueba de trabajo se fija con una media móvil que apunta a un número promedio de bloques por hora.\n\n¿Quién fija la dificultad de minar bitcoin?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según Nakamoto, la dificultad de la prueba de trabajo se fija con una media móvil que apunta a un número promedio de bloques por hora.",
+    "preguntas": [
+      "¿Quién fija la dificultad de Bitcoin?",
+      "¿Por qué los bloques salen a ritmo estable?",
+      "¿Qué pasa si entran más mineros?"
+    ],
+    "tags": [
+      "dificultad de minado",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN LA FIJA?",
+      "texto": "Si entran más mineros, ¿salen más bloques?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "speedometer needle close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "No. La sección cuatro del documento de Nakamoto dice que la dificultad de la prueba de trabajo se determina con una media móvil que apunta a un número promedio de bloques por hora. Si los bloques salen muy rápido, la dificultad sube; si salen lentos, baja. Nadie la mueve a mano: la regla la aplican todos los nodos por igual. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, sección 4",
+      "emocion": "agil",
+      "visual": {
+        "query": "thermostat dial adjusting"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

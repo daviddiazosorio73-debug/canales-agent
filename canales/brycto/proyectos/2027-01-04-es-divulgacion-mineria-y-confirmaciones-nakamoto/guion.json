@@ -1,0 +1,154 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "divulgacion",
+  "fecha": "2027-01-04",
+  "tema": "Minería y validación en Bitcoin: dificultad, comisiones y cuántas confirmaciones esperar, según Nakamoto",
+  "titulos_alternativos": [
+    "¿Cuántos bloques esperar para que un pago en bitcoin sea seguro? La tabla de Nakamoto",
+    "Minería de bitcoin sin humo: quién valida, quién cobra y quién fija la dificultad"
+  ],
+  "miniatura": {
+    "linea1": "¿YA ES",
+    "linea2": "TUYO?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Cuántas confirmaciones esperar? Minería y validación en Bitcoin según Nakamoto",
+    "resumen": "Según el documento original de Bitcoin (Satoshi Nakamoto), minar es competir por añadir bloques con prueba de trabajo; la dificultad se ajusta con una media móvil, quien crea el bloque recibe monedas nuevas y comisiones, y la probabilidad de revertir un pago cae exponencialmente con cada bloque: con un atacante del 10 % hacen falta 5 bloques para bajar de 0,1 %.",
+    "descripcion": "En resumen: Según el documento original de Bitcoin (Satoshi Nakamoto), minar es competir por añadir bloques con prueba de trabajo; la dificultad se ajusta con una media móvil, quien crea el bloque recibe monedas nuevas y comisiones, y la probabilidad de revertir un pago cae exponencialmente con cada bloque: con un atacante del 10 % hacen falta 5 bloques para bajar de 0,1 %.\n\nLeemos las secciones 4 a 8 y 11 del documento de Satoshi Nakamoto: qué es minar, quién fija la dificultad, qué pasa si dos mineros ganan a la vez, de dónde salen las monedas nuevas y las comisiones, por qué al atacante le conviene jugar limpio, el árbol de Merkle, la verificación simplificada de pagos y la tabla de confirmaciones. Con los límites que señala el BIS (2018). Sin precios, sin recomendaciones de compra o venta.\n\n💬 ¿Qué otra pregunta te queda? Déjala en los comentarios.\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n• BIS, Informe Económico Anual 2018, cap. V «Cryptocurrencies: looking beyond the hype» (24-jun-2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "preguntas": [
+      "¿Qué es la minería de bitcoin?",
+      "¿Quién fija la dificultad de minado?",
+      "¿Cuántas confirmaciones necesita un pago en bitcoin?",
+      "¿Qué pasa si dos mineros encuentran un bloque a la vez?",
+      "¿De dónde salen las comisiones de bitcoin?"
+    ],
+    "tags": [
+      "minería bitcoin",
+      "confirmaciones bitcoin",
+      "prueba de trabajo",
+      "dificultad de minado",
+      "comisiones bitcoin",
+      "árbol de Merkle",
+      "SPV",
+      "blockchain",
+      "Satoshi Nakamoto",
+      "nodos",
+      "BIS",
+      "BRYCTO"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T00:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Introducción",
+      "texto": "Alguien te dice: ya te envié el pago, mira, ya aparece en la blockchain. ¿Ya es tuyo? ¿O todavía podría desaparecer? La pregunta parece técnica, pero tiene una respuesta muy concreta, escrita en el propio documento de Bitcoin, el que firmó Satoshi Nakamoto. Ahí está todo: quién valida los bloques, por qué alguien gasta electricidad en hacerlo, quién fija la dificultad, qué pasa si dos mineros ganan al mismo tiempo, y un cálculo que casi nadie lee: cuántos bloques hay que esperar para que un pago sea prácticamente irreversible. Este mes, en BRYCTO, el tema es blockchain: nodos, bloques, minería y validación. La semana pasada vimos qué es una blockchain. Hoy entramos a la sala de máquinas: la minería y la validación. Sin precios, sin recomendaciones de compra o venta; solo el documento original, leído con calma. Al final te doy el número de confirmaciones que calculó el propio autor, y por qué ese número no es magia.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bitcoin mining farm rows of machines"
+      }
+    },
+    {
+      "id": "mineria",
+      "capitulo": "¿Qué es minar?",
+      "texto": "Empecemos por la palabra minería, que confunde mucho. Nadie cava nada. Minar es competir por añadir el siguiente bloque a la cadena. Según el documento, cada nodo reúne las transacciones nuevas en un bloque y trabaja para encontrar una prueba de trabajo difícil para ese bloque. La prueba de trabajo es buscar, a base de intentos, un número que haga que el resumen digital del bloque, su hash, cumpla una condición. Cuesta muchísimos intentos encontrarlo, pero comprobarlo cuesta uno solo. Y aquí está la clave de la seguridad. El documento lo dice así: para modificar un bloque pasado, un atacante tendría que rehacer la prueba de trabajo de ese bloque y de todos los bloques posteriores. Cada bloque nuevo que se suma encima es como una capa más de cemento sobre el anterior. Por eso un pago recién incluido es más frágil que uno que ya tiene varios bloques encima. Guarda esa idea: la vamos a necesitar al final.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "padlock combination close up"
+      },
+      "referencia": "Nakamoto, sección 4"
+    },
+    {
+      "id": "dificultad",
+      "capitulo": "¿Quién fija la dificultad?",
+      "texto": "Si más gente se suma a minar, con más computadoras, ¿no saldrían los bloques cada vez más rápido? El diseño lo previó. Según la sección cuatro del documento, la dificultad de la prueba de trabajo se determina con una media móvil que apunta a un número promedio de bloques por hora. Dicho en simple: si los bloques empiezan a salir muy rápido, la dificultad sube; si salen lentos, baja. Nadie la ajusta a mano en una oficina: la regla está escrita en el propio sistema y todos los nodos la aplican por igual. En la sección siete, el autor hace sus cálculos suponiendo que los bloques se generan cada diez minutos. Ese ritmo estable es lo que permite que la red funcione aunque entren o salgan mineros. Y también explica algo que señaló el Banco de Pagos Internacionales, el BIS, en su informe de 2018: las transacciones son lentas y costosas, y propensas a la congestión. No es un defecto de fábrica: es el precio de que nadie controle el reloj.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "clock gears mechanism macro"
+      },
+      "referencia": "Nakamoto, secciones 4 y 7; BIS 2018, cap. V"
+    },
+    {
+      "id": "empate",
+      "capitulo": "Dos ganadores a la vez",
+      "texto": "Ahora, un caso real que pasa en cualquier red grande. ¿Qué ocurre si dos mineros encuentran un bloque válido casi al mismo tiempo? La sección cinco lo describe: si dos nodos difunden versiones distintas del siguiente bloque simultáneamente, algunos nodos recibirán primero una y otros, la otra. Cada nodo trabaja sobre la que recibió primero, pero guarda la otra rama por si acaso. ¿Y cómo se resuelve? El documento responde: el empate se rompe cuando se encuentra la siguiente prueba de trabajo y una de las ramas se vuelve más larga. Los nodos que estaban en la otra rama se cambian a la más larga. Fíjate en la consecuencia práctica: durante unos minutos, una transacción puede estar en un bloque que luego queda descartado. Por eso, cuando alguien te muestra un pago con cero confirmaciones, todavía no está cerrado. Otro detalle del mismo apartado: las transacciones nuevas no necesitan llegar a todos los nodos; si llegan a muchos, entrarán en un bloque en poco tiempo.",
+      "emocion": "narrativo",
+      "visual": {
+        "query": "two roads fork aerial view"
+      },
+      "referencia": "Nakamoto, sección 5"
+    },
+    {
+      "id": "incentivo",
+      "capitulo": "¿Por qué alguien mina?",
+      "texto": "¿Por qué alguien gastaría equipos y electricidad en todo esto? Por el incentivo, sección seis. Por convención, la primera transacción de un bloque es una transacción especial que crea una moneda nueva a favor de quien creó el bloque. El autor lo compara con algo conocido en el Perú: la suma constante de monedas nuevas es análoga a los mineros de oro que gastan recursos para poner oro en circulación. Y aclara: en nuestro caso, lo que se gasta es tiempo de CPU y electricidad. Hay un segundo incentivo: las comisiones. Si el valor de salida de una transacción es menor que su valor de entrada, la diferencia es una comisión, que se suma al incentivo del bloque. Y el documento prevé que, con el tiempo, el incentivo pueda pasar por completo a las comisiones y quedar completamente libre de inflación. Ojo: esto describe cómo funciona el diseño. No es una promesa de valor ni una razón para comprar nada. BRYCTO no te dice si debes comprar o vender.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "gold nuggets in hand close up"
+      },
+      "referencia": "Nakamoto, sección 6"
+    },
+    {
+      "id": "atacante",
+      "capitulo": "¿Y si alguien hace trampa?",
+      "texto": "La misma sección seis trae una idea muy interesante sobre la trampa. Supongamos que un atacante codicioso logra reunir más poder de cálculo que todos los nodos honestos juntos. Tendría dos caminos: usarlo para defraudar a la gente recuperando sus propios pagos, o usarlo para generar monedas nuevas siguiendo las reglas. Según el documento, debería encontrar más rentable jugar según las reglas, porque esas mismas reglas le darían más monedas nuevas que a todos los demás juntos, en lugar de socavar el sistema y la validez de su propia riqueza. Es un argumento de incentivos, no una garantía matemática. El autor asume que el atacante actúa por interés económico. Si alguien quisiera destruir la red sin importarle el costo, el razonamiento cambia. Por eso el BIS, en su informe de 2018, describe el consenso descentralizado como frágil y advierte que la confianza puede evaporarse en cualquier momento. Las dos miradas juntas te dan el cuadro completo.",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "chess board dramatic light"
+      },
+      "referencia": "Nakamoto, sección 6; BIS 2018, cap. V"
+    },
+    {
+      "id": "espacio",
+      "capitulo": "¿Cuánto pesa la cadena?",
+      "texto": "Otra pregunta práctica: si cada bloque se guarda para siempre, ¿no se vuelve gigante? La sección siete propone una solución con un árbol de Merkle: las transacciones se resumen en forma de árbol, y solo la raíz entra en el hash del bloque. Así se pueden podar transacciones antiguas ya gastadas sin romper la cadena. El autor hace la cuenta: una cabecera de bloque sin transacciones pesaría unos ochenta bytes. Suponiendo un bloque cada diez minutos, ochenta bytes por seis, por veinticuatro, por trescientos sesenta y cinco, da cuatro coma dos megabytes al año. Y la sección ocho agrega la verificación simplificada de pagos: un usuario solo necesita guardar una copia de las cabeceras de la cadena más larga. No puede comprobar la transacción por sí mismo, pero al ubicarla en la cadena ve que la red la aceptó. Con una condición escrita por el autor: esa verificación es fiable mientras los nodos honestos controlen la red.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "tree branches network macro"
+      },
+      "referencia": "Nakamoto, secciones 7 y 8"
+    },
+    {
+      "id": "calculo",
+      "capitulo": "El cálculo de las confirmaciones",
+      "texto": "Llegamos al número prometido. En la sección once, el autor calcula la probabilidad de que un atacante, con menos poder de cálculo que los honestos, alcance a la cadena honesta cuando va varios bloques atrás. Su conclusión: la probabilidad cae exponencialmente a medida que aumenta el número de bloques que el atacante tiene que recuperar. Veamos su tabla. Si el atacante tiene el diez por ciento del poder de cálculo y el pago tiene un solo bloque encima, su probabilidad es de alrededor del veinte por ciento. Con dos bloques, baja a cerca del cinco por ciento. Y para que baje de cero coma uno por ciento, hacen falta cinco bloques. Pero si el atacante controla el treinta por ciento, para bajar de ese mismo cero coma uno por ciento hacen falta veinticuatro bloques. Y con el cuarenta y cinco por ciento, trescientos cuarenta. Es decir: el número de confirmaciones no es fijo; depende de cuánto poder podría tener quien quiera engañarte.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "stacked concrete blocks construction"
+      },
+      "referencia": "Nakamoto, sección 11"
+    },
+    {
+      "id": "respuesta",
+      "capitulo": "¿Ya es tuyo?",
+      "texto": "Volvamos a la pregunta del inicio: te dicen que el pago ya aparece en la blockchain. ¿Ya es tuyo? Según el diseño original, depende de cuántos bloques tenga encima. Con cero confirmaciones, todavía podría quedar en una rama descartada. Con cada bloque nuevo, revertirlo exige rehacer más trabajo, y la probabilidad de un ataque exitoso cae exponencialmente. Esa es la minería y la validación en una frase: miles de equipos compitiendo para sellar bloques, y cada sello haciendo más difícil reescribir el pasado. También viste el otro lado, el que señala el BIS: es un sistema lento, costoso y con un consenso que puede ser frágil. Nada de esto es una recomendación de inversión. Es conocimiento para que nadie te apure con un ya te pagué, revisa. El próximo lunes seguimos con blockchain. Cuéntame en los comentarios qué parte quieres que expliquemos con más detalle. Contenido educativo; no es asesoría financiera ni legal.",
+      "emocion": "calido",
+      "visual": {
+        "query": "person checking phone screen night"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

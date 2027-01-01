@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "¿Qué pasa si dos mineros encuentran un bloque a la vez?",
+  "miniatura": {
+    "linea1": "¿DOS GANADORES?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Qué pasa si dos mineros encuentran un bloque a la vez? #shorts",
+    "descripcion": "En resumen: Según Nakamoto, si dos nodos difunden bloques distintos a la vez, el empate se rompe cuando una rama se vuelve más larga con la siguiente prueba de trabajo.\n\n¿Qué pasa si dos mineros encuentran un bloque a la vez?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según Nakamoto, si dos nodos difunden bloques distintos a la vez, el empate se rompe cuando una rama se vuelve más larga con la siguiente prueba de trabajo.",
+    "preguntas": [
+      "¿Qué pasa si dos bloques se minan a la vez?",
+      "¿Qué es una bifurcación temporal?",
+      "¿Por qué esperar confirmaciones?"
+    ],
+    "tags": [
+      "bifurcación",
+      "confirmaciones bitcoin",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿DOS GANADORES?",
+      "texto": "¿Y si dos mineros ganan el mismo bloque al mismo tiempo?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "two runners finish line photo finish"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Pasa. El documento de Nakamoto lo explica en la sección cinco: algunos nodos reciben primero una versión y otros la otra, y guardan ambas ramas. El empate se rompe cuando se encuentra la siguiente prueba de trabajo y una rama se vuelve más larga; todos se cambian a esa. Por eso un pago con cero confirmaciones todavía no está cerrado. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, sección 5",
+      "emocion": "agil",
+      "visual": {
+        "query": "road fork sign"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

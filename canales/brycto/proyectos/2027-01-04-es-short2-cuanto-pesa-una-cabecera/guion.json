@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "¿Cuánto pesa un bloque de Bitcoin sin transacciones?",
+  "miniatura": {
+    "linea1": "¿80 BYTES?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Cuánto pesa un bloque de Bitcoin sin transacciones? #shorts",
+    "descripcion": "En resumen: Según Nakamoto, una cabecera de bloque sin transacciones pesa unos 80 bytes: con un bloque cada 10 minutos son unos 4,2 MB al año.\n\n¿Cuánto pesa un bloque de Bitcoin sin transacciones?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según Nakamoto, una cabecera de bloque sin transacciones pesa unos 80 bytes: con un bloque cada 10 minutos son unos 4,2 MB al año.",
+    "preguntas": [
+      "¿Cuánto pesa una cabecera de bloque?",
+      "¿Cuánto crece la blockchain de Bitcoin?",
+      "¿Cada cuánto se crea un bloque?"
+    ],
+    "tags": [
+      "cabecera de bloque",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿80 BYTES?",
+      "texto": "¿Cuánto pesa la cabecera de un bloque de Bitcoin?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "feather on scale close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Según el propio Nakamoto, en la sección siete, una cabecera de bloque sin transacciones pesaría unos ochenta bytes. Con un bloque cada diez minutos, ochenta bytes por seis, por veinticuatro, por trescientos sesenta y cinco: cuatro coma dos megabytes al año. Por eso un usuario puede guardar solo las cabeceras y no toda la cadena. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, sección 7",
+      "emocion": "agil",
+      "visual": {
+        "query": "hard drive macro"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

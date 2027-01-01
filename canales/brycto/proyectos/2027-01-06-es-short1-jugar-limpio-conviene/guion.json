@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-06",
+  "tema": "¿Por qué a un atacante le conviene jugar limpio en Bitcoin?",
+  "miniatura": {
+    "linea1": "¿TRAMPA O REGLAS?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Por qué a un atacante le conviene jugar limpio en Bitcoin? #shorts",
+    "descripcion": "En resumen: Según Nakamoto, un atacante con mayoría de poder de cálculo debería encontrar más rentable jugar según las reglas que defraudar.\n\n¿Por qué a un atacante le conviene jugar limpio en Bitcoin?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según Nakamoto, un atacante con mayoría de poder de cálculo debería encontrar más rentable jugar según las reglas que defraudar.",
+    "preguntas": [
+      "¿Qué es un ataque del 51 %?",
+      "¿Por qué los mineros siguen las reglas?",
+      "¿Bitcoin puede ser atacado?"
+    ],
+    "tags": [
+      "ataque 51",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-06T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TRAMPA O REGLAS?",
+      "texto": "Si tuvieras más poder que todos, ¿harías trampa?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "chess king piece dramatic"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Nakamoto planteó ese caso en la sección seis. Un atacante con más poder de cálculo que los honestos podría defraudar o minar según las reglas. Según el documento, debería encontrar más rentable jugar según las reglas, porque le darían más monedas nuevas que a todos juntos. Es un argumento de incentivos, no una garantía. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, sección 6",
+      "emocion": "agil",
+      "visual": {
+        "query": "scales of justice balance"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

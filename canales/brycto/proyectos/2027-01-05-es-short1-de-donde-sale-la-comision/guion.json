@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-05",
+  "tema": "¿De dónde sale la comisión de una transacción de Bitcoin?",
+  "miniatura": {
+    "linea1": "¿QUIÉN COBRA?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿De dónde sale la comisión de una transacción de Bitcoin? #shorts",
+    "descripcion": "En resumen: Según Nakamoto, la comisión es la diferencia entre el valor de entrada y el de salida de una transacción, y se suma al incentivo de quien crea el bloque.\n\n¿De dónde sale la comisión de una transacción de Bitcoin?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según Nakamoto, la comisión es la diferencia entre el valor de entrada y el de salida de una transacción, y se suma al incentivo de quien crea el bloque.",
+    "preguntas": [
+      "¿Qué es una comisión en Bitcoin?",
+      "¿Quién cobra las comisiones de Bitcoin?",
+      "¿Cómo se calcula la comisión?"
+    ],
+    "tags": [
+      "comisiones bitcoin",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿QUIÉN COBRA?",
+      "texto": "Pagaste una comisión en cripto. ¿Quién se la queda?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "coins falling into jar"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El documento de Nakamoto, en la sección seis, lo define así: si el valor de salida de una transacción es menor que su valor de entrada, la diferencia es una comisión. Esa comisión se suma al incentivo del bloque, es decir, se la lleva quien lo minó. No hay una oficina cobrando: es parte del diseño. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, sección 6",
+      "emocion": "agil",
+      "visual": {
+        "query": "receipt printing close up"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

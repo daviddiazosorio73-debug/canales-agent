@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-08",
+  "tema": "¿Qué es el árbol de Merkle en un bloque de Bitcoin?",
+  "miniatura": {
+    "linea1": "¿SOLO LA RAÍZ?",
+    "linea2": "?",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Qué es el árbol de Merkle en un bloque de Bitcoin? #shorts",
+    "descripcion": "En resumen: Según Nakamoto, las transacciones de un bloque se resumen en un árbol de Merkle y solo su raíz entra en el hash del bloque.\n\n¿Qué es el árbol de Merkle en un bloque de Bitcoin?\n\n📚 Fuentes oficiales:\n• Satoshi Nakamoto, «Bitcoin: A Peer-to-Peer Electronic Cash System» (copia en MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según Nakamoto, las transacciones de un bloque se resumen en un árbol de Merkle y solo su raíz entra en el hash del bloque.",
+    "preguntas": [
+      "¿Qué es un árbol de Merkle?",
+      "¿Cómo ahorra espacio Bitcoin?",
+      "¿Qué es la raíz de Merkle?"
+    ],
+    "tags": [
+      "árbol de Merkle",
+      "blockchain",
+      "minería bitcoin",
+      "bitcoin",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-08T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿SOLO LA RAÍZ?",
+      "texto": "¿Cómo cabe un bloque lleno de pagos en un solo código?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "tree roots underground macro"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Con un árbol de Merkle. Según la sección siete del documento de Nakamoto, las transacciones se resumen en forma de árbol y solo la raíz entra en el hash del bloque. Así se pueden podar transacciones antiguas ya gastadas para ahorrar espacio, sin romper la cadena. Un resumen pequeño que protege a todo el bloque. Guarda este video, compártelo con quien recién empieza y síguenos: cada día respondemos una pregunta con fuentes oficiales y verificables. Contenido educativo; no es asesoría financiera ni legal.",
+      "referencia": "Nakamoto, sección 7",
+      "emocion": "agil",
+      "visual": {
+        "query": "tree branches silhouette sky"
+      }
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}
