@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2027-01-01 11:20 (Lima)
+# Rutina semanal en YouTube Studio — 2027-01-01 12:44 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -29,10 +29,10 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 25 | [PALLINE DI DATTERI alla SPIRULINA senza forno: e il colester](https://youtu.be/_OKN60Nj8yc) | [fijar](https://studio.youtube.com/video/_OKN60Nj8yc/comments) | [editar](https://studio.youtube.com/video/_OKN60Nj8yc/edit) | [revisar](https://studio.youtube.com/video/_OKN60Nj8yc/translations) | — |
-| mar 29 | [BARRETTE D'AVENA alla SPIRULINA senza forno: aiuta nello spo](https://youtu.be/Rme97x3SUnI) | [fijar](https://studio.youtube.com/video/Rme97x3SUnI/comments) | [editar](https://studio.youtube.com/video/Rme97x3SUnI/edit) | — | — |
+| mar 29 | [BARRETTE D'AVENA alla SPIRULINA senza forno: aiuta nello spo](https://youtu.be/Rme97x3SUnI) | [fijar](https://studio.youtube.com/video/Rme97x3SUnI/comments) | [editar](https://studio.youtube.com/video/Rme97x3SUnI/edit) | [revisar](https://studio.youtube.com/video/Rme97x3SUnI/translations) | — |
+| vie 01 | [TOAST ALL'AVOCADO e SPIRULINA in 5 minuti: riduce l'infiamma](https://youtu.be/6AbH5m_4DmM) | [fijar](https://studio.youtube.com/video/6AbH5m_4DmM/comments) | [editar](https://studio.youtube.com/video/6AbH5m_4DmM/edit) | — | — |
 
-**Escuchar:** [largo: BARRETTE D'AVENA alla SPIRULINA senza forno: aiuta nello spo](https://youtu.be/Rme97x3SUnI)
+**Escuchar:** [largo: TOAST ALL'AVOCADO e SPIRULINA in 5 minuti: riduce l'infiamma](https://youtu.be/6AbH5m_4DmM)
 
 ## DaDios7 · Radiología e Intervencionismo
 
