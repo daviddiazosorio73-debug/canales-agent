@@ -42,7 +42,29 @@
     "categoria_id": "27",
     "privacidad": "private",
     "publicar_en": "2027-01-02T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Double spending: The problem that Bitcoin sought to solve #shorts",
+        "description": "In summary: Double spending is spending the same digital money twice. According to the BIS and Nakamoto's paper, it is prevented by a decentralized ledger that each node reviews. Double spending: The problem that Bitcoin set out to solve 📚 Official sources:\n• BIS, Annual Economic Report 2018, Chap. V “Cryptocurrencies: looking beyond the hype” (June 24, 2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n• Satoshi Nakamoto, “Bitcoin: A Peer-to-Peer Electronic Cash System” (copy at MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Educational content; not financial or legal advice. Narration with synthesized voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "Gasto duplo: o problema que o Bitcoin queria resolver #shorts",
+        "description": "Resumindo: o gasto duplo é gastar o mesmo dinheiro digital duas vezes; de acordo com o BIS e o documento de Nakamoto, ele é evitado com um registro descentralizado que cada nó verifica. Gasto duplo: o problema que o Bitcoin quis resolver 📚 Fontes oficiais:\n• BIS, Relatório Econômico Anual de 2018, cap. V \"Cryptocurrencies: looking beyond the hype\" (24 de junho de 2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n• Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (cópia no MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Conteúdo educativo. Não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoeda com lei e sem fumaça."
+      },
+      "ar": {
+        "title": "الإنفاق المزدوج: المشكلة التي أرادت البيتكوين حلها #shorts",
+        "description": "باختصار: الإنفاق المزدوج هو إنفاق نفس الأموال الرقمية مرتين؛ ووفقًا للبنك الدولي للتسويات (BIS) وورقة ساتوشي ناكاموتو، يتم تجنبه من خلال سجل لامركزي يتحقق منه كل عقدة. الإنفاق المزدوج: المشكلة التي أرادت بيتكوين حلها 📚 المصادر الرسمية:\n• بنك التسويات الدولية، التقرير الاقتصادي السنوي لعام 2018، الفصل الخامس \"العملات المشفرة: النظر إلى ما وراء الضجة\" (24 يونيو 2018): https://www.bis.org/publ/arpdf/ar2018e5.htm\n• ساتوشي ناكاموتو، \"البيتكوين: نظام نقدي إلكتروني من نظير إلى نظير\" (نسخة في معهد ماساتشوستس للتكنولوجيا): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf محتوى تعليمي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · عملة مشفرة قانونية وخالية من الغش."
+      },
+      "zh-Hans": {
+        "title": "双重支付：比特币试图解决的问题 #shorts",
+        "description": "简而言之：双重支付是指将同一笔数字货币花费两次；根据国际清算银行（BIS）和中本聪的论文，通过每个节点都可审查的去中心化账本来避免双重支付。双重支付：比特币想要解决的问题📚官方资料来源：\n• 国际清算银行，《2018年年度经济报告》，第五章“加密货币：透过炒作看本质” （2018 年 6 月 24 日）： https://www.bis.org/publ/arpdf/ar2018e5.htm\n• 中本聪，《比特币：一种点对点的电子现金系统》（麻省理工学院副本）： https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 教育内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法且透明的加密货币。"
+      },
+      "ko": {
+        "title": "이중 지불: 비트코인이 해결하고자 했던 문제 #shorts",
+        "description": "요약: 이중 지불은 동일한 디지털 화폐를 두 번 지불하는 것입니다. BIS와 나카모토의 문서에 따르면, 각 노드가 검토하는 분산형 원장을 통해 이중 지불을 방지할 수 있습니다. 이중 지불: 비트코인이 해결하고자 했던 문제 📚 공식 출처:\n• BIS, 2018년 연례 경제 보고서, 제5장 «Cryptocurrencies: looking beyond the hype» (2018년 6월 24일): https://www.bis.org/publ/arpdf/ar2018e5.htm\n• 사토시 나카모토, «비트코인: P2P 전자 화폐 시스템»(MIT 사본): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 교육 콘텐츠이며, 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률에 기반하고 투명한 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -53,7 +75,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "copy paste digital coin"
-      }
+      },
+      "texto_en": "Can the same digital money be spent twice?",
+      "texto_pt": "É possível gastar o mesmo dinheiro digital duas vezes?",
+      "texto_ar": "هل يمكن إنفاق نفس الأموال الرقمية مرتين؟",
+      "texto_zh": "同一种数字货币能否被花费两次？",
+      "texto_ko": "동일한 디지털 화폐를 두 번 사용할 수 있나요?"
     },
     {
       "id": "mensaje",
@@ -62,7 +89,19 @@
       "emocion": "agil",
       "visual": {
         "query": "ledger book pages close up"
-      }
+      },
+      "texto_en": "A photo is copied a thousand times. If digital money were just a file, you could spend it twice. That is the double-spending problem. The BIS explains that cryptocurrencies overcome this with a decentralized ledger. And the Bitcoin white paper adds the filter: Each node accepts a block only if its transactions were not spent before. Double spending is not prevented by a guard: it is detected in each copy. Save this video, share it with those who are just starting out, and follow us: Every day, we answer a question using official and verifiable sources. Educational content; not financial or legal advice.",
+      "texto_pt": "Uma foto é copiada mil vezes. Se o dinheiro digital fosse apenas um arquivo, você poderia gastá-lo duas vezes. Esse é o problema do gasto duplo. O BIS explica que as criptomoedas superam esse problema com um registro descentralizado. E o documento do Bitcoin acrescenta o filtro: cada nó aceita um bloco apenas se suas transações não tiverem sido gastas anteriormente. O gasto duplo não é proibido por um guarda: ele é detectado em cada cópia. Salve este vídeo, compartilhe-o com quem está começando e siga-nos: todos os dias respondemos a uma pergunta com fontes oficiais e verificáveis. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "تُنسخ الصورة ألف مرة. إذا كانت العملة الرقمية مجرد ملف، فيمكنك إنفاقها مرتين. هذه هي مشكلة الإنفاق المزدوج. يوضح بنك التسويات الدولية أن العملات المشفرة تتغلب على هذه المشكلة من خلال سجل لامركزي. وتضيف ورقة البيتكوين عامل التصفية: لا تقبل كل عقدة كتلة إلا إذا لم يتم إنفاق معاملاتها من قبل. لا يتم منع الإنفاق مرتين بواسطة حارس: بل يتم اكتشافه في كل نسخة. احفظ هذا الفيديو، وشاركه مع من بدأ للتو واتبعنا: كل يوم نجيب على سؤال باستخدام مصادر رسمية ويمكن التحقق منها. محتوى تثقيفي؛ ليس استشارة مالية أو قانونية.",
+      "texto_zh": "一张照片可以被复制一千次。如果数字货币只是一份文件，那么您就可以将其花两次。这就是双重支付问题。国际清算银行解释说，加密货币通过去中心化账本来解决这个问题。比特币白皮书还增加了筛选机制：只有当区块中的交易此前未被使用过时，每个节点才会接受该区块。双重支付并不是通过设置看守人来禁止的：它会在每个副本中被检测到。 请保存此视频，与新手分享并关注我们：我们每天都会根据官方和可核实的来源回答一个问题。教育内容；不构成财务或法律建议。",
+      "texto_ko": "사진은 천 번 복사됩니다. 디지털 화폐가 단순히 파일이라면 두 번 지출할 수 있습니다. 이것이 이중 지출 문제입니다. BIS는 암호화폐가 분산 원장을 통해 이 문제를 해결한다고 설명합니다. 그리고 비트코인 백서는 필터를 추가합니다. 각 노드는 해당 거래가 이전에 사용되지 않은 경우에만 블록을 수락합니다. 이중 지출은 경비원을 통해 금지되는 것이 아니라 각 사본에서 감지됩니다. 이 동영상을 저장하고, 이제 막 시작하는 사람들과 공유하고, 저희를 팔로우하세요. 저희는 매일 공식적이고 검증 가능한 출처를 통해 한 가지 질문에 답변합니다. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
