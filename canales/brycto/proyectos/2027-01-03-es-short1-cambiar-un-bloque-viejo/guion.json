@@ -48,7 +48,7 @@
       },
       "pt": {
         "title": "É possível alterar um bloco antigo de Bitcoin? #shorts",
-        "description": "Resumindo: de acordo com o documento de Nakamoto, modificar um bloco anterior exige refazer a prova de trabalho desse bloco e de todos os subsequentes. É possível alterar um bloco antigo do Bitcoin? 📚 Fontes oficiais:\n• Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (cópia no MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Conteúdo educativo. Não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem enrolação."
+        "description": "Resumindo: de acordo com o documento de Nakamoto, modificar um bloco anterior exige refazer a prova de trabalho desse bloco e de todos os subsequentes. É possível alterar um bloco antigo do Bitcoin? 📚 Fontes oficiais:\n• Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (cópia no MIT): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf Conteúdo educativo; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem subterfúgios."
       },
       "ar": {
         "title": "هل يمكن تغيير كتلة بيتكوين قديمة؟ #shorts",
@@ -60,7 +60,7 @@
       },
       "ko": {
         "title": "오래된 비트코인 블록을 변경할 수 있나요? #shorts",
-        "description": "요약: 나카모토의 논문에 따르면, 과거 블록을 수정하려면 해당 블록과 그 이후의 모든 블록에 대한 작업 증명을 다시 수행해야 합니다. 이전 비트코인 블록을 변경할 수 있나요? 📚 공식 출처:\n• 사토시 나카모토, '비트코인: P2P 전자 현금 시스템'(MIT 사본): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 교육용 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률에 따라 투명하게 운영되는 암호화폐."
+        "description": "요약: 나카모토의 논문에 따르면, 과거 블록을 수정하려면 해당 블록과 그 이후의 모든 블록에 대한 작업 증명을 다시 수행해야 합니다. 이전 비트코인 블록을 변경할 수 있나요? 📚 공식 출처:\n• 사토시 나카모토, '비트코인: P2P 전자 현금 시스템'(MIT 사본): https://courses.csail.mit.edu/6.857/2015/files/L07-nakamoto-bitcoin-a-peer-to-peer-electronic-cash-system.pdf 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률에 따라 투명하게 운영되는 암호화폐."
       }
     }
   },
@@ -76,7 +76,7 @@
       },
       "texto_en": "Can anyone delete an old payment from the blockchain?",
       "texto_pt": "Alguém pode excluir um pagamento antigo do blockchain?",
-      "texto_ar": "هل يمكن لأي شخص حذف عملية دفع قديمة من قاعدة البيانات التسلسلية؟",
+      "texto_ar": "هل يمكن لأي شخص حذف دفعة قديمة من قاعدة البيانات التسلسلية؟",
       "texto_zh": "有人能从区块链上删除一笔旧的付款吗？",
       "texto_ko": "누군가 블록체인에서 이전 결제 내역을 삭제할 수 있나요?"
     },
@@ -89,9 +89,9 @@
         "query": "concrete layers wall texture"
       },
       "texto_en": "According to the original Bitcoin white paper by Satoshi Nakamoto, in order to modify a past block, an attacker would have to redo the proof of work for that block and for all the blocks that come after it. Each new block is another layer of work on top. Therefore, the older a payment is, the more expensive it is to rewrite it. Save this video, share it with those who are just starting out, and follow us: Every day, we answer a question using official and verifiable sources. Educational content; not financial or legal advice.",
-      "texto_pt": "De acordo com o documento original do Bitcoin, o de Satoshi Nakamoto, para modificar um bloco anterior, um invasor teria que refazer a prova de trabalho desse bloco e de todos os blocos subsequentes. Cada novo bloco é mais uma camada de trabalho por cima. Portanto, quanto mais antigo for um pagamento, mais caro será reescrevê-lo. Salve este vídeo, compartilhe-o com quem está começando agora e siga a gente: todos os dias, respondemos a uma pergunta com fontes oficiais e verificáveis. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
-      "texto_ar": "وفقًا للوثيقة الأصلية لبيتكوين، وهي وثيقة ساتوشي ناكاموتو، فإنه لتعديل كتلة سابقة، سيتعين على المهاجم إعادة إجراء إثبات العمل لتلك الكتلة وجميع الكتل التي تليها. كل كتلة جديدة هي طبقة أخرى من العمل فوقها. لذلك، كلما كانت عملية الدفع أقدم، زادت تكلفة إعادة كتابتها. احفظ هذا الفيديو، وشاركه مع من بدأ للتو واتبعنا: كل يوم نجيب على سؤال باستخدام مصادر رسمية ويمكن التحقق منها. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
-      "texto_zh": "根据中本聪的原始比特币白皮书，要修改一个过去的区块，攻击者必须重新完成该区块以及其后所有区块的工作量证明。每个新区块都是在其上又增加的一层工作量。因此，一笔付款的账龄越长，重写该笔付款的成本就越高。 请保存此视频，与新手分享并关注我们：我们每天都会根据官方和可核实的来源回答一个问题。教育内容；非金融或法律建议。",
+      "texto_pt": "De acordo com o documento original do Bitcoin, o de Satoshi Nakamoto, para modificar um bloco anterior, um invasor teria que refazer a prova de trabalho desse bloco e de todos os blocos posteriores. Cada novo bloco é mais uma camada de trabalho por cima. Portanto, quanto mais antigo for um pagamento, mais caro será reescrevê-lo. Salve este vídeo, compartilhe-o com quem está começando agora e siga a gente: todos os dias respondemos a uma pergunta com fontes oficiais e verificáveis. Conteúdo educativo; não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "وفقًا للوثيقة الأصلية لبيتكوين، وهي وثيقة ساتوشي ناكاموتو، فإنه لتعديل كتلة سابقة، سيتعين على المهاجم إعادة إجراء إثبات العمل لهذه الكتلة وجميع الكتل التي تليها. كل كتلة جديدة هي طبقة أخرى من العمل فوقها. لذلك، كلما كانت عملية الدفع أقدم، كان إعادة كتابتها أكثر تكلفة. احفظ هذا الفيديو، وشاركه مع من بدأ للتو واتبعنا: كل يوم نجيب على سؤال باستخدام مصادر رسمية ويمكن التحقق منها. محتوى تثقيفي؛ ليس استشارة مالية أو قانونية.",
+      "texto_zh": "根据中本聪的原始比特币白皮书，要修改一个过去的区块，攻击者必须重新完成该区块以及其后所有区块的工作量证明。每个新区块都是在其上又增加的一层工作量。因此，一笔付款的账龄越久，重写该笔付款的成本就越高。 请保存此视频，与新手分享并关注我们：我们每天都会根据官方和可核实的来源回答一个问题。教育内容；非金融或法律建议。",
       "texto_ko": "사토시 나카모토의 원본 비트코인 백서에 따르면, 공격자가 과거의 블록을 수정하려면 해당 블록과 그 이후의 모든 블록에 대한 작업 증명을 다시 수행해야 합니다. 각각의 새로운 블록은 그 위에 또 다른 작업 계층입니다. 따라서 결제가 오래될수록 이를 다시 작성하는 데 드는 비용이 더 많이 듭니다. 이 동영상을 저장하고, 이제 막 시작하는 사람들과 공유하고, 저희를 팔로우하세요. 저희는 매일 공식적이고 검증 가능한 출처를 통해 한 가지 질문에 답해드립니다. 교육 콘텐츠입니다. 금융 또는 법률 자문이 아닙니다."
     }
   ],
