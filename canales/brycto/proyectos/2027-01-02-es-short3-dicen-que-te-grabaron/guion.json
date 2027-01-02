@@ -1,0 +1,70 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "color_marca": [
+    242,
+    169,
+    0
+  ],
+  "serie": "Cripto con ley · BRYCTO",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tendencia": true,
+  "tendencia_ref": "propio",
+  "tema": "¿Te escriben que te grabaron y piden bitcoin para no publicarlo? Lo que dice la FTC",
+  "miniatura": {
+    "linea1": "¿TE GRABARON?",
+    "linea2": "PIDEN BITCOIN",
+    "etiqueta": "BRYCTO · CRIPTO CON LEY"
+  },
+  "seo": {
+    "titulo": "¿Un correo dice que te grabaron y te pide bitcoin para no publicarlo? Lo que dice la FTC #shorts",
+    "descripcion": "En resumen: Según la Comisión Federal de Comercio de EE. UU. (FTC), si recibes un correo que dice que tienen fotos o videos tuyos comprometedores y te amenazan con publicarlos si no pagas en criptomonedas, es chantaje y un intento de extorsión criminal: no pagues.\n\nNo respondas, no pagues y guarda el mensaje como prueba.\n\n📚 Fuente oficial:\n• FTC, «What To Know About Cryptocurrency and Scams» (consumer.ftc.gov): https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams\n\nContenido educativo; no es asesoría financiera ni legal. Narración con voz sintética. BRYCTO · Cripto con ley y sin humo.",
+    "resumen": "Según la Comisión Federal de Comercio de EE. UU. (FTC), si recibes un correo que dice que tienen fotos o videos tuyos comprometedores y te amenazan con publicarlos si no pagas en criptomonedas, es chantaje y un intento de extorsión criminal: no pagues.",
+    "preguntas": [
+      "¿Qué hago si me piden bitcoin para no publicar un video mío?",
+      "¿Es estafa un correo que dice que me grabaron?",
+      "¿Qué dice la FTC sobre el chantaje con criptomonedas?"
+    ],
+    "tags": [
+      "estafa cripto",
+      "chantaje bitcoin",
+      "extorsión",
+      "FTC",
+      "seguridad cripto",
+      "BRYCTO",
+      "shorts"
+    ],
+    "hashtags": [
+      "BRYCTO",
+      "CriptoConLey",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿TE GRABARON? PAGA EN BITCOIN",
+      "emocion": "gancho",
+      "visual": {
+        "query": "laptop email warning message dark room worried person"
+      },
+      "texto": "Te llega un correo: tenemos un video tuyo; paga en bitcoin o lo publicamos. ¿Pagas?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "FTC, What To Know About Cryptocurrency and Scams",
+      "visual": {
+        "query": "hand deleting email on smartphone screen"
+      },
+      "texto": "La Comisión Federal de Comercio de Estados Unidos, la FTC, describe esta trampa en su guía para consumidores: te dicen que tienen fotos o videos comprometedores y amenazan con hacerlos públicos si no les pagas en criptomonedas. Y su consejo es directo: no lo hagas. La FTC lo llama por su nombre: chantaje y un intento de extorsión criminal. La misma guía advierte que, cuando pagas en cripto, normalmente no hay nadie que pueda ayudarte a recuperar el dinero. Entonces, ¿pagas? No. No respondas, no envíes nada, guarda el mensaje como prueba y denúncialo a la policía. Contenido educativo; no es asesoría financiera ni legal."
+    }
+  ]
+}

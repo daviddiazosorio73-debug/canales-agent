@@ -1,0 +1,64 @@
+{
+  "lang": "es",
+  "contenido_sintetico": true,
+  "serie": "Shorts · D. E. Pentágono",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tendencia": true,
+  "tendencia_ref": "propio",
+  "tema": "¿Manos libres al volante es seguro? El celular multiplica por 4 el riesgo de choque (OMS)",
+  "miniatura": {
+    "linea1": "¿MANOS LIBRES",
+    "linea2": "ES SEGURO?",
+    "etiqueta": "D. E. PENTÁGONO"
+  },
+  "seo": {
+    "titulo": "¿El manos libres te salva al volante? La OMS dice que el celular multiplica por 4 el riesgo #shorts",
+    "descripcion": "En resumen: Según la Organización Mundial de la Salud (hoja informativa «Traumatismos causados por el tránsito», 20 de julio de 2026), los conductores que usan el celular tienen aproximadamente 4 veces más probabilidad de sufrir un choque; usarlo hace más lentas las reacciones, sobre todo al frenar, y el manos libres no es mucho más seguro.\n\n📚 Fuente oficial:\n• OMS, «Road traffic injuries», hoja informativa, 20-jul-2026: https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries\n\nNarración con voz sintética. D. E. Pentágono S. A. · minería y seguridad vial.",
+    "resumen": "Según la Organización Mundial de la Salud (hoja informativa «Traumatismos causados por el tránsito», 20 de julio de 2026), los conductores que usan el celular tienen aproximadamente 4 veces más probabilidad de sufrir un choque; usarlo hace más lentas las reacciones, sobre todo al frenar, y el manos libres no es mucho más seguro.",
+    "preguntas": [
+      "¿Usar el celular al manejar aumenta el riesgo de choque?",
+      "¿El manos libres es seguro al manejar?",
+      "¿Qué dice la OMS sobre el celular al volante?"
+    ],
+    "tags": [
+      "seguridad vial",
+      "celular al volante",
+      "manos libres",
+      "OMS",
+      "conducción distraída",
+      "carretera minera",
+      "shorts"
+    ],
+    "hashtags": [
+      "SeguridadVial",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿MANOS LIBRES = SEGURO?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "truck driver talking on phone while driving highway"
+      },
+      "texto": "Vas manejando y contestas con manos libres: no sueltas el timón. ¿Ya estás seguro?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "OMS, Road traffic injuries, 20-jul-2026",
+      "visual": {
+        "query": "mining haul road truck driver hands on wheel focused"
+      },
+      "texto": "La Organización Mundial de la Salud lo dice en su hoja informativa sobre tránsito: los conductores que usan el celular tienen aproximadamente cuatro veces más probabilidad de chocar que los que no lo usan. Usarlo hace más lentas tus reacciones, sobre todo al frenar, y te cuesta más mantener el carril y la distancia. Y un dato que muchos no saben: según la OMS, los teléfonos manos libres no son mucho más seguros que los de mano. Escribir mensajes aumenta todavía más el riesgo. Entonces, ¿con manos libres ya estás seguro? No. En carretera o en la mina, el celular espera: estaciona y luego contesta."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "serie": "Shorts · SPRI",
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/V0L-wD2p-Hg",
+  "tema": "El médico que se pasó un catéter hasta su propio corazón: Forssmann, 1929",
+  "contenido_sintetico": true,
+  "revision_medica": "pendiente",
+  "res_4k": true,
+  "miniatura": {
+    "linea1": "¿SE CATETERIZÓ",
+    "linea2": "SU CORAZÓN?",
+    "etiqueta": "RADIOLOGÍA INTERVENCIONISTA"
+  },
+  "seo": {
+    "titulo": "El médico que se metió un catéter hasta su propio corazón y ganó el Nobel #shorts",
+    "descripcion": "¿Quién hizo el primer cateterismo del corazón en una persona viva?\n\nEn resumen: En 1929, Werner Forssmann, un cirujano en formación de 25 años en Alemania, pasó un catéter hasta su propio corazón y lo publicó en Klinische Wochenschrift (1929). En 1956 compartió el Premio Nobel de Fisiología o Medicina con André Cournand y Dickinson Richards por sus descubrimientos sobre el cateterismo cardíaco, la base de la radiología intervencionista.\n\n📚 Fuentes:\n• Forssmann W. Die Sondierung des rechten Herzens. Klin Wochenschr. 1929;8:2085-7.\n• Werner Forssmann and catheterization of the heart, 1929. Ann Thorac Surg. 1990;49(3):497-9. https://pubmed.ncbi.nlm.nih.gov/2178572/ · https://doi.org/10.1016/0003-4975(90)90272-8\n\nContenido educativo; no reemplaza la consulta médica. No intentes ningún procedimiento por tu cuenta. Narración con voz sintética. SPRI · Radiología Intervencionista.",
+    "resumen": "En 1929, Werner Forssmann, un cirujano en formación de 25 años en Alemania, pasó un catéter hasta su propio corazón y lo publicó en Klinische Wochenschrift (1929). En 1956 compartió el Premio Nobel de Fisiología o Medicina con André Cournand y Dickinson Richards por sus descubrimientos sobre el cateterismo cardíaco, la base de la radiología intervencionista.",
+    "preguntas": [
+      "¿Quién hizo el primer cateterismo cardíaco?",
+      "¿Quién fue Werner Forssmann?",
+      "¿Por qué Forssmann ganó el Premio Nobel?",
+      "¿Cómo empezó la radiología intervencionista?"
+    ],
+    "tags": [
+      "Werner Forssmann",
+      "cateterismo cardíaco",
+      "historia de la medicina",
+      "Premio Nobel",
+      "radiología intervencionista",
+      "catéter",
+      "SPRI",
+      "shorts"
+    ],
+    "hashtags": [
+      "RadiologíaIntervencionista",
+      "shorts"
+    ],
+    "categoria_id": "27",
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T00:30:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿UN CATÉTER EN SU PROPIO CORAZÓN?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "vintage black and white x-ray chest 1920s hospital"
+      },
+      "texto": "En mil novecientos veintinueve, un médico joven se metió un tubo hasta su propio corazón. ¿Locura o genialidad?"
+    },
+    {
+      "id": "mensaje",
+      "emocion": "agil",
+      "referencia": "Forssmann W, Klin Wochenschr, 1929; Ann Thorac Surg, 1990",
+      "visual": {
+        "query": "modern catheterization lab angiography monitor"
+      },
+      "texto": "Se llamaba Werner Forssmann. Tenía veinticinco años y era cirujano en formación en un pueblo de Alemania. Buscaba un acceso directo a las cavidades del corazón, y lo probó en sí mismo: se pasó un catéter hasta su propio corazón. Lo publicó ese mismo año en la revista Klinische Wochenschrift. Después inyectó contraste por el catéter para ver el lado derecho del corazón en la radiografía. En mil novecientos cincuenta y seis compartió el Premio Nobel de Medicina con Cournand y Richards. Entonces, ¿locura o genialidad? Un riesgo que hoy nadie debe repetir, pero de ahí nace cada cateterismo que hace la radiología intervencionista."
+    }
+  ]
+}
