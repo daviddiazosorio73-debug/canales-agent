@@ -50,6 +50,18 @@
       "pt": {
         "title": "O que a lei de mineração exige em caso de tempestade elétrica? #shorts",
         "description": "Em resumo: De acordo com o art. 382 do DS 024-2016-EM, onde houver tempestades elétricas, deve haver detecção e alerta, para-raios e abrigos adequados. O que a lei de mineração exige em caso de tempestade elétrica? 📚 Fontes oficiais:\n• DS Nº 024-2016-EM, Regulamento de Segurança e Saúde Ocupacional na Mineração (El Peruano, 28 de julho de 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• Texto do DS 024-2016-EM (FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa. Narração com voz sintética. D. E. Pentágono S.A."
+      },
+      "ar": {
+        "title": "ما الذي يفرضه قانون التعدين في حالة حدوث عاصفة رعدية؟ #shorts",
+        "description": "باختصار: وفقًا للمادة 382 من المرسوم الأعلى رقم 024-2016-EM، يجب توفير أنظمة للكشف عن العواصف الرعدية والتحذير منها، بالإضافة إلى مانعات الصواعق والملاجئ المناسبة في الأماكن التي تحدث فيها هذه العواصف. ما الذي يفرضه قانون التعدين في حالة حدوث عاصفة رعدية؟ 📚 المصادر الرسمية:\n• المرسوم التشريعي رقم 024-2016-EM، لائحة السلامة والصحة المهنية في قطاع التعدين (الجريدة الرسمية \"إل بيروانو\"، 28 يوليو 2016): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• نص المرسوم التشريعي رقم 024-2016-EM (FAOLEX، منظمة الأغذية والزراعة): https://faolex.fao.org/docs/pdf/per160277.pdf المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك. سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م."
+      },
+      "zh-Hans": {
+        "title": "在雷暴天气时，采矿法有何要求？ #shorts",
+        "description": "总之：根据第 024-2016-EM 号最高法令第 382 条的规定，在有雷暴的地方，必须配备雷暴探测和警报系统、避雷针以及适当的避难所。《矿业法》对雷暴天气有何要求？ 📚 官方资料来源：\n• 第 024-2016-EM 号最高法令，《采矿业职业安全与健康条例》（《秘鲁人报》，2016 年 7 月 28 日）： https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• 第 024-2016-EM 号最高法令的文本（粮农组织法律数据库，粮农组织）： https://faolex.fao.org/docs/pdf/per160277.pdf 教育内容：不替代您所在公司的强制性培训或程序。合成语音旁白。D. E. Pentágono S. A.（五角大楼股份有限公司）"
+      },
+      "ko": {
+        "title": "번개가 치는 상황에서 광업법은 무엇을 요구하나요? #shorts",
+        "description": "요약: DS 024-2016-EM 제382조에 따르면, 뇌우가 있는 곳에는 적절한 탐지 및 경보 시스템, 피뢰침 및 대피소가 있어야 합니다. 광업법은 뇌우 발생 시 무엇을 요구하나요? 📚 공식 출처:\n• 대통령령 제024-2016-EM호, 광업 부문 산업안전보건 규정(엘 페루아노, 2016년 7월 28일): https://busquedas.elperuano.pe/normaslegales/aprueban-reglamento-de-seguridad-y-salud-ocupacional-en-mine-decreto-supremo-n-024-2016-em-1409579-1/\n• DS 024-2016-EM 본문(FAOLEX, FAO): https://faolex.fao.org/docs/pdf/per160277.pdf 교육 콘텐츠: 필수 교육이나 회사 절차를 대체하지 않습니다. 인공 음성 내레이션. D. E. 펜타곤 S. A."
       }
     }
   },
@@ -65,7 +77,9 @@
       },
       "texto_en": "Thunder in the mine. Are you waiting to see the lightning?",
       "texto_pt": "Troveja na mina. Você espera para ver o raio?",
-      "texto_ar": "الرعد يدوي في المنجم. هل تنتظر لرؤية البرق؟"
+      "texto_ar": "الرعد يدوي في المنجم. هل تنتظر لرؤية البرق؟",
+      "texto_zh": "矿井里打雷了。你等着看闪电吗？",
+      "texto_ko": "광산에서 천둥이 칩니다. 번개가 치는 것을 기다리시나요?"
     },
     {
       "id": "mensaje",
@@ -76,7 +90,10 @@
         "query": "storm shelter door"
       },
       "texto_en": "No. Article three hundred and eighty-two of Supreme Decree zero twenty-four, two thousand and sixteen, mandates the installation, in areas with thunderstorms, of a system to protect personnel and facilities with detection and warning equipment, lightning rods and suitable shelters. The warning is there so that you can leave early. If it sounds, stop working and go to the shelter indicated by your company. Share it with your crew and follow us: every day, a safety rule explained with the standard in hand. Educational content: This does not replace mandatory training or your company's procedures.",
-      "texto_pt": "Não. O artigo trezentos e oitenta e dois do DS 024 de 2016, E M, determina a instalação, onde houver tempestades elétricas, de um sistema de proteção para o pessoal e as instalações com equipamentos de detecção e alerta, para-raios e abrigos adequados. O alerta existe para que você saia antes. Se soar, pare o trabalho e vá para o abrigo indicado pela sua empresa. Compartilhe com sua equipe e siga-nos: todos os dias, uma regra de segurança explicada com a norma em mãos. Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa."
+      "texto_pt": "Não. O artigo trezentos e oitenta e dois do DS 024 de 2016, E M, determina a instalação, onde houver tempestades elétricas, de um sistema de proteção para o pessoal e as instalações com equipamentos de detecção e alerta, para-raios e abrigos adequados. O alerta existe para que você saia antes. Se soar, pare o trabalho e vá para o abrigo indicado pela sua empresa. Compartilhe com sua equipe e siga-nos: todos os dias, uma regra de segurança explicada com a norma em mãos. Conteúdo educativo: não substitui o treinamento obrigatório nem os procedimentos da sua empresa.",
+      "texto_ar": "لا. تنص المادة ثلاثمائة واثنان وثمانون من المرسوم رقم صفر وأربعة وعشرين لعام ألفين وستة عشر، على وجوب تركيب نظام لحماية الأفراد والمرافق مزود بأجهزة للكشف والإنذار، وصواعق وبراريك مناسبة في الأماكن التي تحدث فيها العواصف الرعدية. الإنذار موجود لكي تخرج قبل ذلك. إذا انطلق الإنذار، فاترك العمل وانتقل إلى الملجأ الذي تحدده شركتك. شاركها مع فريقك وتابعنا: كل يوم، يتم شرح قاعدة سلامة مع الإشارة إلى اللائحة ذات الصلة. المحتوى التعليمي: لا يحل محل التدريب الإلزامي أو إجراءات شركتك.",
+      "texto_zh": "不。2016 年第 024 号最高法令第 382 条规定，在有雷暴的地区，必须安装一套人员和设施保护系统，该系统应配备探测和警报设备、避雷针以及适当的避难所。警报的目的是让您提前撤离。如果警报响起，请停止工作，前往公司指定的避难所。 与您的团队分享并关注我们：每天都会根据相关标准解释一条安全规则。教育内容：不替代您所在公司的强制性培训或程序。",
+      "texto_ko": "아닙니다. 2016년 1월 24일자 대통령령 제382조에 따르면, EM은 번개가 치는 지역에 감지 및 경보 장비, 피뢰침 및 적절한 대피소를 갖춘 인력 및 시설 보호 시스템을 설치하도록 규정하고 있습니다. 경보가 울리면 미리 대피해야 합니다. 경보가 울리면 작업을 중단하고 회사에서 지정한 대피소로 이동하십시오. 동료들과 공유하고 저희를 팔로우하세요. 매일 규정에 따라 안전 수칙을 설명해 드립니다. 교육 콘텐츠: 필수 교육이나 귀사의 절차를 대체하지 않습니다."
     }
   ],
   "audios_extra": {
