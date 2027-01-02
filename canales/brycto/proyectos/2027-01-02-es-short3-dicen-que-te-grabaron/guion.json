@@ -44,7 +44,28 @@
     "privacidad": "private",
     "publicar_en": "2027-01-03T01:30:00Z",
     "lista_id": null,
-    "localizaciones": {}
+    "localizaciones": {
+      "en": {
+        "title": "Did you receive an email saying that you were recorded and asking you for bitcoin so they won't post",
+        "description": "In short: According to the U.S. Federal Trade Commission (FTC), if you receive an email saying that they have compromising photos or videos of you and threaten to post them if you don't pay in cryptocurrency, it is blackmail and an attempt at criminal extortion: don't pay. Don't reply, don't pay, and save the message as evidence. 📚 Official source:\n• FTC, “What To Know About Cryptocurrency and Scams” (consumer.ftc.gov): https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams Educational content; not financial or legal advice. Narration with synthetic voice. BRYCTO · Crypto with legal compliance and no smoke and mirrors."
+      },
+      "pt": {
+        "title": "Um e-mail diz que você foi filmado e pede Bitcoins para não publicar o vídeo? O que diz a FTC #short",
+        "description": "Resumindo: de acordo com a Comissão Federal de Comércio dos EUA (FTC), se você receber um e-mail dizendo que eles têm fotos ou vídeos comprometedores seus e ameaçam publicá-los se você não pagar em criptomoedas, isso é chantagem e uma tentativa de extorsão criminosa: não pague. Não responda, não pague e guarde a mensagem como prova. 📚 Fonte oficial:\n• FTC, \"What To Know About Cryptocurrency and Scams\" (consumer.ftc.gov): https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams Conteúdo educativo; não é aconselhamento financeiro nem jurídico. Narração com voz sintética. BRYCTO · Criptomoedas com respaldo legal e sem fraudes."
+      },
+      "ar": {
+        "title": "هل هناك رسالة بريد إلكتروني تخبرك بأنهم قاموا بتسجيلك وتطلب منك البيتكوين حتى لا ينشروه؟ ما تقوله لج",
+        "description": "باختصار: وفقًا للجنة التجارة الفيدرالية الأمريكية (FTC)، إذا تلقيت رسالة بريد إلكتروني تفيد بأن لديهم صورًا أو مقاطع فيديو محرجة لك ويهددون بنشرها إذا لم تدفع بالعملات المشفرة، فهذا ابتزاز ومحاولة ابتزاز إجرامية: لا تدفع. لا ترد، ولا تدفع، واحتفظ بالرسالة كدليل. 📚 المصدر الرسمي:\n• لجنة التجارة الفيدرالية، \"ما يجب معرفته عن العملات المشفرة وعمليات الاحتيال\" (consumer.ftc.gov): https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams محتوى تثقيفي؛ وليس استشارة مالية أو قانونية. سرد بصوت اصطناعي. BRYCTO · عملات مشفرة قانونية وبدون غموض."
+      },
+      "zh-Hans": {
+        "title": "您是否收到一封电子邮件，声称有人拍下了您的视频，并要求您支付比特币以阻止其发布？美国联邦贸易委员会（FTC）的说法 #shorts",
+        "description": "简而言之：根据美国联邦贸易委员会（FTC）的说法，（FTC）的说法，如果您收到一封电子邮件，声称他们掌握了您的不雅照片或视频，并威胁说如果您不以加密货币付款，他们就会将其发布出去，那么这就是敲诈勒索和犯罪性勒索企图：请勿付款。请勿回复，请勿付款，并保留该消息作为证据。📚官方来源：\n• 美国联邦贸易委员会，“关于加密货币和诈骗的须知” (consumer.ftc.gov)：https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams 教育性内容；不构成财务或法律建议。合成语音旁白。BRYCTO · 合法、透明的加密货币。"
+      },
+      "ko": {
+        "title": "귀하가 녹화되었다고 하면서 이를 공개하지 않는 대가로 비트코인을 요구하는 이메일을 받으셨나요? FTC의 입장 #shorts",
+        "description": "요약: 미국 연방거래위원회(FTC)에 따르면, 미국 연방거래위원회(FTC)에 따르면, 귀하의 불미스러운 사진이나 동영상을 가지고 있다고 주장하며 암호화폐로 돈을 지불하지 않으면 이를 공개하겠다고 위협하는 이메일을 받는 경우, 이는 협박이자 범죄적인 갈취 시도입니다. 돈을 지불하지 마십시오. 답장하지 말고, 돈을 지불하지 말고, 증거로 메시지를 보관하세요. 📚 공식 출처:\n• FTC, '가상화폐와 사기에 대해 알아야 할 사항' (consumer.ftc.gov): https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams 교육용 콘텐츠이며, 재정적 또는 법적 자문이 아닙니다. 인공 음성 내레이션. BRYCTO · 법률을 준수하고 투명한 암호화폐."
+      }
+    }
   },
   "escenas": [
     {
@@ -55,7 +76,12 @@
       "visual": {
         "query": "laptop email warning message dark room worried person"
       },
-      "texto": "Te llega un correo: tenemos un video tuyo; paga en bitcoin o lo publicamos. ¿Pagas?"
+      "texto": "Te llega un correo: tenemos un video tuyo; paga en bitcoin o lo publicamos. ¿Pagas?",
+      "texto_en": "You get an email: We have a video of you; pay in bitcoin or we'll post it. Do you pay?",
+      "texto_pt": "Você recebe um e-mail: temos um vídeo seu; pague em bitcoin ou vamos publicá-lo. Você paga?",
+      "texto_ar": "تصلك رسالة بريد إلكتروني: لدينا فيديو لك؛ ادفع بالبيتكوين أو سننشره. هل تدفع؟",
+      "texto_zh": "您收到一封电子邮件：我们有您的视频；请用比特币付款，否则我们会发布该视频。您会付款吗？",
+      "texto_ko": "이메일이 도착했습니다. \"당신의 동영상이 있습니다. 비트코인으로 돈을 지불하지 않으면 공개하겠습니다.\" 돈을 지불하시겠습니까?"
     },
     {
       "id": "mensaje",
@@ -64,7 +90,19 @@
       "visual": {
         "query": "hand deleting email on smartphone screen"
       },
-      "texto": "La Comisión Federal de Comercio de Estados Unidos, la FTC, describe esta trampa en su guía para consumidores: te dicen que tienen fotos o videos comprometedores y amenazan con hacerlos públicos si no les pagas en criptomonedas. Y su consejo es directo: no lo hagas. La FTC lo llama por su nombre: chantaje y un intento de extorsión criminal. La misma guía advierte que, cuando pagas en cripto, normalmente no hay nadie que pueda ayudarte a recuperar el dinero. Entonces, ¿pagas? No. No respondas, no envíes nada, guarda el mensaje como prueba y denúncialo a la policía. Contenido educativo; no es asesoría financiera ni legal."
+      "texto": "La Comisión Federal de Comercio de Estados Unidos, la FTC, describe esta trampa en su guía para consumidores: te dicen que tienen fotos o videos comprometedores y amenazan con hacerlos públicos si no les pagas en criptomonedas. Y su consejo es directo: no lo hagas. La FTC lo llama por su nombre: chantaje y un intento de extorsión criminal. La misma guía advierte que, cuando pagas en cripto, normalmente no hay nadie que pueda ayudarte a recuperar el dinero. Entonces, ¿pagas? No. No respondas, no envíes nada, guarda el mensaje como prueba y denúncialo a la policía. Contenido educativo; no es asesoría financiera ni legal.",
+      "texto_en": "The U.S. Federal Trade Commission (FTC) describes this scam in its consumer guide: They tell you that they have compromising photos or videos and threaten to make them public if you don't pay them in cryptocurrency. And their advice is straightforward: don't do it. The FTC calls it what it is: blackmail and an attempt at criminal extortion. The same guide warns that when you pay in crypto, there is usually no one who can help you get your money back. So, do you pay? No. Don't reply, don't send anything, save the message as evidence, and report it to the police. Educational content; not financial or legal advice.",
+      "texto_pt": "A Comissão Federal de Comércio dos Estados Unidos, a FTC, descreve esse golpe em seu guia para consumidores: eles dizem que têm fotos ou vídeos comprometedores e ameaçam torná-los públicos se você não pagar a eles em criptomoedas. E o conselho dela é direto: não faça isso. A FTC chama as coisas pelo nome: chantagem e tentativa de extorsão criminosa. O mesmo guia alerta que, quando você paga em criptomoedas, normalmente não há ninguém que possa ajudar você a recuperar o dinheiro. Então, você paga? Não. Não responda, não envie nada, guarde a mensagem como prova e denuncie à polícia. Conteúdo educativo. Não é aconselhamento financeiro nem jurídico.",
+      "texto_ar": "تصف لجنة التجارة الفيدرالية الأمريكية (FTC) هذا الفخ في دليلها للمستهلكين: يخبرونك أن لديهم صورًا أو مقاطع فيديو محرجة ويهددون بنشرها إذا لم تدفع لهم بالعملات المشفرة. ونصيحتها مباشرة: لا تفعل ذلك. تطلق لجنة التجارة الفيدرالية على هذا الأمر اسمه الحقيقي: الابتزاز ومحاولة الابتزاز الإجرامي. يحذر الدليل نفسه من أنه عند الدفع بالعملات المشفرة، عادةً لا يوجد أحد يمكنه مساعدتك في استرداد الأموال. إذن، هل تدفع؟ لا. لا ترد، ولا ترسل أي شيء، واحتفظ بالرسالة كدليل وأبلغ الشرطة عنها. محتوى تثقيفي؛ وليس استشارة مالية أو قانونية.",
+      "texto_zh": "美国联邦贸易委员会（FTC）在其消费者指南中描述了这种陷阱：他们声称拥有您的不雅照片或视频，并威胁说，如果您不以加密货币支付，他们就会将这些内容公之于众。他们的建议很直接：不要这样做。FTC 明确指出，这是一种敲诈勒索和犯罪性勒索企图。 该指南还警告称，当您使用加密货币付款时，通常没有人能够帮助您追回款项。那么，您会付款吗？不会。不要回复，不要发送任何东西，将消息保存为证据，并向警方报案。教育内容；非金融或法律建议。",
+      "texto_ko": "미국 연방거래위원회(FTC)는 소비자 가이드에서 이러한 사기 수법을 다음과 같이 설명합니다. 사기범들이 당신에게 불리한 사진이나 동영상이 있다고 말하며, 암호화폐로 돈을 지불하지 않으면 이를 공개하겠다고 위협합니다. 그리고 FTC의 조언은 명확합니다. 그러지 마세요. FTC는 이를 협박 및 범죄적 갈취 시도라고 명명합니다. 동일한 가이드에서는 암호화폐로 결제할 때 일반적으로 돈을 돌려받을 수 있도록 도와줄 사람이 없다는 점을 경고합니다. 그렇다면 돈을 지불하시겠어요? 아니요. 답장하지 말고, 아무것도 보내지 말고, 증거로 메시지를 보관하고 경찰에 신고하세요. 교육용 콘텐츠로, 금융 또는 법률 자문이 아닙니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
