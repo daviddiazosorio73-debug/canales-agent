@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2027-01-02 06:20 (Lima)
+# Rutina semanal en YouTube Studio — 2027-01-02 07:34 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -23,7 +23,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 29 | [Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) | [fijar](https://studio.youtube.com/video/1syKbXqhCp0/comments) | [editar](https://studio.youtube.com/video/1syKbXqhCp0/edit) | — | sí |
 | vie 01 | [Ficocianina: el azul de la espirulina que pierde su color en](https://youtu.be/0ivqAN_Gt3Y) | [fijar](https://studio.youtube.com/video/0ivqAN_Gt3Y/comments) | [editar](https://studio.youtube.com/video/0ivqAN_Gt3Y/edit) | — | sí |
 
-**Escuchar:** [largo: Ficocianina: el azul de la espirulina que pierde su color en](https://youtu.be/0ivqAN_Gt3Y) · [Short: Ficocianina: ¿por qué la industria le añade azúcares? #short](https://youtube.com/shorts/zfoUrNIX1oo)
+**Escuchar:** [largo: Ficocianina: el azul de la espirulina que pierde su color en](https://youtu.be/0ivqAN_Gt3Y) · [Short: Sábado: descanso, paz y salud #shorts](https://youtube.com/shorts/fPDW6q-OAR0)
 
 ## Salud por el buen comer
 
@@ -58,7 +58,7 @@ Sin videos largos publicados esta semana.
 |---|---|---|---|---|---|
 | lun 28 | [¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) | [fijar](https://studio.youtube.com/video/xhW5yx1GqQc/comments) | [editar](https://studio.youtube.com/video/xhW5yx1GqQc/edit) | [revisar](https://studio.youtube.com/video/xhW5yx1GqQc/translations) | — |
 
-**Escuchar:** [largo: ¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) · [Short: ¿Te piden pagar en cripto para «proteger tu dinero»? Lo que ](https://youtube.com/shorts/lUIdff4Xh-c)
+**Escuchar:** [largo: ¿Qué es una blockchain? Nodos, bloques y prueba de trabajo s](https://youtu.be/xhW5yx1GqQc) · [Short: Doble gasto: el problema que Bitcoin quiso resolver #shorts](https://youtube.com/shorts/8pTrYTTJS5Y)
 
 ## D. E. Pentágono S. A. · Minería y seguridad vial
 
@@ -67,5 +67,5 @@ Sin videos largos publicados esta semana.
 | jue 31 | [¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/A6nW6g87Xd4) | [fijar](https://studio.youtube.com/video/A6nW6g87Xd4/comments) | [editar](https://studio.youtube.com/video/A6nW6g87Xd4/edit) | [revisar](https://studio.youtube.com/video/A6nW6g87Xd4/translations) | — |
 | jue 31 | [¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) | [fijar](https://studio.youtube.com/video/KvOi6C4vhmQ/comments) | [editar](https://studio.youtube.com/video/KvOi6C4vhmQ/edit) | — | — |
 
-**Escuchar:** [largo: ¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) · [Short: Un camión minero empujó una camioneta con el supervisor dent](https://youtube.com/shorts/qJTMWfNFIXA)
+**Escuchar:** [largo: ¿Quién paga tu EPP en la mina? Lo que exige el reglamento de](https://youtu.be/KvOi6C4vhmQ) · [Short: El EPP también es tu responsabilidad: lo que dice la norma #](https://youtube.com/shorts/DLhsxQ96oJE)
 
