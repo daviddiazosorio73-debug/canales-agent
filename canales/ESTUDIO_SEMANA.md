@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2027-01-01 17:19 (Lima)
+# Rutina semanal en YouTube Studio — 2027-01-01 19:33 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -19,11 +19,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 25 | [Batidos verdes con espirulina: ¿el error que dispara el azúc](https://youtu.be/W7bf1b3LWic) | [fijar](https://studio.youtube.com/video/W7bf1b3LWic/comments) | [editar](https://studio.youtube.com/video/W7bf1b3LWic/edit) | [revisar](https://studio.youtube.com/video/W7bf1b3LWic/translations) | sí |
-| dom 27 | [Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) | [fijar](https://studio.youtube.com/video/mkrBfE5rg14/comments) | [editar](https://studio.youtube.com/video/mkrBfE5rg14/edit) | — | sí |
+| dom 27 | [Estrés, inflamación y espirulina: ¿dónde se encuentra la paz](https://youtu.be/mkrBfE5rg14) | [fijar](https://studio.youtube.com/video/mkrBfE5rg14/comments) | [editar](https://studio.youtube.com/video/mkrBfE5rg14/edit) | [revisar](https://studio.youtube.com/video/mkrBfE5rg14/translations) | sí |
 | mar 29 | [Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) | [fijar](https://studio.youtube.com/video/1syKbXqhCp0/comments) | [editar](https://studio.youtube.com/video/1syKbXqhCp0/edit) | — | sí |
+| vie 01 | [Ficocianina: el azul de la espirulina que pierde su color en](https://youtu.be/0ivqAN_Gt3Y) | [fijar](https://studio.youtube.com/video/0ivqAN_Gt3Y/comments) | [editar](https://studio.youtube.com/video/0ivqAN_Gt3Y/edit) | — | sí |
 
-**Escuchar:** [largo: Espirulina e inflamación: ¿por qué un estudio dice casi 10 v](https://youtu.be/1syKbXqhCp0) · [Short: Cómo guardar la espirulina en casa: luz y calor #shorts](https://youtube.com/shorts/Z1uAfic-0uM)
+**Escuchar:** [largo: Ficocianina: el azul de la espirulina que pierde su color en](https://youtu.be/0ivqAN_Gt3Y) · [Short: Cómo guardar la espirulina en casa: luz y calor #shorts](https://youtube.com/shorts/Z1uAfic-0uM)
 
 ## Salud por el buen comer
 
