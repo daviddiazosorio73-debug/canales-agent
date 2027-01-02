@@ -38,7 +38,28 @@
     "privacidad": "private",
     "publicar_en": "2027-01-03T01:30:00Z",
     "lista_id": null,
-    "localizaciones": {}
+    "localizaciones": {
+      "en": {
+        "title": "Does hands-free technology keep you safe behind the wheel? The WHO says that cell phones increase th",
+        "description": "In short: According to the World Health Organization (fact sheet “Road traffic injuries,” July 20, 2023), drivers who use cell phones are about 4 times more likely to be involved in a crash. Using a cell phone slows down reaction times, especially when braking, and hands-free devices are not much safer. 📚 Official source:\n• WHO, \"Road traffic injuries,\" fact sheet, July 20, 2026: https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries Narration with synthetic voice. D. E. Pentágono S. A. · Mining and road safety."
+      },
+      "pt": {
+        "title": "O viva-voz protege você ao volante? A OMS afirma que o celular multiplica o risco por 4 #shorts",
+        "description": "Resumindo: de acordo com a Organização Mundial da Saúde (folheto informativo \"Traumatismos causados pelo trânsito\", 20 de julho de 2026), os motoristas que usam o celular têm aproximadamente 4 vezes mais probabilidade de sofrer um acidente; usar o celular torna as reações mais lentas, especialmente ao frear, e o sistema de viva-voz não é muito mais seguro. 📚 Fonte oficial:\n• OMS, \"Road traffic injuries\", folheto informativo, 20 de julho de 2026: https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries Narração com voz sintética. D. E. Pentágono S.A. · mineração e segurança no trânsito."
+      },
+      "ar": {
+        "title": "هل ينقذك نظام التحدث الحر أثناء القيادة؟ تقول منظمة الصحة العالمية إن الهاتف المحمول يزيد من المخاطر",
+        "description": "باختصار: وفقًا لمنظمة الصحة العالمية (نشرة وقائع \"إصابات حوادث المرور\"، 20 يوليو 2026)، فإن السائقين الذين يستخدمون الهاتف المحمول يكونون أكثر عرضة لحوادث الاصطدام بنحو 4 مرات؛ ويؤدي استخدامه إلى إبطاء ردود الفعل، خاصة عند الكبح، ولا تعد سماعة البلوتوث أكثر أمانًا بكثير. 📚 المصدر الرسمي:\n• منظمة الصحة العالمية، \"إصابات حوادث المرور\"، نشرة إعلامية، 20 يوليو 2026: https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries سرد بصوت اصطناعي. شركة دي إي بنتاغونو ش.م. · التعدين والسلامة على الطرق."
+      },
+      "zh-Hans": {
+        "title": "免提功能能让您在驾驶时更安全吗？世界卫生组织表示，使用手机会将风险增加 4 倍。 #shorts",
+        "description": "简而言之：根据世界卫生组织（2026 年 7 月 20 日《道路交通伤害》概况介绍），使用手机的驾驶员发生碰撞的概率大约高出 4 倍；使用手机会使反应变慢，尤其是在刹车时，而使用免提功能也并不会安全多少。 📚 官方来源：\n• 世界卫生组织，《道路交通伤害》，情况说明书，2026 年 7 月 20 日： https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries 语音合成旁白。D. E. Pentágono S. A. · 采矿与道路安全。"
+      },
+      "ko": {
+        "title": "핸즈프리가 운전 중 안전을 보장해 줄까요? WHO는 휴대전화 사용이 위험을 4배로 증가시킨다고 밝혔습니다. #shorts",
+        "description": "요약: 세계보건기구(WHO)('교통사고로 인한 부상' 팩트시트, 2026년 7월 20일)에 따르면, 휴대전화를 사용하는 운전자는 충돌 사고를 당할 확률이 약 4배 더 높습니다. 휴대전화를 사용하면 특히 제동 시 반응 속도가 느려지며, 핸즈프리를 사용해도 안전성이 크게 향상되지 않습니다. 📚 공식 출처:\n• WHO, '도로 교통사고 부상', 정보지, 2026년 7월 20일: https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries 합성 음성 내레이션. D. E. Pentágono S. A. · 광업 및 도로 안전."
+      }
+    }
   },
   "escenas": [
     {
@@ -49,7 +70,12 @@
       "visual": {
         "query": "truck driver talking on phone while driving highway"
       },
-      "texto": "Vas manejando y contestas con manos libres: no sueltas el timón. ¿Ya estás seguro?"
+      "texto": "Vas manejando y contestas con manos libres: no sueltas el timón. ¿Ya estás seguro?",
+      "texto_en": "You're driving and answering calls hands-free: you don't take your hands off the wheel. Are you sure?",
+      "texto_pt": "Você está dirigindo e atende com as mãos livres: não solta o volante. Tem certeza?",
+      "texto_ar": "أنت تقود السيارة وترد على المكالمة باستخدام نظام الاتصال بدون استخدام اليدين: أنت لا تترك عجلة القيادة. هل أنت متأكد بالفعل؟",
+      "texto_zh": "您正在开车并使用免提接听电话：您没有松开方向盘。您确定吗？",
+      "texto_ko": "운전 중 핸즈프리로 통화하고 계시네요. 핸들을 놓지 않으셨죠? 정말 괜찮으신가요?"
     },
     {
       "id": "mensaje",
@@ -58,7 +84,19 @@
       "visual": {
         "query": "mining haul road truck driver hands on wheel focused"
       },
-      "texto": "La Organización Mundial de la Salud lo dice en su hoja informativa sobre tránsito: los conductores que usan el celular tienen aproximadamente cuatro veces más probabilidad de chocar que los que no lo usan. Usarlo hace más lentas tus reacciones, sobre todo al frenar, y te cuesta más mantener el carril y la distancia. Y un dato que muchos no saben: según la OMS, los teléfonos manos libres no son mucho más seguros que los de mano. Escribir mensajes aumenta todavía más el riesgo. Entonces, ¿con manos libres ya estás seguro? No. En carretera o en la mina, el celular espera: estaciona y luego contesta."
+      "texto": "La Organización Mundial de la Salud lo dice en su hoja informativa sobre tránsito: los conductores que usan el celular tienen aproximadamente cuatro veces más probabilidad de chocar que los que no lo usan. Usarlo hace más lentas tus reacciones, sobre todo al frenar, y te cuesta más mantener el carril y la distancia. Y un dato que muchos no saben: según la OMS, los teléfonos manos libres no son mucho más seguros que los de mano. Escribir mensajes aumenta todavía más el riesgo. Entonces, ¿con manos libres ya estás seguro? No. En carretera o en la mina, el celular espera: estaciona y luego contesta.",
+      "texto_en": "The World Health Organization states in its traffic fact sheet that drivers who use cell phones are about four times more likely to crash than those who don't. Using a cell phone slows down your reactions, especially when braking, and makes it harder for you to stay in your lane and maintain distance. And a fact that many people don't know: according to the WHO, hands-free phones are not much safer than handheld phones. Texting increases the risk even more. So, are you safe with hands-free? No. On the road or in the mine, your cell phone can wait: park and then answer.",
+      "texto_pt": "A Organização Mundial da Saúde afirma em seu folheto informativo sobre trânsito: os motoristas que usam o celular têm aproximadamente quatro vezes mais probabilidade de se envolver em acidentes do que aqueles que não o usam. Usá-lo torna suas reações mais lentas, especialmente ao frear, e faz com que seja mais difícil manter a faixa e a distância. E um fato que muitos não sabem: segundo a OMS, os telefones com viva-voz não são muito mais seguros do que os telefones manuais. Escrever mensagens aumenta ainda mais o risco. Então, com o viva-voz, você já está seguro? Não. Na estrada ou na mina, o celular espera: estacione e depois atenda.",
+      "texto_ar": "تذكر منظمة الصحة العالمية في نشرتها الإخبارية حول حركة المرور ما يلي: السائقون الذين يستخدمون الهاتف المحمول يكونون أكثر عرضة لحوادث الاصطدام بنحو أربعة أضعاف مقارنة بالسائقين الذين لا يستخدمونه. يؤدي استخدام الهاتف إلى إبطاء ردود أفعالك، خاصة عند الكبح، ويجعل من الصعب عليك البقاء في حارتك والحفاظ على المسافة. وهناك حقيقة لا يعرفها الكثيرون: وفقًا لمنظمة الصحة العالمية، فإن الهواتف التي تعمل بتقنية عدم استخدام اليدين ليست أكثر أمانًا بكثير من الهواتف التي تُستخدم باليد. تزيد كتابة الرسائل من المخاطر بشكل أكبر. إذن، هل أنت آمن بالفعل عند استخدام نظام التحدث الحر؟ لا. على الطريق أو في المنجم، يجب أن ينتظر الهاتف المحمول: أوقف السيارة ثم أجب.",
+      "texto_zh": "世界卫生组织在其交通安全情况说明书中指出：使用手机的驾驶员发生碰撞的概率比不使用手机的驾驶员高出约四倍。使用手机会使您的反应变慢，尤其是在刹车时，并且会让您更难保持车道和车距。还有一个很多人不知道的事实：根据世界卫生组织的数据，免提电话并不比手持电话安全多少。 发短信会进一步增加风险。那么，使用免提功能就安全了吗？不。在公路上或矿区，手机可以稍后再用：先停车，然后再接听。",
+      "texto_ko": "세계보건기구(WHO)는 교통 관련 정보지에서 다음과 같이 밝히고 있습니다. 휴대전화를 사용하는 운전자는 사용하지 않는 운전자보다 사고를 낼 확률이 약 4배 더 높습니다. 휴대전화를 사용하면 특히 브레이크를 밟을 때 반응이 느려지고 차선을 유지하고 거리를 유지하는 것이 더 어려워집니다. 그리고 많은 사람들이 알지 못하는 사실이 있습니다. WHO에 따르면 핸즈프리 전화기는 손에 들고 사용하는 전화기보다 그다지 안전하지 않다고 합니다. 문자 메시지를 작성하는 것은 위험을 더욱 증가시킵니다. 그렇다면 핸즈프리를 사용하면 안전한 걸까요? 아니요. 도로에서나 광산에서나 휴대전화는 기다려줍니다. 주차한 후 전화를 받으세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
