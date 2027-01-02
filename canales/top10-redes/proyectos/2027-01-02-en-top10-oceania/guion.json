@@ -20,7 +20,7 @@
   "publicar_objetivo": "2027-01-02T19:00:00Z",
   "siguiente_parada": "Asia",
   "saludos": [],
-  "libreto": "plantilla",
+  "libreto": "claude",
   "esperar_libreto_hasta": "2027-01-02T14:48:24Z",
   "miniatura": {
     "linea1": "TOP 10",
@@ -79,7 +79,7 @@
       "id": "apertura",
       "capitulo": "Intro",
       "emocion": "gancho",
-      "texto": "This week in Oceania, millions of people watched, commented and shared non-stop. The thirty videos in this countdown add up to over three hundred and ninety million views. But only one took number one. Welcome to Top 10 Social Media, Oceania edition. Today: the ten most viewed, the ten most commented and the ten most liked videos of the week. Stay until the end, because you won't guess number one.",
+      "texto": "Good morning, Oceania. This is Top 10 Social Media, and this is your weekly edition. In the last seven days, thirty videos took over this region, and together they add up to more than three hundred and ninety million views. Tonight we count down the ten most viewed, the ten most commented and the ten most liked. One creator appears again and again on these lists, but we will not say who until the very end. Stay with us.",
       "tarjeta": {
         "titulo": "TOP 10 · OCEANIA",
         "sub": "Week 53"
@@ -89,7 +89,7 @@
       "id": "reglas",
       "capitulo": "How we count",
       "emocion": "agil",
-      "texto": "The rules, quick and clear. Only videos posted in the last seven days that trended in Oceania. One video per creator on each list. Music and news have their own space. Every number comes from the official YouTube API, with the weekly cut every Saturday at eleven fifty-nine p.m., local time on each continent. Let's go.",
+      "texto": "First, how we count. Only videos posted in the last seven days that trended in Oceania. One video per creator on each list. Music and news have their own space. Every number comes straight from the official YouTube API, and the weekly cut is every Saturday at eleven fifty-nine p.m., local time on each continent. The clock has stopped. Let's go.",
       "tarjeta": {
         "titulo": "THE RULES",
         "sub": "YouTube API · 7 days"
@@ -101,7 +101,7 @@
       "rank": 10,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Let's start with the ten most viewed videos. Number ten, Kalau Boleh Tau, with a video posted four days ago. Over eleven million views. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. And get this: it's a channel with about one hundred and ninety thousand subscribers, playing in the big leagues this week.",
+      "texto": "We open with the ten most viewed. At number ten, Kalau Boleh Tau, with a video posted four days ago. More than eleven million views. And here is the detail: it has the best engagement rate on this list, three out of every hundred viewers liked or commented, from a channel with about one hundred and ninety thousand subscribers.",
       "capitulo": "Top 10 most viewed"
     },
     {
@@ -110,7 +110,7 @@
       "rank": 9,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number nine, Ternyata Gitu, with a video posted six days ago. Over twelve million views. And get this: it's a channel with about twenty-four thousand subscribers, playing in the big leagues this week. It also has one hundred and sixteen comments."
+      "texto": "Number nine, Ternyata Gitu, with a video posted six days ago. More than twelve million views, from a channel of only about twenty-four thousand subscribers. A small channel, playing in the big leagues this week."
     },
     {
       "id": "v08",
@@ -118,7 +118,7 @@
       "rank": 8,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number eight, Mildly Elsewhere, with “He's Stuck in the Limo's Sunroof, and There's a Low Bridge Coming”. Over twelve million views. And get this: it's a channel with about one hundred and eighty thousand subscribers, playing in the big leagues this week. It also has over one thousand comments."
+      "texto": "At number eight, Mildly Elsewhere, with “He's Stuck in the Limo's Sunroof, and There's a Low Bridge Coming”. More than twelve million views and over one thousand comments, from a channel with about one hundred and eighty thousand subscribers. Remember that name: it is not the last time we hear it tonight."
     },
     {
       "id": "v07",
@@ -126,7 +126,7 @@
       "rank": 7,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number seven, Mariah Jean Fit, with “POV: Every New Year’s Eve”. Over twelve million views. And get this: it's a channel with about seven thousand, one hundred subscribers, playing in the big leagues this week. A Short of just twenty-six seconds."
+      "texto": "Number seven, Mariah Jean Fit, with “POV: Every New Year’s Eve”. A Short of just twenty-six seconds, and more than twelve million views. The channel? About seven thousand, one hundred subscribers. Perfect timing for the week of the new year."
     },
     {
       "id": "v06",
@@ -134,7 +134,7 @@
       "rank": 6,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "At number six, BCGI Labs, with “Wolverine vs. Deadpool: Who Feels More Pain?”. Over twelve million views. And get this: it's a channel with about twenty-three thousand subscribers, playing in the big leagues this week. A Short of just forty-four seconds."
+      "texto": "At number six, BCGI Labs, with “Wolverine vs. Deadpool: Who Feels More Pain?”. A Short of forty-four seconds and more than twelve million views, from a channel with about twenty-three thousand subscribers. The gap between places is getting tighter."
     },
     {
       "id": "v05",
@@ -142,7 +142,7 @@
       "rank": 5,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "In position number five, The Kitiki, with a video posted four days ago. Over thirteen million views. And get this: it's a channel with about thirty-two thousand subscribers, playing in the big leagues this week. It also has one hundred and ten comments."
+      "texto": "Number five, The Kitiki, with a video posted four days ago. More than thirteen million views and one hundred and ten comments, from a channel with about thirty-two thousand subscribers. We are halfway, and the big numbers are still ahead."
     },
     {
       "id": "v04",
@@ -150,7 +150,7 @@
       "rank": 4,
       "modo": "completo",
       "emocion": "agil",
-      "texto": "Number four, Construido, with a video posted four days ago. Over fifteen million views. It also has five hundred and forty-five comments."
+      "texto": "Number four, Construido, with a video posted four days ago. More than fifteen million views and five hundred and forty-five comments. Just one step away from the podium. And now, the podium."
     },
     {
       "id": "v03",
@@ -158,7 +158,7 @@
       "rank": 3,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Bronze medal, QuuUuueeEee???, with “What Happens If A Nail Gets Torn Off?”. Over sixteen million views. And get this: it's a channel with about fifty-five thousand subscribers, playing in the big leagues this week. A Short of just thirty-six seconds.",
+      "texto": "The bronze medal goes to QuuUuueeEee???, with “What Happens If A Nail Gets Torn Off?”. A Short of thirty-six seconds and more than sixteen million views, from a channel with about fifty-five thousand subscribers. Two places left.",
       "capitulo": "The podium"
     },
     {
@@ -167,7 +167,7 @@
       "rank": 2,
       "modo": "completo",
       "emocion": "enfasis",
-      "texto": "Silver medal, from Australia, Edits, with “Bro became Captain Clark Song: ZAZU - Slowed ib”. Over nineteen million views. It was the fastest-growing video on this list: about three hundred and seventy thousand views per hour. A Short of just ten seconds."
+      "texto": "Silver medal, from Australia, Edits, with “Bro became Captain Clark”. A Short of just ten seconds, more than nineteen million views. It was the fastest-growing video on this list: about three hundred and seventy thousand views every hour. And still, it was not enough for gold."
     },
     {
       "id": "v01",
@@ -175,7 +175,7 @@
       "rank": 1,
       "modo": "completo",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most viewed, That British Guy, with “Where do pilots sleep on long flights?”. Over thirty-three million views. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. It also has over two thousand comments."
+      "texto": "And here it is. Number one most viewed in Oceania: That British Guy, with “Where do pilots sleep on long flights?”. More than thirty-three million views, more than thirteen million ahead of second place, and over two thousand comments, from a channel with about one hundred and twenty thousand subscribers. A simple question that the whole region wanted answered."
     },
     {
       "id": "c10",
@@ -183,7 +183,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Now for the conversation: the ten most commented videos. Number ten, from Australia, Edits, with “Bro became Captain Clark Song: ZAZU - Slowed ib”. Over two thousand comments. It was the fastest-growing video on this list: about three hundred and seventy thousand views per hour. A Short of just ten seconds.",
+      "texto": "Now, the conversation. These are the ten most commented videos. At number ten, from Australia, Edits, with “Bro became Captain Clark”. More than two thousand comments on a ten-second Short. Our silver medal in views opens this list.",
       "capitulo": "Top 10 most commented"
     },
     {
@@ -192,7 +192,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number nine, That British Guy, with “Where do pilots sleep on long flights?”. Over two thousand comments. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. It also has over thirty-three million views."
+      "texto": "Number nine, That British Guy, with “Where do pilots sleep on long flights?”. More than two thousand comments, on top of more than thirty-three million views. The number one in views makes the list here too."
     },
     {
       "id": "c08",
@@ -200,7 +200,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number eight, Mariah Jean Fit, with “POV: Every New Year’s Eve”. Over two thousand comments. And get this: it's a channel with about seven thousand, one hundred subscribers, playing in the big leagues this week. A Short of just twenty-six seconds."
+      "texto": "At number eight, Mariah Jean Fit, with “POV: Every New Year’s Eve”. More than two thousand comments on a twenty-six-second Short. Everyone had their own New Year's story to tell."
     },
     {
       "id": "c07",
@@ -208,7 +208,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number seven, Pyrocynical, with “Ubisoft's Best Game You Can't Play”. Over two thousand comments. A video over sixty-four minutes long, and people still stayed to watch. It also has over one point seven million views."
+      "texto": "Number seven, Pyrocynical, with “Ubisoft's Best Game You Can't Play”. More than two thousand comments on a video over sixty-four minutes long, with more than one point seven million views. Long format, and people still stayed to talk."
     },
     {
       "id": "c06",
@@ -216,7 +216,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number six, from New Zealand, Dolan Darkest, with “I Never Thought This Would Happen”. Over three thousand comments. It got there in just one day. It also has over seven hundred and fifty-five thousand views."
+      "texto": "At number six, from New Zealand, Dolan Darkest, with “I Never Thought This Would Happen”. More than three thousand comments, reached in just one day, with more than seven hundred and fifty-five thousand views."
     },
     {
       "id": "c05",
@@ -224,7 +224,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "In position number five, penguinz0, with “Game So Horrible I Had to Yap About It”. Over three thousand comments. A video over twenty minutes long, and people still stayed to watch. It also has over two point eight million views."
+      "texto": "Number five, penguinz0, with “Game So Horrible I Had to Yap About It”. More than three thousand comments on a video over twenty minutes long, with more than two point eight million views."
     },
     {
       "id": "c04",
@@ -232,7 +232,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number four, from Australia, Karl Jobst, with “Did AI Just Completely Destroy Speedrunning?”. Over four thousand comments. A video over forty minutes long, and people still stayed to watch. It got there in just two days."
+      "texto": "At number four, from Australia, Karl Jobst, with “Did AI Just Completely Destroy Speedrunning?”. More than four thousand comments in just two days, on a video over forty minutes long. A debate that lit up the region. The podium is next."
     },
     {
       "id": "c03",
@@ -240,7 +240,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, from Australia, TGG, with “Rockstar Updated GTA 6 Without Telling Us...”. Over four thousand comments. It also has over one point one million views."
+      "texto": "Bronze medal, from Australia, TGG, with “Rockstar Updated GTA 6 Without Telling Us...”. More than four thousand comments and more than one point one million views."
     },
     {
       "id": "c02",
@@ -248,7 +248,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Kalau Boleh Tau, with a video posted four days ago. Over four thousand comments. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. And get this: it's a channel with about one hundred and ninety thousand subscribers, playing in the big leagues this week."
+      "texto": "Silver medal, Kalau Boleh Tau, with a video posted four days ago. More than four thousand comments. Number ten in views, and now second in conversation: that engagement rate was no accident."
     },
     {
       "id": "c01",
@@ -256,7 +256,7 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "And here it is. Number one most commented, Foltyn, with “Reacting To IN THIS WORLD Stories..”. Over six thousand comments. A video over twenty-four minutes long, and people still stayed to watch. It also has over two point three million views."
+      "texto": "And the number one most commented in Oceania: Foltyn, with “Reacting To IN THIS WORLD Stories..”. More than six thousand comments, the clear leader of this list, on a video over twenty-four minutes long with more than two point three million views."
     },
     {
       "id": "l10",
@@ -264,7 +264,7 @@
       "rank": 10,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "And the last list: the ten most liked videos. At number ten, dotDylan, with “If you Turn Off a Gameboy During a Trade..”. Over one hundred and forty thousand likes. And get this: it's a channel with about three thousand, seven hundred subscribers, playing in the big leagues this week. A Short of just twenty-two seconds.",
+      "texto": "And the final list: the ten most liked. At number ten, dotDylan, with “If you Turn Off a Gameboy During a Trade..”. More than one hundred and forty thousand likes on a twenty-two-second Short, from a channel of only about three thousand, seven hundred subscribers. The smallest channel in tonight's countdown.",
       "capitulo": "Top 10 most liked"
     },
     {
@@ -273,7 +273,7 @@
       "rank": 9,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number nine, Шаг за шагом, with a video posted five days ago. Over one hundred and sixty-two thousand likes. And get this: it's a channel with about sixty-nine thousand subscribers, playing in the big leagues this week. It also has over six point four million views."
+      "texto": "Number nine, Шаг за шагом, with a video posted five days ago. More than one hundred and sixty-two thousand likes and more than six point four million views, from a channel with about sixty-nine thousand subscribers."
     },
     {
       "id": "l08",
@@ -281,7 +281,7 @@
       "rank": 8,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number eight, from Australia, Edits, with “Bro became Captain Clark Song: ZAZU - Slowed ib”. Over one hundred and eighty-five thousand likes. It was the fastest-growing video on this list: about three hundred and seventy thousand views per hour. A Short of just ten seconds."
+      "texto": "At number eight, from Australia, Edits, with “Bro became Captain Clark”. More than one hundred and eighty-five thousand likes. Its third list tonight."
     },
     {
       "id": "l07",
@@ -289,7 +289,7 @@
       "rank": 7,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number seven, The Kitiki, with a video posted four days ago. Over two hundred thousand likes. And get this: it's a channel with about thirty-two thousand subscribers, playing in the big leagues this week. It also has over thirteen million views."
+      "texto": "Number seven, The Kitiki, with a video posted four days ago. More than two hundred thousand likes, with more than thirteen million views."
     },
     {
       "id": "l06",
@@ -297,7 +297,7 @@
       "rank": 6,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Coming in at number six, Mariah Jean Fit, with “POV: Every New Year’s Eve”. Over two hundred and nineteen thousand likes. And get this: it's a channel with about seven thousand, one hundred subscribers, playing in the big leagues this week. A Short of just twenty-six seconds."
+      "texto": "At number six, Mariah Jean Fit, with “POV: Every New Year’s Eve”. More than two hundred and nineteen thousand likes. Like Edits, a third list for this creator tonight."
     },
     {
       "id": "l05",
@@ -305,7 +305,7 @@
       "rank": 5,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Number five, Curiopsy, with “There's an OCEAN of Tears Over My Head”. Over two hundred and twenty-six thousand likes. And get this: it's a channel with about eighty-six thousand subscribers, playing in the big leagues this week. It got there in just two days."
+      "texto": "Number five, Curiopsy, with “There's an OCEAN of Tears Over My Head”. More than two hundred and twenty-six thousand likes, reached in just two days, from a channel with about eighty-six thousand subscribers."
     },
     {
       "id": "l04",
@@ -313,7 +313,7 @@
       "rank": 4,
       "modo": "rapido",
       "emocion": "agil",
-      "texto": "Next up, number four, Construido, with a video posted four days ago. Over two hundred and eighty-six thousand likes. It also has over fifteen million views."
+      "texto": "At number four, Construido, with a video posted four days ago. More than two hundred and eighty-six thousand likes and more than fifteen million views. And now, the last podium of the night."
     },
     {
       "id": "l03",
@@ -321,7 +321,7 @@
       "rank": 3,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Bronze medal, Mildly Elsewhere, with “He's Stuck in the Limo's Sunroof, and There's a Low Bridge Coming”. Over three hundred and eight thousand likes. And get this: it's a channel with about one hundred and eighty thousand subscribers, playing in the big leagues this week. It also has over twelve million views."
+      "texto": "Bronze medal, Mildly Elsewhere, with “He's Stuck in the Limo's Sunroof, and There's a Low Bridge Coming”. More than three hundred and eight thousand likes. We told you we would hear that name again."
     },
     {
       "id": "l02",
@@ -329,7 +329,7 @@
       "rank": 2,
       "modo": "rapido",
       "emocion": "enfasis",
-      "texto": "Silver medal, Kalau Boleh Tau, with a video posted four days ago. Over three hundred and eighty-two thousand likes. It has the best engagement rate on this list: three out of every hundred viewers liked or commented. And get this: it's a channel with about one hundred and ninety thousand subscribers, playing in the big leagues this week."
+      "texto": "Silver medal, Kalau Boleh Tau, with a video posted four days ago. More than three hundred and eighty-two thousand likes. Three lists, and a podium in two of them: one of the great stories of this week."
     },
     {
       "id": "l01",
@@ -337,13 +337,13 @@
       "rank": 1,
       "modo": "rapido",
       "emocion": "gancho",
-      "texto": "Drum roll, please. Number one most liked, That British Guy, with “Where do pilots sleep on long flights?”. Over seven hundred and eighty-one thousand likes. And get this: it's a channel with about one hundred and twenty thousand subscribers, playing in the big leagues this week. It also has over thirty-three million views."
+      "texto": "Drum roll, please. Number one most liked in Oceania: That British Guy, with “Where do pilots sleep on long flights?”. More than seven hundred and eighty-one thousand likes, more than double the silver medal. Number one in views, number one in likes, and on the comments list too. This is the creator who ruled Oceania this week."
     },
     {
       "id": "cierre",
       "capitulo": "Outro",
       "emocion": "calido",
-      "texto": "And the world tour isn't over. Next stop: Asia. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Oceania every Sunday. And watch out: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want us to hold a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show.",
+      "texto": "And the world tour isn't over. Next stop: Asia. The link is in the description and in the playlist. Now it's your turn: which video should have made this countdown? Tell us in the comments with the hashtag Top10RS. Links to every original video are in the description: go support the creators. Subscribe and hit the bell, so you're the first to know the winners in Oceania every Sunday. And remember: the top three of each list move on to the global ranking. Next week, that video could be yours. And a question for you: do you want a real award for the Top 10 winners? If you do, write the hashtag Premios Top 10 RS in the comments, all in one word. When we reach one thousand subscribers, or fifty thousand votes with that hashtag, whichever comes first, we start the live awards: a special awards show. Thank you for watching, Oceania. See you next Sunday.",
       "tarjeta": {
         "titulo": "#Top10RS",
         "sub": "→ Asia"
